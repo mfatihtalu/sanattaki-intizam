@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Risale-i Nur kanun/sır/düstur kartı",
+  "description": "Risale'de geçen bir kanun, sır veya düstur. Temsil (fiziksel örnek) ile hakikat (anlatılan mana) ayrı alanlarda tutulur.",
+  "type": "object",
+  "properties": {
+    "id": { "type": "string", "pattern": "^risale\\.[a-z0-9]+(-[a-z0-9]+)*$" },
+    "tur": { "const": "risale" },
+    "ad": { "$ref": "ortak.schema.json#/$defs/iki_dil" },
+    "oz": { "$ref": "ortak.schema.json#/$defs/iki_dil" },
+    "kategori": {
+      "enum": ["kainat_kanunu", "kudret_sirri", "ictimai_dustur", "diger"],
+      "description": "kainat_kanunu: kâinatın işleyişine dair ifadeler (âdetullah, şeriat-ı fıtriye...). kudret_sirri: nuraniyet, şeffafiyet vb. ictimai_dustur: teavün vb."
+    },
+    "orijinal_ifade": { "type": ["string", "null"], "description": "Metinden kısa ve birebir alıntı. Tespit edilmediyse null." },
+    "yer": {
+      "type": "object",
+      "properties": {
+        "eser": { "type": ["string", "null"] },
+        "bolum": { "type": ["string", "null"] },
+        "sayfa": { "type": ["string", "null"] },
+        "baski": { "type": ["string", "null"], "description": "Sayfa numarası baskıya göre değişir; baskıyı mutlaka yazın." }
+      },
+      "required": ["eser", "bolum", "sayfa", "baski"],
+      "additionalProperties": false
+    },
+    "temsil": {
+      "type": "object",
+      "properties": {
+        "aciklama": { "type": "string", "minLength": 1 },
+        "dayanak": { "$ref": "ortak.schema.json#/$defs/dayanak" }
+      },
+      "required": ["aciklama", "dayanak"],
+      "additionalProperties": false
+    },
+    "hakikat": {
+      "type": "object",
+      "properties": {
+        "aciklama": { "type": "string", "minLength": 1 },
+        "dayanak": { "$ref": "ortak.schema.json#/$defs/dayanak" }
+      },
+      "required": ["aciklama", "dayanak"],
+      "additionalProperties": false
+    },
+    "kaynaklar": { "$ref": "ortak.schema.json#/$defs/kaynak_listesi" },
+    "tefekkur_notu": { "$ref": "ortak.schema.json#/$defs/tefekkur_notu" },
+    "durum": { "$ref": "ortak.schema.json#/$defs/durum" },
+    "sorumlu": { "type": "string" },
+    "son_guncelleme": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+    "dogrulama_notlari": { "$ref": "ortak.schema.json#/$defs/dogrulama_notlari" }
+  },
+  "required": ["id", "tur", "ad", "oz", "kategori", "orijinal_ifade", "yer", "hakikat", "kaynaklar", "durum"],
+  "additionalProperties": false
+}

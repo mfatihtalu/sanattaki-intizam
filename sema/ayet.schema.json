@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Ayet kartı",
+  "description": "Bir ayet veya ardışık ayet grubu. Arapça metin karta elle yazılmaz; slayt üretiminde Tanzil dosyasından çekilir (bkz. KURULUM.md).",
+  "type": "object",
+  "properties": {
+    "id": { "type": "string", "pattern": "^ayet\\.[a-z0-9]+(-[a-z0-9]+)*\\.[0-9]+(-[0-9]+)?$", "description": "ayet.<sure>.<ilk>[-<son>], ör. ayet.mulk.3-4" },
+    "tur": { "const": "ayet" },
+    "ad": { "$ref": "ortak.schema.json#/$defs/iki_dil" },
+    "oz": { "$ref": "ortak.schema.json#/$defs/iki_dil" },
+    "sure": {
+      "type": "object",
+      "properties": {
+        "numara": { "type": "integer", "minimum": 1, "maximum": 114 },
+        "ad": { "type": "string" }
+      },
+      "required": ["numara", "ad"],
+      "additionalProperties": false
+    },
+    "ayetler": {
+      "type": "object",
+      "properties": {
+        "baslangic": { "type": "integer", "minimum": 1 },
+        "bitis": { "type": "integer", "minimum": 1 }
+      },
+      "required": ["baslangic", "bitis"],
+      "additionalProperties": false
+    },
+    "meal": {
+      "type": "object",
+      "properties": {
+        "metin": { "type": "string", "minLength": 1 },
+        "kaynak": { "type": "string", "description": "ör. diyanet, elmalili, calisma_meali" }
+      },
+      "required": ["metin", "kaynak"],
+      "additionalProperties": false
+    },
+    "yapi": {
+      "type": "array", "minItems": 1, "uniqueItems": true,
+      "items": { "enum": ["kasem", "efela_daveti", "e_lem_yerav", "nazar_emri", "seyru_fil_ard", "diger"] },
+      "description": "Ayetteki dilsel yapı: yemin, 'efelâ...' daveti, 'e lem yerav' sorusu, bakma emri, 'seyrû fi'l-ard' emri."
+    },
+    "anahtar_kelimeler": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "kelime": { "type": "string" },
+          "anlam": { "type": "string" }
+        },
+        "required": ["kelime", "anlam"],
+        "additionalProperties": false
+      }
+    },
+    "konu": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+    "tefsir_notlari": {
+      "type": "array",
+      "description": "En az iki tefsirden not. 'not: null' doldurulmamış yer tutucudur.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "kaynak": { "type": "string" },
+          "not": { "type": ["string", "null"] }
+        },
+        "required": ["kaynak", "not"],
+        "additionalProperties": false
+      }
+    },
+    "risale_yorumu": {
+      "type": "object",
+      "properties": {
+        "yer": { "type": ["string", "null"] },
+        "ozet": { "type": ["string", "null"] }
+      },
+      "additionalProperties": false
+    },
+    "kaynaklar": { "$ref": "ortak.schema.json#/$defs/kaynak_listesi" },
+    "tefekkur_notu": { "$ref": "ortak.schema.json#/$defs/tefekkur_notu" },
+    "durum": { "$ref": "ortak.schema.json#/$defs/durum" },
+    "sorumlu": { "type": "string" },
+    "son_guncelleme": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+    "dogrulama_notlari": { "$ref": "ortak.schema.json#/$defs/dogrulama_notlari" }
+  },
+  "required": ["id", "tur", "ad", "oz", "sure", "ayetler", "meal", "yapi", "konu", "tefsir_notlari", "kaynaklar", "durum"],
+  "additionalProperties": false
+}

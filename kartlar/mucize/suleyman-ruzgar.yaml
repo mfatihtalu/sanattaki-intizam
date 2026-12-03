@@ -1,0 +1,50 @@
+id: mucize.suleyman-ruzgar
+tur: mucize
+
+ad:
+  tr: Hz. Süleyman'ın rüzgârla yolculuğu
+  en: Solomon's journeys upon the wind
+
+oz:
+  tr: >-
+    Rüzgâr Hz. Süleyman'ın emrine verilmiştir; sabah gidişi bir aylık, akşam dönüşü bir aylık
+    yol tutar.
+  en: >-
+    The wind was made subservient to Solomon; its morning course was a month's journey and its
+    evening course a month's journey.
+
+peygamber: Hz. Süleyman
+
+kuran_atiflari:
+  - sure: 34      # Sebe
+    ayet: '12'
+  - sure: 21      # Enbiyâ
+    ayet: '81'
+
+risale_yeri:
+  eser: 20_soz_ikinci_makam
+  bolum: null
+  sayfa: null
+  baski: null
+
+tevatur: kuran_nassi
+
+ufuk:
+  alan: Havacılık ve hızlı hava ulaşımı
+  aciklama: >-
+    Kur'an'ın bu mucizeyi anlatması, insanın havada uzun mesafeleri kısa sürede kat
+    edebileceğine işaret eder ve onu bu hedefe yönelmeye teşvik eder.
+  dayanak: kaynak_metin
+  alinti: null
+
+kaynaklar: [nursi_kulliyat, tanzil]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-03'
+
+dogrulama_notlari:
+  - 20. Söz İkinci Makam'da bu mucizenin ele alındığı paragraf (bölüm, sayfa, baskı) tespit edilecek.
+  - Ufku destekleyen kısa alıntı ('alinti') metinden birebir alınacak.
+  - Ufuk açıklaması Risale'nin ifadesiyle karşılaştırılıp gerekiyorsa düzeltilecek.
+  - Aerodinamik kaldırma kuvveti kartı açıldığında 'ufuk_gosterir' bağlantısı kurulacak.

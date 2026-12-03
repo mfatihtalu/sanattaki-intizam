@@ -1,0 +1,382 @@
+#!/usr/bin/env python3
+"""Kartlardan Quarto (revealjs + pptx) slayt dosyası üretir.
+
+Kullanım:
+    python araclar/slayt_uret.py                       # bütün kartlar, mana katmanı kapalı
+    python araclar/slayt_uret.py --mana                # tefekkür notlarını da göster
+    python araclar/slayt_uret.py --turler yasa,risale  # yalnızca bu türler
+    python araclar/slayt_uret.py --en-az-durum incelemede
+    quarto render ciktilar/slaytlar.qmd                # HTML (revealjs) ve PowerPoint üretir
+
+Tasarım:
+  * Her kart bir slayt. Ayrıntılar (çalışma prensibi, tefsir notları, açık notlar) konuşmacı notunda.
+  * Renk bantları katmanları ayırır: mavi bilim, turuncu temsil, yeşil mana/hakikat.
+  * 'Ekip yorumu' olan bağlantılar slaytta açıkça öyle etiketlenir.
+"""
+from __future__ import annotations
+
+import argparse
+import datetime as dt
+import shutil
+import sys
+from pathlib import Path
+
+import ortak
+from dogrula import dogrula, raporu_yazdir
+from ortak import Kart
+
+# --- Okunur etiketler --------------------------------------------------------
+
+ETIKET = {
+    # alan
+    "mekanik": "Mekanik", "termodinamik": "Termodinamik", "istatistiksel_fizik": "İstatistiksel fizik",
+    "elektromanyetizma": "Elektromanyetizma", "optik_dalgalar": "Optik ve dalgalar", "kuantum": "Kuantum",
+    "gorelilik": "Görelilik", "kimya": "Kimya", "biyoloji": "Biyoloji", "yer_uzay": "Yer ve uzay",
+    "matematik": "Matematik", "bilgi_sinyal": "Bilgi ve sinyal", "muhendislik": "Mühendislik",
+    # statü
+    "temel_ilke": "Temel ilke", "kuram": "Kuram", "turetilmis_yasa": "Türetilmiş yasa",
+    "ampirik_baginti": "Ampirik bağıntı", "teorem": "Teorem", "temel_sabit": "Temel sabit",
+    # ölçek
+    "atomalti": "Atomaltı", "atom": "Atom", "molekul": "Molekül", "hucre": "Hücre", "organizma": "Organizma",
+    "ekosistem": "Ekosistem", "gezegen": "Gezegen", "yildiz": "Yıldız", "galaksi": "Galaksi", "evren": "Evren",
+    "olcekten_bagimsiz": "Ölçekten bağımsız",
+    # kalıp
+    "aki_gradyan": "Akı = −k·gradyan", "ters_kare": "Ters kare", "degisime_direnc": "Değişime direnç",
+    "ustel_bozunma": "Üstel bozunma", "rezonans": "Rezonans", "simetri_korunum": "Simetri → korunum",
+    "ekstremum": "Ekstremum ilkesi", "dalga": "Dalga", "difuzyon": "Difüzyon", "guc_yasasi": "Güç yasası",
+    "denge_geri_besleme": "Denge / geri besleme", "kuantumlanma": "Kuantumlanma", "istatistiksel": "İstatistiksel",
+    # ayet yapısı
+    "kasem": "Yemin", "efela_daveti": "“Efelâ…” daveti", "e_lem_yerav": "“E lem yerav” sorusu",
+    "nazar_emri": "Bakma emri", "seyru_fil_ard": "“Seyrû fi'l-ard” emri", "diger": "Diğer",
+    # risale kategorisi
+    "kainat_kanunu": "Kâinat kanunu", "kudret_sirri": "Kudret sırrı", "ictimai_dustur": "İçtimai düstur",
+    # bağlantı
+    "ayni_kalip": "aynı kalıp", "turetilir": "türetilir", "dikkat_ceker": "dikkat çeker",
+    "temsil_olarak_kullanir": "temsil olarak kullanır", "tefsir_eder": "tefsir eder", "ornekler": "örnekler",
+    "adeti_asar": "âdeti aşar", "ufuk_gosterir": "ufuk gösterir",
+    "kaynak_metin": "kaynak metin", "klasik_tefsir": "klasik tefsir", "ekip_yorumu": "ekip yorumu",
+    "ekip_ozeti": "ekip özeti",
+    # meal kaynağı
+    "calisma_meali": "çalışma meali", "diyanet": "Diyanet meali", "elmalili": "Elmalılı meali",
+    "yuksek": "yüksek", "orta": "orta", "dusuk": "düşük",
+    # mucize
+    "kuran": "Kur'an", "hadis": "Hadis", "kuran_ve_hadis": "Kur'an ve hadis",
+    "sahih": "sahih", "hasen": "hasen", "zayif": "zayıf", "mevzu": "mevzu", "belirlenmedi": "belirlenmedi",
+    "mutevatir_lafzi": "lafzen mütevatir", "mutevatir_manevi": "manen mütevatir", "ahad": "âhâd",
+    "kuran_nassi": "Kur'an'da sabit", "19_mektup": "19. Mektup", "20_soz_ikinci_makam": "20. Söz, İkinci Makam",
+    # durum
+    "taslak": "TASLAK", "incelemede": "İNCELEMEDE", "onayli": "ONAYLI",
+}
+
+TUR_BASLIK = {"yasa": "Bilimsel yasalar", "risale": "Risale-i Nur'daki kanunlar", "ayet": "Kur'anî hakikatler",
+              "mucize": "Mucizeler"}
+TUR_SIRASI = ("yasa", "risale", "ayet", "mucize")
+
+ARAP_RAKAM = str.maketrans("0123456789", "٠١٢٣٤٥٦٧٨٩")
+
+
+def e(deger) -> str:
+    return ETIKET.get(str(deger), str(deger).replace("_", " "))
+
+
+def md(metin) -> str:
+    """Kart metnini Markdown'da güvenle göstermek için kaçış uygular."""
+    if metin is None:
+        return ""
+    s = " ".join(str(metin).split())
+    for ch in "\\*_`[]<>#|":
+        s = s.replace(ch, "\\" + ch)
+    return s
+
+
+def ilk_cumle(metin: str) -> str:
+    s = " ".join(str(metin).split())
+    i = s.find(". ")
+    return s if i == -1 else s[: i + 1]
+
+
+# --- Slayt parçaları ----------------------------------------------------------
+
+def _rozet(kart: Kart) -> list[str]:
+    if kart.durum == "onayli":
+        return []
+    return [f"[{e(kart.durum)}]{{.rozet .{kart.durum}}}", ""]
+
+
+def _baglanti_satirlari(kart: Kart, baglantilar, kimlikler, onay) -> list[str]:
+    satirlar = []
+    for b in baglantilar:
+        v = b.veri
+        if kart.id not in (v["kaynak"], v["hedef"]):
+            continue
+        diger_id = v["hedef"] if v["kaynak"] == kart.id else v["kaynak"]
+        diger = kimlikler.get(diger_id)
+        if diger is None:
+            continue
+        ok = "→" if v["kaynak"] == kart.id else "←"
+        durum = "hakem onaylı" if onay.get(b.konum) else "hakem bekliyor"
+        satirlar.append(
+            f"{ok} **{md(diger.ad)}** — *{e(v['tur'])} · {e(v['kuran'])} · güven: {e(v['guven'])} · {durum}*"
+        )
+    if not satirlar:
+        return []
+    return ["::: {.baglantilar}", *[s + "\\" if i < len(satirlar) - 1 else s for i, s in enumerate(satirlar)], ":::", ""]
+
+
+def _notlar(bolumler: list[tuple[str, str | list[str] | None]]) -> list[str]:
+    cikti = ["::: notes"]
+    for baslik, icerik in bolumler:
+        if not icerik:
+            continue
+        if isinstance(icerik, list):
+            cikti.append(f"**{baslik}:**\n")
+            cikti.extend(f"- {md(x)}" for x in icerik)
+            cikti.append("")
+        else:
+            cikti.append(f"**{baslik}:** {md(icerik)}\n")
+    cikti.append(":::")
+    return cikti
+
+
+def _mana(kart: Kart, mana: bool) -> list[str]:
+    tn = kart.veri.get("tefekkur_notu")
+    if not (mana and tn):
+        return []
+    return ["::: {.bant .mana}", f"**Tefekkür:** {md(tn['metin'])}", ":::", ""]
+
+
+def slayt_yasa(kart: Kart, ctx) -> list[str]:
+    v = kart.veri
+    et = v.get("etiketler", {})
+    s = [f"## {md(kart.ad)} {{.kart .kart-yasa}}", "", *_rozet(kart)]
+    s += ["::: {.oz}", md(v["oz"]["tr"]), ":::", ""]
+    if v.get("denklem"):
+        s += ["::: {.denklem}", f"$${v['denklem']['latex']}$$", ":::", ""]
+    s += ["::: {.bant .bilim}", "**Nerede kullanılır?** " + " · ".join(md(k) for k in v.get("kullanim", [])), ":::", ""]
+    s += ["::: {.bant .sinir}", f"**Sınır:** {md(ilk_cumle(v['gecerlilik']))}", ":::", ""]
+    s += _mana(kart, ctx["mana"])
+    s += _baglanti_satirlari(kart, ctx["baglantilar"], ctx["kimlikler"], ctx["onay"])
+    kesif = v.get("kesif", {})
+    kunye = [f"{', '.join(kesif.get('kim', []))}, {kesif.get('yil', '')}",
+             " / ".join(e(a) for a in et.get("alan", [])), e(et.get("statu", "")),
+             " / ".join(e(o) for o in et.get("olcek", []))]
+    kunye += [e(k) for k in et.get("kalip", [])]
+    s += ["::: {.kunye}", md(" · ".join(x for x in kunye if x)), ":::", ""]
+    s += _notlar([
+        ("Denklem", (v.get("denklem") or {}).get("aciklama")),
+        ("Çalışma prensibi", v.get("calisma_prensibi")),
+        ("Geçerlilik", v.get("gecerlilik")),
+        ("Keşif", kesif.get("nasil")),
+        ("Kaynaklar", ", ".join(v.get("kaynaklar", []))),
+        ("Açık doğrulama notları", v.get("dogrulama_notlari")),
+    ])
+    return s
+
+
+def slayt_risale(kart: Kart, ctx) -> list[str]:
+    v = kart.veri
+    s = [f"## {md(kart.ad)} {{.kart .kart-risale}}", "", *_rozet(kart)]
+    s += ["::: {.oz}", md(v["oz"]["tr"]), ":::", ""]
+    yer = v.get("yer") or {}
+    if v.get("orijinal_ifade"):
+        kunye = ", ".join(x for x in (yer.get("eser"), yer.get("bolum"),
+                                      f"s. {yer['sayfa']}" if yer.get("sayfa") else None) if x)
+        s += ["::: {.alinti}", f"“{md(v['orijinal_ifade'])}”" + (f" — {md(kunye)}" if kunye else ""), ":::", ""]
+    else:
+        s += ["[Metin tespiti bekliyor: orijinal ifade ve yer henüz doğrulanmadı.]{.soluk}", ""]
+    if v.get("temsil"):
+        t = v["temsil"]
+        s += ["::: {.bant .temsil}", f"**Temsil** ({e(t['dayanak'])}): {md(t['aciklama'])}", ":::", ""]
+    h = v["hakikat"]
+    s += ["::: {.bant .hakikat}", f"**Hakikat** ({e(h['dayanak'])}): {md(h['aciklama'])}", ":::", ""]
+    s += _mana(kart, ctx["mana"])
+    s += _baglanti_satirlari(kart, ctx["baglantilar"], ctx["kimlikler"], ctx["onay"])
+    s += ["::: {.kunye}", md(f"Kategori: {e(v.get('kategori'))}" + (f" · Baskı: {yer['baski']}" if yer.get("baski") else "")), ":::", ""]
+    s += _notlar([
+        ("Kaynaklar", ", ".join(v.get("kaynaklar", []))),
+        ("Açık doğrulama notları", v.get("dogrulama_notlari")),
+    ])
+    return s
+
+
+def slayt_ayet(kart: Kart, ctx) -> list[str]:
+    v = kart.veri
+    sure, ay = v["sure"], v["ayetler"]
+    aralik = f"{ay['baslangic']}" if ay["baslangic"] == ay["bitis"] else f"{ay['baslangic']}-{ay['bitis']}"
+    s = [f"## {md(kart.ad)} {{.kart .kart-ayet}}", "", *_rozet(kart)]
+    s += ["::: {.oz}", md(v["oz"]["tr"]), ":::", ""]
+    tanzil = ctx["tanzil"]
+    if tanzil:
+        parcalar = []
+        for a in range(ay["baslangic"], ay["bitis"] + 1):
+            metin = tanzil.get((sure["numara"], a))
+            if metin:
+                # Ayet numarası düz parantezle: süslü ayet parantezleri (﴿﴾) bazı
+                # PowerPoint/LibreOffice sürümlerinde sağdan-sola düzende kayıyor.
+                parcalar.append(f"{metin} ({str(a).translate(ARAP_RAKAM)})")
+        if parcalar:
+            s += ['::: {.arapca dir="rtl" lang="ar"}', " ".join(parcalar), ":::", ""]
+    else:
+        s += ["[Arapça metin: Tanzil dosyası bulunamadı (bkz. KURULUM.md).]{.soluk}", ""]
+    meal = v["meal"]
+    s += ["::: {.meal}", f"{md(meal['metin'])} *({md(sure['ad'])} {sure['numara']}:{aralik} · {md(e(meal['kaynak']))})*", ":::", ""]
+    kelimeler = v.get("anahtar_kelimeler") or []
+    if kelimeler:
+        s += ["::: {.kelimeler}", " · ".join(f"**{md(k['kelime'])}**: {md(k['anlam'])}" for k in kelimeler), ":::", ""]
+    s += _mana(kart, ctx["mana"])
+    s += _baglanti_satirlari(kart, ctx["baglantilar"], ctx["kimlikler"], ctx["onay"])
+    s += ["::: {.kunye}", md("Yapı: " + ", ".join(e(y) for y in v.get("yapi", [])) + " · Konu: " + ", ".join(e(k) for k in v.get("konu", []))), ":::", ""]
+    tefsir = [f"{t['kaynak']}: {t['not'] or '(doldurulmadı)'}" for t in v.get("tefsir_notlari", [])]
+    ry = v.get("risale_yorumu") or {}
+    s += _notlar([
+        ("Tefsir notları", tefsir),
+        ("Risale'deki yorumu", (f"{ry.get('yer')}: {ry.get('ozet')}" if ry.get("yer") else None)),
+        ("Kaynaklar", ", ".join(v.get("kaynaklar", []))),
+        ("Açık doğrulama notları", v.get("dogrulama_notlari")),
+    ])
+    return s
+
+
+def slayt_mucize(kart: Kart, ctx) -> list[str]:
+    v = kart.veri
+    s = [f"## {md(kart.ad)} {{.kart .kart-mucize}}", "", *_rozet(kart)]
+    s += ["::: {.oz}", md(v["oz"]["tr"]), ":::", ""]
+
+    ufuk = v["ufuk"]
+    s += ["::: {.bant .ufuk}",
+          f"**Teknoloji ufku: {md(ufuk['alan'])}** ({e(ufuk['dayanak'])}): {md(ufuk['aciklama'])}"
+          + (f" — “{md(ufuk['alinti'])}”" if ufuk.get("alinti") else ""),
+          ":::", ""]
+
+    bilgi = [f"**Peygamber:** {md(v['peygamber'])}"]
+    if v.get("kuran_atiflari"):
+        bilgi.append("**Kur'an:** " + ", ".join(f"{a['sure']}:{a['ayet']}" for a in v["kuran_atiflari"]))
+    ry = v.get("risale_yeri") or {}
+    if ry:
+        bilgi.append("**Risale:** " + md(", ".join(x for x in (e(ry["eser"]), ry.get("bolum")) if x)))
+    bilgi.append(f"**Tevatür:** {e(v['tevatur'])}")
+    s += ["::: {.bant .kaynak}", " · ".join(bilgi), ":::", ""]
+
+    rivayetler = v.get("rivayetler") or []
+    if rivayetler:
+        s += ["| Eser | Yer | Sıhhat |", "|---|---|---|"]
+        s += [f"| {md(r['eser'])} | {md(r['yer'])} | {e(r['sihhat'])} |" for r in rivayetler]
+        s.append("")
+    s += _mana(kart, ctx["mana"])
+    s += _baglanti_satirlari(kart, ctx["baglantilar"], ctx["kimlikler"], ctx["onay"])
+    if ry.get("baski"):
+        s += ["::: {.kunye}", md(f"Baskı: {ry['baski']}" + (f" · s. {ry['sayfa']}" if ry.get("sayfa") else "")), ":::", ""]
+    s += _notlar([
+        ("Kaynaklar", ", ".join(v.get("kaynaklar", []))),
+        ("Açık doğrulama notları", v.get("dogrulama_notlari")),
+    ])
+    return s
+
+
+URETICI = {"yasa": slayt_yasa, "risale": slayt_risale, "ayet": slayt_ayet, "mucize": slayt_mucize}
+
+
+def ozet_slaytlari(kartlar: list[Kart], rapor, mana: bool) -> list[str]:
+    s = ["## Bu sunum hakkında", "", "| Tür | Kart | Taslak | İncelemede | Onaylı |", "|---|---|---|---|---|"]
+    for t in TUR_SIRASI:
+        grup = [k for k in kartlar if k.tur == t]
+        if grup:
+            s.append(f"| {TUR_BASLIK[t]} | {len(grup)} | "
+                     + " | ".join(str(sum(1 for k in grup if k.durum == d)) for d in ortak.DURUM_SIRASI) + " |")
+    s += ["", "## Renklerin anlamı", "",
+          "::: {.bant .bilim}", "**Mavi:** bilim — kullanım alanları ve geçerlilik sınırları", ":::",
+          "::: {.bant .temsil}", "**Turuncu:** temsil — Risale'nin kullandığı fiziksel örnek", ":::",
+          "::: {.bant .hakikat}", "**Yeşil:** hakikat ve tefekkür — mana katmanı"
+          + ("" if mana else " (bu sunumda tefekkür notları kapalı)"), ":::",
+          "::: {.bant .ufuk}", "**Mor:** teknoloji ufku — mucizenin işaret ettiği alan; dayanağı yanında yazılı", ":::", "",
+          "::: {.kunye}", "Bağlantılarda “ekip yorumu” etiketi, ilişkinin kaynak metinde değil ekibin okumasında olduğunu belirtir.", ":::", ""]
+    return s
+
+
+def baglanti_tablosu(baglantilar, kimlikler, onay) -> list[str]:
+    if not baglantilar:
+        return []
+    s = ["## Bağlantılar", "", "| Kaynak | Tür | Hedef | Kuran | Güven | Hakem |", "|---|---|---|---|---|---|"]
+    for b in baglantilar:
+        v = b.veri
+        k, h = kimlikler.get(v["kaynak"]), kimlikler.get(v["hedef"])
+        if not (k and h):
+            continue
+        s.append(f"| {md(k.ad)} | {e(v['tur'])} | {md(h.ad)} | {e(v['kuran'])} | {e(v['guven'])} | "
+                 f"{'onaylı' if onay.get(b.konum) else 'bekliyor'} |")
+    return s + [""]
+
+
+def main() -> int:
+    ortak.utf8_cikti()
+    ap = argparse.ArgumentParser(description="Kartlardan Quarto slayt dosyası üretir.")
+    ap.add_argument("--cikti", default=str(ortak.KOK / "ciktilar" / "slaytlar.qmd"))
+    ap.add_argument("--baslik", default="Nizam Atlası")
+    ap.add_argument("--alt-baslik", default="Pilot: MR ve kudret sırları")
+    ap.add_argument("--turler", default=",".join(TUR_SIRASI), help="Virgülle: yasa,risale,ayet,mucize")
+    ap.add_argument("--en-az-durum", default="taslak", choices=list(ortak.DURUM_SIRASI))
+    ap.add_argument("--mana", action="store_true", help="Tefekkür notlarını göster")
+    ap.add_argument("--zorla", action="store_true", help="Doğrulama hatası olsa da üret")
+    args = ap.parse_args()
+
+    rapor = dogrula()
+    if rapor.hatalar and not args.zorla:
+        raporu_yazdir(rapor)
+        print("\nSlayt üretilmedi: önce hataları düzeltin (veya --zorla).")
+        return 1
+
+    turler = [t.strip() for t in args.turler.split(",") if t.strip()]
+    bilinmeyen = [t for t in turler if t not in URETICI]
+    if bilinmeyen:
+        print(f"Bilinmeyen tür(ler): {', '.join(bilinmeyen)}")
+        return 2
+    esik = ortak.DURUM_SIRASI[args.en_az_durum]
+    kimlikler = {k.id: k for k in rapor.kartlar if k.id}
+    secilen = [k for k in rapor.kartlar if k.tur in turler and ortak.DURUM_SIRASI.get(k.durum, 0) >= esik]
+    secilen_idler = {k.id for k in secilen}
+    baglantilar = [b for b in rapor.baglantilar
+                   if b.veri.get("kaynak") in secilen_idler and b.veri.get("hedef") in secilen_idler]
+
+    ctx = {"mana": args.mana, "baglantilar": baglantilar, "kimlikler": kimlikler,
+           "onay": rapor.baglanti_onay, "tanzil": ortak.tanzil_yukle() if "ayet" in turler else None}
+
+    satirlar = [
+        "---",
+        f'title: "{args.baslik}"',
+        f'subtitle: "{args.alt_baslik}"',
+        f'date: "{dt.date.today().isoformat()}"',
+        "lang: tr",
+        "format:",
+        "  revealjs:",
+        "    css: stil.css",
+        "    slide-number: true",
+        "    width: 1280",
+        "    height: 720",
+        "  pptx: default",
+        "---",
+        "",
+    ]
+    satirlar += ozet_slaytlari(secilen, rapor, args.mana)
+    for t in TUR_SIRASI:
+        grup = [k for k in secilen if k.tur == t]
+        if not grup:
+            continue
+        satirlar += [f"# {TUR_BASLIK[t]}", ""]
+        for kart in sorted(grup, key=lambda k: k.ad):
+            satirlar += URETICI[t](kart, ctx) + [""]
+    satirlar += baglanti_tablosu(baglantilar, kimlikler, rapor.baglanti_onay)
+
+    cikti = Path(args.cikti)
+    cikti.parent.mkdir(parents=True, exist_ok=True)
+    cikti.write_text("\n".join(satirlar), encoding="utf-8")
+    shutil.copyfile(ortak.KOK / "sablonlar" / "stil.css", cikti.parent / "stil.css")
+
+    print(f"✓ {len(secilen)} kart, {len(baglantilar)} bağlantı → {ortak.goreli(cikti)}")
+    if rapor.uyarilar:
+        print(f"  ({len(rapor.uyarilar)} uyarı var; ayrıntı için: python araclar/dogrula.py)")
+    print(f"  Sonraki adım: quarto render {ortak.goreli(cikti)}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

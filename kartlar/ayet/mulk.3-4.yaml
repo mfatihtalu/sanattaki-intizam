@@ -1,0 +1,68 @@
+id: ayet.mulk.3-4
+tur: ayet
+
+ad:
+  tr: Yaratılışta uyumsuzluk ve kusur yoktur
+  en: No discordance or flaw in creation
+
+oz:
+  tr: >-
+    Rahmân'ın yaratmasında uyumsuzluk yoktur; okuyucu tekrar tekrar bakmaya ve bir kusur
+    aramaya davet edilir.
+  en: >-
+    There is no discordance in the creation of the Most Merciful; the reader is invited to
+    look again and again for a flaw.
+
+sure:
+  numara: 67
+  ad: Mülk
+
+ayetler:
+  baslangic: 3
+  bitis: 4
+
+# Arapça metin buraya elle yazılmaz; slayt üretiminde Tanzil dosyasından çekilir.
+
+meal:
+  metin: >-
+    O, yedi göğü kat kat yaratandır. Rahmân'ın yaratmasında hiçbir uyumsuzluk göremezsin.
+    Gözünü çevir de bak, bir çatlak görebiliyor musun? Sonra gözünü tekrar tekrar çevir;
+    göz sana yorgun ve bitkin olarak dönecektir.
+  kaynak: calisma_meali
+
+yapi: [nazar_emri]
+
+anahtar_kelimeler:
+  - kelime: tefâvüt
+    anlam: uyumsuzluk, orantısızlık, aykırılık
+  - kelime: fütûr
+    anlam: çatlak, yarık, kusur
+  - kelime: kerrateyn
+    anlam: iki kez; tekrar tekrar
+  - kelime: hâsi' / hasîr
+    anlam: (bakış) aradığını bulamayıp yorgun düşmüş
+
+konu: [nizam, kâinatın yapısı, nazar]
+
+tefsir_notlari:
+  - kaynak: Taberî, Câmiu'l-beyân
+    not: null
+  - kaynak: Fahreddin er-Râzî, Mefâtîhu'l-gayb
+    not: null
+  - kaynak: Elmalılı Hamdi Yazır, Hak Dini Kur'an Dili
+    not: null
+
+risale_yorumu:
+  yer: null
+  ozet: null
+
+kaynaklar: [tanzil, qac]
+
+durum: taslak
+sorumlu: doktora-ogrencisi
+son_guncelleme: '2026-12-02'
+
+dogrulama_notlari:
+  - Çalışma meali Diyanet meali ve en az bir klasik meal ile karşılaştırılacak.
+  - Tefsir notları doldurulacak (en az iki tefsir).
+  - Risale'de bu ayetlere atıf olup olmadığı metin taramasıyla kontrol edilecek.

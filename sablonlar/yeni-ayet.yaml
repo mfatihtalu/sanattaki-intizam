@@ -1,0 +1,48 @@
+# Yeni ayet kartı şablonu
+# Kopyalayın: kartlar/ayet/<sure>.<ilk>-<son>.yaml   ör. gasiye.17-20.yaml
+# Arapça metin karta yazılmaz; Tanzil dosyasından otomatik çekilir.
+id: ayet.sure-adi.1-2
+tur: ayet
+
+ad:
+  tr: ''
+  en: ''
+oz:
+  tr: ''
+  en: ''
+
+sure:
+  numara: 0
+  ad: ''
+ayetler:
+  baslangic: 0
+  bitis: 0
+
+meal:
+  metin: ''
+  kaynak: ''        # diyanet, elmalili, calisma_meali ...
+
+yapi: []            # kasem, efela_daveti, e_lem_yerav, nazar_emri, seyru_fil_ard, diger
+
+anahtar_kelimeler:
+  - kelime: ''
+    anlam: ''
+
+konu: []
+
+tefsir_notlari:     # en az iki tefsir
+  - kaynak: ''
+    not: null
+  - kaynak: ''
+    not: null
+
+risale_yorumu:
+  yer: null
+  ozet: null
+
+kaynaklar: [tanzil]
+
+durum: taslak
+sorumlu: ''
+son_guncelleme: 'YYYY-AA-GG'
+dogrulama_notlari: []

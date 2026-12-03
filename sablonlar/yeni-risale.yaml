@@ -1,0 +1,36 @@
+# Yeni Risale kanun/sır/düstur kartı şablonu
+# Kopyalayın: kartlar/risale/<ad>.yaml
+id: risale.ornek-ad
+tur: risale
+
+ad:
+  tr: ''
+  en: ''
+oz:
+  tr: ''
+  en: ''
+
+kategori: ''            # kainat_kanunu, kudret_sirri, ictimai_dustur, diger
+
+orijinal_ifade: null    # metinden kısa, birebir alıntı
+
+yer:
+  eser: null
+  bolum: null
+  sayfa: null
+  baski: null           # sayfa numarası baskıya göre değişir
+
+temsil:                 # fiziksel örnek; yoksa bu bloğu silin
+  aciklama: ''
+  dayanak: kaynak_metin # kaynak_metin veya ekip_ozeti
+
+hakikat:
+  aciklama: ''
+  dayanak: kaynak_metin
+
+kaynaklar: [nursi_kulliyat]
+
+durum: taslak
+sorumlu: ''
+son_guncelleme: 'YYYY-AA-GG'
+dogrulama_notlari: []

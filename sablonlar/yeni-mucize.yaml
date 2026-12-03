@@ -1,0 +1,46 @@
+# Yeni mucize kartı şablonu
+# Kopyalayın: kartlar/mucize/<ad>.yaml
+# Esas kaynaklar: Kur'an, 19. Mektup, 20. Söz İkinci Makam. Kart en az birine dayanmalı.
+# Her mucize bir teknoloji ufku olarak okunur ('ufuk' alanı zorunlu).
+id: mucize.ornek-ad
+tur: mucize
+
+ad:
+  tr: ''
+  en: ''
+oz:
+  tr: ''
+  en: ''
+
+peygamber: ''
+
+kuran_atiflari:         # mucize Kur'an'da geçiyorsa; geçmiyorsa bu bloğu silin
+  - sure: 0
+    ayet: ''            # tırnak içinde: '12' veya '17-20'
+
+risale_yeri:
+  eser: ''              # 19_mektup, 20_soz_ikinci_makam, diger
+  bolum: null           # ör. 19. Mektup'taki ilgili İşaret
+  sayfa: null
+  baski: null
+
+rivayetler:             # 19. Mektup'un andığı rivayetler (yoksa bloğu silin)
+  - eser: ''
+    yer: ''
+    sihhat: belirlenmedi    # sahih, hasen, zayif, mevzu, belirlenmedi
+    degerlendiren: null
+
+tevatur: belirlenmedi   # kuran_nassi, mutevatir_lafzi, mutevatir_manevi, ahad, belirlenmedi
+
+ufuk:
+  alan: ''              # ör. Havacılık, Tıp, Malzeme bilimi, İletişim
+  aciklama: ''
+  dayanak: ekip_yorumu  # kaynak_metin: Risale bu ufku kendisi kuruyor; ekip_yorumu: ilkeyi biz uyguluyoruz
+  alinti: null          # dayanak kaynak_metin ise onay için zorunlu
+
+kaynaklar: [nursi_kulliyat]
+
+durum: taslak
+sorumlu: ''
+son_guncelleme: 'YYYY-AA-GG'
+dogrulama_notlari: []

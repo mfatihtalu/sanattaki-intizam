@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Ortak tanımlar",
+  "description": "Dört kart türünün ve bağlantıların paylaştığı tanımlar. Bir alanı değiştirmeden önce notlar/karar-gunlugu.md dosyasına kayıt düşün.",
+  "$defs": {
+    "iki_dil": {
+      "type": "object",
+      "description": "Türkçe zorunlu, İngilizce önerilir (doğrulayıcı eksikse uyarı verir).",
+      "properties": {
+        "tr": { "type": "string", "minLength": 1 },
+        "en": { "type": "string", "minLength": 1 }
+      },
+      "required": ["tr"],
+      "additionalProperties": false
+    },
+    "durum": {
+      "type": "string",
+      "enum": ["taslak", "incelemede", "onayli"],
+      "description": "taslak → incelemede → onayli. Açık doğrulama notu olan kart 'onayli' olamaz."
+    },
+    "kaynak_listesi": {
+      "type": "array",
+      "description": "kaynaklar/kaynakca.bib içindeki BibTeX anahtarları.",
+      "items": { "type": "string", "pattern": "^[A-Za-z0-9_:\\-]+$" },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "tefekkur_notu": {
+      "type": "object",
+      "description": "Mana katmanı. Ayrı tutulur; slaytlarda --mana bayrağıyla açılır.",
+      "properties": {
+        "metin": { "type": "string", "minLength": 1 },
+        "yazan": { "type": "string" },
+        "durum": { "$ref": "#/$defs/durum" }
+      },
+      "required": ["metin", "durum"],
+      "additionalProperties": false
+    },
+    "dayanak": {
+      "type": "string",
+      "enum": ["kaynak_metin", "ekip_ozeti"],
+      "description": "kaynak_metin: metnin kendisi böyle söylüyor. ekip_ozeti: ekibin özeti/yorumu."
+    },
+    "dogrulama_notlari": {
+      "type": "array",
+      "description": "Kapatılmamış doğrulama işleri. Liste boşalmadan kart 'onayli' yapılamaz.",
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "meta": {
+      "type": "object",
+      "properties": {
+        "sorumlu": { "type": "string" },
+        "son_guncelleme": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" }
+      }
+    }
+  }
+}

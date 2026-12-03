@@ -1,0 +1,50 @@
+id: risale.imtisal-sirri
+tur: risale
+
+ad:
+  tr: İmtisal (itaat) sırrı
+  en: The mystery of compliance (obedience)
+
+oz:
+  tr: >-
+    Varlıklar kendilerine konulan kanuna tam uyduğu için, kudrete nispetle en büyük iş
+    en küçüğü kadar kolaydır.
+  en: >-
+    Because beings comply perfectly with the law set for them, the greatest task is as easy
+    as the smallest in relation to divine power.
+
+kategori: kudret_sirri
+
+# Metinden birebir alıntı. Henüz tespit edilmedi.
+orijinal_ifade: null
+
+yer:
+  eser: null
+  bolum: null
+  sayfa: null
+  baski: null
+
+temsil:
+  aciklama: >-
+    (Doğrulanacak) Bir ordunun, kumandanın tek bir emriyle tek bir nefer gibi hareket etmesi.
+  dayanak: ekip_ozeti
+
+hakikat:
+  aciklama: >-
+    Kâinattaki varlıkların konulan kanunlara istisnasız uyması, kudrete nispetle küçük ile
+    büyük, az ile çok arasındaki farkı ortadan kaldırır.
+  dayanak: ekip_ozeti
+
+kaynaklar: [nursi_kulliyat]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-02'
+
+dogrulama_notlari:
+  - Orijinal ifade ve yer (eser, bölüm, sayfa, baskı) Külliyat metninden tespit edilecek.
+  - Temsilin (ordu örneği) metindeki karşılığı doğrulanacak; dayanak 'kaynak_metin' yapılacak.
+  - >-
+    Bu sırrın nuraniyet, şeffafiyet, mukabele, muvazene ve intizam sırlarıyla birlikte geçtiği
+    yer(ler) metin taramasıyla tespit edilecek; diğer beş sır için ayrı kartlar açılacak.
+  - Sırrın adının metinde 'imtisal' mi 'itaat' mi geçtiği kontrol edilecek.

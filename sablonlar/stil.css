@@ -1,0 +1,98 @@
+/* Nizam Atlası slayt stili (Quarto revealjs).
+   Renk bantları katmanları ayırır:
+     mavi   = bilim (kullanım, sınır)
+     turuncu= temsil
+     yeşil  = mana / hakikat (tefekkür katmanı)
+     mor    = teknoloji ufku (mucize kartları)
+     gri    = kaynak bilgisi
+*/
+
+:root {
+  --bilim: #2563c9;
+  --bilim-zemin: #eef3fc;
+  --temsil: #c27803;
+  --temsil-zemin: #fdf6e7;
+  --mana: #24804f;
+  --mana-zemin: #edf7f1;
+  --ufuk: #6d28d9;
+  --ufuk-zemin: #f4effd;
+  --soluk: #6b7280;
+}
+
+.reveal { font-size: 30px; }
+.reveal h2 { font-size: 1.45em; margin-bottom: 0.35em; }
+
+.reveal .oz {
+  font-size: 1.05em;
+  line-height: 1.35;
+  margin: 0.2em 0 0.5em 0;
+}
+
+.reveal .denklem { font-size: 1.5em; margin: 0.2em 0 0.4em 0; }
+
+.reveal .bant {
+  border-left: 6px solid;
+  padding: 0.35em 0.7em;
+  margin: 0.35em 0;
+  font-size: 0.68em;
+  line-height: 1.4;
+  border-radius: 0 6px 6px 0;
+}
+.reveal .bant p { margin: 0; }
+.reveal .bant.bilim   { border-color: var(--bilim);  background: var(--bilim-zemin); }
+.reveal .bant.sinir   { border-color: var(--bilim);  background: #fff; }
+.reveal .bant.temsil  { border-color: var(--temsil); background: var(--temsil-zemin); }
+.reveal .bant.mana,
+.reveal .bant.hakikat { border-color: var(--mana);   background: var(--mana-zemin); }
+.reveal .bant.ufuk    { border-color: var(--ufuk);   background: var(--ufuk-zemin); font-size: 0.78em; }
+.reveal .bant.kaynak  { border-color: var(--soluk);  background: #f6f7f8; }
+
+.reveal .alinti {
+  font-size: 0.75em;
+  font-style: italic;
+  border-left: 3px solid var(--soluk);
+  padding-left: 0.6em;
+  margin: 0.4em 0;
+}
+
+.reveal .arapca {
+  font-family: "Amiri", "Scheherazade New", "Traditional Arabic", serif;
+  font-size: 1.15em;
+  line-height: 1.9;
+  direction: rtl;
+  text-align: right;
+  margin: 0.2em 0;
+}
+
+.reveal .meal { font-size: 0.75em; line-height: 1.45; }
+
+.reveal .kelimeler,
+.reveal .baglantilar { font-size: 0.6em; margin-top: 0.5em; }
+.reveal .baglantilar p { margin: 0.15em 0; }
+
+.reveal .kunye {
+  position: absolute;
+  bottom: -1.2em;
+  left: 0;
+  right: 0;
+  font-size: 0.5em;
+  color: var(--soluk);
+}
+
+.reveal .rozet {
+  position: absolute;
+  top: 0;
+  right: 0;
+  font-size: 0.45em;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  padding: 0.2em 0.6em;
+  border: 2px solid currentColor;
+  border-radius: 4px;
+}
+.reveal .rozet.taslak     { color: #b45309; }
+.reveal .rozet.incelemede { color: #1d4ed8; }
+
+.reveal .soluk { color: var(--soluk); font-style: italic; }
+
+.reveal table { font-size: 0.55em; }
