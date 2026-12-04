@@ -52,9 +52,23 @@ python araclar/slayt_uret.py           # ciktilar/slaytlar.qmd
 python araclar/slayt_uret.py --mana    # tefekkür katmanı açık
 python araclar/slayt_uret.py --turler yasa,risale --en-az-durum incelemede
 quarto render ciktilar/slaytlar.qmd    # HTML (asıl tasarım) + PowerPoint (düz, düzenlenebilir taslak)
+quarto render ciktilar/slaytlar.qmd --to revealjs   # yalnız HTML (hızlı)
 ```
 
 **Bir değişikliği bitmiş sayma koşulu:** `python araclar/dogrula.py` "✓ Hata yok." demeli.
+
+## Ekip ve iş bölümü
+
+- **Öğrenci** (GitHub: `melikemervetemel`): bilimsel yasalar: `kartlar/yasa/`, yasa-yasa bağlantıları `baglantilar/yasalar.yaml`.
+- **Danışman** (GitHub: `mfatihtalu`): Kur'an, mucize ve Risale: `kartlar/ayet/`, `mucize/`, `risale/`, alanlar arası bağlantılar `baglantilar/pilot-mr.yaml`.
+- Ortak depo: `github.com/mfatihtalu/nizam-atlasi` (özel). Herkes kendi bilgisayarında çalışır; sunucu yalnız ağır işler içindir.
+- Ortak dosyalar (`kaynaklar/kaynakca.bib`, `notlar/karar-gunlugu.md`, `sema/`, `araclar/`) çakışmaya açıktır: kaynakçaya girdi, ilgili alanın bölümüne eklenir; şema ve araç değişikliği ayrı `sema/` veya `arac/` dalında, konuşularak yapılır.
+
+## Slaytlar
+
+- Kullanıcı slaytları `ciktilar/slaytlar.html` dosyasını doğrudan açarak (çift tıklama, `file://`) görür; sunucu gerekmez. Oturuma bağlı bir `localhost` önizlemesini kalıcı adres olarak önerme. Denklemler için internet gerekir (MathJax CDN).
+- Sayfa açılınca sol menü açık gelir ve ilk kart gösterilir; menü ☰ ile açılıp kapanır (`sablonlar/menu.html`, `sablonlar/stil.css`).
+- **Basit güncelleme isteklerinde hızlı ol:** yalnız isteneni değiştir; tek komutla üret ve yalnız HTML'i derle (`python araclar/slayt_uret.py --mana` ardından `quarto render ciktilar/slaytlar.qmd --to revealjs`); ekran görüntüsü veya ek sınama turu yapma (bunlar yalnız davranışı değiştiren/riskli değişikliklerde ya da istenince); istenmeyen ek değişiklik yapma, gerekirse tek satırla sor; kısa cevap ver.
 
 ## Kart kuralları
 

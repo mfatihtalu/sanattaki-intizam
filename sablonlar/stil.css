@@ -96,3 +96,10 @@
 .reveal .soluk { color: var(--soluk); font-style: italic; }
 
 .reveal table { font-size: 0.55em; }
+
+/* Slayt menüsü: ☰ ile açılıp kapanan kenar çubuğu (davranışı sablonlar/menu.html'de).
+   Menü açıkken sunum karartılmaz; slayt, panelin sağına kayıp küçülür. */
+.slide-menu-wrapper .slide-menu-overlay { display: none; }
+body.slide-menu-active .reveal { margin-left: 300px; width: calc(100% - 300px); }
+body.slide-menu-active .reveal .slide-menu-button { left: 308px; z-index: 300; }
+.slide-menu-wrapper .slide-menu-items li.menu-disi { display: none; }

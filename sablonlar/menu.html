@@ -1,0 +1,70 @@
+<!-- Nizam Atlası: slayt menüsünün davranışı.
+     slayt_uret.py bu dosyayı ciktilar/ altına kopyalar; Quarto 'include-after-body' ile sayfaya ekler.
+     - ☰ düğmesi menüyü açar ve kapatır. Menü 'sticky' olduğu için slayt seçince kapanmaz
+       (Esc ve m tuşları da açıp kapatır).
+     - Başlık slaytı ile 'menu-disi' sınıflı slaytlar menüde gösterilmez (slaytın kendisi sunumda kalır).
+     - Menü açılıp kapandıkça slayt yeniden boyutlandırılır (bkz. stil.css).
+     - Sayfa açılınca menü açık gelir. Adreste belirli bir slayt yoksa (yalın açılış) ilk kart
+       slaytına (ilk bilimsel yasa) gidilir; adres bir slaytı gösteriyorsa (ör. F5) o slaytta kalınır. -->
+<script>
+(function () {
+  function menudenGizlenecekMi(slayt) {
+    return slayt && (slayt.id === "title-slide" || slayt.classList.contains("menu-disi"));
+  }
+
+  function yalinAcilisMi() {
+    var h = window.location.hash;
+    return !h || h === "#" || h === "#/" || h === "#/title-slide";
+  }
+
+  function ilkKartaGit() {
+    var ilk = document.querySelector(".reveal .slides section.kart");
+    if (ilk && yalinAcilisMi()) {
+      var konum = Reveal.getIndices(ilk);
+      Reveal.slide(konum.h, konum.v);
+    }
+  }
+
+  function kur(menu) {
+    var dugme = document.querySelector(".reveal .slide-menu-button");
+    if (dugme) {
+      dugme.onclick = function (olay) {
+        olay.preventDefault();
+        menu.toggle(olay);
+      };
+    }
+
+    document.querySelectorAll(".slide-menu-items li[data-slide-h]").forEach(function (li) {
+      var h = parseInt(li.getAttribute("data-slide-h"), 10);
+      var v = parseInt(li.getAttribute("data-slide-v") || "0", 10);
+      if (menudenGizlenecekMi(Reveal.getSlide(h, v))) {
+        li.classList.add("menu-disi");
+      }
+    });
+
+    // Menü hangi yolla açılıp kapanırsa kapansın (düğme, Esc, m) slaytı yeni genişliğe uydur.
+    new MutationObserver(function () {
+      Reveal.layout();
+      setTimeout(function () { Reveal.layout(); }, 350);
+    }).observe(document.body, { attributes: true, attributeFilter: ["class"] });
+
+    // Açılış: menü açık, ortada ilk kart (menü, etkin slaytı vurgulamak için en son açılır).
+    ilkKartaGit();
+    if (!menu.isOpen()) {
+      menu.openMenu();
+    }
+  }
+
+  // Menü eklentisi kendini eşzamansız kurar; hazır olana kadar kısa aralıklarla bekle.
+  var deneme = 0;
+  var zamanlayici = setInterval(function () {
+    var menu = window.Reveal && Reveal.getPlugin && Reveal.getPlugin("menu");
+    if (menu && menu.isMenuInitialised && menu.isMenuInitialised()) {
+      clearInterval(zamanlayici);
+      kur(menu);
+    } else if (++deneme > 100) {
+      clearInterval(zamanlayici);
+    }
+  }, 100);
+})();
+</script>
