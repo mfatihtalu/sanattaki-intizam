@@ -70,7 +70,7 @@ ETIKET = {
 
 TUR_BASLIK = {"yasa": "Bilimsel yasalar", "risale": "Risale-i Nur'daki kanunlar", "ayet": "Kur'anî hakikatler",
               "mucize": "Mucizeler"}
-TUR_SIRASI = ("yasa", "risale", "ayet", "mucize")
+TUR_SIRASI = ("yasa", "ayet", "mucize", "risale")  # sunumdaki bölüm sırası
 
 ARAP_RAKAM = str.maketrans("0123456789", "٠١٢٣٤٥٦٧٨٩")
 
@@ -277,13 +277,14 @@ URETICI = {"yasa": slayt_yasa, "risale": slayt_risale, "ayet": slayt_ayet, "muci
 
 
 def ozet_slaytlari(kartlar: list[Kart], rapor, mana: bool) -> list[str]:
-    s = ["## Bu sunum hakkında", "", "| Tür | Kart | Taslak | İncelemede | Onaylı |", "|---|---|---|---|---|"]
+    # 'menu-disi': slayt sunumda kalır ama slayt menüsünde gösterilmez (bkz. sablonlar/menu.html).
+    s = ["## Bu sunum hakkında {.menu-disi}", "", "| Tür | Kart | Taslak | İncelemede | Onaylı |", "|---|---|---|---|---|"]
     for t in TUR_SIRASI:
         grup = [k for k in kartlar if k.tur == t]
         if grup:
             s.append(f"| {TUR_BASLIK[t]} | {len(grup)} | "
                      + " | ".join(str(sum(1 for k in grup if k.durum == d)) for d in ortak.DURUM_SIRASI) + " |")
-    s += ["", "## Renklerin anlamı", "",
+    s += ["", "## Renklerin anlamı {.menu-disi}", "",
           "::: {.bant .bilim}", "**Mavi:** bilim — kullanım alanları ve geçerlilik sınırları", ":::",
           "::: {.bant .temsil}", "**Turuncu:** temsil — Risale'nin kullandığı fiziksel örnek", ":::",
           "::: {.bant .hakikat}", "**Yeşil:** hakikat ve tefekkür — mana katmanı"
@@ -296,7 +297,8 @@ def ozet_slaytlari(kartlar: list[Kart], rapor, mana: bool) -> list[str]:
 def baglanti_tablosu(baglantilar, kimlikler, onay) -> list[str]:
     if not baglantilar:
         return []
-    s = ["## Bağlantılar", "", "| Kaynak | Tür | Hedef | Kuran | Güven | Hakem |", "|---|---|---|---|---|---|"]
+    # Ayrı bir bölüm (#): menüde son kart bölümünün altına karışmasın.
+    s = ["# Bağlantılar", "", "| Kaynak | Tür | Hedef | Kuran | Güven | Hakem |", "|---|---|---|---|---|---|"]
     for b in baglantilar:
         v = b.veri
         k, h = kimlikler.get(v["kaynak"]), kimlikler.get(v["hedef"])
@@ -349,6 +351,9 @@ def main() -> int:
         "format:",
         "  revealjs:",
         "    css: stil.css",
+        "    include-after-body: menu.html",
+        "    menu:",
+        "      sticky: true",
         "    slide-number: true",
         "    width: 1280",
         "    height: 720",
@@ -369,7 +374,8 @@ def main() -> int:
     cikti = Path(args.cikti)
     cikti.parent.mkdir(parents=True, exist_ok=True)
     cikti.write_text("\n".join(satirlar), encoding="utf-8")
-    shutil.copyfile(ortak.KOK / "sablonlar" / "stil.css", cikti.parent / "stil.css")
+    for ad in ("stil.css", "menu.html"):
+        shutil.copyfile(ortak.KOK / "sablonlar" / ad, cikti.parent / ad)
 
     print(f"✓ {len(secilen)} kart, {len(baglantilar)} bağlantı → {ortak.goreli(cikti)}")
     if rapor.uyarilar:
