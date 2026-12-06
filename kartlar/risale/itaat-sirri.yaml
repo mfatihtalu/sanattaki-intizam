@@ -1,9 +1,9 @@
-id: risale.imtisal-sirri
+id: risale.itaat-sirri
 tur: risale
 
 ad:
-  tr: İmtisal (itaat) sırrı
-  en: The mystery of compliance (obedience)
+  tr: İtaat sırrı
+  en: The mystery of obedience
 
 oz:
   tr: >-
@@ -14,6 +14,9 @@ oz:
     as the smallest in relation to divine power.
 
 kategori: kudret_sirri
+
+# Ad: Yirmidokuzuncu Söz ve Yirminci Mektup "İtâat sırrı" der (K-015).
+# Yirmi Dokuzuncu Lem'a'daki hâşiyede aynı sır "imtisal" adıyla geçer.
 
 # Metinden birebir alıntı (Risale-i Nur eklentisi, e-Risale).
 # metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-06/c011
@@ -48,9 +51,6 @@ sorumlu: danisman
 son_guncelleme: '2026-12-06'
 
 dogrulama_notlari:
-  - >-
-    Kartın adı kesinleştirilecek: Yirmidokuzuncu Söz ve Yirminci Mektup "İtâat sırrı",
-    Yirmi Dokuzuncu Lem'a (hâşiye) "imtisal" diyor.
   - >-
     Yirminci Mektup altı sır için okuru Yirmidokuzuncu Söz'den başka haşre dair Onuncu Söz'ün
     sonuna da gönderiyor; orası okunacak.

@@ -71,6 +71,11 @@ Risale kartlarındaki alıntı, yer ve temsil bilgileri hafızadan değil, Risal
 Gerekçe: Alıntı ve yer bilgisinin her zaman yeniden doğrulanabilmesi; projenin doğruluk ilkesi.
 Kim: danışman
 
+**K-015 · 2026-12-06 · Sırrın adı: "itaat"**
+Altı sırdan altıncısı kartlarda "itaat sırrı" olarak adlandırılır; kart kimliği `risale.imtisal-sirri` → `risale.itaat-sirri` oldu ve bağlantılar güncellendi. Yirmi Dokuzuncu Lem'a'daki "imtisal" adı kartta not olarak durur.
+Gerekçe: Sırrın temsille işlendiği Yirmidokuzuncu Söz ve okuru oraya gönderen Yirminci Mektup "İtâat sırrı" diyor.
+Kim: danışman
+
 ---
 
 <!-- Yeni kayıtları buraya ekleyin -->
