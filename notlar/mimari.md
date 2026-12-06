@@ -22,8 +22,8 @@ da aynı düzen geçerli kalacak biçimde kuruldu.
 ## Katmanlar
 
 ```
-  ┌──────────────── Sunum ────────────────┐   slaytlar (Quarto), keşif adayları sayfası,
-  │  slaytlar.html · adaylar.html · ...   │   ileride web atlası ve ilişki haritası
+  ┌──────────────── Sunum ────────────────┐   site (site_uret.py): katalog, bilim/ (canlı görsel),
+  │  katalog · bilim/ · harita · adaylar  │   ilişki haritası, adaylar; slaytlar yalnız yerelde
   └───────────────────▲───────────────────┘
                       │ okur
   ┌──────────────── Keşif ────────────────┐   araclar/kesif.py: ortak kavram, metin benzerliği,

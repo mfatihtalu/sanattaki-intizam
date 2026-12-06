@@ -95,9 +95,27 @@ class VeritabaniTesti(unittest.TestCase):
             self.assertEqual(site.returncode, 0, site.stdout + site.stderr)
             for ad in ("index.html", "katalog.html", "harita.html", "adaylar.html", "veritabani.html", "site.css", "adaylar.csv"):
                 self.assertTrue((cikti.parent / ad).exists(), ad)
+            kartlar = dogrula.dogrula().kartlar
+            yasalar = [k for k in kartlar if k.tur == "yasa"]
             katalog = (cikti.parent / "katalog.html").read_text(encoding="utf-8")
-            self.assertEqual(katalog.count('class="kart t-'), len(dogrula.dogrula().kartlar))
+            # Katalog: ayet, mucize, Risale; yasalar Bilim sayfalarında (K-030)
+            self.assertEqual(katalog.count('class="kart t-'), len(kartlar) - len(yasalar))
+            self.assertNotIn('class="kart t-yasa', katalog)
             self.assertIn('class="v v1"', katalog)
+            # Slaytlar siteden kalktı (K-030): hiçbir sayfa slaytlar.html'e bağlanmaz
+            for sayfa in cikti.parent.glob("*.html"):
+                self.assertNotIn("slaytlar.html", sayfa.read_text(encoding="utf-8"), sayfa.name)
+            # Bilim: dizin + her yasa için bir sayfa; solda ağaç, görsel varsa betikleri
+            bilim = cikti.parent / "bilim"
+            self.assertTrue((bilim / "index.html").exists())
+            self.assertTrue((cikti.parent / "canli" / "ortak.js").exists())
+            for k in yasalar:
+                sayfa = (bilim / (k.yol.stem + ".html")).read_text(encoding="utf-8")
+                self.assertIn('class="agac"', sayfa)
+                self.assertIn('class="aktif"', sayfa)
+                if (KOK / "gorseller/canli" / (k.yol.stem + ".js")).exists():
+                    self.assertIn(f'src="../canli/{k.yol.stem}.js"', sayfa)
+                    self.assertTrue((cikti.parent / "canli" / (k.yol.stem + ".js")).exists())
             db = sqlite3.connect(cikti)
             q = lambda s: db.execute(s).fetchall()  # noqa: E731
             self.assertEqual(q("SELECT COUNT(*) FROM ayet WHERE korpus = 'tanzil-uthmani'"), [(6236,)])

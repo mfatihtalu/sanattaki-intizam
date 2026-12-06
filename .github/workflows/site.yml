@@ -1,12 +1,13 @@
-name: Slaytlar
+name: Site
 
-# Veritabanını ve slaytları derler, web'de yayınlar (K-020, K-021).
-#   * main'e her birleştirmede ve elle ("Run workflow"): derlenir ve GitHub Pages'e yayınlanır.
-#     Ana sayfa: https://mfatihtalu.github.io/sanattaki-intizam/  (slaytlar.html, katalog.html, harita.html,
-#     adaylar.html, veritabani.html, nizam.db; K-028)
-#   * Birleştirme isteklerinde: yalnız derlenir (yayınlanmaz); sonuç "slaytlar" dosyası olarak indirilebilir.
-# Slaytlardaki Arapça metin kaynaklar/kuran-metni.yaml önbelleğinden gelir (K-017); Tanzil'in tam
-# metni korpus kaydından indirilir (K-022) ve önbellek onunla karşılaştırılır.
+# Veritabanını ve web sitesini derler, GitHub Pages'te yayınlar (K-020, K-021, K-028, K-030).
+#   * main'e her birleştirmede ve elle ("Run workflow"): derlenir ve yayınlanır.
+#     Ana sayfa: https://mfatihtalu.github.io/sanattaki-intizam/  (katalog.html, bilim/, harita.html,
+#     adaylar.html, veritabani.html, nizam.db)
+#   * Birleştirme isteklerinde: yalnız derlenir (yayınlanmaz); sonuç "site" dosyası olarak indirilebilir.
+# Slaytlar siteye konmaz (K-030); gerekince yerelde slayt_uret.py ve Quarto ile üretilir.
+# Arapça metin kaynaklar/kuran-metni.yaml önbelleğinden gelir (K-017); Tanzil'in tam metni korpus
+# kaydından indirilir (K-022) ve önbellek onunla karşılaştırılır.
 
 on:
   push:
@@ -21,7 +22,7 @@ permissions:
 
 # Aynı anda tek yayın; yarım kalan yayın iptal edilmez.
 concurrency:
-  group: slaytlar-${{ github.ref }}
+  group: site-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
@@ -54,22 +55,14 @@ jobs:
       - name: Veritabanını derle
         run: python araclar/vt_derle.py --tam --yayin
 
-      - name: Web sitesini üret (ana sayfa, katalog, harita, adaylar, veritabanı)
+      - name: Web sitesini üret (ana sayfa, katalog, bilim, harita, adaylar, veritabanı)
         run: python araclar/site_uret.py
-
-      - name: Slayt kaynağını üret
-        run: python araclar/slayt_uret.py --mana
-
-      - uses: quarto-dev/quarto-actions/setup@v2
-
-      - name: HTML slaytları derle
-        run: quarto render ciktilar/slaytlar.qmd --to revealjs
 
       # Birleştirme isteği: indirilebilir önizleme
       - if: github.event_name == 'pull_request'
         uses: actions/upload-artifact@v4
         with:
-          name: slaytlar
+          name: site
           path: ciktilar/
           retention-days: 14
 

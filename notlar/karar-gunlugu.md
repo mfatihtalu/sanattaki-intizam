@@ -147,4 +147,9 @@ Kim: danışman
 
 ---
 
+**K-030 · 2026-12-07 · Slaytlar siteden kalktı; her yasa için canlı görselli bir Bilim sayfası**
+Slaytlar artık sitede yayımlanmıyor (`slaytlar.html` yok; iş akışının adı `Site` oldu, `.github/workflows/site.yml`). `slayt_uret.py` yerel kullanım için kalıyor; doğrulama iş akışı her istekte yalnız slayt kaynağını üretip çalıştığını sınar. Yasa kartları katalogdan ayrıldı: `bilim/index.html` (bütün yasalar) ve her yasa kartı için `bilim/<dosya-adı>.html`. Sayfanın solunda alanlara (kartın ilk `alan` etiketi) göre açılıp kapanan, aramalı bir ağaç var; her yasaya tek tıkla gidilir. Yasa sayfasında önce canlı görsel, sonra denklem, nasıl çalışır, nerede kullanılır, sınırları, keşif, bağlantılar, kavramlar; tefekkür notu ayrı bir "mana katmanı" kutusunda (ekip notu, taslak). Canlı görseller `gorseller/canli/` altında kütüphanesiz JavaScript'tir (ortak araçlar `ortak.js`): Larmor (B₀ ile frekans, gradyanla faz ayrışması), Boltzmann (iki düzey, sıcaklıkla doluluk), manyetik rezonans (dönen çerçevede Bloch küresi, Rabi eğrisi), Bloch denklemleri (90° darbeden sonra T1/T2 sarmalı), Faraday (dönen mıknatıslanma, bobinde FID), suyun donarken genleşmesi (sıvı ↔ altıgen buz kafesi, yoğunluk). Görseller kartlardaki değerleri kullanır; abartılan ve şematik olan her şey görselin altındaki notta yazılıdır. Katalog, harita ve adaylar sayfaları yasa kartları için bu sayfalara bağlanır.
+Gerekçe: Danışmanın kararı: eski slayt sayfası kalkmalı; bilimsel hakikat hareketli görsellerle hızlıca anlaşılmalı ve her yasaya ağaçtan hemen erişilmeli.
+Kim: danışman
+
 <!-- Yeni kayıtları buraya ekleyin -->
