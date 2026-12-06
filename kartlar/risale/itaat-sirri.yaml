@@ -18,8 +18,7 @@ kategori: kudret_sirri
 # Ad: Yirmidokuzuncu Söz ve Yirminci Mektup "İtâat sırrı" der (K-015).
 # Yirmi Dokuzuncu Lem'a'daki hâşiyede aynı sır "imtisal" adıyla geçer.
 
-# Metinden birebir alıntı (Risale-i Nur eklentisi, e-Risale).
-# metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-06/c011
+# Metinden birebir alıntı (Risale-i Nur eklentisi, e-Risale); kimliği yer.metin_id'de.
 orijinal_ifade: >-
   İşte bütün kâinâtın “Kün!” emrine itâati, bir tek nefer hükmünde olan bir zerrenin
   itâati gibidir.
@@ -29,20 +28,22 @@ yer:
   bolum: Yirmidokuzuncu Söz › İkinci Maksad › Üçüncü Esâs › Üçüncü Mes'ele › Altıncı Temsîl
   sayfa: null
   baski: e-Risale dijital metni (Risale-i Nur eklentisi)
+  metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-06/c011
 
-# metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-06/c002
 temsil:
   aciklama: >-
     “Bir kumandan, “Arş!” emri ile bir neferi tahrîk ettiği gibi, aynı emir ile bir orduyu
     tahrîk eder.”
   dayanak: kaynak_metin
+  metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-06/c002
 
-# Dayanak: aynı temsilin c011 ve c014-c015 cümleleri.
+# Özetin dayandığı cümleler.
 hakikat:
   aciklama: >-
     Bütün kâinatın “Kün” emrine itaati, tek bir zerrenin itaati gibidir; bu yüzden ezelî
     kudrete nispetle her şey müsavidir, hiçbir şey ona ağır gelmez.
   dayanak: ekip_ozeti
+  metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-06/c011..c015
 
 kaynaklar: [nursi_kulliyat, erisale]
 

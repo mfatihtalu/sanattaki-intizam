@@ -41,6 +41,11 @@
       "enum": ["kaynak_metin", "ekip_ozeti"],
       "description": "kaynak_metin: metnin kendisi böyle söylüyor. ekip_ozeti: ekibin özeti/yorumu."
     },
+    "metin_id": {
+      "type": ["string", "null"],
+      "pattern": "^[a-z0-9-]+(/[a-z0-9-]+)+(\\.\\.[a-z0-9/-]+)?$",
+      "description": "Risale-i Nur eklentisinin (e-Risale) değişmeyen cümle kimliği veya aralığı: 'sozler/29/.../c011' ya da 'sozler/20/.../c016..c022'. Alıntı her zaman yeniden doğrulanabilsin diye (K-016)."
+    },
     "dogrulama_notlari": {
       "type": "array",
       "description": "Kapatılmamış doğrulama işleri. Liste boşalmadan kart 'onayli' yapılamaz.",

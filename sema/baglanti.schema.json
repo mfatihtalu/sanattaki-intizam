@@ -28,7 +28,8 @@
           "additionalProperties": false
         }
       },
-      "not": { "type": "string" }
+      "not": { "type": "string" },
+      "metin_id": { "$ref": "ortak.schema.json#/$defs/metin_id" }
     },
     "required": ["kaynak", "hedef", "tur", "kuran", "dayanak", "guven", "onaylar"],
     "allOf": [

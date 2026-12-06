@@ -70,6 +70,7 @@ Ham veri (Tanzil, Quranic Arabic Corpus, Risale metni, PDF'ler) **depoya girmez*
 - `dogrulama_notlari` listesi boşalmadan kart `onayli` yapılamaz (doğrulayıcı reddeder).
 - Ayet kartı, en az iki tefsir notu dolmadan incelemeye gönderilemez.
 - Risale kartı, orijinal ifade ve baskı bilgisi olmadan onaylanamaz.
+- Risale alıntıları Risale-i Nur eklentisiyle bulunur; her alıntının cümle kimliği `metin_id` alanına yazılır (ör. `sozler/29/.../c011`). Onaylı kartta ve hakem onayı almış Risale bağlantısında zorunludur (K-016).
 - Arapça metin kartlara elle yazılmaz; Tanzil dosyasından otomatik çekilir.
 - Mucize kartı Kur'an, 19. Mektup veya 20. Söz İkinci Makam'dan en az birine dayanır.
 - Her mucize kartının bir **teknoloji ufku** (`ufuk`) vardır. Ufkun dayanağı yazılır: Risale ufku kendisi kuruyorsa `kaynak_metin` (onay için kısa alıntı zorunlu), ilke ekip tarafından bu mucizeye uygulanıyorsa `ekip_yorumu`. Slaytlarda bu etiket görünür.

@@ -183,6 +183,13 @@ def kartlari_denetle(rapor: Rapor, registry, bib: set[str] | None, tanzil) -> di
             for alan in ("temsil", "hakikat"):
                 if onayli and (v.get(alan) or {}).get("dayanak") == "ekip_ozeti":
                     rapor.uyari(f"{konum}: '{alan}' hâlâ ekip özetine dayanıyor; mümkünse metne bağlayın")
+            # Cümle kimlikleri (K-016)
+            if onayli and v.get("orijinal_ifade") and not (v.get("yer") or {}).get("metin_id"):
+                rapor.hata(f"{konum}: 'onayli' Risale kartında orijinal ifadenin cümle kimliği (yer.metin_id) zorunlu")
+            for alan in ("temsil", "hakikat"):
+                bolum = v.get(alan) or {}
+                if onayli and bolum.get("dayanak") == "kaynak_metin" and not bolum.get("metin_id"):
+                    rapor.hata(f"{konum}: '{alan}' metne dayanıyorsa onay için cümle kimliği ({alan}.metin_id) zorunlu")
 
         elif kart.tur == "mucize":
             # Esas kaynaklar: Kur'an, 19. Mektup, 20. Söz İkinci Makam (K-009)
@@ -206,6 +213,11 @@ def kartlari_denetle(rapor: Rapor, registry, bib: set[str] | None, tanzil) -> di
             ufuk = v.get("ufuk") or {}
             if onayli and ufuk.get("dayanak") == "kaynak_metin" and not ufuk.get("alinti"):
                 rapor.hata(f"{konum}: ufkun dayanağı 'kaynak_metin' ise onay için Risale'den kısa bir alıntı ('alinti') zorunlu")
+            # Cümle kimlikleri (K-016)
+            if onayli and ufuk.get("alinti") and not ufuk.get("metin_id"):
+                rapor.hata(f"{konum}: 'onayli' mucize kartında ufuk alıntısının cümle kimliği (ufuk.metin_id) zorunlu")
+            if onayli and esas_risale and not ry.get("metin_id"):
+                rapor.hata(f"{konum}: 'onayli' mucize kartında Risale'deki yerin cümle kimliği (risale_yeri.metin_id) zorunlu")
 
     return kimlikler
 
@@ -278,6 +290,11 @@ def baglantilari_denetle(rapor: Rapor, registry, kimlikler: dict[str, Kart]) -> 
             zorunlu = tanim.get("kuran_zorunlu")
             if zorunlu and veri.get("kuran") != zorunlu:
                 rapor.hata(f"{b.konum}: '{tur}' bağlantısı yalnızca '{zorunlu}' dayanağıyla kurulabilir")
+            # Risale metnine dayanan bağlantıda cümle kimliği (K-016)
+            if (veri.get("kuran") == "kaynak_metin" and "risale" in (tur_k, tur_h)
+                    and not veri.get("metin_id")):
+                mesaj = f"{b.konum}: Risale metnine dayanan bağlantıda cümle kimliği (metin_id) eksik"
+                (rapor.hata if veri.get("onaylar") else rapor.uyari)(mesaj)
 
             anahtar = (k, hd, tur) if tanim.get("yonlu", True) else (*sorted((k, hd)), tur)
             if anahtar in gorulen:

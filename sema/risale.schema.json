@@ -19,7 +19,8 @@
         "eser": { "type": ["string", "null"] },
         "bolum": { "type": ["string", "null"] },
         "sayfa": { "type": ["string", "null"] },
-        "baski": { "type": ["string", "null"], "description": "Sayfa numarası baskıya göre değişir; baskıyı mutlaka yazın." }
+        "baski": { "type": ["string", "null"], "description": "Sayfa numarası baskıya göre değişir; baskıyı mutlaka yazın." },
+        "metin_id": { "$ref": "ortak.schema.json#/$defs/metin_id" }
       },
       "required": ["eser", "bolum", "sayfa", "baski"],
       "additionalProperties": false
@@ -28,7 +29,8 @@
       "type": "object",
       "properties": {
         "aciklama": { "type": "string", "minLength": 1 },
-        "dayanak": { "$ref": "ortak.schema.json#/$defs/dayanak" }
+        "dayanak": { "$ref": "ortak.schema.json#/$defs/dayanak" },
+        "metin_id": { "$ref": "ortak.schema.json#/$defs/metin_id" }
       },
       "required": ["aciklama", "dayanak"],
       "additionalProperties": false
@@ -37,7 +39,8 @@
       "type": "object",
       "properties": {
         "aciklama": { "type": "string", "minLength": 1 },
-        "dayanak": { "$ref": "ortak.schema.json#/$defs/dayanak" }
+        "dayanak": { "$ref": "ortak.schema.json#/$defs/dayanak" },
+        "metin_id": { "$ref": "ortak.schema.json#/$defs/metin_id" }
       },
       "required": ["aciklama", "dayanak"],
       "additionalProperties": false
