@@ -93,11 +93,11 @@ def sayfa(veri: Veri, dosya: str, baslik: str, govde: str, bas_ek: str = "", son
     return f"""<!DOCTYPE html>
 <html lang="tr"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{e(baslik)} · Nizam Atlası</title>
+<title>{e(baslik)} · Sanattaki İntizam</title>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/amiri@5/400.css">
 <link rel="stylesheet" href="site.css">{bas_ek}
 </head><body>
-<header class="ust"><a class="marka" href="index.html">Nizam Atlası</a><nav>{nav}
+<header class="ust"><a class="marka" href="index.html">Sanattaki İntizam</a><nav>{nav}
 <a href="{DEPO}" class="dis">GitHub ↗</a></nav></header>
 <main>{govde}</main>
 <footer>Derleme: {e((veri.meta.get("derleme") or "")[:16].replace("T", " "))} UTC {("· sürüm " + surum) if surum else ""}
@@ -514,7 +514,7 @@ def ana_sayfa(veri: Veri) -> str:
         (DEPO, "GitHub deposu ↗", "Kartların YAML dosyaları, araçlar, şemalar ve birleştirme istekleri."),
     ]
     kutu_html = "".join(f'<a class="kutu" href="{e(h)}"><h3>{e(b)}</h3><p>{e(a)}</p></a>' for h, b, a in kutular)
-    govde = f"""<h1>Nizam Atlası</h1>
+    govde = f"""<h1>Sanattaki İntizam</h1>
 <p class="alt">Bilimsel yasalar, Kur'anî hakikatler, peygamber mucizeleri ve Risale-i Nur'daki kanunlar:
 her biri kendi ölçütüyle derlenen ve türü belli bağlantılarla birbirine bağlanan bir bilgi çizgesi.</p>
 <div class="sayilar">{sayi_html}</div>

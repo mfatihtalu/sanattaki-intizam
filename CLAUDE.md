@@ -1,4 +1,4 @@
-# CLAUDE.md — Nizam Atlası
+# CLAUDE.md — Sanattaki İntizam
 
 Bu dosya, bu depoda çalışan Claude oturumları için proje özetidir. Kullanıcıyla **Türkçe** konuş.
 

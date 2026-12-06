@@ -1,4 +1,4 @@
--- Nizam Atlası veritabanı şeması (K-021)
+-- Sanattaki İntizam veritabanı şeması (K-021)
 --
 -- Bu veritabanı DERLENİR: doğruluğun kaynağı git'teki YAML dosyaları ve korpus kaydıdır
 -- (kaynaklar/korpuslar.yaml). Veritabanında elle değişiklik yapılmaz; her derlemede baştan kurulur.

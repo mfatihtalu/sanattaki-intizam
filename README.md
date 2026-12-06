@@ -1,4 +1,4 @@
-# Nizam Atlası
+# Sanattaki İntizam
 
 Bilimsel yasalar, Kur'an'da dikkat çekilen hakikatler, peygamber mucizeleri ve Risale-i Nur'daki kanunlardan oluşan dört alanı, **her birini kendi doğrulama ölçütüyle** derleyip **türü belli bağlantılarla** birbirine bağlayan bir katalog.
 

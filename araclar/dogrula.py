@@ -533,7 +533,7 @@ def raporu_yazdir(rapor: Rapor) -> None:
     durum_say = Counter(k.durum for k in rapor.kartlar)
     onayli_bag = sum(1 for v in rapor.baglanti_onay.values() if v)
 
-    print("Nizam Atlası — doğrulama raporu")
+    print("Sanattaki İntizam — doğrulama raporu")
     print("=" * 40)
     print(f"Kartlar      : {len(rapor.kartlar)}  (" + ", ".join(f"{t} {tur_say.get(t, 0)}" for t in ortak.KART_TURLERI) + ")")
     print(f"Durum        : " + ", ".join(f"{d} {durum_say.get(d, 0)}" for d in ortak.DURUM_SIRASI))

@@ -142,7 +142,7 @@ Gerekçe: Danışman yapılan işleri web'de göremiyordu; veritabanı, keşif a
 Kim: danışman
 
 **K-029 · 2026-12-07 · Deponun adı: `sanattaki-intizam`**
-GitHub deposu `mfatihtalu/nizam-atlasi` adından `mfatihtalu/sanattaki-intizam` adına taşındı (bilerek; danışmanın kararı). Web adresi artık https://mfatihtalu.github.io/sanattaki-intizam/ (eski `/nizam-atlasi/` adresi çalışmaz; GitHub depo bağlantılarını yönlendirir, Pages adresini yönlendirmez). Belgelerdeki adresler ve araçlardaki depo adı güncellendi; site üreticisi GitHub'da deponun güncel adını ortamdan alır. Kendi bilgisayarınızdaki kopyada: `git remote set-url origin https://github.com/mfatihtalu/sanattaki-intizam`. K-020'deki eski adres tarihî kayıt olarak bırakıldı.
+GitHub deposu `mfatihtalu/nizam-atlasi` adından `mfatihtalu/sanattaki-intizam` adına taşındı (bilerek; danışmanın kararı). Web adresi artık https://mfatihtalu.github.io/sanattaki-intizam/ (eski `/nizam-atlasi/` adresi çalışmaz; GitHub depo bağlantılarını yönlendirir, Pages adresini yönlendirmez). Belgelerdeki adresler ve araçlardaki depo adı güncellendi; site üreticisi GitHub'da deponun güncel adını ortamdan alır. Kendi bilgisayarınızdaki kopyada: `git remote set-url origin https://github.com/mfatihtalu/sanattaki-intizam`. K-020'deki eski adres tarihî kayıt olarak bırakıldı. Projenin görünen adı da "Nizam Atlası"ndan "Sanattaki İntizam"a değişti: site, slaytlar, README ve araçların çıktıları (önceki kayıtlardaki eski ad tarihî olarak kalır).
 Kim: danışman
 
 ---

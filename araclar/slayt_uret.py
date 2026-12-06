@@ -420,7 +420,7 @@ def main() -> int:
     ortak.utf8_cikti()
     ap = argparse.ArgumentParser(description="Kartlardan Quarto slayt dosyası üretir.")
     ap.add_argument("--cikti", default=str(ortak.KOK / "ciktilar" / "slaytlar.qmd"))
-    ap.add_argument("--baslik", default="Nizam Atlası")
+    ap.add_argument("--baslik", default="Sanattaki İntizam")
     ap.add_argument("--alt-baslik", default="Pilot: MR ve kudret sırları")
     ap.add_argument("--turler", default=",".join(TUR_SIRASI), help="Virgülle: yasa,risale,ayet,mucize")
     ap.add_argument("--en-az-durum", default="taslak", choices=list(ortak.DURUM_SIRASI))
