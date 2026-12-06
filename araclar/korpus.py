@@ -34,7 +34,10 @@ def korpus_dizini(ad: str) -> Path:
 
 
 def kayit_oku(yol: Path | None = None) -> dict[str, dict]:
-    veri = ortak.yaml_oku(yol or KORPUS_KAYDI) or {}
+    """Korpus kaydı. NIZAM_KORPUS_KAYDI ortam değişkeni başka bir kayıt dosyası gösterebilir
+    (testler, sentetik dosyalarla özet denetimine takılmadan çalışsın diye)."""
+    yol = yol or Path(os.environ.get("NIZAM_KORPUS_KAYDI") or KORPUS_KAYDI)
+    veri = ortak.yaml_oku(yol) or {}
     return veri.get("korpuslar") or {}
 
 

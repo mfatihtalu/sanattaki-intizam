@@ -86,3 +86,13 @@ def sentetik_hadis(koleksiyon: str, numara: str, govde: str = "deneme metni") ->
              "grades": []},
         ],
     }
+
+
+def ozetsiz_kayit(dizin: Path) -> Path:
+    """Korpus kaydının sha256 özetleri boşaltılmış kopyası: sentetik korpus dosyalarıyla yapılan
+    derleme testleri, gerçek dosyaların sabitlenmiş özetine takılmasın."""
+    import re
+    yol = dizin / "korpuslar.yaml"
+    metin = (KOK / "kaynaklar" / "korpuslar.yaml").read_text(encoding="utf-8")
+    yol.write_text(re.sub(r"^(    sha256:).*$", r"\1 null", metin, flags=re.M), encoding="utf-8")
+    return yol

@@ -14,7 +14,7 @@ from pathlib import Path
 from types import SimpleNamespace
 from unittest import mock
 
-from yardimci import KOK, gecici_depo, sentetik_hadis, sentetik_tanzil
+from yardimci import KOK, gecici_depo, ozetsiz_kayit, sentetik_hadis, sentetik_tanzil
 
 import dogrula
 import hadis_al
@@ -128,7 +128,8 @@ class AnlatirTesti(unittest.TestCase):
 
 class VeritabaniTesti(unittest.TestCase):
     def _derle(self, veri: Path, cikti: Path, *ek: str):
-        ortam = {**os.environ, "NIZAM_VERI": str(veri), "PYTHONUTF8": "1"}
+        ortam = {**os.environ, "NIZAM_VERI": str(veri), "PYTHONUTF8": "1",
+                 "NIZAM_KORPUS_KAYDI": str(ozetsiz_kayit(veri.parent))}
         ortam.pop("GITHUB_ACTIONS", None)
         return subprocess.run([sys.executable, str(KOK / "araclar/vt_derle.py"), "--cikti", str(cikti), *ek],
                               cwd=KOK, env=ortam, capture_output=True, text=True)

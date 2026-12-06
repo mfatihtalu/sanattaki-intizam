@@ -9,7 +9,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from yardimci import KOK, gecici_depo, sentetik_tanzil
+from yardimci import KOK, gecici_depo, ozetsiz_kayit, sentetik_tanzil
 
 import dogrula
 
@@ -68,7 +68,8 @@ class VeritabaniTesti(unittest.TestCase):
     """vt_derle.py'yi ayrı süreçte, sentetik bir Tanzil dosyasıyla çalıştırır."""
 
     def _derle(self, veri: Path, cikti: Path, *ek: str) -> subprocess.CompletedProcess:
-        ortam = {**os.environ, "NIZAM_VERI": str(veri), "PYTHONUTF8": "1"}
+        ortam = {**os.environ, "NIZAM_VERI": str(veri), "PYTHONUTF8": "1",
+                 "NIZAM_KORPUS_KAYDI": str(ozetsiz_kayit(veri.parent))}
         ortam.pop("GITHUB_ACTIONS", None)
         return subprocess.run([sys.executable, str(KOK / "araclar/vt_derle.py"), "--cikti", str(cikti), *ek],
                               cwd=KOK, env=ortam, capture_output=True, text=True)
