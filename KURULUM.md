@@ -153,12 +153,20 @@ Her biriniz **kendi kullanıcı hesabınızla** uzak masaüstüyle bağlanırsı
 [Environment]::SetEnvironmentVariable("NIZAM_VERI", "D:\nizam\veri", "Machine")
 ```
 
+sunnah.com API anahtarı (K-024) gelince her kullanıcı kendi hesabına tanımlar; anahtar depoya, betiklere veya ortak klasöre yazılmaz:
+
+```powershell
+[Environment]::SetEnvironmentVariable("SUNNAH_API_KEY", "<anahtar>", "User")
+```
+
 ### 3.3 Klasör düzeni
 
 ```
 D:\nizam\
 ├── veri\                  ← ortak ham veri (git'e girmez)
-│   ├── qac\               ← Quranic Arabic Corpus
+│   ├── korpus\            ← korpus kaydındaki kaynaklar (araclar\korpus_indir.py; K-022)
+│   │   ├── tanzil-uthmani\    ← kendiliğinden iner
+│   │   └── qac-morfoloji\     ← Quranic Arabic Corpus: bir kez elle indirilip konur
 │   ├── risale\            ← Külliyat metni
 │   ├── pdf\               ← tefsirler, makaleler
 │   └── uretilen\          ← sunucu işlerinin büyük çıktıları

@@ -18,13 +18,16 @@ ayetler:
   baslangic: 0
   bitis: 0
 
+# Meal: Diyanet İşleri Başkanlığı (K-025, K-027). Metin karta yazılmaz; kaynaklar/meal-diyanet.yaml'dan gelir
+# (yoksa dogrula.py fetch_translation ile alınacak ayetleri listeler).
 meal:
-  metin: ''
-  kaynak: ''        # diyanet, elmalili, calisma_meali ...
+  kaynak: tr-diyanet
 
 yapi: []            # kasem, efela_daveti, e_lem_yerav, nazar_emri, seyru_fil_ard, diger
 
-vurgu: []           # mealde renklendirilecek ifadeler (yemin edilen / bakılması istenen şeyler); mealde aynen geçmeli
+vurgu: []           # yemin edilen / bakılması istenen şeyler; her biri Türkçe ve Arapçada aynı renk alır:
+                    #   - meal: İncir         # Diyanet mealinde aynen geçen ifade
+                    #     arapca: ['95:1:1']  # sure:ayet:kelime (veya ilk-son); durak işaretleri sayılmaz
 
 anahtar_kelimeler:
   - kelime: ''
@@ -41,6 +44,8 @@ tefsir_notlari:     # en az iki tefsir
 risale_yorumu:
   yer: null
   ozet: null
+
+kavramlar: []   # isteğe bağlı: kavramlar/*.yaml kimlikleri (ör. rezonans, nizam); K-023
 
 kaynaklar: [quran_ai]
 

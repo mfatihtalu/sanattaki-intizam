@@ -54,11 +54,11 @@ ETIKET = {
     # bağlantı
     "ayni_kalip": "aynı kalıp", "turetilir": "türetilir", "dikkat_ceker": "dikkat çeker",
     "temsil_olarak_kullanir": "temsil olarak kullanır", "tefsir_eder": "tefsir eder", "ornekler": "örnekler",
-    "adeti_asar": "âdeti aşar", "ufuk_gosterir": "ufuk gösterir",
+    "adeti_asar": "âdeti aşar", "ufuk_gosterir": "ufuk gösterir", "anlatir": "anlatır",
     "kaynak_metin": "kaynak metin", "klasik_tefsir": "klasik tefsir", "ekip_yorumu": "ekip yorumu",
     "ekip_ozeti": "ekip özeti",
     # meal kaynağı
-    "calisma_meali": "çalışma meali", "diyanet": "Diyanet meali", "elmalili": "Elmalılı meali",
+    "calisma_meali": "çalışma meali", "diyanet": "Diyanet meali", "tr-diyanet": "Diyanet meali", "elmalili": "Elmalılı meali",
     "yuksek": "yüksek", "orta": "orta", "dusuk": "düşük",
     # mucize
     "kuran": "Kur'an", "hadis": "Hadis", "kuran_ve_hadis": "Kur'an ve hadis",
@@ -96,10 +96,11 @@ def _kacis(s: str) -> str:
 VURGU_RENK_SAYISI = 8  # stil.css: .vurgu.v1 ... .v8
 
 
-def meal_vurgulu(metin: str, vurgular: list[str]) -> str:
-    """Meali Markdown'a çevirir; 'vurgu' ifadeleri sırasıyla ayrı renk sınıfı alır (K-013)."""
+def meal_vurgulu(metin: str, vurgular: list) -> str:
+    """Meali Markdown'a çevirir; 'vurgu' ifadeleri sırasıyla ayrı renk sınıfı alır (K-013, K-027)."""
     metin = " ".join(str(metin).split())
-    konumlar, _ = ortak.vurgu_konumlari(metin, [" ".join(v.split()) for v in vurgular])
+    ifadeler = [" ".join(v["meal"].split()) for v in ortak.vurgu_ogeleri(vurgular)]
+    konumlar, _ = ortak.vurgu_konumlari(metin, ifadeler)
     parca, onceki = [], 0
     for bas, son, i in konumlar:
         if bas < onceki:  # üst üste binen vurgu (dogrula.py hata verir); atla
@@ -109,6 +110,25 @@ def meal_vurgulu(metin: str, vurgular: list[str]) -> str:
         onceki = son
     parca.append(_kacis(metin[onceki:]))
     return "".join(parca)
+
+
+def arapca_vurgulu(metin: str, sure: int, ayet: int, renkler: dict) -> str:
+    """Ayetin Arapça metni; vurgulanan kelimeler mealdeki karşılığıyla aynı renk sınıfını alır (K-027).
+    Art arda aynı renkteki kelimeler tek parçada toplanır (aradaki durak işareti, iki yanı aynı
+    renkteyse parçaya katılır). Metne dokunulmaz."""
+    parcalar = ortak.arapca_kelimeler(metin)
+    renk = [renkler.get((sure, ayet, no)) if no else None for _, no in parcalar]
+    for i, (_, no) in enumerate(parcalar):
+        if no is None and 0 < i < len(parcalar) - 1 and renk[i - 1] is not None and renk[i - 1] == renk[i + 1]:
+            renk[i] = renk[i - 1]
+    gruplar: list[list] = []
+    for (parca, _), r in zip(parcalar, renk):
+        if gruplar and gruplar[-1][0] == r:
+            gruplar[-1][1].append(parca)
+        else:
+            gruplar.append([r, [parca]])
+    return " ".join(f"[{' '.join(p)}]{{.vurgu .v{r % VURGU_RENK_SAYISI + 1}}}" if r is not None else " ".join(p)
+                    for r, p in gruplar)
 
 
 def ilk_cumle(metin: str) -> str:
@@ -249,15 +269,15 @@ def slayt_ayet(kart: Kart, ctx) -> list[str]:
     yazısı tarayıcıda küçültülür (sablonlar/sigdir.html)."""
     v = kart.veri
     sure, ay = v["sure"], v["ayetler"]
-    meal = v["meal"]
     kuran = ctx["kuran"]
+    renkler = ortak.arapca_renkleri(v.get("vurgu"))
     parcalar = []
     for a in range(ay["baslangic"], ay["bitis"] + 1) if kuran else ():
         metin = kuran.get((sure["numara"], a))
         if metin:
             # Ayet numarası düz parantezle: süslü ayet parantezleri (﴿﴾) bazı
             # PowerPoint/LibreOffice sürümlerinde sağdan-sola düzende kayıyor.
-            parcalar.append(f"{metin} ({str(a).translate(ARAP_RAKAM)})")
+            parcalar.append(f"{arapca_vurgulu(metin, sure['numara'], a, renkler)} ({str(a).translate(ARAP_RAKAM)})")
     # Menüde sondaki "yemin" / "bakmazlar mı?" yazılmaz (kartın adı değişmez).
     menu_adi = re.sub(r"\s+(?:yemin|bakmazlar mı\?)$", "", str(kart.ad)).replace('"', "'")
     kimlik = str(kart.id).replace(".", "-")
@@ -266,8 +286,11 @@ def slayt_ayet(kart: Kart, ctx) -> list[str]:
         s += ['::: {.arapca dir="rtl" lang="ar"}', " ".join(parcalar), ":::", ""]
     else:
         s += ["[Arapça metin önbellekte yok (kaynaklar/kuran-metni.yaml; bkz. dogrula.py uyarısı).]{.soluk}", ""]
-    kaynak = "" if meal["kaynak"] == "calisma_meali" else f" · {md(e(meal['kaynak']))}"  # çalışma meali yazılmaz
-    s += ["::: {.meal}", f"{meal_vurgulu(meal['metin'], v.get('vurgu') or [])} ({md(ayet_etiketi(kart))}{kaynak})", ":::", ""]
+    meal = ortak.kart_meali(v, ctx.get("meal"))
+    if meal:
+        s += ["::: {.meal}", f"{meal_vurgulu(meal, v.get('vurgu'))} ({md(ayet_etiketi(kart))})", ":::", ""]
+    else:
+        s += ["[Diyanet meali önbellekte yok (kaynaklar/meal-diyanet.yaml; bkz. dogrula.py uyarısı).]{.soluk}", ""]
     s += _mana(kart, ctx["mana"])
     s += _baglanti_satirlari(kart, ctx["baglantilar"], ctx["kimlikler"], ctx["onay"])
     s += ["::::", ""]
@@ -283,6 +306,7 @@ def slayt_ayet(kart: Kart, ctx) -> list[str]:
         ("Risale'deki yorumu", (f"{ry.get('yer')}: {ry.get('ozet')}" if ry.get("yer") else None)),
         ("Kaynaklar", ", ".join(v.get("kaynaklar", []))),
         ("Arapça metin", "quran.ai, ar-uthmani-hafs (kaynaklar/kuran-metni.yaml)"),
+        ("Meal", "Diyanet İşleri Başkanlığı, Kur'an-ı Kerim Meâli (quran.ai, tr-diyanet)"),
         ("Açık doğrulama notları", v.get("dogrulama_notlari")),
     ])
     return s
@@ -371,7 +395,8 @@ def ozet_slaytlari(kartlar: list[Kart], mana: bool) -> list[str]:
     s += ["## Kaynaklar {.menu-disi}", "",
           "- **Kur'an'ın Arapça metni:** quran.ai (Uthmani, Hafs rivayeti)",
           "- **Risale-i Nur metinleri:** e-Risale",
-          "- **Mealler:** aksi belirtilmedikçe ekibin çalışma mealidir; Diyanet meali ve klasik meallerle karşılaştırılması sürüyor.",
+          "- **Meal:** Diyanet İşleri Başkanlığı, Kur'an-ı Kerim Meâli (quran.ai, tr-diyanet); renkli ifadeler "
+          "yemin edilen veya bakılması istenen şeyleri, Arapça karşılıklarıyla aynı renkte gösterir",
           "- **Durum:** Kartlar taslaktır; hakem incelemesinden geçmemiştir.", ""]
     return s
 
@@ -422,7 +447,8 @@ def main() -> int:
                    if b.veri.get("kaynak") in secilen_idler and b.veri.get("hedef") in secilen_idler]
 
     ctx = {"mana": args.mana, "baglantilar": baglantilar, "kimlikler": kimlikler,
-           "onay": rapor.baglanti_onay, "kuran": rapor.kuran if "ayet" in turler else None}
+           "onay": rapor.baglanti_onay, "kuran": rapor.kuran if "ayet" in turler else None,
+           "meal": rapor.meal}
 
     satirlar = [
         "---",
@@ -436,6 +462,7 @@ def main() -> int:
         "    include-after-body:",
         "      - menu.html",
         "      - sigdir.html",
+        "      - ana-sayfa.html",
         "    menu:",
         "      sticky: true",
         "    slide-number: true",
@@ -461,7 +488,7 @@ def main() -> int:
     cikti = Path(args.cikti)
     cikti.parent.mkdir(parents=True, exist_ok=True)
     cikti.write_text("\n".join(satirlar), encoding="utf-8")
-    for ad in ("stil.css", "menu.html", "sigdir.html"):
+    for ad in ("stil.css", "menu.html", "sigdir.html", "ana-sayfa.html"):
         shutil.copyfile(ortak.KOK / "sablonlar" / ad, cikti.parent / ad)
 
     print(f"✓ {len(secilen)} kart, {len(baglantilar)} bağlantı → {ortak.goreli(cikti)}")

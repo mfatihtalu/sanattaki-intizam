@@ -31,6 +31,8 @@ hakikat:
   dayanak: kaynak_metin
   metin_id: null
 
+kavramlar: []   # isteğe bağlı: kavramlar/*.yaml kimlikleri (ör. rezonans, nizam); K-023
+
 kaynaklar: [nursi_kulliyat, erisale]
 
 durum: taslak

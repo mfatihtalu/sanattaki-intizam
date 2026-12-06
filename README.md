@@ -23,13 +23,18 @@ Dört alan bu çerçeveye şöyle yerleşir:
 
 Günlük çalışma kendi bilgisayarınızda yapılır; sunucu yalnızca ağır işler içindir (bkz. KURULUM.md).
 
-Slaytlar web'de yayında: **https://mfatihtalu.github.io/nizam-atlasi/** — `main`'e her birleştirmeden sonra GitHub onları kendisi derleyip yayınlar (birkaç dakika sürer; K-020).
+Proje web'de: **https://mfatihtalu.github.io/nizam-atlasi/** — ana sayfadan slaytlara, kataloğa (bütün kartlar), ilişki haritasına, keşif adaylarına ve veritabanına gidilir. `main`'e her birleştirmeden sonra GitHub hepsini kendisi derleyip yayınlar (birkaç dakika sürer; K-020, K-028).
 
 Yerelde üretmek için:
 
 ```powershell
 conda activate nizam
 python araclar\dogrula.py                 # kartları ve bağlantıları denetle
+python araclar\korpus_indir.py            # dış korpusları indir ve doğrula (bir kez)
+python araclar\vt_derle.py                # veritabanı: ciktilar\nizam.db
+python araclar\site_uret.py               # web sitesi: ciktilar\index.html, katalog, harita, adaylar, veritabani
+python araclar\hadis_al.py                # kartların andığı hadisleri sunnah.com'dan al (SUNNAH_API_KEY)
+python -m unittest discover -s testler     # testler
 python araclar\slayt_uret.py              # ciktilar\slaytlar.qmd üret
 python araclar\slayt_uret.py --mana       # tefekkür katmanını da göster
 quarto render ciktilar\slaytlar.qmd       # HTML (asıl tasarım) + PowerPoint (düzenlenebilir taslak)
@@ -42,17 +47,30 @@ quarto render ciktilar\slaytlar.qmd       # HTML (asıl tasarım) + PowerPoint (
 | `sema/` | Dört kart türünün şemaları, bağlantı şeması ve bağlantı türleri |
 | `kartlar/yasa`, `ayet`, `mucize`, `risale` | Her kart ayrı bir YAML dosyası |
 | `baglantilar/` | Kartlar arası bağlantılar (ilişkiler kartlarda değil, burada tutulur): `yasalar.yaml` yasa-yasa, `pilot-mr.yaml` alanlar arası |
+| `kavramlar/` | Kavram sözlüğü: kartları ortak kavramlar üzerinden birbirine bağlayan düğümler (K-023) |
+| `adaylar/kararlar.yaml` | Keşif adaylarından reddedilen ve ertelenenler (K-023) |
+| `kaynaklar/korpuslar.yaml` | Dış korpusların kaydı: adres, sürüm, lisans, sha256 (K-022) |
+| `testler/` | Araçların testleri (`python -m unittest discover -s testler`) |
 | `kaynaklar/kaynakca.bib` | Ortak kaynakça (Zotero + Better BibTeX ile dışa aktarım) |
 | `sablonlar/` | Yeni kart şablonları ve slayt stili |
-| `araclar/` | Doğrulama ve slayt üretim betikleri |
+| `araclar/` | Doğrulama, korpus indirme, veritabanı, keşif ve slayt betikleri |
 | `gorseller/` | Şemalar, çizimler, Manim sahneleri |
 | `notlar/` | Karar günlüğü ve toplantı notları |
 | `ciktilar/` | Üretilen dosyalar (git'e girmez) |
 
-Ayet kartlarının Arapça metni depodaki `kaynaklar\kuran-metni.yaml` dosyasındadır (quran.ai'dan, K-017). Ham veri (Quranic Arabic Corpus, PDF'ler) ise **depoya girmez**:
+Ayet kartlarının Arapça metni depodaki `kaynaklar\kuran-metni.yaml` dosyasındadır (quran.ai'dan, K-017). Dış korpuslar (Tanzil'in tam metni, Quranic Arabic Corpus) ve PDF'ler ise **depoya girmez**: `python araclar\korpus_indir.py` onları `veri\korpus\` altına indirir ve sha256 ile doğrular.
 
 - **Kendi bilgisayarınızda** ham veri gerekmez.
 - **Sunucuda** bütün ham veri `D:\nizam\veri` altında durur ve `NIZAM_VERI` ortam değişkeniyle bulunur.
+
+## Veri mimarisi
+
+Ayrıntı: **[notlar/mimari.md](notlar/mimari.md)** (K-021, K-022, K-023).
+
+- **Doğruluğun kaynağı git'tir:** kart, kavram, bağlantı ve inceleme kararı YAML dosyasıdır; birleştirme isteğiyle gözden geçirilir.
+- **Veritabanı derlenir:** `python araclar\vt_derle.py` bu dosyalardan ve dış korpuslardan `ciktilar\nizam.db` (SQLite) dosyasını baştan kurar; elle değiştirilmez. GitHub her birleştirmede derleyip yayınlar: `https://mfatihtalu.github.io/nizam-atlasi/nizam.db`.
+- **Korpuslar resmi açık kaynaklardan:** sürüm, lisans ve sha256 özetiyle (`kaynaklar\korpuslar.yaml`).
+- **Keşif:** yöntemler kartlar arasında bağlantı *adayı* önerir (`ciktilar\adaylar.html`); bir insan inceleyip kabul eder (bağlantı dosyasına `aday` alanıyla) ya da reddeder (`adaylar\kararlar.yaml`). Her yöntemin isabeti ölçülür.
 
 ## Kurallar
 
@@ -84,6 +102,20 @@ Ayet kartlarının Arapça metni depodaki `kaynaklar\kuran-metni.yaml` dosyasın
 - Her bağlantıda `kuran` alanı ilişkiyi kimin kurduğunu söyler: `kaynak_metin`, `klasik_tefsir` veya `ekip_yorumu`. Slaytlarda bu etiket görünür.
 - `ispatlar` ve `onceden_haber_verir` türleri **bilerek dışlanmıştır** (gerekçe: `sema/baglanti_turleri.yaml`).
 - Yasa ile yasa dışı bir kart arasındaki bağlantı, biri `bilim`, biri `ilahiyat` veya `risale` alanından **iki hakem onayı** olmadan onaylı sayılmaz.
+- Bir keşif adayından doğan bağlantıya `aday: {kimlik, yontem, skor}` yazılır; tür, yön ve dayanak kararı yine insanındır.
+- Ayetten mucizeye `anlatir` bağlantısı yalnız metnin kendisine (`kaynak_metin`) veya tefsire (`klasik_tefsir`) dayanabilir; mucize kartının `kuran_atiflari` alanıyla tutarlı olmalıdır (K-026).
+
+**Hadis ve meal**
+
+- Hadis kaynağı sunnah.com'dur (K-024). Mucize kartının rivayetlerinde `sunnah: bukhari:3583` gibi kimlik yazılır; metni ve dereceleri `araclar\hadis_al.py` getirir (elle yazılmaz). API anahtarı depoya konmaz.
+- Tek meal Diyanet İşleri Başkanlığı'nınkidir (K-025, K-027): kart ayetlerinin meali `kaynaklar\meal-diyanet.yaml` dosyasında (quran.ai, `tr-diyanet`); kartta yalnız `meal: {kaynak: tr-diyanet}` yazılır. Tamamı yalnız yerelde (Tanzil, yayımlanmaz).
+- Ayet kartının `vurgu` listesi, yemin edilen veya bakılması istenen şeyleri hem mealde hem Arapçada aynı renkle gösterir: `- meal: 'İncir'` ve `arapca: ['95:1:1']` (sure:ayet:kelime; durak işaretleri sayılmaz).
+
+**Kavramlar**
+
+- Kartlar `kavramlar` alanıyla sözlükteki kavramlara bağlanır (`kavramlar/*.yaml`); sözlükte olmayan kimlik hata verir.
+- Sözlükteki `eslesme` satırı, kartların mevcut etiketlerini (yasa kalıbı, ayet konusu...) kavrama kendiliğinden bağlar.
+- Bir kavramı iki alandan kartlara bağlamak (ör. bir kalıbın ayet karşılığı) ekip yorumudur; birleştirme isteğinde gerekçesiyle yazılır.
 
 ## Çalışma akışı
 

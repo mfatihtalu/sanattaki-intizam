@@ -32,6 +32,9 @@ kesif:
   nasil: ''
 
 kullanim: []
+
+kavramlar: []          # isteğe bağlı: kavramlar/*.yaml kimlikleri (ör. rezonans, nizam); K-023
+
 kaynaklar: []           # kaynaklar/kaynakca.bib anahtarları
 
 # tefekkur_notu:        # isteğe bağlı mana katmanı

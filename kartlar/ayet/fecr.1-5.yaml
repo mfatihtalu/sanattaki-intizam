@@ -23,20 +23,24 @@ ayetler:
 
 # Arapça metin buraya elle yazılmaz; slayt üretiminde kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
 
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
 meal:
-  metin: >-
-    Tan yerinin ağarmasına, on geceye, çifte ve teke, geçip giderken geceye andolsun. Bunda akıl
-    sahibi için (yeterli) bir yemin yok mudur?
-  kaynak: calisma_meali
+  kaynak: tr-diyanet
 
 yapi: [kasem]
 
 vurgu:
-  - Tan yerinin ağarmasına
-  - on geceye
-  - çifte
-  - teke
-  - geceye
+  - meal: 'Tanyerinin ağarmasına'
+    arapca: ['89:1:1']
+  - meal: 'Zilhicce ayının ilk on gecesine'
+    arapca: ['89:2:1-2']
+  - meal: 'Herşeyin çiftine'
+    arapca: ['89:3:1']
+  - meal: 'tekine'
+    arapca: ['89:3:2']
+  - meal: 'Gelip geçen geceye'
+    arapca: ['89:4:1-3']
 
 anahtar_kelimeler:
   - kelime: el-fecr
@@ -58,14 +62,13 @@ tefsir_notlari:
   - kaynak: Elmalılı Hamdi Yazır, Hak Dini Kur'an Dili
     not: null
 
-kaynaklar: [quran_ai]
+kaynaklar: [quran_ai, diyanet_meali]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-06'
+son_guncelleme: '2026-12-07'
 
 dogrulama_notlari:
-  - Çalışma meali Diyanet meali ve en az bir klasik meal ile karşılaştırılacak.
   - Tefsir notları doldurulacak (en az iki tefsir).
   - Yemin edilenlerin anlamları (anahtar kelimeler) tefsirlerle karşılaştırılacak.
   - On gecenin ve çift-tek'in yorumları tefsirlerden kontrol edilecek.

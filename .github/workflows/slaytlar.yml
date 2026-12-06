@@ -1,10 +1,12 @@
 name: Slaytlar
 
-# Slaytları derler ve web'de yayınlar (K-020).
+# Veritabanını ve slaytları derler, web'de yayınlar (K-020, K-021).
 #   * main'e her birleştirmede ve elle ("Run workflow"): derlenir ve GitHub Pages'e yayınlanır.
-#     Adres: https://mfatihtalu.github.io/nizam-atlasi/
+#     Ana sayfa: https://mfatihtalu.github.io/nizam-atlasi/  (slaytlar.html, katalog.html, harita.html,
+#     adaylar.html, veritabani.html, nizam.db; K-028)
 #   * Birleştirme isteklerinde: yalnız derlenir (yayınlanmaz); sonuç "slaytlar" dosyası olarak indirilebilir.
-# Arapça metin kaynaklar/kuran-metni.yaml önbelleğinden gelir (K-017).
+# Slaytlardaki Arapça metin kaynaklar/kuran-metni.yaml önbelleğinden gelir (K-017); Tanzil'in tam
+# metni korpus kaydından indirilir (K-022) ve önbellek onunla karşılaştırılır.
 
 on:
   push:
@@ -38,6 +40,23 @@ jobs:
       - name: Kartları denetle
         run: python araclar/dogrula.py
 
+      # Korpuslar (kaynaklar/korpuslar.yaml) kayıt değişmedikçe önbellekten gelir;
+      # tanzil.net her derlemede yeniden yorulmaz.
+      - name: Korpus önbelleği
+        uses: actions/cache@v4
+        with:
+          path: veri/korpus
+          key: korpus-${{ hashFiles('kaynaklar/korpuslar.yaml') }}
+
+      - name: Korpusları indir ve doğrula
+        run: python araclar/korpus_indir.py --yayin
+
+      - name: Veritabanını derle
+        run: python araclar/vt_derle.py --tam --yayin
+
+      - name: Web sitesini üret (ana sayfa, katalog, harita, adaylar, veritabanı)
+        run: python araclar/site_uret.py
+
       - name: Slayt kaynağını üret
         run: python araclar/slayt_uret.py --mana
 
@@ -45,9 +64,6 @@ jobs:
 
       - name: HTML slaytları derle
         run: quarto render ciktilar/slaytlar.qmd --to revealjs
-
-      - name: Ana sayfa
-        run: cp ciktilar/slaytlar.html ciktilar/index.html
 
       # Birleştirme isteği: indirilebilir önizleme
       - if: github.event_name == 'pull_request'

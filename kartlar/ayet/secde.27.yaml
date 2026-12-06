@@ -23,18 +23,20 @@ ayetler:
 
 # Arapça metin buraya elle yazılmaz; slayt üretiminde kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
 
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
 meal:
-  metin: >-
-    Suyu kupkuru toprağa sürüp onunla hayvanlarının ve kendilerinin yediği ekinleri
-    çıkardığımızı görmediler mi? Hiç görmezler mi?
-  kaynak: calisma_meali
+  kaynak: tr-diyanet
 
 yapi: [e_lem_yerav, efela_daveti]
 
 vurgu:
-  - Suyu
-  - kupkuru toprağa
-  - ekinleri
+  - meal: 'Kuru yerlere'
+    arapca: ['32:27:7-8']
+  - meal: 'suyu'
+    arapca: ['32:27:5']
+  - meal: 'ekinleri'
+    arapca: ['32:27:11']
 
 anahtar_kelimeler:
   - kelime: nesûku
@@ -54,12 +56,11 @@ tefsir_notlari:
   - kaynak: Elmalılı Hamdi Yazır, Hak Dini Kur'an Dili
     not: null
 
-kaynaklar: [quran_ai]
+kaynaklar: [quran_ai, diyanet_meali]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-06'
+son_guncelleme: '2026-12-07'
 
 dogrulama_notlari:
-  - Çalışma meali Diyanet meali ve en az bir klasik meal ile karşılaştırılacak.
   - Tefsir notları doldurulacak (en az iki tefsir).

@@ -30,6 +30,7 @@ rivayetler:             # 19. Mektup'un andığı rivayetler (yoksa bloğu silin
     yer: ''
     sihhat: belirlenmedi    # sahih, hasen, zayif, mevzu, belirlenmedi
     degerlendiren: null
+    sunnah: null          # sunnah.com kimliği, ör. bukhari:3583 (metni araclar/hadis_al.py getirir)
 
 tevatur: belirlenmedi   # kuran_nassi, mutevatir_lafzi, mutevatir_manevi, ahad, belirlenmedi
 
@@ -39,6 +40,8 @@ ufuk:
   dayanak: ekip_yorumu  # kaynak_metin: Risale bu ufku kendisi kuruyor; ekip_yorumu: ilkeyi biz uyguluyoruz
   alinti: null          # dayanak kaynak_metin ise onay için zorunlu
   metin_id: null        # alıntının cümle kimliği
+
+kavramlar: []   # isteğe bağlı: kavramlar/*.yaml kimlikleri (ör. rezonans, nizam); K-023
 
 kaynaklar: [nursi_kulliyat, erisale]
 

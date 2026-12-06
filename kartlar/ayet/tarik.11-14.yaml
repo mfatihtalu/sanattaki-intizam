@@ -23,17 +23,18 @@ ayetler:
 
 # Arapça metin buraya elle yazılmaz; slayt üretiminde kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
 
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
 meal:
-  metin: >-
-    Dönüşlü (yağmuru geri veren) göğe ve (bitkilerle) yarılan yere andolsun ki o (Kur'an), hakla
-    batılı ayıran bir sözdür; o bir şaka değildir.
-  kaynak: calisma_meali
+  kaynak: tr-diyanet
 
 yapi: [kasem]
 
 vurgu:
-  - Dönüşlü (yağmuru geri veren) göğe
-  - (bitkilerle) yarılan yere
+  - meal: 'Dönüşlü göğe'
+    arapca: ['86:11:1-3']
+  - meal: 'yarılan yeryüzüne'
+    arapca: ['86:12:1-3']
 
 anahtar_kelimeler:
   - kelime: es-semâ zâtü'r-rec'
@@ -51,14 +52,13 @@ tefsir_notlari:
   - kaynak: Elmalılı Hamdi Yazır, Hak Dini Kur'an Dili
     not: null
 
-kaynaklar: [quran_ai]
+kaynaklar: [quran_ai, diyanet_meali]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-06'
+son_guncelleme: '2026-12-07'
 
 dogrulama_notlari:
-  - Çalışma meali Diyanet meali ve en az bir klasik meal ile karşılaştırılacak.
   - Tefsir notları doldurulacak (en az iki tefsir).
   - Yemin edilenlerin anlamları (anahtar kelimeler) tefsirlerle karşılaştırılacak.
   - '''Rec'''' (yağmur, dönüş) ve ''sad'''' (bitkinin yarması) anlamları tefsirlerle karşılaştırılacak.'
