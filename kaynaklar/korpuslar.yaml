@@ -24,7 +24,7 @@ korpuslar:
     yedek_url: http://tanzil.net/pub/download/index.php?quranType=uthmani&outType=txt-2&agree=true
     dosya: quran-uthmani.txt
     bicim: tanzil_txt2
-    sha256: null
+    sha256: bf4f57b968d03f4131c070b1e285da9be0e0a108a21c910e872801ca273312c8
     lisans: CC BY 3.0; yalnız birebir kopya, metin değiştirilemez
     lisans_url: https://tanzil.net/docs/text_license
     atif: Tanzil Project (https://tanzil.net)
@@ -69,7 +69,7 @@ korpuslar:
     yedek_url: http://tanzil.net/trans/?transID=tr.diyanet&type=txt-2
     dosya: tr.diyanet.txt
     bicim: tanzil_txt2
-    sha256: null
+    sha256: a9be7b4f291d8cf6f72dbd22dbc4b58f4716c137e56dbdc562aee3fc8c4bc4af
     lisans: Tanzil çevirileri yalnız ticari olmayan kullanım içindir; herkese açık yeniden yayım izne bağlı
     lisans_url: https://tanzil.net/trans/
     atif: Diyanet İşleri; Tanzil Project (https://tanzil.net)

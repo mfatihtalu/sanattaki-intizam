@@ -204,6 +204,8 @@ def capraz_denetle(db: sqlite3.Connection, metinler: dict) -> tuple[dict[str, li
         ek = f", ortalama benzerlik {sum(oranlar) / len(oranlar):.2f}" if oranlar else ""
         satir = f"çapraz denetim ({tur}, {a} ↔ {b}): {n - len(farkli)}/{n} ayet aynı{ek}"
         print(f"  ✓ {satir}")
+        if CI:
+            print(f"::notice title=Çapraz denetim::{satir}")
         satirlar.append(satir)
         farklar[tur] = farkli
     return farklar, satirlar
