@@ -77,7 +77,8 @@ class Rapor:
     baglantilar: list[Baglanti] = field(default_factory=list)
     acik_not: int = 0
     baglanti_onay: dict = field(default_factory=dict)  # (konum) -> bool
-    tanzil: dict | None = None  # (sure, ayet) -> metin; yüklenemediyse None
+    kuran: dict | None = None  # (sure, ayet) -> Arapça metin (kaynaklar/kuran-metni.yaml)
+    kuran_eksik: list = field(default_factory=list)  # önbellekte olmayan (sure, ayet)
 
     def hata(self, m: str) -> None:
         self.hatalar.append(m)
@@ -96,7 +97,7 @@ def _ayet_araligi(kart_id: str) -> tuple[int, int] | None:
     return bas, int(m.group(2) or bas)
 
 
-def kartlari_denetle(rapor: Rapor, registry, bib: set[str] | None, tanzil) -> dict[str, Kart]:
+def kartlari_denetle(rapor: Rapor, registry, bib: set[str] | None, kuran) -> dict[str, Kart]:
     dogrulayicilar = {
         tur: Draft202012Validator(ortak.sema_oku(f"{tur}.schema.json"), registry=registry)
         for tur in ortak.KART_TURLERI
@@ -164,10 +165,15 @@ def kartlari_denetle(rapor: Rapor, registry, bib: set[str] | None, tanzil) -> di
                 if aralik and aralik != (bas, bit):
                     rapor.hata(f"{konum}: id'deki ayet aralığı {aralik} ile 'ayetler' alanı ({bas}, {bit}) uyuşmuyor")
                 sure_no = (v.get("sure") or {}).get("numara")
-                if tanzil and isinstance(sure_no, int):
-                    eksik = [a for a in range(bas, bit + 1) if (sure_no, a) not in tanzil]
-                    if eksik:
-                        rapor.hata(f"{konum}: Tanzil metninde bulunmayan ayet(ler): {sure_no}:{eksik}")
+                if isinstance(sure_no, int) and 1 <= sure_no <= 114:
+                    sayi = ortak.AYET_SAYILARI[sure_no - 1]
+                    if bit > sayi:
+                        rapor.hata(f"{konum}: {sure_no}. sure {sayi} ayettir; {bit}. ayet yok")
+                    elif kuran is not None:
+                        eksik = [(sure_no, a) for a in range(bas, bit + 1) if (sure_no, a) not in kuran]
+                        rapor.kuran_eksik.extend(eksik)
+                        if eksik and v.get("durum") == "onayli":
+                            rapor.hata(f"{konum}: Arapça metni önbellekte olmayan ayet(ler): {ortak.ayet_listesi(eksik)}")
             meal_metni = (v.get("meal") or {}).get("metin") or ""
             for sorun in ortak.vurgu_konumlari(meal_metni, v.get("vurgu") or [])[1]:
                 (rapor.uyari if "birden çok" in sorun else rapor.hata)(f"{konum}: {sorun}")
@@ -312,16 +318,23 @@ def dogrula() -> Rapor:
     rapor = Rapor()
     registry = ortak.sema_kaydi()
     bib = ortak.kaynakca_anahtarlari()
+    yol = ortak.goreli(ortak.KURAN_METNI)
     try:
-        tanzil = ortak.tanzil_yukle()
-        tanzil_sorunu = None if tanzil is not None else f"Tanzil metni bulunamadı ({ortak.tanzil_yolu()})."
+        kuran, _ = ortak.kuran_metni_yukle()
+        if kuran is None:
+            rapor.uyari(f"Kur'an metni önbelleği bulunamadı ({yol}); slaytlarda Arapça metin çıkmaz.")
     except ValueError as h:
-        tanzil, tanzil_sorunu = None, str(h)
-    rapor.tanzil = tanzil
-    kimlikler = kartlari_denetle(rapor, registry, bib, tanzil)
+        kuran = None
+        rapor.hata(f"Kur'an metni önbelleği okunamadı: {h}")
+    rapor.kuran = kuran
+    kimlikler = kartlari_denetle(rapor, registry, bib, kuran)
     baglantilari_denetle(rapor, registry, kimlikler)
-    if tanzil_sorunu:
-        rapor.uyari(f"{tanzil_sorunu} Ayet aralıkları denetlenmedi.")
+    if rapor.kuran_eksik:
+        rapor.uyari(
+            f"Kur'an metni önbelleğinde {len(set(rapor.kuran_eksik))} ayet eksik; bu ayetlerin slaytında "
+            f"Arapça metin çıkmaz. Claude, quran.ai fetch_quran (ar-uthmani-hafs) ile alıp {yol} "
+            f"dosyasına eklemeli: {ortak.ayet_listesi(rapor.kuran_eksik)}"
+        )
     return rapor
 
 

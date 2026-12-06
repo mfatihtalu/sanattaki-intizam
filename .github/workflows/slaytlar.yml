@@ -1,0 +1,51 @@
+name: Slaytlar
+
+# Her birleştirmede (main), her birleştirme isteğinde ve elle ("Run workflow") slaytları derler.
+# Çıktı: Actions sayfasında, çalıştırmanın altındaki "Artifacts" bölümünde "slaytlar" dosyası.
+# Arapça metin kaynaklar/kuran-metni.yaml önbelleğinden gelir (K-017); ayrıca indirme gerekmez.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  slaytlar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Python paketleri
+        run: pip install -r requirements.txt
+
+      - name: Kartları denetle
+        run: python araclar/dogrula.py
+
+      - name: Slayt kaynağını üret
+        run: python araclar/slayt_uret.py --mana
+
+      - uses: quarto-dev/quarto-actions/setup@v2
+
+      - name: HTML slaytları derle
+        run: quarto render ciktilar/slaytlar.qmd --to revealjs
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: slaytlar
+          path: ciktilar/
+          retention-days: 30
+
+      - name: Özet
+        run: |
+          {
+            echo "## Slaytlar hazır"
+            echo
+            echo "Bu sayfanın altındaki **Artifacts** bölümünden **slaytlar** dosyasını indirin,"
+            echo "zip'i açın ve **slaytlar.html** dosyasına çift tıklayın."
+            echo "Denklemlerin görünmesi için internet bağlantısı gerekir."
+          } >> "$GITHUB_STEP_SUMMARY"

@@ -226,6 +226,60 @@ AYET_SAYILARI = (
 )
 
 
+# --- Kur'an metni önbelleği (quran.ai, K-017) -------------------------------
+
+KURAN_METNI = KOK / "kaynaklar" / "kuran-metni.yaml"
+_YALNIZ_ARAPCA = re.compile(r"^[؀-ۿݐ-ݿࢠ-ࣿﭐ-﷿ﹰ-﻿ ]+$")
+
+
+def kuran_metni_yukle(yol: Path | None = None) -> tuple[dict[tuple[int, int], str] | None, dict]:
+    """Ayet kartlarının Arapça metni: kaynaklar/kuran-metni.yaml.
+
+    Metin quran.ai bağlayıcısından (fetch_quran, ar-uthmani-hafs) Claude tarafından olduğu gibi
+    aktarılır; burada değiştirilmez. Dönüş: ({(sure, ayet): metin}, üst bilgi). Dosya yoksa
+    (None, {}). Anahtar, ayet numarası veya metin bozuksa ValueError."""
+    yol = yol or KURAN_METNI
+    if not yol.exists():
+        return None, {}
+    veri = yaml_oku(yol) or {}
+    ust = {k: v for k, v in veri.items() if k != "ayetler"}
+    sorunlar, metin = [], {}
+    for anahtar, deger in (veri.get("ayetler") or {}).items():
+        m = re.fullmatch(r"(\d+):(\d+)", str(anahtar))
+        if not m:
+            sorunlar.append(f"geçersiz anahtar '{anahtar}' (beklenen 'sure:ayet')")
+            continue
+        sure, ayet = int(m.group(1)), int(m.group(2))
+        if not (1 <= sure <= 114 and 1 <= ayet <= AYET_SAYILARI[sure - 1]):
+            sorunlar.append(f"'{anahtar}': böyle bir ayet yok")
+            continue
+        if not isinstance(deger, str) or not _YALNIZ_ARAPCA.match(deger):
+            sorunlar.append(f"'{anahtar}': metin boş veya Arapça dışı karakter içeriyor")
+            continue
+        metin[(sure, ayet)] = deger
+    for alan in ("kaynak", "baski"):
+        if not ust.get(alan):
+            sorunlar.append(f"üst bilgide '{alan}' eksik")
+    if sorunlar:
+        raise ValueError(f"{goreli(yol)}: " + "; ".join(sorunlar))
+    return metin, ust
+
+
+def ayet_listesi(ayetler: list[tuple[int, int]]) -> str:
+    """[(51, 1), (51, 2), (52, 4)] → '51:1-2, 52:4' (quran.ai fetch_quran'a verilecek biçim)."""
+    parcalar, sirali = [], sorted(set(ayetler))
+    i = 0
+    while i < len(sirali):
+        sure, bas = sirali[i]
+        son = bas
+        while i + 1 < len(sirali) and sirali[i + 1] == (sure, son + 1):
+            i += 1
+            son += 1
+        parcalar.append(f"{sure}:{bas}" if bas == son else f"{sure}:{bas}-{son}")
+        i += 1
+    return ", ".join(parcalar)
+
+
 def tanzil_yukle(yol: Path | None = None) -> dict[tuple[int, int], str] | None:
     """Tanzil metnini {(sure, ayet): metin} olarak yükler. Dosya yoksa None döner.
 

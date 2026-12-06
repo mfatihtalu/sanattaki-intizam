@@ -34,7 +34,7 @@ Her alan kendi ölçütüyle derlenir; alanlar arası ilişkiler **türü belli 
 sema/                 # JSON şemaları (ortak, yasa, ayet, mucize, risale, baglanti) + baglanti_turleri.yaml
 kartlar/<tur>/        # her kart ayrı YAML; tur ∈ {yasa, ayet, mucize, risale}
 baglantilar/          # bağlantı listeleri (ilişkiler kartlarda DEĞİL, burada): yasalar.yaml (yasa-yasa), pilot-mr.yaml (alanlar arası)
-kaynaklar/kaynakca.bib
+kaynaklar/kaynakca.bib, kaynaklar/kuran-metni.yaml (ayetlerin Arapça metni, quran.ai)
 sablonlar/            # yeni kart şablonları (yeni-*.yaml) ve slayt stili (stil.css)
 araclar/              # ortak.py, dogrula.py, slayt_uret.py, ayet_tara.py, ayet_cikar.py
 notlar/               # karar-gunlugu.md, ayet-derlemesi.md
@@ -53,7 +53,7 @@ python araclar/slayt_uret.py --mana    # tefekkür katmanı açık
 python araclar/slayt_uret.py --turler yasa,risale --en-az-durum incelemede
 quarto render ciktilar/slaytlar.qmd    # HTML (asıl tasarım) + PowerPoint (düz, düzenlenebilir taslak)
 quarto render ciktilar/slaytlar.qmd --to revealjs   # yalnız HTML (hızlı)
-python araclar/ayet_tara.py --kart-durumu   # Tanzil'den aday ayetler → ciktilar/aday_ayetler.csv
+python araclar/ayet_tara.py --kart-durumu   # tam Tanzil metninden aday ayetler → ciktilar/aday_ayetler.csv (isteğe bağlı; veri/tanzil gerekir)
 python araclar/ayet_cikar.py 2:44             # ayeti kapsayan kartı siler (bakara.44 de olur) ve qmd'yi üretir; render elle
 ```
 
@@ -70,7 +70,7 @@ python araclar/ayet_cikar.py 2:44             # ayeti kapsayan kartı siler (bak
 
 ## Slaytlar
 
-- Kullanıcı slaytları `ciktilar/slaytlar.html` dosyasını doğrudan açarak (çift tıklama, `file://`) görür; sunucu gerekmez. Oturuma bağlı bir `localhost` önizlemesini kalıcı adres olarak önerme. Denklemler için internet gerekir (MathJax CDN).
+- Kullanıcı slaytları `ciktilar/slaytlar.html` dosyasını doğrudan açarak (çift tıklama, `file://`) görür; sunucu gerekmez. Kendi bilgisayarında üretmediyse GitHub'ın derlediğini indirir: Actions → Slaytlar → Artifacts (K-018). Oturuma bağlı bir `localhost` önizlemesini kalıcı adres olarak önerme. Denklemler için internet gerekir (MathJax CDN).
 - Sayfa açılınca sol menü açık gelir ve ilk bölümün (Kur'an) boş slaytı gösterilir; bölüm slaytlarında yazı yoktur, adları yalnız menüde görünür; menü ☰ ile açılıp kapanır (`sablonlar/menu.html`, `sablonlar/stil.css`).
 - **Basit güncelleme isteklerinde hızlı ol:** yalnız isteneni değiştir; tek komutla üret ve yalnız HTML'i derle (`python araclar/slayt_uret.py --mana` ardından `quarto render ciktilar/slaytlar.qmd --to revealjs`); ekran görüntüsü veya ek sınama turu yapma (bunlar yalnız davranışı değiştiren/riskli değişikliklerde ya da istenince); istenmeyen ek değişiklik yapma, gerekirse tek satırla sor; kısa cevap ver.
 
@@ -87,7 +87,7 @@ python araclar/ayet_cikar.py 2:44             # ayeti kapsayan kartı siler (bak
 
 **Türe özgü:**
 
-- **Ayet:** Arapça metin karta **asla elle yazılmaz**; slayt üretiminde Tanzil dosyasından çekilir (lisans: metin değiştirilmez). Meal kaynağı belirtilir (`diyanet`, `elmalili`, `calisma_meali`...). İncelemeye gönderilmeden en az iki tefsir notu dolu olmalı.
+- **Ayet:** Arapça metin karta **asla elle yazılmaz**; quran.ai'dan (`fetch_quran`, `ar-uthmani-hafs`) alınıp `kaynaklar/kuran-metni.yaml` önbelleğine olduğu gibi aktarılır, slaytlar oradan çeker (K-017). Yeni ayet kartından sonra `dogrula.py` eksikleri fetch_quran biçiminde listeler; onları al ve ekle. Meal kaynağı belirtilir (`diyanet`, `elmalili`, `calisma_meali`...). İncelemeye gönderilmeden en az iki tefsir notu dolu olmalı.
   - Grup `konu` etiketinden gelir: `tefekkür`, `akıl`, `nazar` veya `kasem` (bkz. K-012). Yemin kartında `anahtar_kelimeler` yalnız yemin edilen şeyleri içerir; yemin edilenin kategorisi ek `konu` etiketidir (adlar `notlar/ayet-derlemesi.md` içinde).
   - Allah'ın yemini ve Peygamber'e "de ki" diye emredilen yemin alınır; kıssada aktarılan kişilerin yeminleri alınmaz (`notlar/ayet-derlemesi.md`).
   - `vurgu`: mealde renklendirilecek ifadeler (yemin edilen veya bakılması istenen şeyler), her biri mealde aynen geçmeli ve ayrı renk alır (K-013). Yeni ayet kartında doldur.
@@ -113,7 +113,8 @@ Türler `sema/baglanti_turleri.yaml` dosyasında: `ayni_kalip`, `turetilir`, `di
 Bu projenin değeri, her bilginin nereden geldiğinin belli olmasına dayanır. Bu yüzden:
 
 - **Uydurma.** Risale'den alıntı, eser/bölüm/sayfa bilgisi, tefsir görüşü, hadis kaynağı veya sıhhat hükmü, makale cilt/sayfa bilgisi **bilmiyorsan yazma**. Alanı `null` bırak ve `dogrulama_notlari` listesine ne yapılması gerektiğini ekle.
-- **Arapça metin yazma.** Ayet metni Tanzil'den gelir; hadis metni birincil kaynaktan kullanıcı tarafından girilir.
+- **Arapça metin yazma.** Ayet metni yalnız quran.ai'dan gelir: önce grounding kurallarını oku (`quran_ai:grounding-rules` becerisi; onayı `grounding_nonce` olarak ver), sonra `fetch_quran`. Önbelleğe aktarırken metne dokunma; uzun ayetlerde ikinci bir alımla karşılaştırıp doğrula. Hadis metni birincil kaynaktan kullanıcı tarafından girilir.
+- **Meal ve tefsir için de quran.ai (K-017).** Tefsir notu yazarken `fetch_tafsir` ile pasajı al; notta eseri ve baskı kimliğini (ör. `ar-tabari`, `ar-alrazi`) belirt, özetini metne sadık tut, yorumunu ayrı yaz. Hazır bir Türkçe meal kullanılacaksa `fetch_translation` ile al ve `meal.kaynak` alanına baskı kimliğini yaz.
 - **Risale metni yalnız Risale-i Nur eklentisiyle (K-014).** Arama (`semantic_search` / `search`) → bağlamında okuma (`get_passage` / `read_section`; metin başka bir yere gönderiyorsa orası da okunur) → kartta göstereceğin her alıntıyla `cite`. Alıntı birebir kopyalanır; kaynak "e-Risale" olarak anılır (kaynakça anahtarı `erisale`). Cümle kimliği (veya `ilk..son` aralığı) `metin_id` alanına yazılır: risale kartında `yer`, `temsil`, `hakikat`; mucize kartında `risale_yeri`, `ufuk`; Risale'ye dayanan bağlantıda bağlantının kendisi (K-016). Onaylı kartta zorunlu; doğrulayıcı denetler. Eklentinin araçları oturumda yoksa Risale alanlarını doldurma; doğrulama notu düş.
 - **Kartı `onayli` yapma.** Onay, hakem incelemesinden sonra kullanıcının kararıdır. Sen en fazla `incelemede` önerebilirsin.
 - **`tefekkur_notu` yazarken** `durum: taslak` ve `yazan: ekip` kullan; mana katmanını bilim alanlarına karıştırma.
@@ -136,7 +137,7 @@ Bu projenin değeri, her bilginin nereden geldiğinin belli olmasına dayanır. 
 - Python her yerde UTF-8 okumalı: kodda dosya açarken daima `encoding="utf-8"` kullan (sistemde `PYTHONUTF8=1` da ayarlı olmalı). Türkçe Windows'un varsayılan kod sayfası cp1254'tür.
 - **YAML tuzakları:** `yes/no/on/off` evet/hayır olarak okunur; bu yüzden ayet kartında sure numarası alanının adı `numara` (K-007). Tarihleri tırnak içinde yaz: `'2026-12-03'`. Ayet numaralarını tırnakla yaz: `ayet: '12'`.
 - vLLM Windows'ta çalışmaz; yerel dil modelleri için Ollama kullanılıyor.
-- **Bulut ortamı:** `veri/` ve `ciktilar/` git'e girmez. Tanzil metni yoksa `dogrula.py` yalnız uyarı verir ve slaytlarda Arapça metin çıkmaz; metni KURULUM.md 1.4'teki gibi `veri/tanzil/quran-uthmani.txt` olarak indir (Tanzil lisansı: metin değiştirilmez). Slayt derlemek için ortamda Quarto gerekir.
+- **Bulut ortamı:** `veri/` ve `ciktilar/` git'e girmez; Arapça metin depodaki önbellekten geldiği için Tanzil gerekmez. Slayt derlemek için ortamda Quarto gerekir; yoksa slaytları GitHub derler (`.github/workflows/slaytlar.yml`, K-018: Actions → Slaytlar → Artifacts).
 - Git: `main` dalına doğrudan gönderim yapma; her iş için dal aç (`kart/<ad>`, `arac/<ad>`, `sema/<ad>`). Kullanıcı istemedikçe commit veya push yapma.
 
 ## Mevcut durum ve sıradaki işler
@@ -157,7 +158,7 @@ Pilotu tamamlamak için:
 - **Risale:** kudretin büyük-küçük eşitliğini anlatan altı sır: nuraniyet, şeffafiyet, mukabele, muvazene, intizam, itaat ✓. Altısı Yirmidokuzuncu Söz › İkinci Maksad › Üçüncü Esâs › Üçüncü Mes'ele altındaki Birinci-Altıncı Temsil'de işleniyor (Yirminci Mektup buraya ve Onuncu Söz'ün sonuna gönderiyor). İtaat sırrı kartı metne bağlandı; diğer beşi için kart açılacak. Adlandırmada Sözler ve Mektubat'taki "itaat" esas alınır (K-015); Lem'alar'daki "imtisal" kartta not olarak durur.
 - **Ayet:** Nur 35, Rahmân 7-9, Kamer 49, Mülk 3-4 ✓, Gâşiye 17-20 ✓. Davet ve yemin ayetleri ✓ (28 kart); meal karşılaştırması ve tefsir notları bekliyor. Henüz toplanmayan kalıplar: tezekkür, tedebbür, "e lem yerav", "seyrû fi'l-ard", "li kavmin ya'kılûn", örtük yeminler.
 - **Mucize:** 20. Söz İkinci Makam'daki mucizeler (ufukları metinde açıkça kurulduğu için en sağlam kartlar); Hz. İsa'nın şifa mucizesi (tıp ufku); Hz. Süleyman ✓ (yer ve ufuk alıntısı metne bağlandı).
-- **Araç:** Tanzil metni üzerinde düzenli ifadeyle çalışan tarayıcı hazır (`araclar/ayet_tara.py`). Kalan: Quranic Arabic Corpus'un biçimbilimsel etiketleriyle denetim (vav-ı kasem, fiil kökü) ve eksik kalıpların eklenmesi; tarayıcının kaçırdığı ve yanlış yakaladığı ayetler ölçülür. Öğrencinin ilk bağımsız teknik görevi olarak planlandı.
+- **Araç:** Tanzil metni üzerinde düzenli ifadeyle çalışan tarayıcı hazır (`araclar/ayet_tara.py`; tam metin gerektirdiği için Tanzil'e bağlı kalır). Claude oturumunda aynı tarama quran.ai'ın `search_quran` ve `fetch_word_concordance` araçlarıyla da yapılabilir. Kalan: Quranic Arabic Corpus'un biçimbilimsel etiketleriyle denetim (vav-ı kasem, fiil kökü) ve eksik kalıpların eklenmesi; tarayıcının kaçırdığı ve yanlış yakaladığı ayetler ölçülür. Öğrencinin ilk bağımsız teknik görevi olarak planlandı.
 
 Sonraki fazlar: sistematik derleme (dört alan paralel), bağlantıların iki hakemle doğrulanması ve hakemler arası uyumun ölçülmesi (Cohen's kappa), üç katmanlı slaytlar (bilim / temsil / mana), web atlası, yayınlar.
 

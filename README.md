@@ -23,6 +23,10 @@ Dört alan bu çerçeveye şöyle yerleşir:
 
 Günlük çalışma kendi bilgisayarınızda yapılır; sunucu yalnızca ağır işler içindir (bkz. KURULUM.md).
 
+Slaytları yalnızca görmek için hiçbir şey kurmanız gerekmez: GitHub her birleştirmeden sonra onları kendisi derler. Depoda **Actions → Slaytlar** → son çalıştırma → **Artifacts** bölümünden **slaytlar** dosyasını indirip **slaytlar.html**'i açın.
+
+Yerelde üretmek için:
+
 ```powershell
 conda activate nizam
 python araclar\dogrula.py                 # kartları ve bağlantıları denetle
@@ -45,9 +49,9 @@ quarto render ciktilar\slaytlar.qmd       # HTML (asıl tasarım) + PowerPoint (
 | `notlar/` | Karar günlüğü ve toplantı notları |
 | `ciktilar/` | Üretilen dosyalar (git'e girmez) |
 
-Ham veri (Tanzil, Quranic Arabic Corpus, Risale metni, PDF'ler) **depoya girmez**:
+Ayet kartlarının Arapça metni depodaki `kaynaklar\kuran-metni.yaml` dosyasındadır (quran.ai'dan, K-017). Ham veri (Tanzil, Quranic Arabic Corpus, PDF'ler) ise **depoya girmez**:
 
-- **Kendi bilgisayarınızda** yalnızca Tanzil metni gerekir: depo içindeki `veri\tanzil\quran-uthmani.txt` (git'e girmez, herkes kendi kopyasını indirir).
+- **Kendi bilgisayarınızda** ham veri gerekmez. Tanzil metni yalnız `ayet_tara.py` ile tarama yapacaksanız gerekir: `veri\tanzil\quran-uthmani.txt` (git'e girmez).
 - **Sunucuda** bütün ham veri `D:\nizam\veri` altında durur ve `NIZAM_VERI` ortam değişkeniyle bulunur.
 
 ## Kurallar
@@ -71,7 +75,7 @@ Ham veri (Tanzil, Quranic Arabic Corpus, Risale metni, PDF'ler) **depoya girmez*
 - Ayet kartı, en az iki tefsir notu dolmadan incelemeye gönderilemez.
 - Risale kartı, orijinal ifade ve baskı bilgisi olmadan onaylanamaz.
 - Risale alıntıları Risale-i Nur eklentisiyle bulunur; her alıntının cümle kimliği `metin_id` alanına yazılır (ör. `sozler/29/.../c011`). Onaylı kartta ve hakem onayı almış Risale bağlantısında zorunludur (K-016).
-- Arapça metin kartlara elle yazılmaz; Tanzil dosyasından otomatik çekilir.
+- Arapça metin kartlara elle yazılmaz; Claude quran.ai bağlayıcısından alıp `kaynaklar/kuran-metni.yaml` dosyasına olduğu gibi aktarır, slaytlar oradan çeker (K-017).
 - Mucize kartı Kur'an, 19. Mektup veya 20. Söz İkinci Makam'dan en az birine dayanır.
 - Her mucize kartının bir **teknoloji ufku** (`ufuk`) vardır. Ufkun dayanağı yazılır: Risale ufku kendisi kuruyorsa `kaynak_metin` (onay için kısa alıntı zorunlu), ilke ekip tarafından bu mucizeye uygulanıyorsa `ekip_yorumu`. Slaytlarda bu etiket görünür.
 

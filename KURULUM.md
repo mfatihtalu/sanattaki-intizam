@@ -77,15 +77,11 @@ conda activate nizam
 python araclar\dogrula.py
 ```
 
-### 1.4 Tanzil metni
+### 1.4 Kur'an metni
 
-Ayet kartlarının Arapça metni için: tanzil.net/download adresinden *Uthmani* metni, *Text (with aya numbers)* biçiminde indirip şuraya kaydedin (numarasız *Text* biçimi de okunur):
+Ayet kartlarının Arapça metni depodaki `kaynaklar\kuran-metni.yaml` dosyasındadır; ayrıca bir şey indirmeniz gerekmez. Metin, Claude'un Kur'an bağlayıcısından (quran.ai, `ar-uthmani-hafs`) alınıp bu dosyaya olduğu gibi aktarılır (K-017). Yeni bir ayet kartı açıldığında `python araclar\dogrula.py` eksik ayetleri listeler; Claude'dan bunları quran.ai'dan alıp dosyaya eklemesini isteyin.
 
-```
-C:\Calisma\nizam-atlasi\veri\tanzil\quran-uthmani.txt
-```
-
-`veri` klasörü git'e girmez; her biriniz kendi kopyasını indirir. Dosya küçüktür (birkaç MB). Lisans gereği metin değiştirilmeden kullanılmalıdır.
+Tanzil metni artık yalnız Kur'an'ı baştan sona tarayan `araclar\ayet_tara.py` için gerekir (isteğe bağlı). Bu aracı kullanacaksanız tanzil.net/download adresinden *Uthmani* metni, *Text (with aya numbers)* biçiminde indirip `veri\tanzil\quran-uthmani.txt` olarak kaydedin.
 
 ### 1.5 VS Code
 
@@ -124,6 +120,7 @@ quarto render ciktilar\slaytlar.qmd
 ## 2. GitHub ayarları
 
 - **Otomatik doğrulama** kendiliğinden çalışır (`.github/workflows/dogrula.yml`): her gönderimde ve her birleştirme isteğinde kartlar denetlenir, hata varsa istek kırmızı görünür.
+- **Otomatik slaytlar** (`.github/workflows/slaytlar.yml`, K-018): her birleştirmede, her birleştirme isteğinde ve elle başlatıldığında GitHub slaytları kendisi derler. Görmek için: depoda **Actions** sekmesi → **Slaytlar** → en üstteki çalıştırma → sayfanın altındaki **Artifacts** bölümünden **slaytlar** dosyasını indirin, zip'i açın, **slaytlar.html**'e çift tıklayın. Herhangi bir bilgisayardan, yalnız tarayıcıyla çalışır; Quarto kurmak gerekmez. Elle başlatmak için aynı sayfada **Run workflow**. Dosya 30 gün saklanır.
 - **İsteğe bağlı koruma:** *Settings → Branches* altından `main` dalı için "doğrudan gönderim yerine birleştirme isteği zorunlu" ve "doğrulama geçmeden birleştirme yok" kuralları konabilir. Özel depolarda bu özellik ücretli plan gerektirebilir; GitHub Education akademisyenlere bazı ücretli özellikleri ücretsiz sunuyor, başvurmaya değer.
 
 ---
@@ -225,7 +222,7 @@ VS Code'a **Remote - SSH** eklentisini kurup bağlanın (platform sorulursa **Wi
 | Türkçe/Arapça karakterler bozuk | `PYTHONUTF8=1` ayarlanmamış (ayardan sonra PowerShell'i yeniden açın) veya dosya UTF-8 kaydedilmemiş |
 | `git status` her dosyayı değişmiş gösteriyor | Satır sonu sorunu; `core.autocrlf false` ve depodaki `.gitattributes` |
 | `git push` reddediliyor ("fetch first") | Diğer kişi aynı dala gönderim yapmış; önce `git pull`, sonra tekrar `git push` |
-| Ayet slaytında "Tanzil dosyası bulunamadı" | `veri\tanzil\quran-uthmani.txt` yok veya adı farklı (bkz. 1.4) |
+| Ayet slaytında "Arapça metin önbellekte yok" | Kartın ayetleri `kaynaklar\kuran-metni.yaml` dosyasında yok; `dogrula.py` uyarısındaki listeyi Claude'a verip quran.ai'dan eklemesini isteyin (bkz. 1.4) |
 | Sunucuya üçüncü kişi bağlanamıyor | İki oturum sınırı. Kapatılmadan bırakılmış oturumlar da yer tutar; yönetici `query session` ile görüp `logoff <ID>` ile kapatabilir |
 | Uzak masaüstünde GPU görünmüyor | `nvidia-smi` çıktısını kontrol edin; sürücüyü güncelleyin, sorun sürerse BT birimine danışın |
 | PowerPoint çıktısında denklem görünmüyor | Denklemler PowerPoint'te görünür; LibreOffice ve Google Slides göstermeyebilir. Asıl tasarım HTML çıktısındadır |
