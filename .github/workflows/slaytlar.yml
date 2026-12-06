@@ -1,8 +1,10 @@
 name: Slaytlar
 
-# Her birleştirmede (main), her birleştirme isteğinde ve elle ("Run workflow") slaytları derler.
-# Çıktı: Actions sayfasında, çalıştırmanın altındaki "Artifacts" bölümünde "slaytlar" dosyası.
-# Arapça metin kaynaklar/kuran-metni.yaml önbelleğinden gelir (K-017); ayrıca indirme gerekmez.
+# Slaytları derler ve web'de yayınlar (K-020).
+#   * main'e her birleştirmede ve elle ("Run workflow"): derlenir ve GitHub Pages'e yayınlanır.
+#     Adres: https://mfatihtalu.github.io/nizam-atlasi/
+#   * Birleştirme isteklerinde: yalnız derlenir (yayınlanmaz); sonuç "slaytlar" dosyası olarak indirilebilir.
+# Arapça metin kaynaklar/kuran-metni.yaml önbelleğinden gelir (K-017).
 
 on:
   push:
@@ -10,8 +12,18 @@ on:
   pull_request:
   workflow_dispatch:
 
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Aynı anda tek yayın; yarım kalan yayın iptal edilmez.
+concurrency:
+  group: slaytlar-${{ github.ref }}
+  cancel-in-progress: false
+
 jobs:
-  slaytlar:
+  derle:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -34,18 +46,38 @@ jobs:
       - name: HTML slaytları derle
         run: quarto render ciktilar/slaytlar.qmd --to revealjs
 
-      - uses: actions/upload-artifact@v4
+      - name: Ana sayfa
+        run: cp ciktilar/slaytlar.html ciktilar/index.html
+
+      # Birleştirme isteği: indirilebilir önizleme
+      - if: github.event_name == 'pull_request'
+        uses: actions/upload-artifact@v4
         with:
           name: slaytlar
           path: ciktilar/
-          retention-days: 30
+          retention-days: 14
+
+      # main: Pages'e gidecek paket
+      - if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ciktilar/
+
+  yayinla:
+    needs: derle
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.yayin.outputs.page_url }}
+    steps:
+      - id: yayin
+        uses: actions/deploy-pages@v4
 
       - name: Özet
         run: |
           {
-            echo "## Slaytlar hazır"
+            echo "## Slaytlar yayında"
             echo
-            echo "Bu sayfanın altındaki **Artifacts** bölümünden **slaytlar** dosyasını indirin,"
-            echo "zip'i açın ve **slaytlar.html** dosyasına çift tıklayın."
-            echo "Denklemlerin görünmesi için internet bağlantısı gerekir."
+            echo "${{ steps.yayin.outputs.page_url }}"
           } >> "$GITHUB_STEP_SUMMARY"

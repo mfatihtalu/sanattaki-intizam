@@ -367,6 +367,12 @@ def ozet_slaytlari(kartlar: list[Kart], mana: bool) -> list[str]:
           + ("" if mana else " (bu sunumda tefekkür notları kapalı)"), ":::",
           "::: {.bant .ufuk}", "**Mor:** teknoloji ufku — mucizenin işaret ettiği alan; dayanağı yanında yazılı", ":::", "",
           "::: {.kunye}", "Bağlantılarda “ekip yorumu” etiketi, ilişkinin kaynak metinde değil ekibin okumasında olduğunu belirtir.", ":::", ""]
+    # Sayfa herkese açık yayınlandığı için kaynaklar görünür biçimde anılır (K-020).
+    s += ["## Kaynaklar {.menu-disi}", "",
+          "- **Kur'an'ın Arapça metni:** quran.ai (Uthmani, Hafs rivayeti)",
+          "- **Risale-i Nur metinleri:** e-Risale",
+          "- **Mealler:** aksi belirtilmedikçe ekibin çalışma mealidir; Diyanet meali ve klasik meallerle karşılaştırılması sürüyor.",
+          "- **Durum:** Kartlar taslaktır; hakem incelemesinden geçmemiştir.", ""]
     return s
 
 

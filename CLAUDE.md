@@ -64,12 +64,12 @@ python araclar/ayet_cikar.py 2:44             # ayeti kapsayan kartı siler (bak
 - **Danışman** (GitHub: `mfatihtalu`): ağırlıkla Kur'an, mucize ve Risale: `kartlar/ayet/`, `mucize/`, `risale/`, alanlar arası bağlantılar `baglantilar/pilot-mr.yaml`. Zaman zaman bilimsel kısımda da çalışır: yasa kartı yazar, yasa-yasa bağlantısı ekler veya öğrencinin kartlarını gözden geçirir (K-011).
 - Kartın `sorumlu` alanı işi kimin yürüttüğünü gösterir: `doktora-ogrencisi` veya `danisman`. Yeni kartta kullanıcıya göre doldur (git kullanıcısı `mfatihtalu` ise `danisman`); yasa kartı olsa bile danışmanın yazdığı kart `danisman` olur.
 - Danışman yasa alanında çalışırken öğrencinin üzerinde çalıştığı bir kartı doğrudan değiştirmek yerine önerisini birleştirme isteğinde yorum olarak bırakır; yeni bir yasa kartına başlamadan öğrencinin aynı yasaya başlamadığı kontrol edilir.
-- Ortak depo: `github.com/mfatihtalu/nizam-atlasi` (özel). Herkes kendi bilgisayarında çalışır; sunucu yalnız ağır işler içindir.
+- Ortak depo: `github.com/mfatihtalu/nizam-atlasi` (**herkese açık**, K-020). İçine giren her şey geçmişiyle birlikte görünür: telifli metin (tefsir veya kitap PDF'i, uzun alıntı), parola, kişisel veri depoya konmaz; Risale ve tefsir alıntıları kısa ve kaynaklı kalır. Herkes kendi bilgisayarında çalışır; sunucu yalnız ağır işler içindir.
 - Ortak dosyalar (`kaynaklar/kaynakca.bib`, `notlar/karar-gunlugu.md`, `sema/`, `araclar/`) çakışmaya açıktır: kaynakçaya girdi, ilgili alanın bölümüne eklenir; şema ve araç değişikliği ayrı `sema/` veya `arac/` dalında, konuşularak yapılır.
 
 ## Slaytlar
 
-- Kullanıcı slaytları `ciktilar/slaytlar.html` dosyasını doğrudan açarak (çift tıklama, `file://`) görür; sunucu gerekmez. Kendi bilgisayarında üretmediyse GitHub'ın derlediğini indirir: Actions → Slaytlar → Artifacts (K-018). Oturuma bağlı bir `localhost` önizlemesini kalıcı adres olarak önerme. Denklemler için internet gerekir (MathJax CDN).
+- Kullanıcı slaytları `ciktilar/slaytlar.html` dosyasını doğrudan açarak (çift tıklama, `file://`) görür; sunucu gerekmez. Web'deki hâli: https://mfatihtalu.github.io/nizam-atlasi/ (`main`'e her birleştirmede GitHub derleyip yayınlar, K-020). Birleştirme isteğinin önizlemesi: isteğin Checks → Slaytlar → Artifacts. Oturuma bağlı bir `localhost` önizlemesini kalıcı adres olarak önerme. Denklemler için internet gerekir (MathJax CDN).
 - Sayfa açılınca sol menü açık gelir ve ilk bölümün (Kur'an) boş slaytı gösterilir; bölüm slaytlarında yazı yoktur, adları yalnız menüde görünür; menü ☰ ile açılıp kapanır (`sablonlar/menu.html`, `sablonlar/stil.css`).
 - **Basit güncelleme isteklerinde hızlı ol:** yalnız isteneni değiştir; tek komutla üret ve yalnız HTML'i derle (`python araclar/slayt_uret.py --mana` ardından `quarto render ciktilar/slaytlar.qmd --to revealjs`); ekran görüntüsü veya ek sınama turu yapma (bunlar yalnız davranışı değiştiren/riskli değişikliklerde ya da istenince); istenmeyen ek değişiklik yapma, gerekirse tek satırla sor; kısa cevap ver.
 
@@ -136,7 +136,7 @@ Bu projenin değeri, her bilginin nereden geldiğinin belli olmasına dayanır. 
 - Python her yerde UTF-8 okumalı: kodda dosya açarken daima `encoding="utf-8"` kullan (sistemde `PYTHONUTF8=1` da ayarlı olmalı). Türkçe Windows'un varsayılan kod sayfası cp1254'tür.
 - **YAML tuzakları:** `yes/no/on/off` evet/hayır olarak okunur; bu yüzden ayet kartında sure numarası alanının adı `numara` (K-007). Tarihleri tırnak içinde yaz: `'2026-12-03'`. Ayet numaralarını tırnakla yaz: `ayet: '12'`.
 - vLLM Windows'ta çalışmaz; yerel dil modelleri için Ollama kullanılıyor.
-- **Bulut ortamı:** `veri/` ve `ciktilar/` git'e girmez; Arapça metin depodaki önbellekten (`kaynaklar/kuran-metni.yaml`, quran.ai) geldiği için ham veri gerekmez. Slayt derlemek için ortamda Quarto gerekir; yoksa slaytları GitHub derler (`.github/workflows/slaytlar.yml`, K-018: Actions → Slaytlar → Artifacts).
+- **Bulut ortamı:** `veri/` ve `ciktilar/` git'e girmez; Arapça metin depodaki önbellekten (`kaynaklar/kuran-metni.yaml`, quran.ai) geldiği için ham veri gerekmez. Slayt derlemek için ortamda Quarto gerekir; yoksa slaytları GitHub derler ve yayınlar (`.github/workflows/slaytlar.yml`, K-020: https://mfatihtalu.github.io/nizam-atlasi/).
 - Git: `main` dalına doğrudan gönderim yapma; her iş için dal aç (`kart/<ad>`, `arac/<ad>`, `sema/<ad>`). Kullanıcı istemedikçe commit veya push yapma.
 
 ## Mevcut durum ve sıradaki işler

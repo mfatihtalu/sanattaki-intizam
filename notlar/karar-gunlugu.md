@@ -96,6 +96,11 @@ Tanzil metnine bağlı her şey depodan kaldırıldı: Tanzil metnini tarayan `a
 Gerekçe: Tek kaynak; Arapça metin her ortamda (kendi bilgisayar, bulut, GitHub) aynı ve kaynağı belli.
 Kim: danışman
 
+**K-020 · 2026-12-06 · Depo herkese açık; slaytlar GitHub Pages'te yayınlanır**
+Slaytlar `main`'e her birleştirmede derlenip https://mfatihtalu.github.io/nizam-atlasi/ adresinde yayınlanır (`.github/workflows/slaytlar.yml`). Birleştirme isteklerinde yalnız derlenir; önizleme indirilebilir dosya olarak kalır. Ücretsiz Pages için depo herkese açık yapıldı. Sunuma görünür bir "Kaynaklar" slaytı eklendi: Arapça metin quran.ai, Risale metinleri e-Risale, meallerin çalışma meali olduğu ve kartların taslak olduğu belirtilir. Depoya telifli metin, parola ve kişisel veri konmaz.
+Gerekçe: Slaytların indirme gerektirmeden, her değişiklikten sonra bir web adresinden görülebilmesi.
+Kim: danışman
+
 ---
 
 <!-- Yeni kayıtları buraya ekleyin -->

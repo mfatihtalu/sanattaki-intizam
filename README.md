@@ -23,7 +23,7 @@ Dört alan bu çerçeveye şöyle yerleşir:
 
 Günlük çalışma kendi bilgisayarınızda yapılır; sunucu yalnızca ağır işler içindir (bkz. KURULUM.md).
 
-Slaytları yalnızca görmek için hiçbir şey kurmanız gerekmez: GitHub her birleştirmeden sonra onları kendisi derler. Depoda **Actions → Slaytlar** → son çalıştırma → **Artifacts** bölümünden **slaytlar** dosyasını indirip **slaytlar.html**'i açın.
+Slaytlar web'de yayında: **https://mfatihtalu.github.io/nizam-atlasi/** — `main`'e her birleştirmeden sonra GitHub onları kendisi derleyip yayınlar (birkaç dakika sürer; K-020).
 
 Yerelde üretmek için:
 
