@@ -1,0 +1,70 @@
+id: ayet.buruc.1-4
+tur: ayet
+
+ad:
+  tr: Burçlu göğe ve vaat edilen güne yemin
+  en: By the sky with its constellations and the promised day
+
+oz:
+  tr: >-
+    Burçlarla dolu gök, vaat edilen gün, şahitlik eden ve edilen üzerine yeminle hendek
+    sahiplerinin kahrolduğu bildirilir.
+  en: >-
+    It is sworn by the sky with its constellations, the promised day, the witness and the
+    witnessed that the people of the ditch are cursed.
+
+sure:
+  numara: 85
+  ad: Bürûc
+
+ayetler:
+  baslangic: 1
+  bitis: 4
+
+# Arapça metin buraya elle yazılmaz; slayt üretiminde Tanzil dosyasından çekilir.
+
+meal:
+  metin: >-
+    Burçlarla dolu göğe, vaat edilen güne, şahitlik edene ve şahitlik edilene andolsun ki hendek
+    sahipleri kahrolsun!
+  kaynak: calisma_meali
+
+yapi: [kasem]
+
+vurgu:
+  - Burçlarla dolu göğe
+  - vaat edilen güne
+  - şahitlik edene
+  - şahitlik edilene
+
+anahtar_kelimeler:
+  - kelime: es-semâ zâtü'l-burûc
+    anlam: burçlu gök
+  - kelime: el-yevmü'l-mev'ûd
+    anlam: vaat edilen gün
+  - kelime: şâhid ve meşhûd
+    anlam: şahitlik eden ve edilen
+
+konu: [kasem, gök ve gök cisimleri, ahiret]
+
+tefsir_notlari:
+  - kaynak: Taberî, Câmiu'l-beyân
+    not: null
+  - kaynak: Fahreddin er-Râzî, Mefâtîhu'l-gayb
+    not: null
+  - kaynak: Elmalılı Hamdi Yazır, Hak Dini Kur'an Dili
+    not: null
+
+kaynaklar: [tanzil]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-05'
+
+dogrulama_notlari:
+  - Çalışma meali Diyanet meali ve en az bir klasik meal ile karşılaştırılacak.
+  - Tefsir notları doldurulacak (en az iki tefsir).
+  - Yemin edilenlerin anlamları (anahtar kelimeler) tefsirlerle karşılaştırılacak.
+  - >-
+    'Burûc'un burçlar, büyük yıldızlar ya da kaleler olarak; 'şâhid ve meşhûd'un yorumları
+    tefsirlerden kontrol edilecek.

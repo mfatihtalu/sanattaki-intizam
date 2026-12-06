@@ -1,0 +1,67 @@
+id: ayet.saffat.1-4
+tur: ayet
+
+ad:
+  tr: Saf saf dizilenlere yemin
+  en: By those ranged in ranks
+
+oz:
+  tr: >-
+    Saf saf dizilenler, sürüp men edenler ve zikir okuyanlar üzerine yeminle ilahın bir olduğu
+    bildirilir.
+  en: >-
+    It is sworn by those ranged in ranks, those who drive away and those who recite the
+    remembrance that your God is One.
+
+sure:
+  numara: 37
+  ad: Sâffât
+
+ayetler:
+  baslangic: 1
+  bitis: 4
+
+# Arapça metin buraya elle yazılmaz; slayt üretiminde Tanzil dosyasından çekilir.
+
+meal:
+  metin: >-
+    Saf saf dizilenlere, (kötülükten) sürüp men edenlere, zikri okuyanlara andolsun ki ilahınız
+    elbette birdir.
+  kaynak: calisma_meali
+
+yapi: [kasem]
+
+vurgu:
+  - Saf saf dizilenlere
+  - (kötülükten) sürüp men edenlere
+  - zikri okuyanlara
+
+anahtar_kelimeler:
+  - kelime: es-sâffât
+    anlam: saf saf dizilenler
+  - kelime: ez-zâcirât
+    anlam: sürüp men edenler
+  - kelime: et-tâliyât
+    anlam: zikir okuyanlar
+
+konu: [kasem, melekler ve rüzgârlar, tevhid]
+
+tefsir_notlari:
+  - kaynak: Taberî, Câmiu'l-beyân
+    not: null
+  - kaynak: Fahreddin er-Râzî, Mefâtîhu'l-gayb
+    not: null
+  - kaynak: Elmalılı Hamdi Yazır, Hak Dini Kur'an Dili
+    not: null
+
+kaynaklar: [tanzil]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-05'
+
+dogrulama_notlari:
+  - Çalışma meali Diyanet meali ve en az bir klasik meal ile karşılaştırılacak.
+  - Tefsir notları doldurulacak (en az iki tefsir).
+  - Yemin edilenlerin anlamları (anahtar kelimeler) tefsirlerle karşılaştırılacak.
+  - Yemin edilenlerin melekler olduğu görüşü ile diğer yorumlar tefsirlerden kontrol edilecek.

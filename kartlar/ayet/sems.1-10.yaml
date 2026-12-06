@@ -1,0 +1,85 @@
+id: ayet.sems.1-10
+tur: ayet
+
+ad:
+  tr: Güneşe, aya, gündüze, geceye, göğe, yere ve nefse yemin
+  en: By the sun, the moon, day, night, the sky, the earth and the soul
+
+oz:
+  tr: >-
+    Güneş ve aydınlığı, ay, gündüz, gece, gök, yer ve nefis üzerine art arda yeminle nefsini
+    arındıranın kurtulduğu, örtenin ziyana uğradığı bildirilir.
+  en: >-
+    In a chain of oaths by the sun and its brightness, the moon, day, night, the sky, the earth
+    and the soul, it is declared that whoever purifies the soul succeeds and whoever buries it
+    fails.
+
+sure:
+  numara: 91
+  ad: Şems
+
+ayetler:
+  baslangic: 1
+  bitis: 10
+
+# Arapça metin buraya elle yazılmaz; slayt üretiminde Tanzil dosyasından çekilir.
+
+meal:
+  metin: >-
+    Güneşe ve kuşluk aydınlığına, onu izlediğinde aya, onu ortaya çıkardığında gündüze, onu
+    örttüğünde geceye, göğe ve onu bina edene, yere ve onu yayıp döşeyene, nefse ve onu
+    düzenleyene, sonra ona kötülüğünü ve sakınmasını ilham edene andolsun ki onu arındıran
+    kurtuluşa ermiş, onu (günahla) örten de ziyana uğramıştır.
+  kaynak: calisma_meali
+
+yapi: [kasem]
+
+vurgu:
+  - Güneşe
+  - kuşluk aydınlığına
+  - aya
+  - gündüze
+  - geceye
+  - göğe ve onu bina edene
+  - yere ve onu yayıp döşeyene
+  - nefse ve onu düzenleyene
+
+anahtar_kelimeler:
+  - kelime: eş-şems ve duhâhâ
+    anlam: güneş ve kuşluk aydınlığı
+  - kelime: el-kamer
+    anlam: ay
+  - kelime: en-nehâr
+    anlam: gündüz
+  - kelime: el-leyl
+    anlam: gece
+  - kelime: es-semâ ve mâ benâhâ
+    anlam: gök ve onu bina eden
+  - kelime: el-ard ve mâ tahâhâ
+    anlam: yer ve onu yayan
+  - kelime: nefs ve mâ sevvâhâ
+    anlam: nefis ve onu düzenleyen
+
+konu: [kasem, gök ve gök cisimleri, zaman, yer ve mekân, insan ve nefs]
+
+tefsir_notlari:
+  - kaynak: Taberî, Câmiu'l-beyân
+    not: null
+  - kaynak: Fahreddin er-Râzî, Mefâtîhu'l-gayb
+    not: null
+  - kaynak: Elmalılı Hamdi Yazır, Hak Dini Kur'an Dili
+    not: null
+
+kaynaklar: [tanzil]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-05'
+
+dogrulama_notlari:
+  - Çalışma meali Diyanet meali ve en az bir klasik meal ile karşılaştırılacak.
+  - Tefsir notları doldurulacak (en az iki tefsir).
+  - Yemin edilenlerin anlamları (anahtar kelimeler) tefsirlerle karşılaştırılacak.
+  - >-
+    'Mâ benâhâ' gibi ifadelerdeki 'mâ'nın 'bina eden' (Allah) veya 'bina ediliş' anlamı
+    tefsirlerle karşılaştırılacak.

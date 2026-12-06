@@ -1,0 +1,69 @@
+id: ayet.muddessir.32-35
+tur: ayet
+
+ad:
+  tr: Aya, geceye ve sabaha yemin
+  en: By the moon, the night and the dawn
+
+oz:
+  tr: >-
+    Ay, dönüp giden gece ve ağaran sabah üzerine yeminle o (Sekar) için büyük felaketlerden biri
+    olduğu bildirilir.
+  en: >-
+    It is sworn by the moon, the departing night and the brightening dawn that it (Saqar) is one
+    of the greatest calamities.
+
+sure:
+  numara: 74
+  ad: Müddessir
+
+ayetler:
+  baslangic: 32
+  bitis: 35
+
+# Arapça metin buraya elle yazılmaz; slayt üretiminde Tanzil dosyasından çekilir.
+
+meal:
+  metin: >-
+    Hayır! Aya andolsun; dönüp gittiği zaman geceye, ağardığı zaman sabaha andolsun ki o, büyük
+    (felaket)lerden biridir.
+  kaynak: calisma_meali
+
+yapi: [kasem]
+
+vurgu:
+  - Aya
+  - geceye
+  - sabaha
+
+anahtar_kelimeler:
+  - kelime: el-kamer
+    anlam: ay
+  - kelime: el-leyl iz edbar
+    anlam: dönüp giden gece
+  - kelime: es-subh izâ esfar
+    anlam: ağaran sabah
+
+konu: [kasem, gök ve gök cisimleri, zaman]
+
+tefsir_notlari:
+  - kaynak: Taberî, Câmiu'l-beyân
+    not: null
+  - kaynak: Fahreddin er-Râzî, Mefâtîhu'l-gayb
+    not: null
+  - kaynak: Elmalılı Hamdi Yazır, Hak Dini Kur'an Dili
+    not: null
+
+kaynaklar: [tanzil]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-05'
+
+dogrulama_notlari:
+  - Çalışma meali Diyanet meali ve en az bir klasik meal ile karşılaştırılacak.
+  - Tefsir notları doldurulacak (en az iki tefsir).
+  - Yemin edilenlerin anlamları (anahtar kelimeler) tefsirlerle karşılaştırılacak.
+  - >-
+    35. ayetteki zamirin (innehâ) Sekar'a mı yoksa başka bir şeye mi döndüğü tefsirlerden
+    kontrol edilecek.

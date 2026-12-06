@@ -1,0 +1,62 @@
+id: ayet.kalem.1-2
+tur: ayet
+
+ad:
+  tr: Kaleme ve yazılanlara yemin
+  en: By the pen and what they inscribe
+
+oz:
+  tr: >-
+    Kalem ve onunla satır satır yazılanlar üzerine yeminle Peygamber'in, Rabbinin nimeti
+    sayesinde mecnun olmadığı bildirilir.
+  en: >-
+    It is sworn by the pen and what is written with it that the Prophet, by the grace of his
+    Lord, is not mad.
+
+sure:
+  numara: 68
+  ad: Kalem
+
+ayetler:
+  baslangic: 1
+  bitis: 2
+
+# Arapça metin buraya elle yazılmaz; slayt üretiminde Tanzil dosyasından çekilir.
+
+meal:
+  metin: >-
+    Nûn. Kaleme ve (onunla) satır satır yazdıklarına andolsun ki sen, Rabbinin nimeti sayesinde,
+    bir mecnun değilsin.
+  kaynak: calisma_meali
+
+yapi: [kasem]
+
+vurgu:
+  - Kaleme
+  - (onunla) satır satır yazdıklarına
+
+anahtar_kelimeler:
+  - kelime: el-kalem
+    anlam: kalem
+  - kelime: mâ yesturûn
+    anlam: satır satır yazdıkları
+
+konu: [kasem, kitap ve yazı, bilgi]
+
+tefsir_notlari:
+  - kaynak: Taberî, Câmiu'l-beyân
+    not: null
+  - kaynak: Fahreddin er-Râzî, Mefâtîhu'l-gayb
+    not: null
+  - kaynak: Elmalılı Hamdi Yazır, Hak Dini Kur'an Dili
+    not: null
+
+kaynaklar: [tanzil]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-05'
+
+dogrulama_notlari:
+  - Çalışma meali Diyanet meali ve en az bir klasik meal ile karşılaştırılacak.
+  - Tefsir notları doldurulacak (en az iki tefsir).

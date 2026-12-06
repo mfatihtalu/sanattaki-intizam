@@ -1,0 +1,64 @@
+id: ayet.vakia.75-77
+tur: ayet
+
+ad:
+  tr: Yıldızların mevkilerine yemin
+  en: By the positions of the stars
+
+oz:
+  tr: >-
+    Bilinseydi büyük bir yemin olduğu belirtilen yıldızların mevkileri üzerine yeminle Kur'an'ın
+    değerli bir kitap olduğu bildirilir.
+  en: >-
+    It is sworn by the positions of the stars, an oath declared mighty if only you knew, that
+    this is a noble Qur'an.
+
+sure:
+  numara: 56
+  ad: Vâkıa
+
+ayetler:
+  baslangic: 75
+  bitis: 77
+
+# Arapça metin buraya elle yazılmaz; slayt üretiminde Tanzil dosyasından çekilir.
+
+meal:
+  metin: >-
+    Yıldızların mevkilerine (düştükleri yerlere) yemin ederim — bilseniz bu gerçekten büyük bir
+    yemindir — ki o elbette değerli bir Kur'an'dır.
+  kaynak: calisma_meali
+
+yapi: [kasem]
+
+vurgu:
+  - Yıldızların mevkilerine
+
+anahtar_kelimeler:
+  - kelime: mevâki'u'n-nücûm
+    anlam: yıldızların mevkileri, düştükleri yerler
+
+konu: [kasem, gök ve gök cisimleri, kitap ve yazı]
+
+tefsir_notlari:
+  - kaynak: Taberî, Câmiu'l-beyân
+    not: null
+  - kaynak: Fahreddin er-Râzî, Mefâtîhu'l-gayb
+    not: null
+  - kaynak: Elmalılı Hamdi Yazır, Hak Dini Kur'an Dili
+    not: null
+
+kaynaklar: [tanzil]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-05'
+
+dogrulama_notlari:
+  - Çalışma meali Diyanet meali ve en az bir klasik meal ile karşılaştırılacak.
+  - Tefsir notları doldurulacak (en az iki tefsir).
+  - '''Lâ uksimu''daki ''lâ''nın te''kid mi, red mi olduğu tefsirlerden kontrol edilecek.'
+  - Yemin edilenlerin anlamları (anahtar kelimeler) tefsirlerle karşılaştırılacak.
+  - >-
+    'Nücûm'un yıldızlar ya da Kur'an'ın parça parça inişi olarak yorumları tefsirlerden kontrol
+    edilecek.

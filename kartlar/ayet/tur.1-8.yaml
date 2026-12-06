@@ -1,0 +1,75 @@
+id: ayet.tur.1-8
+tur: ayet
+
+ad:
+  tr: Tûr'a, Kitab'a, Beyt-i Ma'mûr'a, göğe ve denize yemin
+  en: >-
+    By the Mount, the Book, the Frequented House, the raised canopy and the sea
+
+oz:
+  tr: >-
+    Tûr dağı, yazılmış Kitap, Beyt-i Ma'mûr, yükseltilmiş tavan ve kaynatılmış deniz üzerine
+    yeminle Rabbin azabının mutlaka gerçekleşeceği bildirilir.
+  en: >-
+    It is sworn by the Mount, an inscribed Book, the Frequented House, the raised canopy and the
+    swelling sea that your Lord's punishment will surely come.
+
+sure:
+  numara: 52
+  ad: Tûr
+
+ayetler:
+  baslangic: 1
+  bitis: 8
+
+# Arapça metin buraya elle yazılmaz; slayt üretiminde Tanzil dosyasından çekilir.
+
+meal:
+  metin: >-
+    Tûr'a, satır satır yazılmış Kitab'a — yayılmış ince bir deri üzerinde —, Beyt-i Ma'mûr'a,
+    yükseltilmiş tavana ve kaynatılmış (dolu) denize andolsun ki Rabbinin azabı mutlaka
+    gerçekleşecektir; onu savacak hiçbir şey yoktur.
+  kaynak: calisma_meali
+
+yapi: [kasem]
+
+vurgu:
+  - Tûr'a
+  - satır satır yazılmış Kitab'a
+  - Beyt-i Ma'mûr'a
+  - yükseltilmiş tavana
+  - kaynatılmış (dolu) denize
+
+anahtar_kelimeler:
+  - kelime: et-Tûr
+    anlam: Tûr dağı
+  - kelime: kitâbün mestûr
+    anlam: satır satır yazılmış kitap
+  - kelime: el-beytü'l-ma'mûr
+    anlam: Beyt-i Ma'mûr
+  - kelime: es-sakfü'l-merfû'
+    anlam: yükseltilmiş tavan
+  - kelime: el-bahrü'l-mescûr
+    anlam: kaynatılmış ya da dolu deniz
+
+konu: [kasem, yer ve mekân, kitap ve yazı, gök ve gök cisimleri]
+
+tefsir_notlari:
+  - kaynak: Taberî, Câmiu'l-beyân
+    not: null
+  - kaynak: Fahreddin er-Râzî, Mefâtîhu'l-gayb
+    not: null
+  - kaynak: Elmalılı Hamdi Yazır, Hak Dini Kur'an Dili
+    not: null
+
+kaynaklar: [tanzil]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-05'
+
+dogrulama_notlari:
+  - Çalışma meali Diyanet meali ve en az bir klasik meal ile karşılaştırılacak.
+  - Tefsir notları doldurulacak (en az iki tefsir).
+  - Yemin edilenlerin anlamları (anahtar kelimeler) tefsirlerle karşılaştırılacak.
+  - '''El-bahrü''l-mescûr'' için ''kızdırılmış'' ve ''dolu'' anlamları tefsirlerle karşılaştırılacak.'

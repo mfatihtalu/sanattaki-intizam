@@ -1,0 +1,73 @@
+id: ayet.tekvir.15-19
+tur: ayet
+
+ad:
+  tr: Sinenlere, geceye ve sabaha yemin
+  en: By the receding ones, the night and the dawn
+
+oz:
+  tr: >-
+    Geri çekilip akarak gizlenenler, kararan gece ve nefes alan sabah üzerine yeminle Kur'an'ın
+    değerli bir elçinin sözü olduğu bildirilir.
+  en: >-
+    It is sworn by those that recede and glide and hide, the darkening night and the breathing
+    dawn that the Qur'an is the word of a noble messenger.
+
+sure:
+  numara: 81
+  ad: Tekvîr
+
+ayetler:
+  baslangic: 15
+  bitis: 19
+
+# Arapça metin buraya elle yazılmaz; slayt üretiminde Tanzil dosyasından çekilir.
+
+meal:
+  metin: >-
+    Geri çekilip sinenlere, akıp gidip gizlenenlere yemin ederim; kararmaya yüz tuttuğunda
+    geceye, ağarıp nefes aldığında sabaha andolsun ki o (Kur'an), değerli bir elçinin sözüdür.
+  kaynak: calisma_meali
+
+yapi: [kasem]
+
+vurgu:
+  - Geri çekilip sinenlere
+  - akıp gidip gizlenenlere
+  - geceye
+  - sabaha
+
+anahtar_kelimeler:
+  - kelime: el-hunnes
+    anlam: geri çekilip sinenler
+  - kelime: el-cevâri'l-kunnes
+    anlam: akıp gizlenenler
+  - kelime: el-leyl izâ as'as
+    anlam: kararan gece
+  - kelime: es-subh izâ teneffes
+    anlam: nefes alan sabah
+
+konu: [kasem, gök ve gök cisimleri, zaman]
+
+tefsir_notlari:
+  - kaynak: Taberî, Câmiu'l-beyân
+    not: null
+  - kaynak: Fahreddin er-Râzî, Mefâtîhu'l-gayb
+    not: null
+  - kaynak: Elmalılı Hamdi Yazır, Hak Dini Kur'an Dili
+    not: null
+
+kaynaklar: [tanzil]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-05'
+
+dogrulama_notlari:
+  - Çalışma meali Diyanet meali ve en az bir klasik meal ile karşılaştırılacak.
+  - Tefsir notları doldurulacak (en az iki tefsir).
+  - '''Lâ uksimu''daki ''lâ''nın te''kid mi, red mi olduğu tefsirlerden kontrol edilecek.'
+  - Yemin edilenlerin anlamları (anahtar kelimeler) tefsirlerle karşılaştırılacak.
+  - >-
+    'Hunnes' ve 'kunnes'in gezegenler, yıldızlar ya da yabani hayvanlar olarak yorumları ile
+    'as'asa'nın 'gelip kararmak' ve 'gidip çekilmek' anlamları tefsirlerden kontrol edilecek.

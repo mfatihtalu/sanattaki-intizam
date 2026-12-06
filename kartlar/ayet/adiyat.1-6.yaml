@@ -1,0 +1,71 @@
+id: ayet.adiyat.1-6
+tur: ayet
+
+ad:
+  tr: Soluk soluğa koşanlara yemin
+  en: By the snorting chargers
+
+oz:
+  tr: >-
+    Soluk soluğa koşan, kıvılcım çıkaran ve sabah baskını yapanlar üzerine yeminle insanın
+    Rabbine karşı nankör olduğu bildirilir.
+  en: >-
+    It is sworn by the panting chargers, the spark-strikers and the dawn raiders that man is
+    ungrateful to his Lord.
+
+sure:
+  numara: 100
+  ad: Âdiyât
+
+ayetler:
+  baslangic: 1
+  bitis: 6
+
+# Arapça metin buraya elle yazılmaz; slayt üretiminde Tanzil dosyasından çekilir.
+
+meal:
+  metin: >-
+    Soluk soluğa koşanlara, (nallarıyla) kıvılcım çıkaranlara, sabah vakti baskın yapanlara,
+    orada tozu dumana katıp (düşman) topluluğun ortasına dalanlara andolsun ki insan Rabbine
+    karşı çok nankördür.
+  kaynak: calisma_meali
+
+yapi: [kasem]
+
+vurgu:
+  - Soluk soluğa koşanlara
+  - (nallarıyla) kıvılcım çıkaranlara
+  - sabah vakti baskın yapanlara
+  - tozu dumana katıp (düşman) topluluğun ortasına dalanlara
+
+anahtar_kelimeler:
+  - kelime: el-âdiyât
+    anlam: soluk soluğa koşanlar
+  - kelime: el-mûriyât
+    anlam: kıvılcım çıkaranlar
+  - kelime: el-muğîrât
+    anlam: sabah baskını yapanlar
+
+konu: [kasem, bitki ve canlılar, insan ve nefs]
+
+tefsir_notlari:
+  - kaynak: Taberî, Câmiu'l-beyân
+    not: null
+  - kaynak: Fahreddin er-Râzî, Mefâtîhu'l-gayb
+    not: null
+  - kaynak: Elmalılı Hamdi Yazır, Hak Dini Kur'an Dili
+    not: null
+
+kaynaklar: [tanzil]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-05'
+
+dogrulama_notlari:
+  - Çalışma meali Diyanet meali ve en az bir klasik meal ile karşılaştırılacak.
+  - Tefsir notları doldurulacak (en az iki tefsir).
+  - Yemin edilenlerin anlamları (anahtar kelimeler) tefsirlerle karşılaştırılacak.
+  - >-
+    Yemin edilenlerin savaş atları mı hac yolundaki develer mi olduğu yorumları tefsirlerden
+    kontrol edilecek.

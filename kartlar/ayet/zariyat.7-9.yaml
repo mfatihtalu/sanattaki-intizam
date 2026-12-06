@@ -1,0 +1,61 @@
+id: ayet.zariyat.7-9
+tur: ayet
+
+ad:
+  tr: Yollarla dolu göğe yemin
+  en: By the sky with its pathways
+
+oz:
+  tr: >-
+    Yolları ve örgüleri olan gök üzerine yeminle inkârcıların birbirini tutmayan sözler içinde
+    olduğu bildirilir.
+  en: >-
+    It is sworn by the sky with its pathways that the deniers are caught in contradictory
+    speech.
+
+sure:
+  numara: 51
+  ad: Zâriyât
+
+ayetler:
+  baslangic: 7
+  bitis: 9
+
+# Arapça metin buraya elle yazılmaz; slayt üretiminde Tanzil dosyasından çekilir.
+
+meal:
+  metin: >-
+    Yollarla (örgülerle) dolu göğe andolsun ki siz birbirini tutmayan bir söz içindesiniz. Ondan
+    (haktan) çevrilen çevrilir.
+  kaynak: calisma_meali
+
+yapi: [kasem]
+
+vurgu:
+  - Yollarla (örgülerle) dolu göğe
+
+anahtar_kelimeler:
+  - kelime: es-semâ zâtü'l-hubük
+    anlam: yollu, örgülü gök
+
+konu: [kasem, gök ve gök cisimleri]
+
+tefsir_notlari:
+  - kaynak: Taberî, Câmiu'l-beyân
+    not: null
+  - kaynak: Fahreddin er-Râzî, Mefâtîhu'l-gayb
+    not: null
+  - kaynak: Elmalılı Hamdi Yazır, Hak Dini Kur'an Dili
+    not: null
+
+kaynaklar: [tanzil]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-05'
+
+dogrulama_notlari:
+  - Çalışma meali Diyanet meali ve en az bir klasik meal ile karşılaştırılacak.
+  - Tefsir notları doldurulacak (en az iki tefsir).
+  - Yemin edilenlerin anlamları (anahtar kelimeler) tefsirlerle karşılaştırılacak.
+  - '''Hubük'' kelimesinin yol, örgü ve güzellik anlamları tefsirlerle karşılaştırılacak.'

@@ -1,0 +1,60 @@
+id: ayet.asr.1-3
+tur: ayet
+
+ad:
+  tr: Asra yemin
+  en: By time
+
+oz:
+  tr: >-
+    Asır (zaman) üzerine yeminle iman edip salih amel işleyen, hakkı ve sabrı tavsiye edenler
+    dışında insanın ziyanda olduğu bildirilir.
+  en: >-
+    It is sworn by time that man is in loss, except those who believe, do good deeds and urge
+    one another to truth and patience.
+
+sure:
+  numara: 103
+  ad: Asr
+
+ayetler:
+  baslangic: 1
+  bitis: 3
+
+# Arapça metin buraya elle yazılmaz; slayt üretiminde Tanzil dosyasından çekilir.
+
+meal:
+  metin: >-
+    Asra andolsun ki insan gerçekten ziyandadır; ancak iman edip salih ameller işleyenler,
+    birbirlerine hakkı ve sabrı tavsiye edenler müstesna.
+  kaynak: calisma_meali
+
+yapi: [kasem]
+
+vurgu:
+  - Asra
+
+anahtar_kelimeler:
+  - kelime: el-asr
+    anlam: zaman, çağ; ikindi vakti
+
+konu: [kasem, zaman, insan ve nefs]
+
+tefsir_notlari:
+  - kaynak: Taberî, Câmiu'l-beyân
+    not: null
+  - kaynak: Fahreddin er-Râzî, Mefâtîhu'l-gayb
+    not: null
+  - kaynak: Elmalılı Hamdi Yazır, Hak Dini Kur'an Dili
+    not: null
+
+kaynaklar: [tanzil]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-05'
+
+dogrulama_notlari:
+  - Çalışma meali Diyanet meali ve en az bir klasik meal ile karşılaştırılacak.
+  - Tefsir notları doldurulacak (en az iki tefsir).
+  - Yemin edilenlerin anlamları (anahtar kelimeler) tefsirlerle karşılaştırılacak.

@@ -1,0 +1,63 @@
+id: ayet.necm.1-4
+tur: ayet
+
+ad:
+  tr: Battığında yıldıza yemin
+  en: By the star when it sets
+
+oz:
+  tr: >-
+    Batarken yıldız üzerine yeminle Peygamber'in yolunu şaşırmadığı ve konuştuklarının ancak
+    vahiy olduğu bildirilir.
+  en: >-
+    It is sworn by the star when it sets that the Prophet has not gone astray and that what he
+    speaks is only revelation.
+
+sure:
+  numara: 53
+  ad: Necm
+
+ayetler:
+  baslangic: 1
+  bitis: 4
+
+# Arapça metin buraya elle yazılmaz; slayt üretiminde Tanzil dosyasından çekilir.
+
+meal:
+  metin: >-
+    Battığı zaman yıldıza andolsun ki arkadaşınız ne yolunu şaşırdı ne de azdı. O, hevesinden
+    konuşmaz. O(nun söyledikleri) ancak vahyedilen bir vahiydir.
+  kaynak: calisma_meali
+
+yapi: [kasem]
+
+vurgu:
+  - yıldıza
+
+anahtar_kelimeler:
+  - kelime: en-necm izâ hevâ
+    anlam: battığında (düştüğünde) yıldız
+
+konu: [kasem, gök ve gök cisimleri, vahiy]
+
+tefsir_notlari:
+  - kaynak: Taberî, Câmiu'l-beyân
+    not: null
+  - kaynak: Fahreddin er-Râzî, Mefâtîhu'l-gayb
+    not: null
+  - kaynak: Elmalılı Hamdi Yazır, Hak Dini Kur'an Dili
+    not: null
+
+kaynaklar: [tanzil]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-05'
+
+dogrulama_notlari:
+  - Çalışma meali Diyanet meali ve en az bir klasik meal ile karşılaştırılacak.
+  - Tefsir notları doldurulacak (en az iki tefsir).
+  - Yemin edilenlerin anlamları (anahtar kelimeler) tefsirlerle karşılaştırılacak.
+  - >-
+    'En-necm'in belirli bir yıldız (Süreyyâ), yıldızlar ya da Kur'an'ın parça parça inişi olarak
+    yorumları tefsirlerden kontrol edilecek.

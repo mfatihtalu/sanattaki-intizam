@@ -79,7 +79,7 @@ python araclar\dogrula.py
 
 ### 1.4 Tanzil metni
 
-Ayet kartlarının Arapça metni için: tanzil.net/download adresinden *Uthmani* metni, *Text (with aya numbers)* biçiminde indirip şuraya kaydedin:
+Ayet kartlarının Arapça metni için: tanzil.net/download adresinden *Uthmani* metni, *Text (with aya numbers)* biçiminde indirip şuraya kaydedin (numarasız *Text* biçimi de okunur):
 
 ```
 C:\Calisma\nizam-atlasi\veri\tanzil\quran-uthmani.txt

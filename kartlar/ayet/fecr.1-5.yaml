@@ -1,0 +1,71 @@
+id: ayet.fecr.1-5
+tur: ayet
+
+ad:
+  tr: Tan yerine, on geceye, çifte ve teke yemin
+  en: By the dawn, the ten nights, the even and the odd
+
+oz:
+  tr: >-
+    Tan ağarması, on gece, çift ile tek ve geçip giden gece üzerine yemin edilerek bunun akıl
+    sahibi için yeterli bir yemin olduğu vurgulanır.
+  en: >-
+    An oath is sworn by the dawn, ten nights, the even and the odd and the departing night,
+    stressing that this is oath enough for one of understanding.
+
+sure:
+  numara: 89
+  ad: Fecr
+
+ayetler:
+  baslangic: 1
+  bitis: 5
+
+# Arapça metin buraya elle yazılmaz; slayt üretiminde Tanzil dosyasından çekilir.
+
+meal:
+  metin: >-
+    Tan yerinin ağarmasına, on geceye, çifte ve teke, geçip giderken geceye andolsun. Bunda akıl
+    sahibi için (yeterli) bir yemin yok mudur?
+  kaynak: calisma_meali
+
+yapi: [kasem]
+
+vurgu:
+  - Tan yerinin ağarmasına
+  - on geceye
+  - çifte
+  - teke
+  - geceye
+
+anahtar_kelimeler:
+  - kelime: el-fecr
+    anlam: tan ağarması
+  - kelime: leyâlin aşr
+    anlam: on gece
+  - kelime: eş-şef' ve'l-vetr
+    anlam: çift ve tek
+  - kelime: el-leyl izâ yesr
+    anlam: geçip giden gece
+
+konu: [kasem, zaman, akıl]
+
+tefsir_notlari:
+  - kaynak: Taberî, Câmiu'l-beyân
+    not: null
+  - kaynak: Fahreddin er-Râzî, Mefâtîhu'l-gayb
+    not: null
+  - kaynak: Elmalılı Hamdi Yazır, Hak Dini Kur'an Dili
+    not: null
+
+kaynaklar: [tanzil]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-05'
+
+dogrulama_notlari:
+  - Çalışma meali Diyanet meali ve en az bir klasik meal ile karşılaştırılacak.
+  - Tefsir notları doldurulacak (en az iki tefsir).
+  - Yemin edilenlerin anlamları (anahtar kelimeler) tefsirlerle karşılaştırılacak.
+  - On gecenin ve çift-tek'in yorumları tefsirlerden kontrol edilecek.

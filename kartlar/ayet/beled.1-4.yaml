@@ -1,0 +1,66 @@
+id: ayet.beled.1-4
+tur: ayet
+
+ad:
+  tr: Bu beldeye, babaya ve doğurduğuna yemin
+  en: By this city, and by the father and what he begot
+
+oz:
+  tr: >-
+    Bu belde ile baba ve doğurduğu üzerine yeminle insanın zorluk içinde yaratıldığı bildirilir.
+  en: >-
+    It is sworn by this city, and by the father and what he begot, that man was created in toil.
+
+sure:
+  numara: 90
+  ad: Beled
+
+ayetler:
+  baslangic: 1
+  bitis: 4
+
+# Arapça metin buraya elle yazılmaz; slayt üretiminde Tanzil dosyasından çekilir.
+
+meal:
+  metin: >-
+    Bu beldeye yemin ederim — ve sen bu beldede bulunuyorsun —, babaya ve onun doğurduğuna
+    andolsun ki biz insanı zorluk (meşakkat) içinde yarattık.
+  kaynak: calisma_meali
+
+yapi: [kasem]
+
+vurgu:
+  - Bu beldeye
+  - babaya
+  - onun doğurduğuna
+
+anahtar_kelimeler:
+  - kelime: hâze'l-beled
+    anlam: bu belde (Mekke)
+  - kelime: vâlid ve mâ veled
+    anlam: baba ve doğurduğu
+
+konu: [kasem, yer ve mekân, insan ve nefs]
+
+tefsir_notlari:
+  - kaynak: Taberî, Câmiu'l-beyân
+    not: null
+  - kaynak: Fahreddin er-Râzî, Mefâtîhu'l-gayb
+    not: null
+  - kaynak: Elmalılı Hamdi Yazır, Hak Dini Kur'an Dili
+    not: null
+
+kaynaklar: [tanzil]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-05'
+
+dogrulama_notlari:
+  - Çalışma meali Diyanet meali ve en az bir klasik meal ile karşılaştırılacak.
+  - Tefsir notları doldurulacak (en az iki tefsir).
+  - '''Lâ uksimu''daki ''lâ''nın te''kid mi, red mi olduğu tefsirlerden kontrol edilecek.'
+  - Yemin edilenlerin anlamları (anahtar kelimeler) tefsirlerle karşılaştırılacak.
+  - >-
+    'Ve ente hıllun' (ikamet eden / helal kılınan) ifadesinin anlamları tefsirlerden kontrol
+    edilecek.

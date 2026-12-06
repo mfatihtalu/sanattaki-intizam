@@ -1,0 +1,72 @@
+id: ayet.tin.1-4
+tur: ayet
+
+ad:
+  tr: İncire, zeytine, Sînâ dağına ve güvenli beldeye yemin
+  en: By the fig, the olive, Mount Sinai and this secure city
+
+oz:
+  tr: >-
+    İncir, zeytin, Sînâ dağı ve güvenli belde üzerine yeminle insanın en güzel biçimde
+    yaratıldığı bildirilir.
+  en: >-
+    It is sworn by the fig, the olive, Mount Sinai and this secure city that man was created in
+    the finest form.
+
+sure:
+  numara: 95
+  ad: Tîn
+
+ayetler:
+  baslangic: 1
+  bitis: 4
+
+# Arapça metin buraya elle yazılmaz; slayt üretiminde Tanzil dosyasından çekilir.
+
+meal:
+  metin: >-
+    İncire ve zeytine, Sînâ dağına ve bu güvenli beldeye andolsun ki biz insanı en güzel biçimde
+    yarattık.
+  kaynak: calisma_meali
+
+yapi: [kasem]
+
+vurgu:
+  - İncire
+  - zeytine
+  - Sînâ dağına
+  - bu güvenli beldeye
+
+anahtar_kelimeler:
+  - kelime: et-tîn
+    anlam: incir
+  - kelime: ez-zeytûn
+    anlam: zeytin
+  - kelime: Tûr-i Sînîn
+    anlam: Sînâ dağı
+  - kelime: el-beledü'l-emîn
+    anlam: güvenli belde (Mekke)
+
+konu: [kasem, bitki ve canlılar, yer ve mekân, insan ve nefs]
+
+tefsir_notlari:
+  - kaynak: Taberî, Câmiu'l-beyân
+    not: null
+  - kaynak: Fahreddin er-Râzî, Mefâtîhu'l-gayb
+    not: null
+  - kaynak: Elmalılı Hamdi Yazır, Hak Dini Kur'an Dili
+    not: null
+
+kaynaklar: [tanzil]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-05'
+
+dogrulama_notlari:
+  - Çalışma meali Diyanet meali ve en az bir klasik meal ile karşılaştırılacak.
+  - Tefsir notları doldurulacak (en az iki tefsir).
+  - Yemin edilenlerin anlamları (anahtar kelimeler) tefsirlerle karşılaştırılacak.
+  - >-
+    İncir ve zeytinin bitkiler mi yoksa yetiştikleri yerler mi olduğu yorumları tefsirlerden
+    kontrol edilecek.

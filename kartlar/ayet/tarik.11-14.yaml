@@ -1,0 +1,64 @@
+id: ayet.tarik.11-14
+tur: ayet
+
+ad:
+  tr: Dönüşlü göğe ve yarılan yere yemin
+  en: By the sky that returns and the earth that splits
+
+oz:
+  tr: >-
+    Dönüşlü gök ve yarılan yer üzerine yeminle Kur'an'ın hakla batılı ayıran bir söz olduğu
+    bildirilir.
+  en: >-
+    It is sworn by the sky that returns and the earth that splits open that the Qur'an is a
+    decisive word.
+
+sure:
+  numara: 86
+  ad: Târık
+
+ayetler:
+  baslangic: 11
+  bitis: 14
+
+# Arapça metin buraya elle yazılmaz; slayt üretiminde Tanzil dosyasından çekilir.
+
+meal:
+  metin: >-
+    Dönüşlü (yağmuru geri veren) göğe ve (bitkilerle) yarılan yere andolsun ki o (Kur'an), hakla
+    batılı ayıran bir sözdür; o bir şaka değildir.
+  kaynak: calisma_meali
+
+yapi: [kasem]
+
+vurgu:
+  - Dönüşlü (yağmuru geri veren) göğe
+  - (bitkilerle) yarılan yere
+
+anahtar_kelimeler:
+  - kelime: es-semâ zâtü'r-rec'
+    anlam: dönüşlü gök
+  - kelime: el-arz zâtü's-sad'
+    anlam: yarılan yer
+
+konu: [kasem, gök ve gök cisimleri, yer ve mekân]
+
+tefsir_notlari:
+  - kaynak: Taberî, Câmiu'l-beyân
+    not: null
+  - kaynak: Fahreddin er-Râzî, Mefâtîhu'l-gayb
+    not: null
+  - kaynak: Elmalılı Hamdi Yazır, Hak Dini Kur'an Dili
+    not: null
+
+kaynaklar: [tanzil]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-05'
+
+dogrulama_notlari:
+  - Çalışma meali Diyanet meali ve en az bir klasik meal ile karşılaştırılacak.
+  - Tefsir notları doldurulacak (en az iki tefsir).
+  - Yemin edilenlerin anlamları (anahtar kelimeler) tefsirlerle karşılaştırılacak.
+  - '''Rec'''' (yağmur, dönüş) ve ''sad'''' (bitkinin yarması) anlamları tefsirlerle karşılaştırılacak.'

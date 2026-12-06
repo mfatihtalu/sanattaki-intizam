@@ -40,6 +40,11 @@
       "items": { "enum": ["kasem", "efela_daveti", "e_lem_yerav", "nazar_emri", "seyru_fil_ard", "diger"] },
       "description": "Ayetteki dilsel yapı: yemin, 'efelâ...' daveti, 'e lem yerav' sorusu, bakma emri, 'seyrû fi'l-ard' emri."
     },
+    "vurgu": {
+      "type": "array", "uniqueItems": true,
+      "items": { "type": "string", "minLength": 1 },
+      "description": "Mealde renklendirilecek ifadeler: yemin edilen veya bakılması istenen şeyler. Her biri mealde aynen geçmeli; slaytta her biri ayrı renk alır (K-013)."
+    },
     "anahtar_kelimeler": {
       "type": "array",
       "items": {

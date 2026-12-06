@@ -77,6 +77,7 @@ class Rapor:
     baglantilar: list[Baglanti] = field(default_factory=list)
     acik_not: int = 0
     baglanti_onay: dict = field(default_factory=dict)  # (konum) -> bool
+    tanzil: dict | None = None  # (sure, ayet) -> metin; yüklenemediyse None
 
     def hata(self, m: str) -> None:
         self.hatalar.append(m)
@@ -167,6 +168,9 @@ def kartlari_denetle(rapor: Rapor, registry, bib: set[str] | None, tanzil) -> di
                     eksik = [a for a in range(bas, bit + 1) if (sure_no, a) not in tanzil]
                     if eksik:
                         rapor.hata(f"{konum}: Tanzil metninde bulunmayan ayet(ler): {sure_no}:{eksik}")
+            meal_metni = (v.get("meal") or {}).get("metin") or ""
+            for sorun in ortak.vurgu_konumlari(meal_metni, v.get("vurgu") or [])[1]:
+                (rapor.uyari if "birden çok" in sorun else rapor.hata)(f"{konum}: {sorun}")
             dolu = sum(1 for t in v.get("tefsir_notlari") or [] if t.get("not"))
             if v.get("durum") in ("incelemede", "onayli") and dolu < 2:
                 rapor.hata(f"{konum}: incelemeye/onaya gönderilmeden önce en az iki tefsir notu doldurulmalı (dolu: {dolu})")
@@ -291,11 +295,16 @@ def dogrula() -> Rapor:
     rapor = Rapor()
     registry = ortak.sema_kaydi()
     bib = ortak.kaynakca_anahtarlari()
-    tanzil = ortak.tanzil_yukle()
+    try:
+        tanzil = ortak.tanzil_yukle()
+        tanzil_sorunu = None if tanzil is not None else f"Tanzil metni bulunamadı ({ortak.tanzil_yolu()})."
+    except ValueError as h:
+        tanzil, tanzil_sorunu = None, str(h)
+    rapor.tanzil = tanzil
     kimlikler = kartlari_denetle(rapor, registry, bib, tanzil)
     baglantilari_denetle(rapor, registry, kimlikler)
-    if tanzil is None:
-        rapor.uyari(f"Tanzil metni bulunamadı ({ortak.tanzil_yolu()}); ayet aralıkları denetlenmedi")
+    if tanzil_sorunu:
+        rapor.uyari(f"{tanzil_sorunu} Ayet aralıkları denetlenmedi.")
     return rapor
 
 

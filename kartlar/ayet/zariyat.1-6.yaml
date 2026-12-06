@@ -1,0 +1,72 @@
+id: ayet.zariyat.1-6
+tur: ayet
+
+ad:
+  tr: Savurup dağıtanlara yemin
+  en: By those that scatter
+
+oz:
+  tr: >-
+    Savurup dağıtanlar, yük taşıyanlar, kolayca akanlar ve işi paylaştıranlar üzerine yeminle
+    vaat edilenin doğru, hesabın mutlaka gerçekleşeceği bildirilir.
+  en: >-
+    It is sworn by those that scatter, those that bear loads, those that glide with ease and
+    those that apportion that what is promised is true and the Judgement will come.
+
+sure:
+  numara: 51
+  ad: Zâriyât
+
+ayetler:
+  baslangic: 1
+  bitis: 6
+
+# Arapça metin buraya elle yazılmaz; slayt üretiminde Tanzil dosyasından çekilir.
+
+meal:
+  metin: >-
+    Savurup dağıtanlara, (ağır) yük taşıyanlara, kolaylıkla akıp gidenlere, işi paylaştıranlara
+    andolsun ki size vaat edilen elbette doğrudur ve hesap (din) mutlaka gerçekleşecektir.
+  kaynak: calisma_meali
+
+yapi: [kasem]
+
+vurgu:
+  - Savurup dağıtanlara
+  - (ağır) yük taşıyanlara
+  - kolaylıkla akıp gidenlere
+  - işi paylaştıranlara
+
+anahtar_kelimeler:
+  - kelime: ez-zâriyât
+    anlam: savurup dağıtanlar
+  - kelime: el-hâmilât
+    anlam: yük taşıyanlar
+  - kelime: el-câriyât
+    anlam: kolayca akanlar
+  - kelime: el-mukassimât
+    anlam: işi paylaştıranlar
+
+konu: [kasem, melekler ve rüzgârlar, ahiret]
+
+tefsir_notlari:
+  - kaynak: Taberî, Câmiu'l-beyân
+    not: null
+  - kaynak: Fahreddin er-Râzî, Mefâtîhu'l-gayb
+    not: null
+  - kaynak: Elmalılı Hamdi Yazır, Hak Dini Kur'an Dili
+    not: null
+
+kaynaklar: [tanzil]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-05'
+
+dogrulama_notlari:
+  - Çalışma meali Diyanet meali ve en az bir klasik meal ile karşılaştırılacak.
+  - Tefsir notları doldurulacak (en az iki tefsir).
+  - Yemin edilenlerin anlamları (anahtar kelimeler) tefsirlerle karşılaştırılacak.
+  - >-
+    Yemin edilenlerin rüzgârlar, bulutlar, gemiler ve melekler olarak yorumlanışı tefsirlerden
+    kontrol edilecek.
