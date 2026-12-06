@@ -66,6 +66,11 @@ Ayet şemasına isteğe bağlı `vurgu` listesi eklendi: mealde yemin edilen vey
 Gerekçe: Yemin edilen ve nazar çekilen şeyler slaytta bir bakışta görünsün. Arapça kelime ile meal arasındaki eşleştirme (kelime sırası) şimdilik yapılmadı.
 Kim: danışman
 
+**K-014 · 2026-12-06 · Risale içeriği Risale-i Nur eklentisiyle aranır ve alıntılanır**
+Risale kartlarındaki alıntı, yer ve temsil bilgileri hafızadan değil, Risale-i Nur eklentisiyle (Claude bağlayıcısı) bulunur: arama → bağlamında okuma → kaynak doğrulama aracıyla birebir kontrol. Kaynak "e-Risale" olarak anılır (eklentinin izin şartı; kaynakça anahtarı `erisale`). Eklentinin değişmeyen cümle kimlikleri kartlarda şimdilik YAML yorumu olarak tutulur (`# metin_id: ...`); bunun için şemaya ayrı bir `metin_id` alanı eklenmesi önerisi onay bekliyor. İlk uygulamada: altı sırrın yeri bulundu (Yirmidokuzuncu Söz, İkinci Maksad, Üçüncü Esâs, Üçüncü Mes'ele, altı temsil); imtisal sırrı ve Hz. Süleyman kartları metne bağlandı; Risale'nin itaat sırrına temsil olarak suyun donarken genleşmesini kullandığı görüldü ve ilk `temsil_olarak_kullanir` (kaynak_metin) bağlantısı kuruldu.
+Gerekçe: Alıntı ve yer bilgisinin her zaman yeniden doğrulanabilmesi; projenin doğruluk ilkesi.
+Kim: danışman
+
 ---
 
 <!-- Yeni kayıtları buraya ekleyin -->

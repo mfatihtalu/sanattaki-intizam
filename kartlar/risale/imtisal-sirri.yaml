@@ -15,36 +15,46 @@ oz:
 
 kategori: kudret_sirri
 
-# Metinden birebir alıntı. Henüz tespit edilmedi.
-orijinal_ifade: null
+# Metinden birebir alıntı (Risale-i Nur eklentisi, e-Risale).
+# metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-06/c011
+orijinal_ifade: >-
+  İşte bütün kâinâtın “Kün!” emrine itâati, bir tek nefer hükmünde olan bir zerrenin
+  itâati gibidir.
 
 yer:
-  eser: null
-  bolum: null
+  eser: Sözler
+  bolum: Yirmidokuzuncu Söz › İkinci Maksad › Üçüncü Esâs › Üçüncü Mes'ele › Altıncı Temsîl
   sayfa: null
-  baski: null
+  baski: e-Risale dijital metni (Risale-i Nur eklentisi)
 
+# metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-06/c002
 temsil:
   aciklama: >-
-    (Doğrulanacak) Bir ordunun, kumandanın tek bir emriyle tek bir nefer gibi hareket etmesi.
-  dayanak: ekip_ozeti
+    “Bir kumandan, “Arş!” emri ile bir neferi tahrîk ettiği gibi, aynı emir ile bir orduyu
+    tahrîk eder.”
+  dayanak: kaynak_metin
 
+# Dayanak: aynı temsilin c011 ve c014-c015 cümleleri.
 hakikat:
   aciklama: >-
-    Kâinattaki varlıkların konulan kanunlara istisnasız uyması, kudrete nispetle küçük ile
-    büyük, az ile çok arasındaki farkı ortadan kaldırır.
+    Bütün kâinatın “Kün” emrine itaati, tek bir zerrenin itaati gibidir; bu yüzden ezelî
+    kudrete nispetle her şey müsavidir, hiçbir şey ona ağır gelmez.
   dayanak: ekip_ozeti
 
-kaynaklar: [nursi_kulliyat]
+kaynaklar: [nursi_kulliyat, erisale]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-02'
+son_guncelleme: '2026-12-06'
 
 dogrulama_notlari:
-  - Orijinal ifade ve yer (eser, bölüm, sayfa, baskı) Külliyat metninden tespit edilecek.
-  - Temsilin (ordu örneği) metindeki karşılığı doğrulanacak; dayanak 'kaynak_metin' yapılacak.
   - >-
-    Bu sırrın nuraniyet, şeffafiyet, mukabele, muvazene ve intizam sırlarıyla birlikte geçtiği
-    yer(ler) metin taramasıyla tespit edilecek; diğer beş sır için ayrı kartlar açılacak.
-  - Sırrın adının metinde 'imtisal' mi 'itaat' mi geçtiği kontrol edilecek.
+    Kartın adı kesinleştirilecek: Yirmidokuzuncu Söz ve Yirminci Mektup "İtâat sırrı",
+    Yirmi Dokuzuncu Lem'a (hâşiye) "imtisal" diyor.
+  - >-
+    Yirminci Mektup altı sır için okuru Yirmidokuzuncu Söz'den başka haşre dair Onuncu Söz'ün
+    sonuna da gönderiyor; orası okunacak.
+  - >-
+    Diğer beş sır (nuraniyet, şeffafiyet, mukabele, muvazene, intizam) için Yirmidokuzuncu
+    Söz'deki Birinci-Beşinci Temsil'den kartlar açılacak.
+  - Hakikat özeti metinle karşılaştırılıp onaylanacak.
