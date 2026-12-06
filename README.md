@@ -49,9 +49,9 @@ quarto render ciktilar\slaytlar.qmd       # HTML (asıl tasarım) + PowerPoint (
 | `notlar/` | Karar günlüğü ve toplantı notları |
 | `ciktilar/` | Üretilen dosyalar (git'e girmez) |
 
-Ayet kartlarının Arapça metni depodaki `kaynaklar\kuran-metni.yaml` dosyasındadır (quran.ai'dan, K-017). Ham veri (Tanzil, Quranic Arabic Corpus, PDF'ler) ise **depoya girmez**:
+Ayet kartlarının Arapça metni depodaki `kaynaklar\kuran-metni.yaml` dosyasındadır (quran.ai'dan, K-017). Ham veri (Quranic Arabic Corpus, PDF'ler) ise **depoya girmez**:
 
-- **Kendi bilgisayarınızda** ham veri gerekmez. Tanzil metni yalnız `ayet_tara.py` ile tarama yapacaksanız gerekir: `veri\tanzil\quran-uthmani.txt` (git'e girmez).
+- **Kendi bilgisayarınızda** ham veri gerekmez.
 - **Sunucuda** bütün ham veri `D:\nizam\veri` altında durur ve `NIZAM_VERI` ortam değişkeniyle bulunur.
 
 ## Kurallar

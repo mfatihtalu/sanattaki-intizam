@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "Ayet kartı",
-  "description": "Bir ayet veya ardışık ayet grubu. Arapça metin karta elle yazılmaz; slayt üretiminde Tanzil dosyasından çekilir (bkz. KURULUM.md).",
+  "description": "Bir ayet veya ardışık ayet grubu. Arapça metin karta elle yazılmaz; slayt üretiminde kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.",
   "type": "object",
   "properties": {
     "id": { "type": "string", "pattern": "^ayet\\.[a-z0-9]+(-[a-z0-9]+)*\\.[0-9]+(-[0-9]+)?$", "description": "ayet.<sure>.<ilk>[-<son>], ör. ayet.mulk.3-4" },

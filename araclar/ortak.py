@@ -7,7 +7,6 @@ from __future__ import annotations
 
 import datetime as _dt
 import json
-import os
 import re
 import sys
 from dataclasses import dataclass
@@ -154,7 +153,7 @@ def kaynakca_anahtarlari() -> set[str] | None:
     return set(re.findall(r"@\w+\s*\{\s*([^,\s]+)\s*,", metin))
 
 
-# --- Tanzil (Kur'an metni) -------------------------------------------------
+# --- Ayet kartı yardımcıları ------------------------------------------------
 
 def vurgu_konumlari(metin: str, vurgular: list[str]) -> tuple[list[tuple[int, int, int]], list[str]]:
     """Ayet kartındaki 'vurgu' ifadelerinin mealdeki yerleri: (başlangıç, bitiş, sıra) listesi
@@ -182,40 +181,8 @@ def vurgu_konumlari(metin: str, vurgular: list[str]) -> tuple[list[tuple[int, in
     return konumlar, sorunlar
 
 
-def tanzil_yolu() -> Path:
-    """Varsayılan: <depo>/veri/tanzil/quran-uthmani.txt
-    Sunucuda ham veri depo dışında duruyorsa NIZAM_VERI ortam değişkeniyle gösterin,
-    ör. NIZAM_VERI=D:\\nizam\\veri
-    """
-    veri = Path(os.environ.get("NIZAM_VERI", KOK / "veri"))
-    return veri / "tanzil" / "quran-uthmani.txt"
-
-
-_HAREKE = re.compile("[ؐ-ًؚ-ٰٟۖ-ۭـ]")
-_HARF_BIRLESTIR = str.maketrans({"ٱ": "ا", "أ": "ا", "إ": "ا",
-                                 "آ": "ا", "ى": "ي"})
-
-
-def arapca_sade(metin: str) -> str:
-    """Arama için sadeleştirir: harekeleri ve Kur'an işaretlerini siler, elif ve ya biçimlerini birleştirir.
-    Yalnızca eşleştirmede kullanılır; slayta giden metin her zaman Tanzil'deki hâliyle kalır."""
-    return _HAREKE.sub("", metin).translate(_HARF_BIRLESTIR)
-
-
-def besmeleyi_ayir(sure: int, ayet: int, metin: str) -> tuple[str | None, str]:
-    """Tanzil metni, Fâtiha ve Tevbe dışındaki her surenin 1. ayetinin başına besmeleyi yazar.
-    Mushaftaki gibi ayrı göstermek için (besmele, ayetin kendisi) döndürür; metne dokunulmaz,
-    yalnızca ilk dört kelime ayrılır. Besmele yoksa (None, metin)."""
-    if ayet != 1 or sure in (1, 9):
-        return None, metin
-    kelimeler = metin.split(" ")
-    if len(kelimeler) > 4 and arapca_sade(" ".join(kelimeler[:4])) == "بسم الله الرحمن الرحيم":
-        return " ".join(kelimeler[:4]), " ".join(kelimeler[4:])
-    return None, metin
-
-
-# Her surenin ayet sayısı (Hafs, toplam 6236). Numarasız Tanzil metninde satırları sure:ayet'e
-# eşlemek için. 2026-12-04'te Tanzil dosyasındaki 113 sure başıyla (besmeleli ilk ayet) karşılaştırıldı.
+# Her surenin ayet sayısı (Hafs, toplam 6236). 2026-12-06'da quran.ai'ın sure bilgisiyle
+# (fetch_quran_metadata, verses_count) 114 surenin hepsi karşılaştırıldı; fark yok.
 AYET_SAYILARI = (
     7, 286, 200, 176, 120, 165, 206, 75, 129, 109, 123, 111, 43, 52, 99, 128, 111, 110, 98, 135,
     112, 78, 118, 64, 77, 227, 93, 88, 69, 60, 34, 30, 73, 54, 45, 83, 182, 88, 75, 85,
@@ -279,42 +246,3 @@ def ayet_listesi(ayetler: list[tuple[int, int]]) -> str:
         i += 1
     return ", ".join(parcalar)
 
-
-def tanzil_yukle(yol: Path | None = None) -> dict[tuple[int, int], str] | None:
-    """Tanzil metnini {(sure, ayet): metin} olarak yükler. Dosya yoksa None döner.
-
-    İki biçim tanınır ('#' ile başlayan satırlar açıklamadır):
-      * 'Text (with aya numbers)': her satır 'sure|ayet|metin'
-      * 'Text' (numarasız): her satır bir ayet, mushaf sırasıyla; tam 6236 satır olmalı
-    Metin olduğu gibi kullanılır (lisans gereği değiştirilmez). Biçim tanınmazsa ValueError.
-    """
-    yol = yol or tanzil_yolu()
-    if not yol.exists():
-        return None
-    with open(yol, encoding="utf-8-sig") as f:
-        satirlar = [s.strip() for s in f if s.strip() and not s.lstrip().startswith("#")]
-
-    metin: dict[tuple[int, int], str] = {}
-    if any("|" in s for s in satirlar):
-        for satir in satirlar:
-            parcalar = satir.split("|", 2)
-            if len(parcalar) != 3:
-                continue
-            try:
-                metin[(int(parcalar[0]), int(parcalar[1]))] = parcalar[2]
-            except ValueError:
-                continue
-    elif len(satirlar) == sum(AYET_SAYILARI):
-        i = 0
-        for sure, sayi in enumerate(AYET_SAYILARI, start=1):
-            for ayet in range(1, sayi + 1):
-                metin[(sure, ayet)] = satirlar[i]
-                i += 1
-
-    if len(metin) != sum(AYET_SAYILARI):
-        raise ValueError(
-            f"Tanzil dosyasının biçimi tanınmadı ({goreli(yol)}): {len(metin)} ayet okundu, "
-            f"{sum(AYET_SAYILARI)} bekleniyordu. tanzil.net/download'dan Uthmani metni "
-            "'Text (with aya numbers)' biçiminde yeniden indirin."
-        )
-    return metin

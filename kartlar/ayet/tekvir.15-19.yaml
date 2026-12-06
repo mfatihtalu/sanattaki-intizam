@@ -21,7 +21,7 @@ ayetler:
   baslangic: 15
   bitis: 19
 
-# Arapça metin buraya elle yazılmaz; slayt üretiminde Tanzil dosyasından çekilir.
+# Arapça metin buraya elle yazılmaz; slayt üretiminde kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
 
 meal:
   metin: >-
@@ -57,11 +57,11 @@ tefsir_notlari:
   - kaynak: Elmalılı Hamdi Yazır, Hak Dini Kur'an Dili
     not: null
 
-kaynaklar: [tanzil]
+kaynaklar: [quran_ai]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-05'
+son_guncelleme: '2026-12-06'
 
 dogrulama_notlari:
   - Çalışma meali Diyanet meali ve en az bir klasik meal ile karşılaştırılacak.
