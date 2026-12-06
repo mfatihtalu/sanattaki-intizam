@@ -42,7 +42,7 @@ da aynı düzen geçerli kalacak biçimde kuruldu.
 Hepsi tek bir SQLite dosyasında birleşir: `ciktilar/nizam.db` (`python araclar/vt_derle.py`).
 Sunum katmanı veritabanından okur: `python araclar/site_uret.py` ana sayfayı, kataloğu, ilişki
 haritasını, keşif adaylarını ve veritabanı sayfasını üretir (K-028). GitHub her birleştirmede
-hepsini derleyip https://mfatihtalu.github.io/nizam-atlasi/ adresinde yayınlar.
+hepsini derleyip https://mfatihtalu.github.io/sanattaki-intizam/ adresinde yayınlar.
 
 ## Kimlikler
 

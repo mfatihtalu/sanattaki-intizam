@@ -31,7 +31,7 @@ from pathlib import Path
 import korpus
 import ortak
 
-AJAN = "nizam-atlasi/1.0 (+https://github.com/mfatihtalu/nizam-atlasi)"
+AJAN = "sanattaki-intizam/1.0 (+https://github.com/mfatihtalu/sanattaki-intizam)"
 CI = os.environ.get("GITHUB_ACTIONS") == "true"
 
 

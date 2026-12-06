@@ -10,7 +10,7 @@
 
 Slaytlar (slaytlar.html) Quarto ile ayrıca derlenir. Veri ciktilar/nizam.db'den okunur; önce
 python araclar/vt_derle.py çalıştırılmalı. GitHub her birleştirmede siteyi derleyip yayınlar:
-https://mfatihtalu.github.io/nizam-atlasi/
+https://mfatihtalu.github.io/sanattaki-intizam/
 
 Kullanım:
     python araclar/site_uret.py              # ciktilar/nizam.db → ciktilar/*.html
@@ -31,7 +31,7 @@ from pathlib import Path
 import ortak
 
 # GitHub'da derlenirken deponun güncel adı ortamdan gelir (depo yeniden adlandırılırsa bağlantılar bozulmasın)
-DEPO = "https://github.com/" + os.environ.get("GITHUB_REPOSITORY", "mfatihtalu/nizam-atlasi")
+DEPO = "https://github.com/" + os.environ.get("GITHUB_REPOSITORY", "mfatihtalu/sanattaki-intizam")
 DOSYA_URL = DEPO + "/blob/main/"
 SAYFALAR = [("index.html", "Ana sayfa"), ("slaytlar.html", "Slaytlar"), ("katalog.html", "Katalog"),
             ("harita.html", "İlişki haritası"), ("adaylar.html", "Keşif adayları"), ("veritabani.html", "Veritabanı")]

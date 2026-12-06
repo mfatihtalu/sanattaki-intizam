@@ -248,7 +248,7 @@ def bw_harfler(bw: str | None) -> str | None:
 # yalnız yerelde/sunucuda durur (yayin: hayir); kartların andığı hadisler depodaki önbellektedir.
 
 SUNNAH_API = "https://api.sunnah.com/v1/"
-SUNNAH_AJAN = "nizam-atlasi/1.0 (+https://github.com/mfatihtalu/nizam-atlasi)"
+SUNNAH_AJAN = "sanattaki-intizam/1.0 (+https://github.com/mfatihtalu/sanattaki-intizam)"
 
 
 def sunnah_api(yol: str, parametreler: dict, anahtar: str, zaman_asimi: int = 60) -> dict:

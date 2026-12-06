@@ -23,7 +23,7 @@ Dört alan bu çerçeveye şöyle yerleşir:
 
 Günlük çalışma kendi bilgisayarınızda yapılır; sunucu yalnızca ağır işler içindir (bkz. KURULUM.md).
 
-Proje web'de: **https://mfatihtalu.github.io/nizam-atlasi/** — ana sayfadan slaytlara, kataloğa (bütün kartlar), ilişki haritasına, keşif adaylarına ve veritabanına gidilir. `main`'e her birleştirmeden sonra GitHub hepsini kendisi derleyip yayınlar (birkaç dakika sürer; K-020, K-028).
+Proje web'de: **https://mfatihtalu.github.io/sanattaki-intizam/** — ana sayfadan slaytlara, kataloğa (bütün kartlar), ilişki haritasına, keşif adaylarına ve veritabanına gidilir. `main`'e her birleştirmeden sonra GitHub hepsini kendisi derleyip yayınlar (birkaç dakika sürer; K-020, K-028).
 
 Yerelde üretmek için:
 
@@ -68,7 +68,7 @@ Ayet kartlarının Arapça metni depodaki `kaynaklar\kuran-metni.yaml` dosyasın
 Ayrıntı: **[notlar/mimari.md](notlar/mimari.md)** (K-021, K-022, K-023).
 
 - **Doğruluğun kaynağı git'tir:** kart, kavram, bağlantı ve inceleme kararı YAML dosyasıdır; birleştirme isteğiyle gözden geçirilir.
-- **Veritabanı derlenir:** `python araclar\vt_derle.py` bu dosyalardan ve dış korpuslardan `ciktilar\nizam.db` (SQLite) dosyasını baştan kurar; elle değiştirilmez. GitHub her birleştirmede derleyip yayınlar: `https://mfatihtalu.github.io/nizam-atlasi/nizam.db`.
+- **Veritabanı derlenir:** `python araclar\vt_derle.py` bu dosyalardan ve dış korpuslardan `ciktilar\nizam.db` (SQLite) dosyasını baştan kurar; elle değiştirilmez. GitHub her birleştirmede derleyip yayınlar: `https://mfatihtalu.github.io/sanattaki-intizam/nizam.db`.
 - **Korpuslar resmi açık kaynaklardan:** sürüm, lisans ve sha256 özetiyle (`kaynaklar\korpuslar.yaml`).
 - **Keşif:** yöntemler kartlar arasında bağlantı *adayı* önerir (`ciktilar\adaylar.html`); bir insan inceleyip kabul eder (bağlantı dosyasına `aday` alanıyla) ya da reddeder (`adaylar\kararlar.yaml`). Her yöntemin isabeti ölçülür.
 

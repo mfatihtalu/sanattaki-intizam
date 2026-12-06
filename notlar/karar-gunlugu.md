@@ -137,8 +137,12 @@ Gerekçe: Danışmanın kararı: iki meal olmasın. Yemin edilen ve bakılması 
 Kim: danışman
 
 **K-028 · 2026-12-07 · Web sitesi yeniden düzenlendi**
-https://mfatihtalu.github.io/nizam-atlasi/ artık slaytlarla açılmıyor; bir ana sayfa var: proje, sayılar ve bütün bölümlere bağlantılar. Sayfalar `araclar/site_uret.py` ile veritabanından (`nizam.db`) üretilir: `index.html` (ana sayfa), `slaytlar.html` (Quarto slaytları; sağ üstte ana sayfaya dönüş), `katalog.html` (bütün kartlar; ayetler renkli Arapça ve Diyanet mealiyle; türe göre süzme ve arama), `harita.html` (kartlar, kavramlar, bağlantılar ve keşif adayları etkileşimli çizgede), `adaylar.html` (+ `adaylar.csv`), `veritabani.html` (indirme, korpuslar ve lisansları, tablolar, örnek sorgular). Aday sayfası `vt_derle.py`'den `site_uret.py`'ye taşındı. GitHub her birleştirmede veritabanını, siteyi ve slaytları derleyip yayınlar.
+https://mfatihtalu.github.io/sanattaki-intizam/ artık slaytlarla açılmıyor; bir ana sayfa var: proje, sayılar ve bütün bölümlere bağlantılar. Sayfalar `araclar/site_uret.py` ile veritabanından (`nizam.db`) üretilir: `index.html` (ana sayfa), `slaytlar.html` (Quarto slaytları; sağ üstte ana sayfaya dönüş), `katalog.html` (bütün kartlar; ayetler renkli Arapça ve Diyanet mealiyle; türe göre süzme ve arama), `harita.html` (kartlar, kavramlar, bağlantılar ve keşif adayları etkileşimli çizgede), `adaylar.html` (+ `adaylar.csv`), `veritabani.html` (indirme, korpuslar ve lisansları, tablolar, örnek sorgular). Aday sayfası `vt_derle.py`'den `site_uret.py`'ye taşındı. GitHub her birleştirmede veritabanını, siteyi ve slaytları derleyip yayınlar.
 Gerekçe: Danışman yapılan işleri web'de göremiyordu; veritabanı, keşif adayları ve kartlar tek bir giriş sayfasından gezilebilmeli. Sunum katmanının veritabanından okuması mimarinin (K-021) gereği.
+Kim: danışman
+
+**K-029 · 2026-12-07 · Deponun adı: `sanattaki-intizam`**
+GitHub deposu `mfatihtalu/nizam-atlasi` adından `mfatihtalu/sanattaki-intizam` adına taşındı (bilerek; danışmanın kararı). Web adresi artık https://mfatihtalu.github.io/sanattaki-intizam/ (eski `/nizam-atlasi/` adresi çalışmaz; GitHub depo bağlantılarını yönlendirir, Pages adresini yönlendirmez). Belgelerdeki adresler ve araçlardaki depo adı güncellendi; site üreticisi GitHub'da deponun güncel adını ortamdan alır. Kendi bilgisayarınızdaki kopyada: `git remote set-url origin https://github.com/mfatihtalu/sanattaki-intizam`. K-020'deki eski adres tarihî kayıt olarak bırakıldı.
 Kim: danışman
 
 ---
