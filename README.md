@@ -4,7 +4,7 @@ Bilimsel yasalar, Kur'an'da dikkat çekilen hakikatler, peygamber mucizeleri ve 
 
 Kurulum için: **[KURULUM.md](KURULUM.md)** (kendi bilgisayarınız, GitHub ve sunucu).
 
-## Çerçeve: iki şeriat
+## Çerçeve: iki kitap
 
 Kâinat ve Kur'an aynı Zât'ın eserleridir: kâinat kudretinin, Kur'an kelâmının eseri. Biri diğerini tefsir eder; ikisi uyum içindedir. Bilimin keşfettiği yasalar, "şeriat-ı fıtriye"nin (tekvinî şeriat) maddeleridir.
 
