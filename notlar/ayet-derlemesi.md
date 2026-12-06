@@ -7,12 +7,21 @@ arandı, hangi ayetler alındı, hangileri neden dışarıda kaldı, sırada ne 
 
 ## Yöntem
 
-1. `python araclar/ayet_tara.py --kart-durumu` Tanzil metnini (`veri/tanzil/quran-uthmani.txt`)
-   harekesiz hâle getirip (`ortak.arapca_sade`) kalıpları arar. Sonuç `ciktilar/aday_ayetler.csv`
-   dosyasına yazılır; `kart` sütunu adayı kapsayan kartı gösterir (boşsa karta girmemiştir).
-2. Sure başlarındaki besmele (Tanzil 1. ayete ekler) eşleştirmeden önce ayrılır (`ortak.besmeleyi_ayir`).
-   Slaytta da besmele ayet metninden ayrı, ortada ve küçük gösterilir. Metin değiştirilmez, yalnız bölünür.
-3. Liste bir **aday** listesidir. Konuşanın kim olduğu ve "ve"nin gerçekten yemin vav'ı olup olmadığı
+1. **Tarama.** Ayet taraması Claude oturumunda quran.ai'ın araçlarıyla yapılır:
+   - `fetch_word_concordance`: bir kelimenin, kökün veya lemmanın Kur'an'daki bütün geçişleri
+     (ör. tefekkür için f-k-r, akıl için a-k-l, nazar için n-z-r, basar için b-s-r, "lâ uksimu" için
+     k-s-m kökü);
+   - `search_quran`: anlamsal arama; kalıbın dışında kalan ama aynı daveti taşıyan ayetleri yakalamaya
+     yardım eder.
+
+   Bulunan geçişler aşağıdaki kalıp ve kurallarla süzülür. Karta giren ayetin Arapça metni `fetch_quran`
+   ile alınıp `kaynaklar/kuran-metni.yaml` önbelleğine olduğu gibi aktarılır (K-017).
+2. **İlk derleme (K-012, 2026-12-04).** Tablodaki aday sayıları ilk derlemenindir: Kur'an'ın tam metni
+   harekesiz hâle getirildi (harekeler ve Kur'an işaretleri silindi; hemzeli, medli ve vasla elif düz
+   elife, elif-i maksure ya harfine çevrildi) ve kalıplar düzenli ifadeyle arandı. Aynı kalıplar ve
+   kurallar quran.ai taramasında da geçerlidir.
+3. Sure başındaki besmele ayetin metnine dahil edilmez; slaytta da gösterilmez.
+4. Liste bir **aday** listesidir. Konuşanın kim olduğu ve "ve"nin gerçekten yemin vav'ı olup olmadığı
    elle karara bağlandı. Pasajlar (ör. Şems 1-10) bağlam bütünlüğüne göre kuruldu.
 
 | Kalıp | Ne arar | Aday |
@@ -24,21 +33,34 @@ arandı, hangi ayetler alındı, hangileri neden dışarıda kaldı, sırada ne 
 | `la_uksimu` | "lâ uksimu" | 8 |
 | `tallahi` | "tallâhi" | 9 |
 | `lamruk` | "le'amruke" | 1 |
-| `rab` | "fe lâ ve rabbike", "fe ve rabbike", "belâ ve rabbî", "î ve rabbî" | 7 |
+| `rab` | "fe lâ ve rabbike", "fe ve rabbike", "fe ve rabbi", "belâ ve rabbî", "bel ve rabbî", "î ve rabbî" | 7 |
 | `vav_kasem` | ayet başında "ve" + mecrur isim (aşağıdaki kurallarla) | 54 |
 | **Toplam** | | **104** |
 
+**Kalıp ayrıntıları.**
+
+- Soru kalıpları (`tefekkur`, `akil`, `nazar`, `basar`): soru hemzesi + "fe" veya "ve" + "lâ" veya
+  "lem" (efelâ, e-fe-lem, e-ve-lâ, e-ve-lem). Edat ile fiil arasında en çok bir kelime olabilir. Fiil
+  ikinci (te-) veya üçüncü (ye-) şahıs olabilir. Tefekkür ve nazar fiillerinde "-ûn" yanında "lem"den
+  sonraki "-û" biçimi de aranır (ör. e-ve-lem yenzurû).
+- `la_uksimu`: önünde "fe" veya "ve" de olabilir (fe-lâ uksimu). `tallahi`: önünde "ve" de olabilir.
+
 **Vav-ı kasem kuralları.** Ayet başındaki "ve" çoğu zaman bağlaçtır. Aday sayılması için ayet,
-besmele, kesik harf (ör. Kâf, Sâd) veya "kellâ" atlandıktan sonra "ve" + kesreli isimle başlamalı
-ve şu koşullardan biri sağlanmalı:
+kesik harf (ör. Kâf, Sâd, Nûn), "kellâ" ve ayet başındaki durak işaretleri atlandıktan sonra
+"ve" + mecrur isimle başlamalı: kelimenin son harekesi kesre veya kesreteyndir ya da kelime elif-i
+maksure ile biter (ör. ve'd-duhâ). Kesik harf, harekesiz hâli bir ile beş harf arasında olan, medd
+işareti taşıyan ve "ve" ile başlamayan ilk kelimedir. Ayrıca şu koşullardan biri sağlanmalı:
 
 - (a) ayet numarası en çok 2 (sure başı yemini),
-- (b) önceki iki ayetten biri yemin,
+- (b) önceki iki ayetten biri yemin ("lâ uksimu" ya da vav-ı kasem adayı),
 - (c) ayet "kellâ" ile başlıyor,
-- (d) en çok beş kelimelik kısa bir "ve'l-..." ayeti ve ardından başka bir yemin ya da yemin cevabı geliyor.
+- (d) en çok beş kelimelik kısa bir "ve'l-..." ayeti ve ardından başka bir yemin ("ve" + mecrur isimle
+  başlayan ayet) ya da yemin cevabı (inne, inneke, innehû, innemâ, innekum veya "le-", "lekad" ile
+  başlayan ayet) geliyor.
 
-"ve'llezî", "ve'lletî" gibi ilgi zamirleri dışlandı (Şuarâ 81-82 ve A'lâ 3-4 bu yüzden yanlış aday
-olmaktan çıktı).
+"ve" ile başlayan şu edat ve zamirler dışlandı: ve mâ, ve men, ve lâ, ve izâ, ve in/en/inne, ve lekad,
+ve fî, ve alâ, ve ilâ, ve hattâ, ve ledâ, ve hâzâ ve "ve'llezî", "ve'lletî" gibi ilgi zamirleri (Şuarâ
+81-82 ve A'lâ 3-4 bu yüzden yanlış aday olmaktan çıktı).
 
 ## Alma ve dışlama kuralı
 
@@ -92,7 +114,7 @@ Bütün kartlar `taslak` durumunda:
   - "seyrû fi'l-ard",
   - "li kavmin ya'kılûn / yetefekkerûn" (düşünen bir kavim için ayetler).
 
-  Bunlar ayrı kalıplar olarak `ayet_tara.py`'ye eklenebilir.
+  Bunlar aynı taramaya (quran.ai araçlarıyla) ayrı kalıplar olarak eklenebilir.
 - **Biçimbilimsel doğrulama:** Quranic Arabic Corpus'un etiketleriyle (vav-ı kasem, fiil kökü)
-  denetim. Harekesiz düzenli ifade yaklaşımının kaçırdığı ve yanlış yakaladığı ayetleri ölçmek için
-  öğrencinin bağımsız teknik görevi olarak duruyor.
+  denetim. Taramanın kaçırdığı ve yanlış yakaladığı ayetleri ölçmek için öğrencinin bağımsız teknik
+  görevi olarak duruyor.

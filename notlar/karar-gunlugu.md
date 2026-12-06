@@ -91,6 +91,11 @@ Kim: danışman
 Gerekçe: Slaytların Quarto kurulu olmayan her bilgisayardan görülebilmesi.
 Kim: danışman
 
+**K-019 · 2026-12-06 · Tanzil projeden çıkarıldı; Arapça metnin tek kaynağı quran.ai**
+Tanzil metnine bağlı her şey depodan kaldırıldı: Tanzil metnini tarayan `araclar/ayet_tara.py`; `araclar/ortak.py` içindeki `tanzil_yolu`, `tanzil_yukle` ve yalnız Tanzil metni için gereken `arapca_sade`, `besmeleyi_ayir` (quran.ai metninde 1. ayete besmele eklenmez); kaynakçadaki `tanzil` girdisi (yerine `quran_ai`); kartlarda, şablonda, şemada ve belgelerde Tanzil'e yapılan atıflar. Ayetlerin Arapça metninin tek kaynağı quran.ai'dır (`fetch_quran`, `ar-uthmani-hafs`; önbellek `kaynaklar/kuran-metni.yaml`, K-017). Ayet taraması Claude oturumunda quran.ai'ın `search_quran` ve `fetch_word_concordance` araçlarıyla yapılır; kalıplar ve vav-ı kasem kuralları `notlar/ayet-derlemesi.md` içinde eksiksiz duruyor. `AYET_SAYILARI` tablosu quran.ai'ın sure bilgisiyle (114 sure, toplam 6236) karşılaştırıldı; fark yok.
+Gerekçe: Tek kaynak; Arapça metin her ortamda (kendi bilgisayar, bulut, GitHub) aynı ve kaynağı belli.
+Kim: danışman
+
 ---
 
 <!-- Yeni kayıtları buraya ekleyin -->

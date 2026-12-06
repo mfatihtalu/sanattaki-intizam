@@ -81,8 +81,6 @@ python araclar\dogrula.py
 
 Ayet kartlarının Arapça metni depodaki `kaynaklar\kuran-metni.yaml` dosyasındadır; ayrıca bir şey indirmeniz gerekmez. Metin, Claude'un Kur'an bağlayıcısından (quran.ai, `ar-uthmani-hafs`) alınıp bu dosyaya olduğu gibi aktarılır (K-017). Yeni bir ayet kartı açıldığında `python araclar\dogrula.py` eksik ayetleri listeler; Claude'dan bunları quran.ai'dan alıp dosyaya eklemesini isteyin.
 
-Tanzil metni artık yalnız Kur'an'ı baştan sona tarayan `araclar\ayet_tara.py` için gerekir (isteğe bağlı). Bu aracı kullanacaksanız tanzil.net/download adresinden *Uthmani* metni, *Text (with aya numbers)* biçiminde indirip `veri\tanzil\quran-uthmani.txt` olarak kaydedin.
-
 ### 1.5 VS Code
 
 1. *File → Open Folder* → `C:\Calisma\nizam-atlasi`
@@ -159,7 +157,6 @@ Her biriniz **kendi kullanıcı hesabınızla** uzak masaüstüyle bağlanırsı
 ```
 D:\nizam\
 ├── veri\                  ← ortak ham veri (git'e girmez)
-│   ├── tanzil\
 │   ├── qac\               ← Quranic Arabic Corpus
 │   ├── risale\            ← Külliyat metni
 │   ├── pdf\               ← tefsirler, makaleler

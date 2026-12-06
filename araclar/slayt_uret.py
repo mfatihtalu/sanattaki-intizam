@@ -255,8 +255,6 @@ def slayt_ayet(kart: Kart, ctx) -> list[str]:
     for a in range(ay["baslangic"], ay["bitis"] + 1) if kuran else ():
         metin = kuran.get((sure["numara"], a))
         if metin:
-            # quran.ai metninde besmele 1. ayete eklenmez; eklenmiş bir metin gelirse slaytta gösterilmez.
-            _, metin = ortak.besmeleyi_ayir(sure["numara"], a, metin)
             # Ayet numarası düz parantezle: süslü ayet parantezleri (﴿﴾) bazı
             # PowerPoint/LibreOffice sürümlerinde sağdan-sola düzende kayıyor.
             parcalar.append(f"{metin} ({str(a).translate(ARAP_RAKAM)})")

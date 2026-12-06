@@ -1,6 +1,6 @@
 # Yeni ayet kartı şablonu
 # Kopyalayın: kartlar/ayet/<sure>.<ilk>-<son>.yaml   ör. gasiye.17-20.yaml
-# Arapça metin karta yazılmaz; Tanzil dosyasından otomatik çekilir.
+# Arapça metin karta yazılmaz; slayt üretiminde kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
 id: ayet.sure-adi.1-2
 tur: ayet
 
@@ -42,7 +42,7 @@ risale_yorumu:
   yer: null
   ozet: null
 
-kaynaklar: [tanzil]
+kaynaklar: [quran_ai]
 
 durum: taslak
 sorumlu: ''
