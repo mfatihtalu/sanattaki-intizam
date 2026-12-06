@@ -81,6 +81,16 @@ Risale-i Nur eklentisinin değişmeyen cümle kimlikleri (veya `ilk..son` aralı
 Gerekçe: Her alıntının ve yer bilgisinin, baskı ve sayfa farklarından bağımsız olarak her zaman yeniden doğrulanabilmesi.
 Kim: danışman
 
+**K-017 · 2026-12-06 · Kur'an metni, meal ve tefsir için quran.ai bağlayıcısı**
+Ayet kartlarının Arapça metni artık Tanzil dosyasından değil, Claude'un Kur'an bağlayıcısından (quran.ai, `fetch_quran`, `ar-uthmani-hafs`) gelir. Bağlayıcı yalnız Claude oturumunda çalıştığı için metin depodaki `kaynaklar/kuran-metni.yaml` önbelleğine olduğu gibi aktarılır; slaytlar ve GitHub'daki otomatik derleme oradan okur. İlk aktarımda 28 kartın 115 ayeti alındı; en uzun 12 ayet ikinci bir alımla karşılaştırıldı ve birebir aynı çıktı. `dogrula.py` önbelleği denetler (geçersiz ayet, Arapça dışı karakter → hata) ve eksik ayetleri fetch_quran'a verilecek biçimde listeler; onaylı kartta eksik ayet hatadır. Tanzil yalnız Kur'an'ı baştan sona tarayan `ayet_tara.py` için isteğe bağlı kalır. Tefsir notları ve hazır mealler için de quran.ai kullanılır (`fetch_tafsir`, `fetch_translation`); notta eser ve baskı kimliği yazılır.
+Gerekçe: Arapça metnin her ortamda (bulut, GitHub) aynı ve kaynağı belli olması; Tanzil dosyasını her bilgisayara indirme zorunluluğunun kalkması.
+Kim: danışman
+
+**K-018 · 2026-12-06 · Slaytları GitHub derler**
+`.github/workflows/slaytlar.yml`: her birleştirmede (main), her birleştirme isteğinde ve elle başlatıldığında kartlar denetlenir, slaytlar üretilir ve Quarto ile HTML'e derlenir. Çıktı, Actions sayfasında "slaytlar" adlı indirilebilir dosya olarak 30 gün saklanır. Depo özel kalır; ücretli plan gerekmez. Herkese açık bir web adresi (GitHub Pages) taslak içerik yüzünden şimdilik kullanılmıyor.
+Gerekçe: Slaytların Quarto kurulu olmayan her bilgisayardan görülebilmesi.
+Kim: danışman
+
 ---
 
 <!-- Yeni kayıtları buraya ekleyin -->

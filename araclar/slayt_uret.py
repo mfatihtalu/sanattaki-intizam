@@ -250,12 +250,12 @@ def slayt_ayet(kart: Kart, ctx) -> list[str]:
     v = kart.veri
     sure, ay = v["sure"], v["ayetler"]
     meal = v["meal"]
-    tanzil = ctx["tanzil"]
+    kuran = ctx["kuran"]
     parcalar = []
-    for a in range(ay["baslangic"], ay["bitis"] + 1) if tanzil else ():
-        metin = tanzil.get((sure["numara"], a))
+    for a in range(ay["baslangic"], ay["bitis"] + 1) if kuran else ():
+        metin = kuran.get((sure["numara"], a))
         if metin:
-            # Sure başında Tanzil besmeleyi 1. ayete ekler; slaytta gösterilmez.
+            # quran.ai metninde besmele 1. ayete eklenmez; eklenmiş bir metin gelirse slaytta gösterilmez.
             _, metin = ortak.besmeleyi_ayir(sure["numara"], a, metin)
             # Ayet numarası düz parantezle: süslü ayet parantezleri (﴿﴾) bazı
             # PowerPoint/LibreOffice sürümlerinde sağdan-sola düzende kayıyor.
@@ -266,8 +266,8 @@ def slayt_ayet(kart: Kart, ctx) -> list[str]:
     s = [f'## {{#{kimlik} .kart .kart-ayet data-menu-title="{menu_adi}"}}', "", ":::: {.govde}", ""]
     if parcalar:
         s += ['::: {.arapca dir="rtl" lang="ar"}', " ".join(parcalar), ":::", ""]
-    elif not tanzil:
-        s += ["[Arapça metin: Tanzil dosyası bulunamadı veya okunamadı (bkz. KURULUM.md ve dogrula.py uyarıları).]{.soluk}", ""]
+    else:
+        s += ["[Arapça metin önbellekte yok (kaynaklar/kuran-metni.yaml; bkz. dogrula.py uyarısı).]{.soluk}", ""]
     kaynak = "" if meal["kaynak"] == "calisma_meali" else f" · {md(e(meal['kaynak']))}"  # çalışma meali yazılmaz
     s += ["::: {.meal}", f"{meal_vurgulu(meal['metin'], v.get('vurgu') or [])} ({md(ayet_etiketi(kart))}{kaynak})", ":::", ""]
     s += _mana(kart, ctx["mana"])
@@ -284,6 +284,7 @@ def slayt_ayet(kart: Kart, ctx) -> list[str]:
         ("Tefsir notları", tefsir),
         ("Risale'deki yorumu", (f"{ry.get('yer')}: {ry.get('ozet')}" if ry.get("yer") else None)),
         ("Kaynaklar", ", ".join(v.get("kaynaklar", []))),
+        ("Arapça metin", "quran.ai, ar-uthmani-hafs (kaynaklar/kuran-metni.yaml)"),
         ("Açık doğrulama notları", v.get("dogrulama_notlari")),
     ])
     return s
@@ -417,7 +418,7 @@ def main() -> int:
                    if b.veri.get("kaynak") in secilen_idler and b.veri.get("hedef") in secilen_idler]
 
     ctx = {"mana": args.mana, "baglantilar": baglantilar, "kimlikler": kimlikler,
-           "onay": rapor.baglanti_onay, "tanzil": rapor.tanzil if "ayet" in turler else None}
+           "onay": rapor.baglanti_onay, "kuran": rapor.kuran if "ayet" in turler else None}
 
     satirlar = [
         "---",
