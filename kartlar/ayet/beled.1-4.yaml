@@ -21,18 +21,20 @@ ayetler:
 
 # Arapça metin buraya elle yazılmaz; slayt üretiminde kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
 
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
 meal:
-  metin: >-
-    Bu beldeye yemin ederim — ve sen bu beldede bulunuyorsun —, babaya ve onun doğurduğuna
-    andolsun ki biz insanı zorluk (meşakkat) içinde yarattık.
-  kaynak: calisma_meali
+  kaynak: tr-diyanet
 
 yapi: [kasem]
 
 vurgu:
-  - Bu beldeye
-  - babaya
-  - onun doğurduğuna
+  - meal: 'Bu şehre (Mekke''ye)'
+    arapca: ['90:1:3-4']
+  - meal: 'Doğurana'
+    arapca: ['90:3:1']
+  - meal: 'doğurduğuna'
+    arapca: ['90:3:2-3']
 
 anahtar_kelimeler:
   - kelime: hâze'l-beled
@@ -50,14 +52,13 @@ tefsir_notlari:
   - kaynak: Elmalılı Hamdi Yazır, Hak Dini Kur'an Dili
     not: null
 
-kaynaklar: [quran_ai]
+kaynaklar: [quran_ai, diyanet_meali]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-06'
+son_guncelleme: '2026-12-07'
 
 dogrulama_notlari:
-  - Çalışma meali Diyanet meali ve en az bir klasik meal ile karşılaştırılacak.
   - Tefsir notları doldurulacak (en az iki tefsir).
   - '''Lâ uksimu''daki ''lâ''nın te''kid mi, red mi olduğu tefsirlerden kontrol edilecek.'
   - Yemin edilenlerin anlamları (anahtar kelimeler) tefsirlerle karşılaştırılacak.

@@ -24,25 +24,30 @@ ayetler:
 
 # Arapça metin buraya elle yazılmaz; slayt üretiminde kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
 
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
 meal:
-  metin: >-
-    Güneşe ve kuşluk aydınlığına, onu izlediğinde aya, onu ortaya çıkardığında gündüze, onu
-    örttüğünde geceye, göğe ve onu bina edene, yere ve onu yayıp döşeyene, nefse ve onu
-    düzenleyene, sonra ona kötülüğünü ve sakınmasını ilham edene andolsun ki onu arındıran
-    kurtuluşa ermiş, onu (günahla) örten de ziyana uğramıştır.
-  kaynak: calisma_meali
+  kaynak: tr-diyanet
 
 yapi: [kasem]
 
 vurgu:
-  - Güneşe
-  - kuşluk aydınlığına
-  - aya
-  - gündüze
-  - geceye
-  - göğe ve onu bina edene
-  - yere ve onu yayıp döşeyene
-  - nefse ve onu düzenleyene
+  - meal: 'Güneşe'
+    arapca: ['91:1:1']
+  - meal: 'onun ışığına'
+    arapca: ['91:1:2']
+  - meal: 'Ardından gelmekte olan aya'
+    arapca: ['91:2:1-3']
+  - meal: 'Onu ortaya koyan gündüze'
+    arapca: ['91:3:1-3']
+  - meal: 'Onu bürüyen geceye'
+    arapca: ['91:4:1-3']
+  - meal: 'Göğe ve onu yapana'
+    arapca: ['91:5:1-3']
+  - meal: 'Yere ve onu yayana'
+    arapca: ['91:6:1-3']
+  - meal: 'Kişiye ve onu şekillendirene'
+    arapca: ['91:7:1-3']
 
 anahtar_kelimeler:
   - kelime: eş-şems ve duhâhâ
@@ -70,14 +75,13 @@ tefsir_notlari:
   - kaynak: Elmalılı Hamdi Yazır, Hak Dini Kur'an Dili
     not: null
 
-kaynaklar: [quran_ai]
+kaynaklar: [quran_ai, diyanet_meali]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-06'
+son_guncelleme: '2026-12-07'
 
 dogrulama_notlari:
-  - Çalışma meali Diyanet meali ve en az bir klasik meal ile karşılaştırılacak.
   - Tefsir notları doldurulacak (en az iki tefsir).
   - Yemin edilenlerin anlamları (anahtar kelimeler) tefsirlerle karşılaştırılacak.
   - >-

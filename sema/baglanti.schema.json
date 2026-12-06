@@ -29,7 +29,18 @@
         }
       },
       "not": { "type": "string" },
-      "metin_id": { "$ref": "ortak.schema.json#/$defs/metin_id" }
+      "metin_id": { "$ref": "ortak.schema.json#/$defs/metin_id" },
+      "aday": {
+        "type": "object",
+        "description": "Bağlantı bir keşif adayından doğduysa: adayın kimliği, yöntemi ve skoru (K-023). Yöntemlerin isabeti bundan ölçülür.",
+        "properties": {
+          "kimlik": { "$ref": "aday_karari.schema.json#/$defs/aday_kimligi" },
+          "yontem": { "type": "string", "pattern": "^[a-z_]+$" },
+          "skor": { "type": "number" }
+        },
+        "required": ["kimlik", "yontem"],
+        "additionalProperties": false
+      }
     },
     "required": ["kaynak", "hedef", "tur", "kuran", "dayanak", "guven", "onaylar"],
     "allOf": [

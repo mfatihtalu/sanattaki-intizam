@@ -100,7 +100,7 @@ ve fî, ve alâ, ve ilâ, ve hattâ, ve ledâ, ve hâzâ ve "ve'llezî", "ve'lle
 
 Bütün kartlar `taslak` durumunda:
 
-- Mealler `calisma_meali`; Diyanet mealiyle karşılaştırma notu her kartta açık.
+- Meal Diyanet İşleri Başkanlığı'nınkidir (`tr-diyanet`, K-025, K-027); vurgular Diyanet mealine göre ve Arapça karşılıklarıyla.
 - Üç tefsir notu yeri (Taberî, Râzî, Elmalılı) boş (`not: null`).
 - "Lâ uksimu" kartlarında "lâ"nın te'kid mi, red mi olduğu tefsirden kontrol edilecek.
 

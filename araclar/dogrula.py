@@ -13,6 +13,10 @@ Denetlenenler:
   * Bağlantı türü tanımlı mı, dışlanan türlerden mi, kart türleri uygun mu?
   * Bağlantı hakem onayları yeterli mi? (yasa ile yasa dışı kart arasındaki bağlantı:
     biri 'bilim', biri 'ilahiyat' veya 'risale' alanından iki onay)
+  * Kavram sözlüğü (kavramlar/*.yaml) şemaya uyuyor mu; kartların 'kavramlar' alanındaki
+    kimlikler sözlükte var mı? (K-023)
+  * Keşif adaylarına verilen kararlar (adaylar/kararlar.yaml) ve bağlantıların 'aday' alanı
+    tutarlı mı? (K-023)
 """
 from __future__ import annotations
 
@@ -79,6 +83,13 @@ class Rapor:
     baglanti_onay: dict = field(default_factory=dict)  # (konum) -> bool
     kuran: dict | None = None  # (sure, ayet) -> Arapça metin (kaynaklar/kuran-metni.yaml)
     kuran_eksik: list = field(default_factory=list)  # önbellekte olmayan (sure, ayet)
+    kavramlar: dict = field(default_factory=dict)  # kimlik -> kavram (kavramlar/*.yaml)
+    kavram_dosyasi: dict = field(default_factory=dict)  # kimlik -> dosya yolu
+    aday_kararlari: list = field(default_factory=list)  # adaylar/kararlar.yaml kayıtları
+    meal: dict | None = None  # (sure, ayet) -> Diyanet meali (kaynaklar/meal-diyanet.yaml, K-025)
+    meal_eksik: list = field(default_factory=list)
+    hadis: dict | None = None  # 'bukhari:1' -> kayıt (kaynaklar/hadis-metni.yaml, K-024)
+    hadis_eksik: list = field(default_factory=list)  # (kimlik, kart id)
 
     def hata(self, m: str) -> None:
         self.hatalar.append(m)
@@ -87,7 +98,60 @@ class Rapor:
         self.uyarilar.append(m)
 
 
+# --- Kavram sözlüğü (K-023) -------------------------------------------------
+
+# Kavram eşlemesinde kullanılabilen kart alanları ve (varsa) şemadaki izinli değerleri
+def _eslesme_degerleri() -> dict[str, set[str] | None]:
+    yasa = ortak.sema_oku("yasa.schema.json")
+    ayet = ortak.sema_oku("ayet.schema.json")
+    risale = ortak.sema_oku("risale.schema.json")
+    return {
+        "yasa.kalip": set(yasa["properties"]["etiketler"]["properties"]["kalip"]["items"]["enum"]),
+        "ayet.yapi": set(ayet["properties"]["yapi"]["items"]["enum"]),
+        "risale.kategori": set(risale["properties"]["kategori"]["enum"]),
+        "ayet.konu": None,  # serbest metin
+    }
+
+
+def kavramlari_denetle(rapor: Rapor, registry) -> None:
+    dogrulayici = Draft202012Validator(ortak.sema_oku("kavram.schema.json"), registry=registry)
+    dosyalar, yukleme_hatalari = ortak.kavram_dosyalarini_yukle()
+    for h in yukleme_hatalari:
+        rapor.hata(h)
+    izinli = _eslesme_degerleri()
+    for yol, icerik in dosyalar:
+        konum = goreli(yol)
+        hatalar = list(dogrulayici.iter_errors(icerik))
+        for h in hatalar:
+            rapor.hata(f"{konum}: {_sema_hatasi_metni(h)}")
+        if hatalar or not isinstance(icerik, dict):
+            continue
+        for kv in icerik.get("kavramlar") or []:
+            kid = kv["id"]
+            if kid in rapor.kavramlar:
+                rapor.hata(f"{konum}: kavram '{kid}' zaten tanımlı ({goreli(rapor.kavram_dosyasi[kid])})")
+                continue
+            rapor.kavramlar[kid] = kv
+            rapor.kavram_dosyasi[kid] = yol
+            for alan, degerler in (kv.get("eslesme") or {}).items():
+                gecerli = izinli.get(alan)
+                for d in degerler:
+                    if gecerli is not None and d not in gecerli:
+                        rapor.hata(f"{konum}: kavram '{kid}': '{alan}' alanında '{d}' diye bir değer yok")
+    for kid, kv in rapor.kavramlar.items():
+        for ust in kv.get("ust") or []:
+            if ust not in rapor.kavramlar:
+                rapor.hata(f"{goreli(rapor.kavram_dosyasi[kid])}: kavram '{kid}': üst kavram '{ust}' tanımlı değil")
+            elif ust == kid:
+                rapor.hata(f"{goreli(rapor.kavram_dosyasi[kid])}: kavram '{kid}' kendisinin üst kavramı olamaz")
+
+
 # --- Kart denetimleri ------------------------------------------------------
+
+def _sunnah_koleksiyonlari() -> set[str]:
+    kayit = (ortak.yaml_oku(ortak.KOK / "kaynaklar" / "korpuslar.yaml") or {}).get("korpuslar") or {}
+    return set((kayit.get("sunnah-com") or {}).get("koleksiyon_adlari") or [])
+
 
 def _ayet_araligi(kart_id: str) -> tuple[int, int] | None:
     m = re.match(r"^ayet\.[a-z0-9-]+\.(\d+)(?:-(\d+))?$", kart_id or "")
@@ -136,6 +200,11 @@ def kartlari_denetle(rapor: Rapor, registry, bib: set[str] | None, kuran) -> dic
             if isinstance(v.get(alan), dict) and not v[alan].get("en"):
                 rapor.uyari(f"{konum}: '{alan}' alanında İngilizce ('en') eksik")
 
+        # 3b) Kavramlar (K-023)
+        for kavram in v.get("kavramlar") or []:
+            if kavram not in rapor.kavramlar:
+                rapor.hata(f"{konum}: kavram '{kavram}' sözlükte yok (kavramlar/*.yaml)")
+
         # 4) Durum ve açık notlar
         notlar = v.get("dogrulama_notlari") or []
         rapor.acik_not += len(notlar)
@@ -174,9 +243,37 @@ def kartlari_denetle(rapor: Rapor, registry, bib: set[str] | None, kuran) -> dic
                         rapor.kuran_eksik.extend(eksik)
                         if eksik and v.get("durum") == "onayli":
                             rapor.hata(f"{konum}: Arapça metni önbellekte olmayan ayet(ler): {ortak.ayet_listesi(eksik)}")
-            meal_metni = (v.get("meal") or {}).get("metin") or ""
-            for sorun in ortak.vurgu_konumlari(meal_metni, v.get("vurgu") or [])[1]:
-                (rapor.uyari if "birden çok" in sorun else rapor.hata)(f"{konum}: {sorun}")
+                    if bit <= sayi and rapor.meal is not None:
+                        rapor.meal_eksik.extend((sure_no, a) for a in range(bas, bit + 1) if (sure_no, a) not in rapor.meal)
+            # Vurgular: Diyanet mealinde aynen geçmeli; Arapça kelimeler kartın ayetlerinde olmalı (K-027)
+            vurgular = ortak.vurgu_ogeleri(v.get("vurgu"))
+            meal_metni = ortak.kart_meali(v, rapor.meal)
+            if meal_metni is not None:
+                for sorun in ortak.vurgu_konumlari(meal_metni, [x["meal"] for x in vurgular])[1]:
+                    (rapor.uyari if "birden çok" in sorun else rapor.hata)(f"{konum}: {sorun}")
+            sure_no = (v.get("sure") or {}).get("numara")
+            gorulen_kelime: dict[tuple, str] = {}
+            for x in vurgular:
+                for ref in x.get("arapca") or []:
+                    coz = ortak.arapca_ref_coz(ref)
+                    if not coz:
+                        continue  # biçim şemada denetlenir
+                    s, a, k1, k2 = coz
+                    if s != sure_no or not (isinstance(bas, int) and isinstance(bit, int) and bas <= a <= bit):
+                        rapor.hata(f"{konum}: vurgu '{x['meal']}': {ref} kartın ayetlerinde değil")
+                        continue
+                    if k2 < k1:
+                        rapor.hata(f"{konum}: vurgu '{x['meal']}': {ref} aralığı ters")
+                        continue
+                    if kuran is not None and (s, a) in kuran:
+                        sayi_k = sum(1 for _, n in ortak.arapca_kelimeler(kuran[(s, a)]) if n)
+                        if k2 > sayi_k:
+                            rapor.hata(f"{konum}: vurgu '{x['meal']}': {s}:{a} ayetinde {sayi_k} kelime var ({ref})")
+                    for k in range(k1, k2 + 1):
+                        if (s, a, k) in gorulen_kelime and gorulen_kelime[(s, a, k)] != x["meal"]:
+                            rapor.hata(f"{konum}: {s}:{a}:{k} kelimesi iki vurguda: "
+                                       f"'{gorulen_kelime[(s, a, k)]}' ve '{x['meal']}'")
+                        gorulen_kelime[(s, a, k)] = x["meal"]
             dolu = sum(1 for t in v.get("tefsir_notlari") or [] if t.get("not"))
             if v.get("durum") in ("incelemede", "onayli") and dolu < 2:
                 rapor.hata(f"{konum}: incelemeye/onaya gönderilmeden önce en az iki tefsir notu doldurulmalı (dolu: {dolu})")
@@ -208,6 +305,15 @@ def kartlari_denetle(rapor: Rapor, registry, bib: set[str] | None, kuran) -> dic
                 rapor.hata(f"{konum}: 'onayli' mucize kartında Risale'deki bölüm ve baskı bilgisi zorunlu")
 
             rivayetler = v.get("rivayetler") or []
+            # sunnah.com kimlikleri (K-024)
+            for ref in ortak.hadis_atiflari(kart):
+                koleksiyon = ref.split(":", 1)[0]
+                if koleksiyon not in _sunnah_koleksiyonlari():
+                    rapor.hata(f"{konum}: '{ref}': sunnah.com'da '{koleksiyon}' diye bir koleksiyon yok")
+                elif rapor.hadis is not None and ref not in rapor.hadis:
+                    rapor.hadis_eksik.append((ref, kid))
+                    if onayli:
+                        rapor.hata(f"{konum}: '{ref}' hadis önbelleğinde yok (python araclar/hadis_al.py)")
             if ry.get("eser") == "19_mektup" and not rivayetler:
                 rapor.uyari(f"{konum}: 19. Mektup'un andığı rivayetleri ve râvileri 'rivayetler' alanına işleyin")
             if any(r.get("sihhat") == "belirlenmedi" for r in rivayetler) and onayli:
@@ -296,6 +402,23 @@ def baglantilari_denetle(rapor: Rapor, registry, kimlikler: dict[str, Kart]) -> 
             zorunlu = tanim.get("kuran_zorunlu")
             if zorunlu and veri.get("kuran") != zorunlu:
                 rapor.hata(f"{b.konum}: '{tur}' bağlantısı yalnızca '{zorunlu}' dayanağıyla kurulabilir")
+            izinli = tanim.get("kuran_izinli")
+            if izinli and veri.get("kuran") not in izinli:
+                rapor.hata(f"{b.konum}: '{tur}' bağlantısı yalnızca {' veya '.join(izinli)} dayanağıyla kurulabilir")
+            # Ayet → mucize: mucize kartının Kur'an atıflarıyla tutarlılık (K-026)
+            if tur == "anlatir":
+                ayet_k, mucize_k = kimlikler[k].veri, kimlikler[hd].veri
+                s = (ayet_k.get("sure") or {}).get("numara")
+                ay = ayet_k.get("ayetler") or {}
+                kapsam = {(s, a) for a in range(ay.get("baslangic") or 0, (ay.get("bitis") or -1) + 1)}
+                atif = set()
+                for x in mucize_k.get("kuran_atiflari") or []:
+                    parca = str(x.get("ayet", "")).split("-")
+                    if all(p.isdigit() for p in parca):
+                        atif |= {(x.get("sure"), a) for a in range(int(parca[0]), int(parca[-1]) + 1)}
+                if not kapsam & atif:
+                    rapor.uyari(f"{b.konum}: '{hd}' kartının kuran_atiflari alanında '{k}' kartının ayetleri yok; "
+                                "atfı mucize kartına da ekleyin")
             # Risale metnine dayanan bağlantıda cümle kimliği (K-016)
             if (veri.get("kuran") == "kaynak_metin" and "risale" in (tur_k, tur_h)
                     and not veri.get("metin_id")):
@@ -310,6 +433,51 @@ def baglantilari_denetle(rapor: Rapor, registry, kimlikler: dict[str, Kart]) -> 
 
             alanlar = {o.get("alan") for o in veri.get("onaylar") or []}
             rapor.baglanti_onay[b.konum] = _onay_yeterli(_gereken_onay(tur_k, tur_h), alanlar)
+
+            # Keşif adayından doğan bağlantı (K-023)
+            aday = veri.get("aday") or {}
+            if aday.get("kimlik"):
+                yontem, cift = aday["kimlik"].split(":", 1)
+                if cift != "~".join(sorted((k, hd))):
+                    rapor.hata(f"{b.konum}: aday kimliği '{aday['kimlik']}' bu bağlantının kartlarına ait değil")
+                if aday.get("yontem") != yontem:
+                    rapor.hata(f"{b.konum}: aday yöntemi '{aday.get('yontem')}', kimlikteki '{yontem}' ile uyuşmuyor")
+
+
+def aday_kararlarini_denetle(rapor: Rapor, registry, kimlikler: dict[str, Kart]) -> None:
+    yol = ortak.ADAY_KARARLARI
+    if not yol.exists():
+        return
+    try:
+        icerik = ortak.yaml_oku(yol)
+    except Exception as h:
+        rapor.hata(f"{goreli(yol)}: YAML okunamadı: {h}")
+        return
+    dogrulayici = Draft202012Validator(ortak.sema_oku("aday_karari.schema.json"), registry=registry)
+    hatalar = list(dogrulayici.iter_errors(icerik))
+    for h in hatalar:
+        rapor.hata(f"{goreli(yol)}: {_sema_hatasi_metni(h)}")
+    if hatalar:
+        return
+    bagli = {"~".join(sorted((b.veri.get("kaynak"), b.veri.get("hedef"))))
+             for b in rapor.baglantilar if b.veri.get("kaynak") and b.veri.get("hedef")}
+    kabul = {(b.veri.get("aday") or {}).get("kimlik") for b in rapor.baglantilar}
+    gorulen: set[str] = set()
+    for sira, karar in enumerate(icerik.get("kararlar") or []):
+        konum = f"{goreli(yol)} #{sira + 1}"
+        aday = karar["aday"]
+        if aday in gorulen:
+            rapor.hata(f"{konum}: '{aday}' için zaten bir karar var")
+        gorulen.add(aday)
+        cift = aday.split(":", 1)[1]
+        for kart_id in cift.split("~"):
+            if kart_id not in kimlikler:
+                rapor.uyari(f"{konum}: '{kart_id}' id'li kart artık yok; karar yalnız kayıt olarak duruyor")
+        if aday in kabul:
+            rapor.hata(f"{konum}: '{aday}' hem {karar['karar']} hem bir bağlantının 'aday' alanında")
+        elif karar["karar"] == "reddedildi" and cift in bagli:
+            rapor.uyari(f"{konum}: reddedilen adayın kartları arasında başka bir bağlantı var ({cift})")
+        rapor.aday_kararlari.append(karar)
 
 
 # --- Ana akış ---------------------------------------------------------------
@@ -327,13 +495,35 @@ def dogrula() -> Rapor:
         kuran = None
         rapor.hata(f"Kur'an metni önbelleği okunamadı: {h}")
     rapor.kuran = kuran
+    for ad, yukle, alan in (("Diyanet meali", ortak.meal_yukle, "meal"), ("hadis", ortak.hadis_metni_yukle, "hadis")):
+        try:
+            veri, _ = yukle()
+            setattr(rapor, alan, veri)
+            if veri is None:
+                rapor.uyari(f"{ad} önbelleği bulunamadı")
+        except ValueError as h:
+            rapor.hata(f"{ad} önbelleği okunamadı: {h}")
+    kavramlari_denetle(rapor, registry)
     kimlikler = kartlari_denetle(rapor, registry, bib, kuran)
     baglantilari_denetle(rapor, registry, kimlikler)
+    aday_kararlarini_denetle(rapor, registry, kimlikler)
     if rapor.kuran_eksik:
         rapor.uyari(
             f"Kur'an metni önbelleğinde {len(set(rapor.kuran_eksik))} ayet eksik; bu ayetlerin slaytında "
             f"Arapça metin çıkmaz. Claude, quran.ai fetch_quran (ar-uthmani-hafs) ile alıp {yol} "
             f"dosyasına eklemeli: {ortak.ayet_listesi(rapor.kuran_eksik)}"
+        )
+    if rapor.meal_eksik:
+        rapor.uyari(
+            f"Diyanet meali önbelleğinde {len(set(rapor.meal_eksik))} ayet eksik. Claude, quran.ai "
+            f"fetch_translation (tr-diyanet) ile alıp {ortak.goreli(ortak.MEAL_DIYANET)} dosyasına olduğu gibi "
+            f"eklemeli: {ortak.ayet_listesi(rapor.meal_eksik)}"
+        )
+    if rapor.hadis_eksik:
+        rapor.uyari(
+            f"Hadis önbelleğinde {len({r for r, _ in rapor.hadis_eksik})} hadis eksik: "
+            + ", ".join(sorted({r for r, _ in rapor.hadis_eksik}))
+            + ". Almak için: SUNNAH_API_KEY=... python araclar/hadis_al.py"
         )
     return rapor
 
@@ -343,12 +533,15 @@ def raporu_yazdir(rapor: Rapor) -> None:
     durum_say = Counter(k.durum for k in rapor.kartlar)
     onayli_bag = sum(1 for v in rapor.baglanti_onay.values() if v)
 
-    print("Nizam Atlası — doğrulama raporu")
+    print("Sanattaki İntizam — doğrulama raporu")
     print("=" * 40)
     print(f"Kartlar      : {len(rapor.kartlar)}  (" + ", ".join(f"{t} {tur_say.get(t, 0)}" for t in ortak.KART_TURLERI) + ")")
     print(f"Durum        : " + ", ".join(f"{d} {durum_say.get(d, 0)}" for d in ortak.DURUM_SIRASI))
     print(f"Açık not     : {rapor.acik_not}")
     print(f"Bağlantılar  : {len(rapor.baglantilar)}  (hakem onayı tamam {onayli_bag}, bekleyen {len(rapor.baglanti_onay) - onayli_bag})")
+    etiketli = sum(1 for k in rapor.kartlar if k.veri.get("kavramlar"))
+    print(f"Kavramlar    : {len(rapor.kavramlar)}  (kavramlar alanı dolu kart: {etiketli})")
+    print(f"Aday kararı  : {len(rapor.aday_kararlari)}")
     print()
     if rapor.hatalar:
         print(f"HATALAR ({len(rapor.hatalar)})")

@@ -23,19 +23,22 @@ ayetler:
 
 # Arapça metin buraya elle yazılmaz; slayt üretiminde kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
 
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
 meal:
-  metin: >-
-    İncire ve zeytine, Sînâ dağına ve bu güvenli beldeye andolsun ki biz insanı en güzel biçimde
-    yarattık.
-  kaynak: calisma_meali
+  kaynak: tr-diyanet
 
 yapi: [kasem]
 
 vurgu:
-  - İncire
-  - zeytine
-  - Sînâ dağına
-  - bu güvenli beldeye
+  - meal: 'İncir'
+    arapca: ['95:1:1']
+  - meal: 'zeytine'
+    arapca: ['95:1:2']
+  - meal: 'Sina dağına'
+    arapca: ['95:2:1-2']
+  - meal: 'bu güvenli Mekke şehrine'
+    arapca: ['95:3:1-3']
 
 anahtar_kelimeler:
   - kelime: et-tîn
@@ -57,14 +60,13 @@ tefsir_notlari:
   - kaynak: Elmalılı Hamdi Yazır, Hak Dini Kur'an Dili
     not: null
 
-kaynaklar: [quran_ai]
+kaynaklar: [quran_ai, diyanet_meali]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-06'
+son_guncelleme: '2026-12-07'
 
 dogrulama_notlari:
-  - Çalışma meali Diyanet meali ve en az bir klasik meal ile karşılaştırılacak.
   - Tefsir notları doldurulacak (en az iki tefsir).
   - Yemin edilenlerin anlamları (anahtar kelimeler) tefsirlerle karşılaştırılacak.
   - >-

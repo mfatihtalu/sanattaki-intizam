@@ -44,7 +44,12 @@
           "eser": { "type": "string" },
           "yer": { "type": "string", "description": "Kitap/bab/hadis no." },
           "sihhat": { "enum": ["sahih", "hasen", "zayif", "mevzu", "belirlenmedi"] },
-          "degerlendiren": { "type": ["string", "null"] }
+          "degerlendiren": { "type": ["string", "null"] },
+          "sunnah": {
+            "type": ["string", "null"],
+            "pattern": "^[a-z0-9]+:[0-9A-Za-z.]+$",
+            "description": "sunnah.com kimliği (koleksiyon:numara, ör. bukhari:3583). Metin ve dereceler kaynaklar/hadis-metni.yaml önbelleğinden gelir (K-024)."
+          }
         },
         "required": ["eser", "yer", "sihhat"],
         "additionalProperties": false
@@ -68,6 +73,7 @@
       "additionalProperties": false
     },
     "kaynaklar": { "$ref": "ortak.schema.json#/$defs/kaynak_listesi" },
+    "kavramlar": { "$ref": "ortak.schema.json#/$defs/kavram_listesi" },
     "tefekkur_notu": { "$ref": "ortak.schema.json#/$defs/tefekkur_notu" },
     "durum": { "$ref": "ortak.schema.json#/$defs/durum" },
     "sorumlu": { "type": "string" },

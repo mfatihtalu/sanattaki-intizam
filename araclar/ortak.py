@@ -20,6 +20,8 @@ KART_DIZINI = KOK / "kartlar"
 BAGLANTI_DIZINI = KOK / "baglantilar"
 KAYNAKCA = KOK / "kaynaklar" / "kaynakca.bib"
 BAGLANTI_TURLERI = SEMA_DIZINI / "baglanti_turleri.yaml"
+KAVRAM_DIZINI = KOK / "kavramlar"
+ADAY_KARARLARI = KOK / "adaylar" / "kararlar.yaml"
 
 KART_TURLERI = ("yasa", "ayet", "mucize", "risale")
 DURUM_SIRASI = {"taslak": 0, "incelemede": 1, "onayli": 2}
@@ -128,6 +130,19 @@ def baglantilari_yukle() -> tuple[list[tuple[Path, object]], list[str]]:
     return dosyalar, hatalar
 
 
+def kavram_dosyalarini_yukle() -> tuple[list[tuple[Path, object]], list[str]]:
+    """kavramlar/*.yaml dosyalarını ham hâliyle döndürür (şema doğrulaması dogrula.py'de)."""
+    dosyalar: list[tuple[Path, object]] = []
+    hatalar: list[str] = []
+    if KAVRAM_DIZINI.exists():
+        for yol in sorted(list(KAVRAM_DIZINI.glob("*.yaml")) + list(KAVRAM_DIZINI.glob("*.yml"))):
+            try:
+                dosyalar.append((yol, yaml_oku(yol)))
+            except yaml.YAMLError as e:
+                hatalar.append(f"{goreli(yol)}: YAML okunamadı: {e}")
+    return dosyalar, hatalar
+
+
 def sema_oku(ad: str) -> dict:
     with open(SEMA_DIZINI / ad, encoding="utf-8") as f:
         return json.load(f)
@@ -196,6 +211,7 @@ AYET_SAYILARI = (
 # --- Kur'an metni önbelleği (quran.ai, K-017) -------------------------------
 
 KURAN_METNI = KOK / "kaynaklar" / "kuran-metni.yaml"
+MEAL_DIYANET = KOK / "kaynaklar" / "meal-diyanet.yaml"
 _YALNIZ_ARAPCA = re.compile(r"^[؀-ۿݐ-ݿࢠ-ࣿﭐ-﷿ﹰ-﻿ ]+$")
 
 
@@ -205,7 +221,16 @@ def kuran_metni_yukle(yol: Path | None = None) -> tuple[dict[tuple[int, int], st
     Metin quran.ai bağlayıcısından (fetch_quran, ar-uthmani-hafs) Claude tarafından olduğu gibi
     aktarılır; burada değiştirilmez. Dönüş: ({(sure, ayet): metin}, üst bilgi). Dosya yoksa
     (None, {}). Anahtar, ayet numarası veya metin bozuksa ValueError."""
-    yol = yol or KURAN_METNI
+    return ayet_onbellegi_yukle(yol or KURAN_METNI, arapca=True)
+
+
+def meal_yukle(yol: Path | None = None) -> tuple[dict[tuple[int, int], str] | None, dict]:
+    """Ayet kartlarının Diyanet meali: kaynaklar/meal-diyanet.yaml (quran.ai, tr-diyanet; K-025).
+    Dönüş ve hatalar kuran_metni_yukle gibidir."""
+    return ayet_onbellegi_yukle(yol or MEAL_DIYANET, arapca=False)
+
+
+def ayet_onbellegi_yukle(yol: Path, arapca: bool) -> tuple[dict[tuple[int, int], str] | None, dict]:
     if not yol.exists():
         return None, {}
     veri = yaml_oku(yol) or {}
@@ -220,8 +245,11 @@ def kuran_metni_yukle(yol: Path | None = None) -> tuple[dict[tuple[int, int], st
         if not (1 <= sure <= 114 and 1 <= ayet <= AYET_SAYILARI[sure - 1]):
             sorunlar.append(f"'{anahtar}': böyle bir ayet yok")
             continue
-        if not isinstance(deger, str) or not _YALNIZ_ARAPCA.match(deger):
-            sorunlar.append(f"'{anahtar}': metin boş veya Arapça dışı karakter içeriyor")
+        if not isinstance(deger, str) or not deger.strip():
+            sorunlar.append(f"'{anahtar}': metin boş")
+            continue
+        if arapca and not _YALNIZ_ARAPCA.match(deger):
+            sorunlar.append(f"'{anahtar}': metin Arapça dışı karakter içeriyor")
             continue
         metin[(sure, ayet)] = deger
     for alan in ("kaynak", "baski"):
@@ -230,6 +258,111 @@ def kuran_metni_yukle(yol: Path | None = None) -> tuple[dict[tuple[int, int], st
     if sorunlar:
         raise ValueError(f"{goreli(yol)}: " + "; ".join(sorunlar))
     return metin, ust
+
+
+def aralik_metni(metinler: list[str]) -> str:
+    """Bir ayet aralığının metinlerini birleştirir; art arda gelen aynı metin (birden çok ayeti
+    tek cümleyle çeviren meallerde) bir kez yazılır."""
+    sonuc: list[str] = []
+    for m in metinler:
+        if not sonuc or sonuc[-1] != m:
+            sonuc.append(m)
+    return " ".join(sonuc)
+
+
+def kart_meali(veri: dict, meal: dict | None) -> str | None:
+    """Ayet kartının meali: Diyanet önbelleğinden (K-025, K-027), kartın ayet aralığı için.
+    Önbellek yoksa veya bir ayet eksikse None."""
+    sure = (veri.get("sure") or {}).get("numara")
+    ay = veri.get("ayetler") or {}
+    bas, son = ay.get("baslangic"), ay.get("bitis")
+    if meal is None or not all(isinstance(x, int) for x in (sure, bas, son)):
+        return None
+    parcalar = [meal.get((sure, a)) for a in range(bas, son + 1)]
+    return None if None in parcalar else aralik_metni(parcalar)
+
+
+# --- Arapça kelimeler ve vurgular (K-027) -------------------------------------
+
+_ARAP_HARF = re.compile("[\u0621-\u064A\u0671-\u06D3]")
+_ARAPCA_REF = re.compile(r"^(\d+):(\d+):(\d+)(?:-(\d+))?$")
+
+
+def arapca_kelimeler(metin: str) -> list[tuple[str, int | None]]:
+    """Ayet metnini boşluklardan böler: [(parça, kelime no)]. Harf içermeyen parçalar (durak ve
+    secde işaretleri) sayılmaz, kelime no'ları None olur. Metin değiştirilmez."""
+    sonuc, no = [], 0
+    for parca in metin.split():
+        if _ARAP_HARF.search(parca):
+            no += 1
+            sonuc.append((parca, no))
+        else:
+            sonuc.append((parca, None))
+    return sonuc
+
+
+def arapca_ref_coz(ref: str) -> tuple[int, int, int, int] | None:
+    """'51:1:1-2' → (51, 1, 1, 2); '95:1:1' → (95, 1, 1, 1)."""
+    m = _ARAPCA_REF.match(str(ref))
+    if not m:
+        return None
+    s, a, k1 = int(m.group(1)), int(m.group(2)), int(m.group(3))
+    return s, a, k1, int(m.group(4) or k1)
+
+
+def vurgu_ogeleri(vurgu: list | None) -> list[dict]:
+    """Kartın 'vurgu' listesi: [{'meal': ifade, 'arapca': [ref, ...]}] (eski düz metin de olur)."""
+    return [v if isinstance(v, dict) else {"meal": str(v)} for v in vurgu or []]
+
+
+def arapca_renkleri(vurgu: list | None) -> dict[tuple[int, int, int], int]:
+    """(sure, ayet, kelime) → vurgunun sırası (renk). Çakışmada ilk vurgu kazanır."""
+    renk: dict[tuple[int, int, int], int] = {}
+    for i, v in enumerate(vurgu_ogeleri(vurgu)):
+        for ref in v.get("arapca") or []:
+            coz = arapca_ref_coz(ref)
+            if coz:
+                s, a, k1, k2 = coz
+                for k in range(k1, k2 + 1):
+                    renk.setdefault((s, a, k), i)
+    return renk
+
+
+# --- Hadis önbelleği (sunnah.com, K-024) -------------------------------------
+
+HADIS_METNI = KOK / "kaynaklar" / "hadis-metni.yaml"
+SUNNAH_REF = re.compile(r"^([a-z0-9]+):([0-9A-Za-z.]+)$")
+
+
+def hadis_metni_yukle(yol: Path | None = None) -> tuple[dict[str, dict] | None, dict]:
+    """Kartların andığı hadisler: kaynaklar/hadis-metni.yaml. Metin sunnah.com API'sinden
+    araclar/hadis_al.py ile olduğu gibi aktarılır; elle yazılmaz. Dönüş: ({'bukhari:1': kayıt},
+    üst bilgi). Dosya yoksa (None, {})."""
+    yol = yol or HADIS_METNI
+    if not yol.exists():
+        return None, {}
+    veri = yaml_oku(yol) or {}
+    ust = {k: v for k, v in veri.items() if k != "hadisler"}
+    sorunlar, hadisler = [], {}
+    for ref, kayit in (veri.get("hadisler") or {}).items():
+        if not SUNNAH_REF.match(str(ref)) or not isinstance(kayit, dict):
+            sorunlar.append(f"geçersiz kayıt '{ref}' (beklenen 'koleksiyon:numara')")
+            continue
+        if not (kayit.get("arapca") or kayit.get("ingilizce")):
+            sorunlar.append(f"'{ref}': metin yok")
+            continue
+        hadisler[str(ref)] = kayit
+    if not ust.get("kaynak"):
+        sorunlar.append("üst bilgide 'kaynak' eksik")
+    if sorunlar:
+        raise ValueError(f"{goreli(yol)}: " + "; ".join(sorunlar))
+    return hadisler, ust
+
+
+def hadis_atiflari(kart: "Kart") -> list[str]:
+    """Kartın andığı hadislerin sunnah.com kimlikleri (mucize kartının 'rivayetler[].sunnah')."""
+    return [r["sunnah"] for r in kart.veri.get("rivayetler") or []
+            if isinstance(r, dict) and isinstance(r.get("sunnah"), str)]
 
 
 def ayet_listesi(ayetler: list[tuple[int, int]]) -> str:

@@ -62,6 +62,17 @@ turler:
     hedef_turleri: [yasa]
     yonlu: true
 
+  anlatir:
+    aciklama: >-
+      Ayet, hedefteki mucizeyi anlatır ya da ona işaret eder (ör. Sebe 12 → Hz. Süleyman'ın rüzgârla
+      yolculuğu). Ayet mucizeyi açıkça anlatıyorsa kuran: kaynak_metin; ayetin o mucizeye işaret
+      ettiğini tefsir söylüyorsa klasik_tefsir (dayanakta eser ve baskı kimliği, ör. ar-tabari).
+      Ekip yorumuyla kurulamaz. Mucize kartının kuran_atiflari alanıyla tutarlı olmalı (K-026).
+    kaynak_turleri: [ayet]
+    hedef_turleri: [mucize]
+    yonlu: true
+    kuran_izinli: [kaynak_metin, klasik_tefsir]
+
 # Bilerek dışarıda bırakılan türler. Doğrulayıcı bunları hata olarak reddeder.
 dislanan_turler:
   ispatlar: >-

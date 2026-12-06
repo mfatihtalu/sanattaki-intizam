@@ -23,17 +23,18 @@ ayetler:
 
 # Arapça metin buraya elle yazılmaz; slayt üretiminde kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
 
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
 meal:
-  metin: >-
-    Nûn. Kaleme ve (onunla) satır satır yazdıklarına andolsun ki sen, Rabbinin nimeti sayesinde,
-    bir mecnun değilsin.
-  kaynak: calisma_meali
+  kaynak: tr-diyanet
 
 yapi: [kasem]
 
 vurgu:
-  - Kaleme
-  - (onunla) satır satır yazdıklarına
+  - meal: 'kalem'
+    arapca: ['68:1:2']
+  - meal: 'onunla yazılanlara'
+    arapca: ['68:1:3-4']
 
 anahtar_kelimeler:
   - kelime: el-kalem
@@ -51,12 +52,11 @@ tefsir_notlari:
   - kaynak: Elmalılı Hamdi Yazır, Hak Dini Kur'an Dili
     not: null
 
-kaynaklar: [quran_ai]
+kaynaklar: [quran_ai, diyanet_meali]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-06'
+son_guncelleme: '2026-12-07'
 
 dogrulama_notlari:
-  - Çalışma meali Diyanet meali ve en az bir klasik meal ile karşılaştırılacak.
   - Tefsir notları doldurulacak (en az iki tefsir).

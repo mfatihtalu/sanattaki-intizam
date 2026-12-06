@@ -46,6 +46,12 @@
       "pattern": "^[a-z0-9-]+(/[a-z0-9-]+)+(\\.\\.[a-z0-9/-]+)?$",
       "description": "Risale-i Nur eklentisinin (e-Risale) değişmeyen cümle kimliği veya aralığı: 'sozler/29/.../c011' ya da 'sozler/20/.../c016..c022'. Alıntı her zaman yeniden doğrulanabilsin diye (K-016)."
     },
+    "kavram_listesi": {
+      "type": "array",
+      "description": "Kartın bağlandığı kavramlar (kavramlar/*.yaml içindeki kimlikler). Bilgi çizgesinde kartları ortak kavram düğümleri üzerinden birbirine bağlar (K-023).",
+      "items": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+      "uniqueItems": true
+    },
     "dogrulama_notlari": {
       "type": "array",
       "description": "Kapatılmamış doğrulama işleri. Liste boşalmadan kart 'onayli' yapılamaz.",

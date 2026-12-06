@@ -48,16 +48,16 @@ Ayarlardan sonra PowerShell ve VS Code'u kapatıp yeniden açın.
 
 **İlk kurulumu bir kişi yapar:**
 
-1. GitHub'da **özel (private)** bir depo açın: `nizam-atlasi`. *Settings → Collaborators* bölümünden diğer kişiyi ekleyin.
-2. Başlangıç paketini (zip) bilgisayarınızda bir çalışma klasörüne açın, ör. `C:\Calisma\nizam-atlasi`.
+1. GitHub'da **özel (private)** bir depo açın: `sanattaki-intizam`. *Settings → Collaborators* bölümünden diğer kişiyi ekleyin.
+2. Başlangıç paketini (zip) bilgisayarınızda bir çalışma klasörüne açın, ör. `C:\Calisma\sanattaki-intizam`.
 3. PowerShell'de:
 
 ```powershell
-cd C:\Calisma\nizam-atlasi
+cd C:\Calisma\sanattaki-intizam
 git init -b main
 git add .
 git commit -m "Başlangıç: şemalar, örnek kartlar, araçlar"
-git remote add origin https://github.com/<kullanici>/nizam-atlasi.git
+git remote add origin https://github.com/<kullanici>/sanattaki-intizam.git
 git push -u origin main      # ilk seferde GitHub girişi için tarayıcı açılır
 ```
 
@@ -65,13 +65,17 @@ git push -u origin main      # ilk seferde GitHub girişi için tarayıcı açı
 
 ```powershell
 cd C:\Calisma
-git clone https://github.com/<kullanici>/nizam-atlasi.git
+git clone https://github.com/<kullanici>/sanattaki-intizam.git
 ```
+
+> Depo eskiden `nizam-atlasi` adını taşıyordu (K-029). Eski adla klonlanmış bir kopyada (kendi
+> bilgisayarınızda veya sunucuda) adresi bir kez güncelleyin; klasörün adı değişmese de olur:
+> `git remote set-url origin https://github.com/mfatihtalu/sanattaki-intizam`
 
 **Python ortamı** (ikiniz de, bir kez; "Miniforge Prompt" içinde):
 
 ```powershell
-cd C:\Calisma\nizam-atlasi
+cd C:\Calisma\sanattaki-intizam
 conda env create -f environment.yml
 conda activate nizam
 python araclar\dogrula.py
@@ -83,7 +87,7 @@ Ayet kartlarının Arapça metni depodaki `kaynaklar\kuran-metni.yaml` dosyasın
 
 ### 1.5 VS Code
 
-1. *File → Open Folder* → `C:\Calisma\nizam-atlasi`
+1. *File → Open Folder* → `C:\Calisma\sanattaki-intizam`
 2. Sağ altta önerilen eklentileri kurun (**YAML**, **Python**, **Quarto**).
 3. *Python: Select Interpreter* → `nizam` conda ortamı.
 
@@ -118,7 +122,7 @@ quarto render ciktilar\slaytlar.qmd
 ## 2. GitHub ayarları
 
 - **Otomatik doğrulama** kendiliğinden çalışır (`.github/workflows/dogrula.yml`): her gönderimde ve her birleştirme isteğinde kartlar denetlenir, hata varsa istek kırmızı görünür.
-- **Slaytlar web'de** (`.github/workflows/slaytlar.yml`, K-020): `main`'e her birleştirmede GitHub slaytları derler ve **https://mfatihtalu.github.io/nizam-atlasi/** adresinde yayınlar; birkaç dakika sürer. Birleştirme isteklerinde yalnız derlenir (yayınlanmaz); önizleme, isteğin **Checks** sekmesinden **Slaytlar** çalıştırmasının **Artifacts** bölümünden indirilebilir. Yayını elle yenilemek için **Actions → Slaytlar → Run workflow**.
+- **Slaytlar web'de** (`.github/workflows/slaytlar.yml`, K-020): `main`'e her birleştirmede GitHub slaytları derler ve **https://mfatihtalu.github.io/sanattaki-intizam/** adresinde yayınlar; birkaç dakika sürer. Birleştirme isteklerinde yalnız derlenir (yayınlanmaz); önizleme, isteğin **Checks** sekmesinden **Slaytlar** çalıştırmasının **Artifacts** bölümünden indirilebilir. Yayını elle yenilemek için **Actions → Slaytlar → Run workflow**.
 - **Bir kerelik ayar:** depo herkese açık olmalı (*Settings → General → Danger Zone → Change visibility → Public*) ve Pages açılmalı (*Settings → Pages → Build and deployment → Source: **GitHub Actions***). Depo herkese açık olduğu için içine giren her şey (geçmiş dahil) görünür: telifli metin (tefsir PDF'leri, kitap taramaları), parola veya kişisel veri depoya konmaz.
 - **İsteğe bağlı koruma:** *Settings → Branches* altından `main` dalı için "doğrudan gönderim yerine birleştirme isteği zorunlu" ve "doğrulama geçmeden birleştirme yok" kuralları konabilir. Özel depolarda bu özellik ücretli plan gerektirebilir; GitHub Education akademisyenlere bazı ücretli özellikleri ücretsiz sunuyor, başvurmaya değer.
 
@@ -153,17 +157,25 @@ Her biriniz **kendi kullanıcı hesabınızla** uzak masaüstüyle bağlanırsı
 [Environment]::SetEnvironmentVariable("NIZAM_VERI", "D:\nizam\veri", "Machine")
 ```
 
+sunnah.com API anahtarı (K-024) gelince her kullanıcı kendi hesabına tanımlar; anahtar depoya, betiklere veya ortak klasöre yazılmaz:
+
+```powershell
+[Environment]::SetEnvironmentVariable("SUNNAH_API_KEY", "<anahtar>", "User")
+```
+
 ### 3.3 Klasör düzeni
 
 ```
 D:\nizam\
 ├── veri\                  ← ortak ham veri (git'e girmez)
-│   ├── qac\               ← Quranic Arabic Corpus
+│   ├── korpus\            ← korpus kaydındaki kaynaklar (araclar\korpus_indir.py; K-022)
+│   │   ├── tanzil-uthmani\    ← kendiliğinden iner
+│   │   └── qac-morfoloji\     ← Quranic Arabic Corpus: bir kez elle indirilip konur
 │   ├── risale\            ← Külliyat metni
 │   ├── pdf\               ← tefsirler, makaleler
 │   └── uretilen\          ← sunucu işlerinin büyük çıktıları
-├── danisman\nizam-atlasi\ ← danışmanın sunucudaki kopyası
-└── ogrenci\nizam-atlasi\  ← öğrencinin sunucudaki kopyası
+├── danisman\sanattaki-intizam\ ← danışmanın sunucudaki kopyası
+└── ogrenci\sanattaki-intizam\  ← öğrencinin sunucudaki kopyası
 ```
 
 `D:\nizam\veri` klasörüne ikinize de okuma-yazma izni verin (klasör → Özellikler → Güvenlik).

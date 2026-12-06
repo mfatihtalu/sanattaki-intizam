@@ -53,6 +53,7 @@
     "gorsel": { "type": "string", "description": "gorseller/ altındaki dosya yolu." },
     "simulasyon": { "type": "string", "description": "Yerel yol veya bağlantı (ör. PhET)." },
     "kaynaklar": { "$ref": "ortak.schema.json#/$defs/kaynak_listesi" },
+    "kavramlar": { "$ref": "ortak.schema.json#/$defs/kavram_listesi" },
     "tefekkur_notu": { "$ref": "ortak.schema.json#/$defs/tefekkur_notu" },
     "durum": { "$ref": "ortak.schema.json#/$defs/durum" },
     "sorumlu": { "type": "string" },

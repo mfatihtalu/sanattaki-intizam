@@ -23,20 +23,24 @@ ayetler:
 
 # Arapça metin buraya elle yazılmaz; slayt üretiminde kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
 
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
 meal:
-  metin: >-
-    (Canları) şiddetle söküp çıkaranlara, kolaylıkla çekip alanlara, yüzdükçe yüzenlere,
-    yarıştıkça öne geçenlere ve işi düzenleyenlere andolsun.
-  kaynak: calisma_meali
+  kaynak: tr-diyanet
 
 yapi: [kasem]
 
 vurgu:
-  - (Canları) şiddetle söküp çıkaranlara
-  - kolaylıkla çekip alanlara
-  - yüzdükçe yüzenlere
-  - yarıştıkça öne geçenlere
-  - işi düzenleyenlere
+  - meal: 'Canları boğarcasına şiddetle çekip alanlara'
+    arapca: ['79:1:1-2']
+  - meal: 'Canları kolaylıkla alanlara'
+    arapca: ['79:2:1-2']
+  - meal: 'Yüzüp yüzüp gidenlere'
+    arapca: ['79:3:1-2']
+  - meal: 'Yarıştıkça yarışan'
+    arapca: ['79:4:1-2']
+  - meal: 'işleri yöneten meleklere'
+    arapca: ['79:5:1-2']
 
 anahtar_kelimeler:
   - kelime: en-nâziât
@@ -60,14 +64,13 @@ tefsir_notlari:
   - kaynak: Elmalılı Hamdi Yazır, Hak Dini Kur'an Dili
     not: null
 
-kaynaklar: [quran_ai]
+kaynaklar: [quran_ai, diyanet_meali]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-06'
+son_guncelleme: '2026-12-07'
 
 dogrulama_notlari:
-  - Çalışma meali Diyanet meali ve en az bir klasik meal ile karşılaştırılacak.
   - Tefsir notları doldurulacak (en az iki tefsir).
   - Yemin edilenlerin anlamları (anahtar kelimeler) tefsirlerle karşılaştırılacak.
   - >-

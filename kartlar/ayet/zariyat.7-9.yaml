@@ -23,16 +23,16 @@ ayetler:
 
 # Arapça metin buraya elle yazılmaz; slayt üretiminde kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
 
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
 meal:
-  metin: >-
-    Yollarla (örgülerle) dolu göğe andolsun ki siz birbirini tutmayan bir söz içindesiniz. Ondan
-    (haktan) çevrilen çevrilir.
-  kaynak: calisma_meali
+  kaynak: tr-diyanet
 
 yapi: [kasem]
 
 vurgu:
-  - Yollarla (örgülerle) dolu göğe
+  - meal: 'İçinde yörüngeler bulunan göğe'
+    arapca: ['51:7:1-3']
 
 anahtar_kelimeler:
   - kelime: es-semâ zâtü'l-hubük
@@ -48,14 +48,13 @@ tefsir_notlari:
   - kaynak: Elmalılı Hamdi Yazır, Hak Dini Kur'an Dili
     not: null
 
-kaynaklar: [quran_ai]
+kaynaklar: [quran_ai, diyanet_meali]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-06'
+son_guncelleme: '2026-12-07'
 
 dogrulama_notlari:
-  - Çalışma meali Diyanet meali ve en az bir klasik meal ile karşılaştırılacak.
   - Tefsir notları doldurulacak (en az iki tefsir).
   - Yemin edilenlerin anlamları (anahtar kelimeler) tefsirlerle karşılaştırılacak.
   - '''Hubük'' kelimesinin yol, örgü ve güzellik anlamları tefsirlerle karşılaştırılacak.'
