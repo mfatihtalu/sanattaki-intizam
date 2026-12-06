@@ -118,7 +118,8 @@ quarto render ciktilar\slaytlar.qmd
 ## 2. GitHub ayarları
 
 - **Otomatik doğrulama** kendiliğinden çalışır (`.github/workflows/dogrula.yml`): her gönderimde ve her birleştirme isteğinde kartlar denetlenir, hata varsa istek kırmızı görünür.
-- **Otomatik slaytlar** (`.github/workflows/slaytlar.yml`, K-018): her birleştirmede, her birleştirme isteğinde ve elle başlatıldığında GitHub slaytları kendisi derler. Görmek için: depoda **Actions** sekmesi → **Slaytlar** → en üstteki çalıştırma → sayfanın altındaki **Artifacts** bölümünden **slaytlar** dosyasını indirin, zip'i açın, **slaytlar.html**'e çift tıklayın. Herhangi bir bilgisayardan, yalnız tarayıcıyla çalışır; Quarto kurmak gerekmez. Elle başlatmak için aynı sayfada **Run workflow**. Dosya 30 gün saklanır.
+- **Slaytlar web'de** (`.github/workflows/slaytlar.yml`, K-020): `main`'e her birleştirmede GitHub slaytları derler ve **https://mfatihtalu.github.io/nizam-atlasi/** adresinde yayınlar; birkaç dakika sürer. Birleştirme isteklerinde yalnız derlenir (yayınlanmaz); önizleme, isteğin **Checks** sekmesinden **Slaytlar** çalıştırmasının **Artifacts** bölümünden indirilebilir. Yayını elle yenilemek için **Actions → Slaytlar → Run workflow**.
+- **Bir kerelik ayar:** depo herkese açık olmalı (*Settings → General → Danger Zone → Change visibility → Public*) ve Pages açılmalı (*Settings → Pages → Build and deployment → Source: **GitHub Actions***). Depo herkese açık olduğu için içine giren her şey (geçmiş dahil) görünür: telifli metin (tefsir PDF'leri, kitap taramaları), parola veya kişisel veri depoya konmaz.
 - **İsteğe bağlı koruma:** *Settings → Branches* altından `main` dalı için "doğrudan gönderim yerine birleştirme isteği zorunlu" ve "doğrulama geçmeden birleştirme yok" kuralları konabilir. Özel depolarda bu özellik ücretli plan gerektirebilir; GitHub Education akademisyenlere bazı ücretli özellikleri ücretsiz sunuyor, başvurmaya değer.
 
 ---
