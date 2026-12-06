@@ -33,11 +33,11 @@ Her alan kendi ölçütüyle derlenir; alanlar arası ilişkiler **türü belli 
 ```
 sema/                 # JSON şemaları (ortak, yasa, ayet, mucize, risale, baglanti) + baglanti_turleri.yaml
 kartlar/<tur>/        # her kart ayrı YAML; tur ∈ {yasa, ayet, mucize, risale}
-baglantilar/          # bağlantı listeleri (ilişkiler kartlarda DEĞİL, burada)
+baglantilar/          # bağlantı listeleri (ilişkiler kartlarda DEĞİL, burada): yasalar.yaml (yasa-yasa), pilot-mr.yaml (alanlar arası)
 kaynaklar/kaynakca.bib
 sablonlar/            # yeni kart şablonları (yeni-*.yaml) ve slayt stili (stil.css)
-araclar/              # ortak.py, dogrula.py, slayt_uret.py
-notlar/karar-gunlugu.md
+araclar/              # ortak.py, dogrula.py, slayt_uret.py, ayet_tara.py, ayet_cikar.py
+notlar/               # karar-gunlugu.md, ayet-derlemesi.md
 ciktilar/             # üretilen dosyalar (git'e girmez)
 veri/                 # ham veri (git'e girmez); ör. veri/tanzil/quran-uthmani.txt
 ```
@@ -53,6 +53,8 @@ python araclar/slayt_uret.py --mana    # tefekkür katmanı açık
 python araclar/slayt_uret.py --turler yasa,risale --en-az-durum incelemede
 quarto render ciktilar/slaytlar.qmd    # HTML (asıl tasarım) + PowerPoint (düz, düzenlenebilir taslak)
 quarto render ciktilar/slaytlar.qmd --to revealjs   # yalnız HTML (hızlı)
+python araclar/ayet_tara.py --kart-durumu   # Tanzil'den aday ayetler → ciktilar/aday_ayetler.csv
+python araclar/ayet_cikar.py 2:44             # ayeti kapsayan kartı siler (bakara.44 de olur) ve qmd'yi üretir; render elle
 ```
 
 **Bir değişikliği bitmiş sayma koşulu:** `python araclar/dogrula.py` "✓ Hata yok." demeli.
@@ -60,14 +62,16 @@ quarto render ciktilar/slaytlar.qmd --to revealjs   # yalnız HTML (hızlı)
 ## Ekip ve iş bölümü
 
 - **Öğrenci** (GitHub: `melikemervetemel`): bilimsel yasalar: `kartlar/yasa/`, yasa-yasa bağlantıları `baglantilar/yasalar.yaml`.
-- **Danışman** (GitHub: `mfatihtalu`): Kur'an, mucize ve Risale: `kartlar/ayet/`, `mucize/`, `risale/`, alanlar arası bağlantılar `baglantilar/pilot-mr.yaml`.
+- **Danışman** (GitHub: `mfatihtalu`): ağırlıkla Kur'an, mucize ve Risale: `kartlar/ayet/`, `mucize/`, `risale/`, alanlar arası bağlantılar `baglantilar/pilot-mr.yaml`. Zaman zaman bilimsel kısımda da çalışır: yasa kartı yazar, yasa-yasa bağlantısı ekler veya öğrencinin kartlarını gözden geçirir (K-011).
+- Kartın `sorumlu` alanı işi kimin yürüttüğünü gösterir: `doktora-ogrencisi` veya `danisman`. Yeni kartta kullanıcıya göre doldur (git kullanıcısı `mfatihtalu` ise `danisman`); yasa kartı olsa bile danışmanın yazdığı kart `danisman` olur.
+- Danışman yasa alanında çalışırken öğrencinin üzerinde çalıştığı bir kartı doğrudan değiştirmek yerine önerisini birleştirme isteğinde yorum olarak bırakır; yeni bir yasa kartına başlamadan öğrencinin aynı yasaya başlamadığı kontrol edilir.
 - Ortak depo: `github.com/mfatihtalu/nizam-atlasi` (özel). Herkes kendi bilgisayarında çalışır; sunucu yalnız ağır işler içindir.
 - Ortak dosyalar (`kaynaklar/kaynakca.bib`, `notlar/karar-gunlugu.md`, `sema/`, `araclar/`) çakışmaya açıktır: kaynakçaya girdi, ilgili alanın bölümüne eklenir; şema ve araç değişikliği ayrı `sema/` veya `arac/` dalında, konuşularak yapılır.
 
 ## Slaytlar
 
 - Kullanıcı slaytları `ciktilar/slaytlar.html` dosyasını doğrudan açarak (çift tıklama, `file://`) görür; sunucu gerekmez. Oturuma bağlı bir `localhost` önizlemesini kalıcı adres olarak önerme. Denklemler için internet gerekir (MathJax CDN).
-- Sayfa açılınca sol menü açık gelir ve ilk kart gösterilir; menü ☰ ile açılıp kapanır (`sablonlar/menu.html`, `sablonlar/stil.css`).
+- Sayfa açılınca sol menü açık gelir ve ilk bölümün (Kur'an) boş slaytı gösterilir; bölüm slaytlarında yazı yoktur, adları yalnız menüde görünür; menü ☰ ile açılıp kapanır (`sablonlar/menu.html`, `sablonlar/stil.css`).
 - **Basit güncelleme isteklerinde hızlı ol:** yalnız isteneni değiştir; tek komutla üret ve yalnız HTML'i derle (`python araclar/slayt_uret.py --mana` ardından `quarto render ciktilar/slaytlar.qmd --to revealjs`); ekran görüntüsü veya ek sınama turu yapma (bunlar yalnız davranışı değiştiren/riskli değişikliklerde ya da istenince); istenmeyen ek değişiklik yapma, gerekirse tek satırla sor; kısa cevap ver.
 
 ## Kart kuralları
@@ -78,11 +82,16 @@ quarto render ciktilar/slaytlar.qmd --to revealjs   # yalnız HTML (hızlı)
 - `ad` ve `oz` iki dilli: `tr` zorunlu, `en` yazılmalı. `oz` **tek cümle**.
 - Durum akışı: `taslak` → `incelemede` → `onayli`. Açık `dogrulama_notlari` varken kart `onayli` olamaz.
 - Yasalar arası ilişkiler (türetilme, aynı kalıp) kartta değil, `baglantilar/` altında tutulur.
+- Ayet kartı slaytında yalnız Arapça metin ve meal (sonunda "(Tûr 52:1-8)") var. Başlık, taslak rozeti, besmele ve kelimeler yok; kartın adı yalnız menüde; öz, kelimeler ve künye konuşmacı notunda. Taşan kartın gövdesi tarayıcıda küçültülerek sığdırılır (`sablonlar/sigdir.html`).
 - Slayt yasa kartında öz, denklem, kullanım ve sınır gösterir; `calisma_prensibi` konuşmacı notuna gider. Slayta sığmayacak ayrıntıyı nota yaz, öze değil.
 
 **Türe özgü:**
 
 - **Ayet:** Arapça metin karta **asla elle yazılmaz**; slayt üretiminde Tanzil dosyasından çekilir (lisans: metin değiştirilmez). Meal kaynağı belirtilir (`diyanet`, `elmalili`, `calisma_meali`...). İncelemeye gönderilmeden en az iki tefsir notu dolu olmalı.
+  - Grup `konu` etiketinden gelir: `tefekkür`, `akıl`, `nazar` veya `kasem` (bkz. K-012). Yemin kartında `anahtar_kelimeler` yalnız yemin edilen şeyleri içerir; yemin edilenin kategorisi ek `konu` etiketidir (adlar `notlar/ayet-derlemesi.md` içinde).
+  - Allah'ın yemini ve Peygamber'e "de ki" diye emredilen yemin alınır; kıssada aktarılan kişilerin yeminleri alınmaz (`notlar/ayet-derlemesi.md`).
+  - `vurgu`: mealde renklendirilecek ifadeler (yemin edilen veya bakılması istenen şeyler), her biri mealde aynen geçmeli ve ayrı renk alır (K-013). Yeni ayet kartında doldur.
+  - Kullanıcı bir ayeti çıkarmak isterse kartını `ayet_cikar.py` ile sil; çıkarılanlar için liste veya kayıt tutulmaz.
 - **Mucize:** Kur'an atfı veya `risale_yeri` (19. Mektup / 20. Söz İkinci Makam) olmadan kart geçersiz. Her mucize kartında zorunlu `ufuk` (teknoloji ufku) alanı var (K-010):
   - Risale ufku kendisi kuruyorsa (ör. 20. Söz'de Hz. Süleyman'ın rüzgârla yolculuğu → havacılık) `dayanak: kaynak_metin`; onay için kısa birebir `alinti` zorunlu.
   - İlke ekip tarafından bu mucizeye uygulanıyorsa (ör. 19. Mektup'taki mucizelerin çoğu) `dayanak: ekip_yorumu`.
@@ -126,21 +135,28 @@ Bu projenin değeri, her bilginin nereden geldiğinin belli olmasına dayanır. 
 - Python her yerde UTF-8 okumalı: kodda dosya açarken daima `encoding="utf-8"` kullan (sistemde `PYTHONUTF8=1` da ayarlı olmalı). Türkçe Windows'un varsayılan kod sayfası cp1254'tür.
 - **YAML tuzakları:** `yes/no/on/off` evet/hayır olarak okunur; bu yüzden ayet kartında sure numarası alanının adı `numara` (K-007). Tarihleri tırnak içinde yaz: `'2026-12-03'`. Ayet numaralarını tırnakla yaz: `ayet: '12'`.
 - vLLM Windows'ta çalışmaz; yerel dil modelleri için Ollama kullanılıyor.
+- **Bulut ortamı:** `veri/` ve `ciktilar/` git'e girmez. Tanzil metni yoksa `dogrula.py` yalnız uyarı verir ve slaytlarda Arapça metin çıkmaz; metni KURULUM.md 1.4'teki gibi `veri/tanzil/quran-uthmani.txt` olarak indir (Tanzil lisansı: metin değiştirilmez). Slayt derlemek için ortamda Quarto gerekir.
 - Git: `main` dalına doğrudan gönderim yapma; her iş için dal aç (`kart/<ad>`, `arac/<ad>`, `sema/<ad>`). Kullanıcı istemedikçe commit veya push yapma.
 
 ## Mevcut durum ve sıradaki işler
 
 **Pilot (Faz 1): "MR ve kudret sırları".** Dört alanı küçük bir örnekle dikey kesip şemayı sınıyor.
 
-Mevcut kartlar (hepsi `taslak`): `yasa.larmor`, `risale.imtisal-sirri`, `ayet.mulk.3-4`, `mucize.suleyman-ruzgar`; `baglantilar/pilot-mr.yaml` içinde iki `ekip_yorumu` bağlantısı.
+Mevcut kartlar (hepsi `taslak`):
+
+- Yasa (5): `yasa.larmor`, `yasa.boltzmann-dagilimi`, `yasa.manyetik-rezonans`, `yasa.bloch-denklemleri`, `yasa.faraday-induksiyon`
+- Ayet (28), iki grupta: hiç bakmaz mısınız (5, `ayet.mulk.3-4` dahil), üzerine yemin edilenler (23). Mealler `calisma_meali`, tefsir notları boş, mealdeki vurgular dolu (K-013; `notlar/ayet-derlemesi.md`).
+- Mucize: `mucize.suleyman-ruzgar`; Risale: `risale.imtisal-sirri`
+
+Bağlantılar (hepsi `ekip_yorumu`, hakem onayı bekliyor): `baglantilar/yasalar.yaml` içinde iki `turetilir` (Larmor → Bloch, manyetik rezonans → Bloch); `baglantilar/pilot-mr.yaml` içinde iki `ornekler` (Larmor → imtisal sırrı, Larmor → Mülk 3-4).
 
 Pilotu tamamlamak için:
 
-- **Yasa (MR'daki 10-12 yasa):** süperiletkenlik, Biot-Savart, Boltzmann dağılımı, Larmor ✓, rezonans, Bloch denklemleri ve relaksasyon, Faraday indüksiyonu, Fourier dönüşümü, Nyquist-Shannon, Fick yasası ve Einstein difüzyon bağıntısı. Aralarında `turetilir` ve `ayni_kalip` bağlantıları.
+- **Yasa (MR'daki 10-12 yasa):** süperiletkenlik, Biot-Savart, Boltzmann dağılımı ✓, Larmor ✓, rezonans ✓, Bloch denklemleri ve relaksasyon ✓, Faraday indüksiyonu ✓, Fourier dönüşümü, Nyquist-Shannon, Fick yasası ve Einstein difüzyon bağıntısı. Aralarında `turetilir` (iki tane var) ve `ayni_kalip` (henüz yok) bağlantıları.
 - **Risale:** kudretin büyük-küçük eşitliğini anlatan altı sır: nuraniyet, şeffafiyet, mukabele, muvazene, intizam, imtisal (itaat) ✓. Metindeki yerleri henüz tespit edilmedi.
-- **Ayet:** Nur 35, Rahmân 7-9, Kamer 49, Mülk 3-4 ✓, Gâşiye 17-20.
+- **Ayet:** Nur 35, Rahmân 7-9, Kamer 49, Mülk 3-4 ✓, Gâşiye 17-20 ✓. Davet ve yemin ayetleri ✓ (28 kart); meal karşılaştırması ve tefsir notları bekliyor. Henüz toplanmayan kalıplar: tezekkür, tedebbür, "e lem yerav", "seyrû fi'l-ard", "li kavmin ya'kılûn", örtük yeminler.
 - **Mucize:** 20. Söz İkinci Makam'daki mucizeler (ufukları metinde açıkça kurulduğu için en sağlam kartlar); Hz. İsa'nın şifa mucizesi (tıp ufku); Hz. Süleyman ✓.
-- **Araç:** Quranic Arabic Corpus'tan yemin yapılarını (vav-ı kasem, "lâ uksimu"), "efelâ yenzurûn/ta'kılûn/tetefekkerûn/yetedebberûn", "e lem yerav" ve "seyrû fi'l-ard" kalıplarını çıkaran betik. Çıktı: aday ayet listesi (CSV) → kart adayları. Öğrencinin ilk bağımsız teknik görevi olarak planlandı.
+- **Araç:** Tanzil metni üzerinde düzenli ifadeyle çalışan tarayıcı hazır (`araclar/ayet_tara.py`). Kalan: Quranic Arabic Corpus'un biçimbilimsel etiketleriyle denetim (vav-ı kasem, fiil kökü) ve eksik kalıpların eklenmesi; tarayıcının kaçırdığı ve yanlış yakaladığı ayetler ölçülür. Öğrencinin ilk bağımsız teknik görevi olarak planlandı.
 
 Sonraki fazlar: sistematik derleme (dört alan paralel), bağlantıların iki hakemle doğrulanması ve hakemler arası uyumun ölçülmesi (Cohen's kappa), üç katmanlı slaytlar (bilim / temsil / mana), web atlası, yayınlar.
 
@@ -149,3 +165,4 @@ Sonraki fazlar: sistematik derleme (dört alan paralel), bağlantıların iki ha
 - `README.md`: kurallar ve çalışma akışı
 - `KURULUM.md`: kurulum (kendi bilgisayar, GitHub, sunucu)
 - `notlar/karar-gunlugu.md`: bütün kararlar ve gerekçeleri
+- `notlar/ayet-derlemesi.md`: ayet taramasının yöntemi, sayıları, alma/dışlama kuralı

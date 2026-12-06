@@ -1,0 +1,66 @@
+id: ayet.leyl.1-4
+tur: ayet
+
+ad:
+  tr: Geceye, gündüze ve erkeği ile dişiyi yaratana yemin
+  en: By the night, the day and Him who created male and female
+
+oz:
+  tr: >-
+    Örten gece, aydınlanan gündüz ve erkeği ile dişiyi yaratan üzerine yeminle insanların
+    çabalarının farklı farklı olduğu bildirilir.
+  en: >-
+    It is sworn by the covering night, the brightening day and Him who created male and female
+    that your strivings are diverse.
+
+sure:
+  numara: 92
+  ad: Leyl
+
+ayetler:
+  baslangic: 1
+  bitis: 4
+
+# Arapça metin buraya elle yazılmaz; slayt üretiminde Tanzil dosyasından çekilir.
+
+meal:
+  metin: >-
+    Örttüğünde geceye, açılıp aydınlandığında gündüze, erkeği ve dişiyi yaratana andolsun ki
+    sizin çabalarınız elbette farklı farklıdır.
+  kaynak: calisma_meali
+
+yapi: [kasem]
+
+vurgu:
+  - geceye
+  - gündüze
+  - erkeği ve dişiyi yaratana
+
+anahtar_kelimeler:
+  - kelime: el-leyl izâ yağşâ
+    anlam: örten gece
+  - kelime: en-nehâr izâ tecellâ
+    anlam: aydınlanan gündüz
+  - kelime: mâ halaka'z-zeker ve'l-unsâ
+    anlam: erkeği ve dişiyi yaratan
+
+konu: [kasem, zaman, bitki ve canlılar]
+
+tefsir_notlari:
+  - kaynak: Taberî, Câmiu'l-beyân
+    not: null
+  - kaynak: Fahreddin er-Râzî, Mefâtîhu'l-gayb
+    not: null
+  - kaynak: Elmalılı Hamdi Yazır, Hak Dini Kur'an Dili
+    not: null
+
+kaynaklar: [tanzil]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-05'
+
+dogrulama_notlari:
+  - Çalışma meali Diyanet meali ve en az bir klasik meal ile karşılaştırılacak.
+  - Tefsir notları doldurulacak (en az iki tefsir).
+  - Yemin edilenlerin anlamları (anahtar kelimeler) tefsirlerle karşılaştırılacak.

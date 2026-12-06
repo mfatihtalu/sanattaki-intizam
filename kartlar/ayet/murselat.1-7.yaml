@@ -1,0 +1,75 @@
+id: ayet.murselat.1-7
+tur: ayet
+
+ad:
+  tr: Art arda gönderilenlere yemin
+  en: By those sent forth in succession
+
+oz:
+  tr: >-
+    Art arda gönderilenler, şiddetle esenler, yayanlar, ayırt edenler ve öğüt bırakanlar üzerine
+    yeminle vaat edilenin mutlaka gerçekleşeceği bildirilir.
+  en: >-
+    It is sworn by those sent forth in succession, those that blow violently, those that spread,
+    those that separate and those that deliver a reminder that what is promised will surely
+    come.
+
+sure:
+  numara: 77
+  ad: Mürselât
+
+ayetler:
+  baslangic: 1
+  bitis: 7
+
+# Arapça metin buraya elle yazılmaz; slayt üretiminde Tanzil dosyasından çekilir.
+
+meal:
+  metin: >-
+    Art arda gönderilenlere, şiddetle esip savuranlara, yayıp dağıtanlara, (hakkı batıldan)
+    ayırt edenlere ve — özür kapısını kapatmak ya da uyarmak için — öğüt bırakanlara andolsun ki
+    size vaat edilen mutlaka gerçekleşecektir.
+  kaynak: calisma_meali
+
+yapi: [kasem]
+
+vurgu:
+  - Art arda gönderilenlere
+  - şiddetle esip savuranlara
+  - yayıp dağıtanlara
+  - (hakkı batıldan) ayırt edenlere
+  - öğüt bırakanlara
+
+anahtar_kelimeler:
+  - kelime: el-mürselât
+    anlam: art arda gönderilenler
+  - kelime: el-âsıfât
+    anlam: şiddetle esenler
+  - kelime: en-nâşirât
+    anlam: yayıp dağıtanlar
+  - kelime: el-fârikât
+    anlam: ayırt edenler
+  - kelime: el-mulkiyât
+    anlam: öğüt bırakanlar
+
+konu: [kasem, melekler ve rüzgârlar, ahiret]
+
+tefsir_notlari:
+  - kaynak: Taberî, Câmiu'l-beyân
+    not: null
+  - kaynak: Fahreddin er-Râzî, Mefâtîhu'l-gayb
+    not: null
+  - kaynak: Elmalılı Hamdi Yazır, Hak Dini Kur'an Dili
+    not: null
+
+kaynaklar: [tanzil]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-05'
+
+dogrulama_notlari:
+  - Çalışma meali Diyanet meali ve en az bir klasik meal ile karşılaştırılacak.
+  - Tefsir notları doldurulacak (en az iki tefsir).
+  - Yemin edilenlerin anlamları (anahtar kelimeler) tefsirlerle karşılaştırılacak.
+  - Yemin edilenlerin rüzgârlar ve melekler olarak yorumlanışı tefsirlerden kontrol edilecek.

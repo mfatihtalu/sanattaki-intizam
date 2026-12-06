@@ -1,0 +1,68 @@
+id: ayet.insikak.16-19
+tur: ayet
+
+ad:
+  tr: Akşam kızıllığına, geceye ve aya yemin
+  en: By the twilight glow, the night and the moon
+
+oz:
+  tr: >-
+    Akşam kızıllığı, gece ve topladıkları ile dolunay hâline gelen ay üzerine yeminle insanın
+    halden hale geçeceği bildirilir.
+  en: >-
+    It is sworn by the twilight glow, the night and what it gathers, and the moon when full that
+    people will pass from stage to stage.
+
+sure:
+  numara: 84
+  ad: İnşikâk
+
+ayetler:
+  baslangic: 16
+  bitis: 19
+
+# Arapça metin buraya elle yazılmaz; slayt üretiminde Tanzil dosyasından çekilir.
+
+meal:
+  metin: >-
+    Akşam kızıllığına yemin ederim; geceye ve onun bir araya topladıklarına, dolunay hâline
+    geldiğinde aya andolsun ki siz halden hale (tabakadan tabakaya) geçeceksiniz.
+  kaynak: calisma_meali
+
+yapi: [kasem]
+
+vurgu:
+  - Akşam kızıllığına
+  - geceye
+  - onun bir araya topladıklarına
+  - aya
+
+anahtar_kelimeler:
+  - kelime: eş-şafak
+    anlam: akşam kızıllığı
+  - kelime: el-leyl ve mâ vesak
+    anlam: gece ve topladıkları
+  - kelime: el-kamer izettesak
+    anlam: dolunay olan ay
+
+konu: [kasem, gök ve gök cisimleri, zaman, insan ve nefs]
+
+tefsir_notlari:
+  - kaynak: Taberî, Câmiu'l-beyân
+    not: null
+  - kaynak: Fahreddin er-Râzî, Mefâtîhu'l-gayb
+    not: null
+  - kaynak: Elmalılı Hamdi Yazır, Hak Dini Kur'an Dili
+    not: null
+
+kaynaklar: [tanzil]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-05'
+
+dogrulama_notlari:
+  - Çalışma meali Diyanet meali ve en az bir klasik meal ile karşılaştırılacak.
+  - Tefsir notları doldurulacak (en az iki tefsir).
+  - '''Lâ uksimu''daki ''lâ''nın te''kid mi, red mi olduğu tefsirlerden kontrol edilecek.'
+  - Yemin edilenlerin anlamları (anahtar kelimeler) tefsirlerle karşılaştırılacak.

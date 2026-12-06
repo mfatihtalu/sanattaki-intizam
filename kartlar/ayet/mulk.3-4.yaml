@@ -2,8 +2,8 @@ id: ayet.mulk.3-4
 tur: ayet
 
 ad:
-  tr: Yaratılışta uyumsuzluk ve kusur yoktur
-  en: No discordance or flaw in creation
+  tr: Uyumsuzluk göremezsin
+  en: You will see no discordance
 
 oz:
   tr: >-
@@ -32,6 +32,10 @@ meal:
 
 yapi: [nazar_emri]
 
+vurgu:
+  - yedi göğü
+  - Rahmân'ın yaratmasında
+
 anahtar_kelimeler:
   - kelime: tefâvüt
     anlam: uyumsuzluk, orantısızlık, aykırılık
@@ -59,8 +63,8 @@ risale_yorumu:
 kaynaklar: [tanzil, qac]
 
 durum: taslak
-sorumlu: doktora-ogrencisi
-son_guncelleme: '2026-12-02'
+sorumlu: danisman
+son_guncelleme: '2026-12-05'
 
 dogrulama_notlari:
   - Çalışma meali Diyanet meali ve en az bir klasik meal ile karşılaştırılacak.

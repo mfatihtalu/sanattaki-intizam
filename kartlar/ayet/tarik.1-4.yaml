@@ -1,0 +1,63 @@
+id: ayet.tarik.1-4
+tur: ayet
+
+ad:
+  tr: Göğe ve Târık'a yemin
+  en: By the sky and the night-comer
+
+oz:
+  tr: >-
+    Gök ve karanlığı delen yıldız Târık üzerine yeminle her canın üzerinde bir koruyucu
+    bulunduğu bildirilir.
+  en: >-
+    It is sworn by the sky and the piercing star, the night-comer, that over every soul there is
+    a guardian.
+
+sure:
+  numara: 86
+  ad: Târık
+
+ayetler:
+  baslangic: 1
+  bitis: 4
+
+# Arapça metin buraya elle yazılmaz; slayt üretiminde Tanzil dosyasından çekilir.
+
+meal:
+  metin: >-
+    Göğe ve Târık'a andolsun. Târık'ın ne olduğunu sana ne bildirdi? O, karanlığı delen
+    yıldızdır. Hiçbir can yoktur ki üzerinde bir koruyucu bulunmasın.
+  kaynak: calisma_meali
+
+yapi: [kasem]
+
+vurgu:
+  - Göğe
+  - Târık'a
+
+anahtar_kelimeler:
+  - kelime: es-semâ
+    anlam: gök
+  - kelime: et-târık
+    anlam: geceleyin gelen, karanlığı delen yıldız
+
+konu: [kasem, gök ve gök cisimleri, insan ve nefs]
+
+tefsir_notlari:
+  - kaynak: Taberî, Câmiu'l-beyân
+    not: null
+  - kaynak: Fahreddin er-Râzî, Mefâtîhu'l-gayb
+    not: null
+  - kaynak: Elmalılı Hamdi Yazır, Hak Dini Kur'an Dili
+    not: null
+
+kaynaklar: [tanzil]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-05'
+
+dogrulama_notlari:
+  - Çalışma meali Diyanet meali ve en az bir klasik meal ile karşılaştırılacak.
+  - Tefsir notları doldurulacak (en az iki tefsir).
+  - Yemin edilenlerin anlamları (anahtar kelimeler) tefsirlerle karşılaştırılacak.

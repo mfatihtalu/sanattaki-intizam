@@ -156,6 +156,32 @@ def kaynakca_anahtarlari() -> set[str] | None:
 
 # --- Tanzil (Kur'an metni) -------------------------------------------------
 
+def vurgu_konumlari(metin: str, vurgular: list[str]) -> tuple[list[tuple[int, int, int]], list[str]]:
+    """Ayet kartındaki 'vurgu' ifadelerinin mealdeki yerleri: (başlangıç, bitiş, sıra) listesi
+    (başlangıca göre sıralı) ve sorunlar.
+
+    İfade yalnız kelime sınırında eşleşir ("aya", "araya" içinde aranmaz). Uzun ifadeler önce
+    yerleşir; kısa ifade, uzunların kapladığı yerin dışındaki ilk geçişini alır (ör. "on geceye"
+    ile "geceye" aynı mealde ayrı yerleri boyar)."""
+    konumlar, sorunlar, dolu = [], [], []
+    for i in sorted(range(len(vurgular)), key=lambda j: -len(vurgular[j])):
+        ifade = vurgular[i]
+        gecisler = [m.span() for m in re.finditer(r"(?<!\w)" + re.escape(ifade) + r"(?!\w)", metin)]
+        if not gecisler:
+            sorunlar.append(f"vurgu mealde aynen geçmiyor: '{ifade}'")
+            continue
+        bos = [(b, s) for b, s in gecisler if all(s <= b2 or b >= s2 for b2, s2 in dolu)]
+        if not bos:
+            sorunlar.append(f"vurgu başka bir vurgunun içinde kalıyor: '{ifade}'")
+            continue
+        if len(bos) > 1:
+            sorunlar.append(f"vurgu mealde birden çok geçiyor, ilki renklenir: '{ifade}'")
+        dolu.append(bos[0])
+        konumlar.append((*bos[0], i))
+    konumlar.sort()
+    return konumlar, sorunlar
+
+
 def tanzil_yolu() -> Path:
     """Varsayılan: <depo>/veri/tanzil/quran-uthmani.txt
     Sunucuda ham veri depo dışında duruyorsa NIZAM_VERI ortam değişkeniyle gösterin,
@@ -165,17 +191,58 @@ def tanzil_yolu() -> Path:
     return veri / "tanzil" / "quran-uthmani.txt"
 
 
+_HAREKE = re.compile("[ؐ-ًؚ-ٰٟۖ-ۭـ]")
+_HARF_BIRLESTIR = str.maketrans({"ٱ": "ا", "أ": "ا", "إ": "ا",
+                                 "آ": "ا", "ى": "ي"})
+
+
+def arapca_sade(metin: str) -> str:
+    """Arama için sadeleştirir: harekeleri ve Kur'an işaretlerini siler, elif ve ya biçimlerini birleştirir.
+    Yalnızca eşleştirmede kullanılır; slayta giden metin her zaman Tanzil'deki hâliyle kalır."""
+    return _HAREKE.sub("", metin).translate(_HARF_BIRLESTIR)
+
+
+def besmeleyi_ayir(sure: int, ayet: int, metin: str) -> tuple[str | None, str]:
+    """Tanzil metni, Fâtiha ve Tevbe dışındaki her surenin 1. ayetinin başına besmeleyi yazar.
+    Mushaftaki gibi ayrı göstermek için (besmele, ayetin kendisi) döndürür; metne dokunulmaz,
+    yalnızca ilk dört kelime ayrılır. Besmele yoksa (None, metin)."""
+    if ayet != 1 or sure in (1, 9):
+        return None, metin
+    kelimeler = metin.split(" ")
+    if len(kelimeler) > 4 and arapca_sade(" ".join(kelimeler[:4])) == "بسم الله الرحمن الرحيم":
+        return " ".join(kelimeler[:4]), " ".join(kelimeler[4:])
+    return None, metin
+
+
+# Her surenin ayet sayısı (Hafs, toplam 6236). Numarasız Tanzil metninde satırları sure:ayet'e
+# eşlemek için. 2026-12-04'te Tanzil dosyasındaki 113 sure başıyla (besmeleli ilk ayet) karşılaştırıldı.
+AYET_SAYILARI = (
+    7, 286, 200, 176, 120, 165, 206, 75, 129, 109, 123, 111, 43, 52, 99, 128, 111, 110, 98, 135,
+    112, 78, 118, 64, 77, 227, 93, 88, 69, 60, 34, 30, 73, 54, 45, 83, 182, 88, 75, 85,
+    54, 53, 89, 59, 37, 35, 38, 29, 18, 45, 60, 49, 62, 55, 78, 96, 29, 22, 24, 13,
+    14, 11, 11, 18, 12, 12, 30, 52, 52, 44, 28, 28, 20, 56, 40, 31, 50, 40, 46, 42,
+    29, 19, 36, 25, 22, 17, 19, 26, 30, 20, 15, 21, 11, 8, 8, 19, 5, 8, 8, 11,
+    11, 8, 3, 9, 5, 4, 7, 3, 6, 3, 5, 4, 5, 6,
+)
+
+
 def tanzil_yukle(yol: Path | None = None) -> dict[tuple[int, int], str] | None:
-    """Tanzil 'Text (with aya numbers)' biçimi: her satır 'sure|ayet|metin'. '#' ile başlayan satırlar açıklamadır."""
+    """Tanzil metnini {(sure, ayet): metin} olarak yükler. Dosya yoksa None döner.
+
+    İki biçim tanınır ('#' ile başlayan satırlar açıklamadır):
+      * 'Text (with aya numbers)': her satır 'sure|ayet|metin'
+      * 'Text' (numarasız): her satır bir ayet, mushaf sırasıyla; tam 6236 satır olmalı
+    Metin olduğu gibi kullanılır (lisans gereği değiştirilmez). Biçim tanınmazsa ValueError.
+    """
     yol = yol or tanzil_yolu()
     if not yol.exists():
         return None
-    metin: dict[tuple[int, int], str] = {}
     with open(yol, encoding="utf-8-sig") as f:
-        for satir in f:
-            satir = satir.strip()
-            if not satir or satir.startswith("#"):
-                continue
+        satirlar = [s.strip() for s in f if s.strip() and not s.lstrip().startswith("#")]
+
+    metin: dict[tuple[int, int], str] = {}
+    if any("|" in s for s in satirlar):
+        for satir in satirlar:
             parcalar = satir.split("|", 2)
             if len(parcalar) != 3:
                 continue
@@ -183,4 +250,17 @@ def tanzil_yukle(yol: Path | None = None) -> dict[tuple[int, int], str] | None:
                 metin[(int(parcalar[0]), int(parcalar[1]))] = parcalar[2]
             except ValueError:
                 continue
+    elif len(satirlar) == sum(AYET_SAYILARI):
+        i = 0
+        for sure, sayi in enumerate(AYET_SAYILARI, start=1):
+            for ayet in range(1, sayi + 1):
+                metin[(sure, ayet)] = satirlar[i]
+                i += 1
+
+    if len(metin) != sum(AYET_SAYILARI):
+        raise ValueError(
+            f"Tanzil dosyasının biçimi tanınmadı ({goreli(yol)}): {len(metin)} ayet okundu, "
+            f"{sum(AYET_SAYILARI)} bekleniyordu. tanzil.net/download'dan Uthmani metni "
+            "'Text (with aya numbers)' biçiminde yeniden indirin."
+        )
     return metin

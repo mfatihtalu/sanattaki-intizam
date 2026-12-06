@@ -37,7 +37,7 @@ quarto render ciktilar\slaytlar.qmd       # HTML (asıl tasarım) + PowerPoint (
 |---|---|
 | `sema/` | Dört kart türünün şemaları, bağlantı şeması ve bağlantı türleri |
 | `kartlar/yasa`, `ayet`, `mucize`, `risale` | Her kart ayrı bir YAML dosyası |
-| `baglantilar/` | Kartlar arası bağlantılar (ilişkiler kartlarda değil, burada tutulur) |
+| `baglantilar/` | Kartlar arası bağlantılar (ilişkiler kartlarda değil, burada tutulur): `yasalar.yaml` yasa-yasa, `pilot-mr.yaml` alanlar arası |
 | `kaynaklar/kaynakca.bib` | Ortak kaynakça (Zotero + Better BibTeX ile dışa aktarım) |
 | `sablonlar/` | Yeni kart şablonları ve slayt stili |
 | `araclar/` | Doğrulama ve slayt üretim betikleri |

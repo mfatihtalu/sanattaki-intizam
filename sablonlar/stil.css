@@ -66,9 +66,26 @@
 
 .reveal .meal { font-size: 0.75em; line-height: 1.45; }
 
+/* Sözlük (anahtar kelimeler) ve bilimsel yasa bağlantıları: okunur büyüklükte */
 .reveal .kelimeler,
-.reveal .baglantilar { font-size: 0.6em; margin-top: 0.5em; }
-.reveal .baglantilar p { margin: 0.15em 0; }
+.reveal .baglantilar { font-size: 0.8em; line-height: 1.45; margin-top: 0.45em; }
+.reveal .baglantilar p { margin: 0.2em 0; }
+
+/* Ayet kartı: yalnız Arapça ve meal (sonunda sure ve ayet no); başlık yok.
+   Uzun kartlarda .govde yazısı slayta sığana kadar küçültülür (sablonlar/sigdir.html). */
+.reveal .kart-ayet > h2:empty { display: none; }  /* başlıksız slayt; ad yalnız menüde */
+/* Mealde yemin edilen / bakılması istenen şeyler (kartın 'vurgu' alanı, K-013): sırayla ayrı renk */
+.reveal .kart-ayet .vurgu { font-weight: 600; }
+.reveal .kart-ayet .vurgu.v1 { color: #c0392b; }
+.reveal .kart-ayet .vurgu.v2 { color: #1f6fd1; }
+.reveal .kart-ayet .vurgu.v3 { color: #1e8449; }
+.reveal .kart-ayet .vurgu.v4 { color: #b9770e; }
+.reveal .kart-ayet .vurgu.v5 { color: #7d3c98; }
+.reveal .kart-ayet .vurgu.v6 { color: #117a8b; }
+.reveal .kart-ayet .vurgu.v7 { color: #c2185b; }
+.reveal .kart-ayet .vurgu.v8 { color: #8a8a00; }
+.reveal .kart-ayet .arapca { font-size: 1.45em; line-height: 1.85; margin: 0 0 0.25em 0; }
+.reveal .kart-ayet .meal { font-size: 1.05em; line-height: 1.4; margin: 0 0 0.45em 0; }
 
 .reveal .kunye {
   position: absolute;
@@ -95,6 +112,9 @@
 
 .reveal .soluk { color: var(--soluk); font-style: italic; }
 
+/* Bölüm slaytları (Kur'an, Hadisler...) boş görünür; başlık yalnız menüde ad olarak kullanılır */
+.reveal .slides section.bolum-bos > h1 { visibility: hidden; }
+
 .reveal table { font-size: 0.55em; }
 
 /* Slayt menüsü: ☰ ile açılıp kapanan kenar çubuğu (davranışı sablonlar/menu.html'de).
@@ -103,3 +123,22 @@
 body.slide-menu-active .reveal { margin-left: 300px; width: calc(100% - 300px); }
 body.slide-menu-active .reveal .slide-menu-button { left: 308px; z-index: 300; }
 .slide-menu-wrapper .slide-menu-items li.menu-disi { display: none; }
+/* Kapalı bölümün satırları display:none yerine sıfır yükseklikle gizlenir: menü eklentisi etkin
+   satırın konumunu ölçer, display:none olan satırda hata verip menüyü yarım bırakıyordu. */
+.slide-menu-wrapper .slide-menu-items li.menu-kapali {
+  height: 0; min-height: 0; padding-top: 0; padding-bottom: 0; margin: 0; border: 0; overflow: hidden;
+}
+.slide-menu-wrapper .slide-menu-items li.menu-bolum { font-weight: 700; }
+.slide-menu-wrapper .menu-ac-kapa {
+  display: inline-block;
+  width: 1.15em;
+  margin-right: 0.45em;
+  border: 1px solid currentColor;
+  border-radius: 3px;
+  text-align: center;
+  line-height: 1.1em;
+  cursor: pointer;
+  user-select: none;
+}
+.slide-menu-wrapper .menu-ac-kapa:hover { background: rgba(255, 255, 255, 0.2); }
+.slide-menu-wrapper .menu-ac-kapa.bos { visibility: hidden; cursor: default; }

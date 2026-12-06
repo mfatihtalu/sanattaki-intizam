@@ -1,0 +1,68 @@
+id: ayet.gasiye.17-20
+tur: ayet
+
+ad:
+  tr: Deveye, göğe, dağlara ve yere bakmazlar mı?
+  en: Do they not look at the camel, the sky, the mountains and the earth?
+
+oz:
+  tr: >-
+    Devenin nasıl yaratıldığına, göğün nasıl yükseltildiğine, dağların nasıl dikildiğine ve
+    yerin nasıl yayıldığına bakmaya davet edilir.
+  en: >-
+    They are invited to look at how the camel was created, the sky raised, the mountains set up
+    and the earth spread out.
+
+sure:
+  numara: 88
+  ad: Gâşiye
+
+ayetler:
+  baslangic: 17
+  bitis: 20
+
+# Arapça metin buraya elle yazılmaz; slayt üretiminde Tanzil dosyasından çekilir.
+
+meal:
+  metin: >-
+    Hiç bakmazlar mı deveye, nasıl yaratılmış? Göğe, nasıl yükseltilmiş? Dağlara, nasıl
+    dikilmiş? Yere, nasıl yayılmış?
+  kaynak: calisma_meali
+
+yapi: [efela_daveti]
+
+vurgu:
+  - deveye
+  - Göğe
+  - Dağlara
+  - Yere
+
+anahtar_kelimeler:
+  - kelime: ibil
+    anlam: deve
+  - kelime: rufi'at
+    anlam: yükseltildi
+  - kelime: nusibet
+    anlam: dikildi
+  - kelime: sutihat
+    anlam: yayıldı, düzlendi
+
+konu: [nazar, canlılar, gök, yer]
+
+tefsir_notlari:
+  - kaynak: Taberî, Câmiu'l-beyân
+    not: null
+  - kaynak: Fahreddin er-Râzî, Mefâtîhu'l-gayb
+    not: null
+  - kaynak: Elmalılı Hamdi Yazır, Hak Dini Kur'an Dili
+    not: null
+
+kaynaklar: [tanzil]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-05'
+
+dogrulama_notlari:
+  - Çalışma meali Diyanet meali ve en az bir klasik meal ile karşılaştırılacak.
+  - Tefsir notları doldurulacak (en az iki tefsir).

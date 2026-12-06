@@ -45,6 +45,27 @@ Kim: danışman
 Mucize şemasına zorunlu `ufuk` alanı eklendi (alan, açıklama, dayanak, alıntı). Dayanak ayrımı korunur: Risale'nin kendisinin kurduğu ufuk `kaynak_metin`, ilkenin ekipçe uygulandığı ufuk `ekip_yorumu`. Gerekçe: okuyucu ve hakem, hangi ufkun metnin tespiti, hangisinin ekibin genişletmesi olduğunu görebilmeli.
 Kim: danışman
 
+**K-011 · 2026-12-04 · İş bölümü ve bağlantı dosyalarının ayrılması**
+Öğrenci bilimsel yasaları (`kartlar/yasa/`) ve yasalar arası bağlantıları (`baglantilar/yasalar.yaml`) yürütür. Danışman ağırlıkla Kur'an, mucize ve Risale kartlarını ve alanlar arası bağlantıları (`baglantilar/pilot-mr.yaml`) yürütür; zaman zaman bilimsel kısımda da çalışır (yasa kartı, yasa-yasa bağlantısı, gözden geçirme). Kartın `sorumlu` alanı işi kimin yürüttüğünü gösterir. İki yasa-yasa bağlantısı `pilot-mr.yaml` dosyasından `yasalar.yaml` dosyasına taşındı; Mülk 3-4 kartının sorumlusu `danisman` yapıldı.
+Gerekçe: Her dosyanın bir asıl sahibi olunca iki kişinin aynı dosyada çakışması azalır; danışmanın yasa alanına katkısı da `sorumlu` alanından izlenir.
+Kim: danışman
+
+**K-012 · 2026-12-04 · Ayet derlemesi: davet ve yemin grupları**
+"Hiç düşünmez / akletmez / bakmaz mısınız" soruları ile yemin ayetleri Tanzil metni üzerinde `araclar/ayet_tara.py` ile tarandı; 104 adaydan 95'i 65 yeni karta girdi (ayrıntı: `notlar/ayet-derlemesi.md`). Kurallar:
+
+- Ayet kartının grubu `konu` etiketinden belirlenir: `tefekkür`, `akıl`, `nazar`, `kasem` (çakışırsa öncelik kasem > tefekkür > akıl > nazar). Slaytta kartlar grup sırasıyla, grup içinde mushaf sırasıyla dizilir.
+- Yemin kartlarında `anahtar_kelimeler` yalnız yemin edilen şeyleri içerir; yemin edilenin kategorisi ek `konu` etiketiyle verilir (gök ve gök cisimleri, zaman, insan ve nefs...).
+- Alınan: Allah'ın yemini ve Peygamber'e "de ki" diye emredilen yemin. Dışlanan: kıssada aktarılan kişilerin yeminleri (sınır vakası olan Hz. İbrahim'in Enbiyâ 57'deki yemini de danışmanın kararıyla dışarıda) ve soruyu Firavun'un sorduğu Zuhruf 51.
+- Besmele ayet metninden ayrılıp slaytta ayrı gösterilir; Tanzil metni değiştirilmez.
+
+Gerekçe: Seçim ölçütü açık olsun; hangi ayetin neden alındığı veya alınmadığı hakemce denetlenebilsin.
+Kim: danışman
+
+**K-013 · 2026-12-05 · Ayet kartına `vurgu` alanı: mealde renklendirilen ifadeler**
+Ayet şemasına isteğe bağlı `vurgu` listesi eklendi: mealde yemin edilen veya bakılması istenen şeyleri gösteren ifadeler. Slaytta her ifade sırasıyla ayrı renk alır (8 renk). İfade mealde kelime sınırında aynen geçmeli; geçmiyorsa veya başka bir vurgunun içinde kalıyorsa `dogrula.py` hata verir. 28 ayet kartının vurguları dolduruldu (ekip yorumu; tefsirle karşılaştırılırken gözden geçirilecek).
+Gerekçe: Yemin edilen ve nazar çekilen şeyler slaytta bir bakışta görünsün. Arapça kelime ile meal arasındaki eşleştirme (kelime sırası) şimdilik yapılmadı.
+Kim: danışman
+
 ---
 
 <!-- Yeni kayıtları buraya ekleyin -->

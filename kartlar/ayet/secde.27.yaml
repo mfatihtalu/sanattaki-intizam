@@ -1,0 +1,65 @@
+id: ayet.secde.27
+tur: ayet
+
+ad:
+  tr: Suyu kurak toprağa sürüyoruz
+  en: We drive the water to barren land
+
+oz:
+  tr: >-
+    Suyun kupkuru toprağa sürülüp ondan insanların ve hayvanların yediği ekinin çıkarılması
+    görmeye davet edilir.
+  en: >-
+    They are invited to see how water is driven to barren land, bringing forth crops eaten by
+    their cattle and themselves.
+
+sure:
+  numara: 32
+  ad: Secde
+
+ayetler:
+  baslangic: 27
+  bitis: 27
+
+# Arapça metin buraya elle yazılmaz; slayt üretiminde Tanzil dosyasından çekilir.
+
+meal:
+  metin: >-
+    Suyu kupkuru toprağa sürüp onunla hayvanlarının ve kendilerinin yediği ekinleri
+    çıkardığımızı görmediler mi? Hiç görmezler mi?
+  kaynak: calisma_meali
+
+yapi: [e_lem_yerav, efela_daveti]
+
+vurgu:
+  - Suyu
+  - kupkuru toprağa
+  - ekinleri
+
+anahtar_kelimeler:
+  - kelime: nesûku
+    anlam: sürüyoruz, sevk ediyoruz
+  - kelime: el-ardu'l-cüruz
+    anlam: kupkuru, bitkisiz toprak
+  - kelime: zer'
+    anlam: ekin
+
+konu: [nazar, su, bitki]
+
+tefsir_notlari:
+  - kaynak: Taberî, Câmiu'l-beyân
+    not: null
+  - kaynak: Fahreddin er-Râzî, Mefâtîhu'l-gayb
+    not: null
+  - kaynak: Elmalılı Hamdi Yazır, Hak Dini Kur'an Dili
+    not: null
+
+kaynaklar: [tanzil]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-05'
+
+dogrulama_notlari:
+  - Çalışma meali Diyanet meali ve en az bir klasik meal ile karşılaştırılacak.
+  - Tefsir notları doldurulacak (en az iki tefsir).

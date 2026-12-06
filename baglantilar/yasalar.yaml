@@ -1,0 +1,30 @@
+# Yasalar arası bağlantılar (yasa → yasa)
+# Türler: turetilir, ayni_kalip. Yasa kartlarıyla birlikte öğrenci yürütür; danışman da ekleyebilir.
+# Her bağlantı: kimin kurduğu (kuran), dayanağı, güven düzeyi ve hakem onayları.
+# Yasa-yasa bağlantıları 'bilim' alanından bir hakem onayıyla onaylı sayılır.
+# Yasa ile yasa dışı kartlar arasındaki bağlantılar pilot-mr.yaml dosyasındadır.
+
+- kaynak: yasa.larmor
+  hedef: yasa.bloch-denklemleri
+  tur: turetilir
+  kuran: ekip_yorumu
+  dayanak: levitt2008
+  guven: yuksek
+  onaylar: []
+  not: >-
+    Bloch denklemlerinde relaksasyon terimleri atıldığında (T1, T2 → ∞) dM/dt = γ M × B kalır;
+    sabit B₀ alanında bunun çözümü ω₀ = γB₀ frekanslı presesyondur. Tarihsel sıra tersinedir
+    (Larmor 1897, Bloch 1946); bağlantı mantıksal türetmeyi gösterir.
+
+- kaynak: yasa.manyetik-rezonans
+  hedef: yasa.bloch-denklemleri
+  tur: turetilir
+  kuran: ekip_yorumu
+  dayanak: levitt2008
+  guven: yuksek
+  onaylar: []
+  not: >-
+    RF frekansı ω ile dönen çerçevede, relaksasyonsuz Bloch denklemlerinde mıknatıslanma
+    B_eff = (B₀ − ω/γ) ẑ′ + B₁ x̂′ etkin alanı etrafında döner; çevirmenin ω₁ = γB₁ ve
+    Δω = ω − ω₀'a bağlılığı buradan çıkar. Rabi formülü iki düzeyli kuantum sistemden de
+    bağımsız olarak türetilir; spin-1/2 için iki sonuç özdeştir.
