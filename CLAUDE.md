@@ -114,6 +114,7 @@ Bu projenin değeri, her bilginin nereden geldiğinin belli olmasına dayanır. 
 
 - **Uydurma.** Risale'den alıntı, eser/bölüm/sayfa bilgisi, tefsir görüşü, hadis kaynağı veya sıhhat hükmü, makale cilt/sayfa bilgisi **bilmiyorsan yazma**. Alanı `null` bırak ve `dogrulama_notlari` listesine ne yapılması gerektiğini ekle.
 - **Arapça metin yazma.** Ayet metni Tanzil'den gelir; hadis metni birincil kaynaktan kullanıcı tarafından girilir.
+- **Risale metni yalnız Risale-i Nur eklentisiyle (K-014).** Arama (`semantic_search` / `search`) → bağlamında okuma (`get_passage` / `read_section`; metin başka bir yere gönderiyorsa orası da okunur) → kartta göstereceğin her alıntıyla `cite`. Alıntı birebir kopyalanır; kaynak "e-Risale" olarak anılır (kaynakça anahtarı `erisale`). Cümle kimliği karta YAML yorumu olarak yazılır: `# metin_id: sozler/29/...`. Eklentinin araçları oturumda yoksa Risale alanlarını doldurma; doğrulama notu düş.
 - **Kartı `onayli` yapma.** Onay, hakem incelemesinden sonra kullanıcının kararıdır. Sen en fazla `incelemede` önerebilirsin.
 - **`tefekkur_notu` yazarken** `durum: taslak` ve `yazan: ekip` kullan; mana katmanını bilim alanlarına karıştırma.
 - Bir bilimsel değeri (sabit, sayısal sonuç) yazdığında kaynağını `kaynaklar` alanına ekle; emin değilsen doğrulama notu düş.
@@ -144,18 +145,18 @@ Bu projenin değeri, her bilginin nereden geldiğinin belli olmasına dayanır. 
 
 Mevcut kartlar (hepsi `taslak`):
 
-- Yasa (5): `yasa.larmor`, `yasa.boltzmann-dagilimi`, `yasa.manyetik-rezonans`, `yasa.bloch-denklemleri`, `yasa.faraday-induksiyon`
+- Yasa (6): `yasa.larmor`, `yasa.boltzmann-dagilimi`, `yasa.manyetik-rezonans`, `yasa.bloch-denklemleri`, `yasa.faraday-induksiyon`, `yasa.suyun-donarken-genlesmesi` (danışman açtı; itaat sırrının temsili, öğrenci gözden geçirecek)
 - Ayet (28), iki grupta: hiç bakmaz mısınız (5, `ayet.mulk.3-4` dahil), üzerine yemin edilenler (23). Mealler `calisma_meali`, tefsir notları boş, mealdeki vurgular dolu (K-013; `notlar/ayet-derlemesi.md`).
 - Mucize: `mucize.suleyman-ruzgar`; Risale: `risale.imtisal-sirri`
 
-Bağlantılar (hepsi `ekip_yorumu`, hakem onayı bekliyor): `baglantilar/yasalar.yaml` içinde iki `turetilir` (Larmor → Bloch, manyetik rezonans → Bloch); `baglantilar/pilot-mr.yaml` içinde iki `ornekler` (Larmor → imtisal sırrı, Larmor → Mülk 3-4).
+Bağlantılar (hepsi hakem onayı bekliyor): `baglantilar/yasalar.yaml` içinde iki `turetilir` (Larmor → Bloch, manyetik rezonans → Bloch; `ekip_yorumu`); `baglantilar/pilot-mr.yaml` içinde iki `ornekler` (Larmor → imtisal sırrı, Larmor → Mülk 3-4; `ekip_yorumu`) ve metnin kendisinin kurduğu ilk bağlantı: imtisal sırrı → suyun donarken genleşmesi (`temsil_olarak_kullanir`, `kaynak_metin`).
 
 Pilotu tamamlamak için:
 
 - **Yasa (MR'daki 10-12 yasa):** süperiletkenlik, Biot-Savart, Boltzmann dağılımı ✓, Larmor ✓, rezonans ✓, Bloch denklemleri ve relaksasyon ✓, Faraday indüksiyonu ✓, Fourier dönüşümü, Nyquist-Shannon, Fick yasası ve Einstein difüzyon bağıntısı. Aralarında `turetilir` (iki tane var) ve `ayni_kalip` (henüz yok) bağlantıları.
-- **Risale:** kudretin büyük-küçük eşitliğini anlatan altı sır: nuraniyet, şeffafiyet, mukabele, muvazene, intizam, imtisal (itaat) ✓. Metindeki yerleri henüz tespit edilmedi.
+- **Risale:** kudretin büyük-küçük eşitliğini anlatan altı sır: nuraniyet, şeffafiyet, mukabele, muvazene, intizam, imtisal (itaat) ✓. Altısı Yirmidokuzuncu Söz › İkinci Maksad › Üçüncü Esâs › Üçüncü Mes'ele altındaki Birinci-Altıncı Temsil'de işleniyor (Yirminci Mektup buraya ve Onuncu Söz'ün sonuna gönderiyor). İtaat sırrı kartı metne bağlandı; diğer beşi için kart açılacak. Ad kararı bekliyor: Sözler ve Mektubat "itaat", Lem'alar "imtisal".
 - **Ayet:** Nur 35, Rahmân 7-9, Kamer 49, Mülk 3-4 ✓, Gâşiye 17-20 ✓. Davet ve yemin ayetleri ✓ (28 kart); meal karşılaştırması ve tefsir notları bekliyor. Henüz toplanmayan kalıplar: tezekkür, tedebbür, "e lem yerav", "seyrû fi'l-ard", "li kavmin ya'kılûn", örtük yeminler.
-- **Mucize:** 20. Söz İkinci Makam'daki mucizeler (ufukları metinde açıkça kurulduğu için en sağlam kartlar); Hz. İsa'nın şifa mucizesi (tıp ufku); Hz. Süleyman ✓.
+- **Mucize:** 20. Söz İkinci Makam'daki mucizeler (ufukları metinde açıkça kurulduğu için en sağlam kartlar); Hz. İsa'nın şifa mucizesi (tıp ufku); Hz. Süleyman ✓ (yer ve ufuk alıntısı metne bağlandı).
 - **Araç:** Tanzil metni üzerinde düzenli ifadeyle çalışan tarayıcı hazır (`araclar/ayet_tara.py`). Kalan: Quranic Arabic Corpus'un biçimbilimsel etiketleriyle denetim (vav-ı kasem, fiil kökü) ve eksik kalıpların eklenmesi; tarayıcının kaçırdığı ve yanlış yakaladığı ayetler ölçülür. Öğrencinin ilk bağımsız teknik görevi olarak planlandı.
 
 Sonraki fazlar: sistematik derleme (dört alan paralel), bağlantıların iki hakemle doğrulanması ve hakemler arası uyumun ölçülmesi (Cohen's kappa), üç katmanlı slaytlar (bilim / temsil / mana), web atlası, yayınlar.
