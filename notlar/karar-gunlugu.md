@@ -71,6 +71,16 @@ Risale kartlarındaki alıntı, yer ve temsil bilgileri hafızadan değil, Risal
 Gerekçe: Alıntı ve yer bilgisinin her zaman yeniden doğrulanabilmesi; projenin doğruluk ilkesi.
 Kim: danışman
 
+**K-015 · 2026-12-06 · Sırrın adı: "itaat"**
+Altı sırdan altıncısı kartlarda "itaat sırrı" olarak adlandırılır; kart kimliği `risale.imtisal-sirri` → `risale.itaat-sirri` oldu ve bağlantılar güncellendi. Yirmi Dokuzuncu Lem'a'daki "imtisal" adı kartta not olarak durur.
+Gerekçe: Sırrın temsille işlendiği Yirmidokuzuncu Söz ve okuru oraya gönderen Yirminci Mektup "İtâat sırrı" diyor.
+Kim: danışman
+
+**K-016 · 2026-12-06 · `metin_id` alanı: Risale alıntılarının cümle kimliği**
+Risale-i Nur eklentisinin değişmeyen cümle kimlikleri (veya `ilk..son` aralıkları) için şemaya `metin_id` alanı eklendi: risale kartında `yer`, `temsil`, `hakikat`; mucize kartında `risale_yeri`, `ufuk`; bağlantılarda bağlantının kendisi. Biçimi şemada denetlenir. Onaylı kartta, metne dayanan her alıntı ve yer için zorunludur; Risale metnine dayanan bağlantıda eksikse uyarı, hakem onayı almışsa hata verilir. K-014'te YAML yorumu olarak tutulan kimlikler alanlara taşındı.
+Gerekçe: Her alıntının ve yer bilgisinin, baskı ve sayfa farklarından bağımsız olarak her zaman yeniden doğrulanabilmesi.
+Kim: danışman
+
 ---
 
 <!-- Yeni kayıtları buraya ekleyin -->

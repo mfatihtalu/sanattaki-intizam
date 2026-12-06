@@ -21,16 +21,15 @@ kuran_atiflari:
   - sure: 21      # Enbiyâ
     ayet: '81'
 
-# metin_id: sozler/20/makam-02/mukaddime/c016..c022
 risale_yeri:
   eser: 20_soz_ikinci_makam
   bolum: Yirminci Söz'ün İkinci Makamı › Mukaddime
   sayfa: null
   baski: e-Risale dijital metni (Risale-i Nur eklentisi)
+  metin_id: sozler/20/makam-02/mukaddime/c016..c022
 
 tevatur: kuran_nassi
 
-# metin_id (alıntı): sozler/20/makam-02/mukaddime/c017
 ufuk:
   alan: Havacılık ve hızlı hava ulaşımı
   aciklama: >-
@@ -39,6 +38,7 @@ ufuk:
   dayanak: kaynak_metin
   alinti: >-
     İşte bunda işâret ediyor ki; beşere yol açıktır ki, havada böyle bir mesâfeyi kat'etsin.
+  metin_id: sozler/20/makam-02/mukaddime/c017
 
 # metin_id (alıntı): sozler/20/makam-02/mukaddime/c022
 tefekkur_notu:

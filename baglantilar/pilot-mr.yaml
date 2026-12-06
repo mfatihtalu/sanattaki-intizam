@@ -5,7 +5,7 @@
 # Yasalar arası bağlantılar (turetilir, ayni_kalip) yasalar.yaml dosyasındadır.
 
 - kaynak: yasa.larmor
-  hedef: risale.imtisal-sirri
+  hedef: risale.itaat-sirri
   tur: ornekler
   kuran: ekip_yorumu
   dayanak: null
@@ -13,7 +13,7 @@
   onaylar: []
   not: >-
     Risale bu örneği kendisi vermiyor. Önerilen okuma: MR'ın çalışması, her protonun aynı
-    kanuna istisnasız uymasına dayanır; bu, imtisal sırrının fizikteki bir örneği olarak
+    kanuna istisnasız uymasına dayanır; bu, itaat sırrının fizikteki bir örneği olarak
     okunabilir.
 
 - kaynak: yasa.larmor
@@ -28,14 +28,14 @@
     'tefâvüt yokluğu'nun bir örneği sayılabilir mi? Hakem değerlendirmesi bekliyor.
     Düşük güvenli bağların nasıl işaretlendiğini göstermek için de örnek.
 
-# metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-06/c013
-- kaynak: risale.imtisal-sirri
+- kaynak: risale.itaat-sirri
   hedef: yasa.suyun-donarken-genlesmesi
   tur: temsil_olarak_kullanir
   kuran: kaynak_metin
   dayanak: >-
     Sözler › Yirmidokuzuncu Söz › İkinci Maksad › Üçüncü Esâs › Üçüncü Mes'ele › Altıncı Temsîl
     (e-Risale, Risale-i Nur eklentisi)
+  metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-06/c013
   guven: yuksek
   onaylar: []
   not: >-

@@ -23,6 +23,7 @@ risale_yeri:
   bolum: null           # ör. 19. Mektup'taki ilgili İşaret
   sayfa: null
   baski: null
+  metin_id: null        # Risale-i Nur eklentisinin cümle kimliği veya aralığı (ilk..son)
 
 rivayetler:             # 19. Mektup'un andığı rivayetler (yoksa bloğu silin)
   - eser: ''
@@ -37,8 +38,9 @@ ufuk:
   aciklama: ''
   dayanak: ekip_yorumu  # kaynak_metin: Risale bu ufku kendisi kuruyor; ekip_yorumu: ilkeyi biz uyguluyoruz
   alinti: null          # dayanak kaynak_metin ise onay için zorunlu
+  metin_id: null        # alıntının cümle kimliği
 
-kaynaklar: [nursi_kulliyat]
+kaynaklar: [nursi_kulliyat, erisale]
 
 durum: taslak
 sorumlu: ''

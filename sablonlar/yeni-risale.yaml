@@ -19,16 +19,19 @@ yer:
   bolum: null
   sayfa: null
   baski: null           # sayfa numarası baskıya göre değişir
+  metin_id: null        # Risale-i Nur eklentisinin cümle kimliği, ör. sozler/29/.../c011
 
 temsil:                 # fiziksel örnek; yoksa bu bloğu silin
   aciklama: ''
   dayanak: kaynak_metin # kaynak_metin veya ekip_ozeti
+  metin_id: null
 
 hakikat:
   aciklama: ''
   dayanak: kaynak_metin
+  metin_id: null
 
-kaynaklar: [nursi_kulliyat]
+kaynaklar: [nursi_kulliyat, erisale]
 
 durum: taslak
 sorumlu: ''
