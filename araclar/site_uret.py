@@ -22,6 +22,7 @@ import argparse
 import csv
 import html
 import json
+import os
 import sqlite3
 import sys
 from collections import Counter, defaultdict
@@ -29,7 +30,8 @@ from pathlib import Path
 
 import ortak
 
-DEPO = "https://github.com/mfatihtalu/nizam-atlasi"
+# GitHub'da derlenirken deponun güncel adı ortamdan gelir (depo yeniden adlandırılırsa bağlantılar bozulmasın)
+DEPO = "https://github.com/" + os.environ.get("GITHUB_REPOSITORY", "mfatihtalu/nizam-atlasi")
 DOSYA_URL = DEPO + "/blob/main/"
 SAYFALAR = [("index.html", "Ana sayfa"), ("slaytlar.html", "Slaytlar"), ("katalog.html", "Katalog"),
             ("harita.html", "İlişki haritası"), ("adaylar.html", "Keşif adayları"), ("veritabani.html", "Veritabanı")]
