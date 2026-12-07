@@ -309,8 +309,7 @@ def kart_html(veri: Veri, d: dict) -> str:
         u = v.get("ufuk") or {}
         govde.append(f'<p><b>Teknoloji ufku: {e(u.get("alan", ""))}</b> <span class="soluk">({e(KURAN_ADI.get(u.get("dayanak"), u.get("dayanak") or ""))})</span><br>'
                      f'{e(" ".join(str(u.get("aciklama", "")).split()))}</p>')
-        if u.get("alinti"):
-            govde.append(f'<blockquote>{e(u["alinti"])}<br><span class="soluk">e-Risale</span></blockquote>')
+        # Ufuk alıntısı kartta dayanak olarak durur, sitede gösterilmez (K-034)
         atif = ", ".join(f'{a["sure"]}:{a["ayet"]}' for a in v.get("kuran_atiflari") or [])
         if atif:
             govde.append(f'<p class="soluk">Kur\'an atıfları: {e(atif)}</p>')
