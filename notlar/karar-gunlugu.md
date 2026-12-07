@@ -162,4 +162,9 @@ Risale şemasına isteğe bağlı `vecheler` listesi eklendi. Her öğe: `id` (k
 Gerekçe: Danışmanın uyarısı: Risale'deki geniş bir hakikati tek cümlelik özetle karta aktarmak onu daraltıyor; her veçhe ayrı öğe olarak durmalı ki ileride ayrı ayrı bilim kartlarına bağlanabilsin.
 Kim: danışman
 
+**K-033 · 2026-12-08 · 19. Mektup'tan mucize kartları; `risale_metni` ve `ravi`**
+Mu'cizât-ı Ahmediye'deki (Ondokuzuncu Mektup) mucizeler, her Misal/Hâdise bir kart olacak şekilde Mucizeler bölümüne aktarılır; İşâret İşâret ilerlenir, pilot Dokuzuncu İşâret'tir (ağaçların emre itaati, 8 kart). Mucize şemasına isteğe bağlı `risale_metni` listesi eklendi: Risale'nin mucizeyi anlatan cümleleri birebir (`metin` + `metin_id`); misalin tamamı `risale_yeri.metin_id`'dedir. Depo herkese açık ve Risale alıntıları kısa kalmalı olduğundan misalin tamamı değil, mucizeyi anlatan cümleler taşınır; Arapça hadis lafzı içeren cümleler alınmaz (K-024) ve doğrulama notunda yeri gösterilir. `rivayetler` öğelerine `ravi` (Risale'nin andığı râvi) eklendi; eser Risale'nin andığı, yer yayıncının dipnotundaki gösterimdir ("yayıncı dipnotu, e-Risale"); sıhhat `belirlenmedi`, sunnah.com kimliği doğrulanmadan yazılmaz. Teknoloji ufku her kartta ekip önerisidir (`ekip_yorumu`). Sitede mucize kartında Risale metni, rivayetler ve tevatür gösterilir; slaytlarda Risale metni konuşmacı notundadır.
+Gerekçe: Danışmanın kararı: hadislerle anlatılan mucizeler kart olarak aktarılsın; her misal ayrı kart, önce bir İşâret'le biçim görülsün; teknoloji ufku için ekip önerisi; Risale metninden mucizeyi anlatan cümleler.
+Kim: danışman
+
 <!-- Yeni kayıtları buraya ekleyin -->

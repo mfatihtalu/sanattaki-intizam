@@ -1,0 +1,81 @@
+id: mucize.agac-ve-taslarin-duvar-olmasi
+tur: mucize
+
+ad:
+  tr: Ağaçların birleşip taşların duvar olması
+  en: Trees joining and stones forming a wall
+
+oz:
+  tr: >-
+    Resûl-i Ekrem'in emri Üsâme'nin diliyle bildirilince ağaçlar birleşti, taşlar duvar oldu; iş
+    bitince ayrılıp yerlerine döndüler.
+  en: >-
+    When the Noble Messenger's command was conveyed by Usama, the trees joined and the stones
+    formed a wall; afterwards they separated and returned to their places.
+
+peygamber: Hz. Muhammed (asm)
+
+risale_yeri:
+  eser: 19_mektup
+  bolum: Mu'cizât-ı Ahmediye › Dokuzuncu İşâret › Dördüncü Misâl
+  sayfa: null
+  baski: e-Risale dijital metni (Risale-i Nur eklentisi)
+  metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-04/c001..c010
+
+# Mucizeyi anlatan cümleler, birebir (K-033); Arapça hadis lafzı içeren cümleler alınmadı (K-024).
+risale_metni:
+  - metin: >-
+      Yani ağaçlara de ki: “Resûlullâh’ın hâceti için birleşiniz.” Ve taşlara da de: “Duvar gibi
+      toplanınız.” Ben gittim, söyledim. Kasem ediyorum ki, ağaçlar birleştiler ve taşlar duvar
+      oldular.
+    metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-04/c005..c008
+
+# Rivayetler: Risale'nin andığı eserler ve râviler; yerler yayıncının dipnotundan (e-Risale).
+rivayetler:
+  - eser: "Kâdî İyâz, eş-Şifâ"
+    yer: "1:300 (yayıncı dipnotu, e-Risale)"
+    ravi: "Üsâme bin Zeyd"
+    sihhat: belirlenmedi
+    degerlendiren: null
+    sunnah: null
+  - eser: "el-Askalânî, el-Metâlibü'l-Âliye"
+    yer: "4:8-10, no. 3830 (yayıncı dipnotu, e-Risale)"
+    ravi: "Üsâme bin Zeyd"
+    sihhat: belirlenmedi
+    degerlendiren: null
+    sunnah: null
+
+# Risale bu mucize türünü (ağaçların emre itaati) mânen mütevâtir sayar: isaret-09/c001, c006.
+tevatur: mutevatir_manevi
+
+ufuk:
+  alan: Kendiliğinden birleşen yapılar
+  aciklama: >-
+    Ekip önerisi: Ağaçların birleşmesi, taşların bir emirle duvar olup sonra dağılması,
+    parçaların bir komutla bir araya gelip yapı kurduğu ve sonra ayrıldığı kendiliğinden birleşme
+    ve modüler robotik ufkuna işaret olarak okunabilir.
+  dayanak: ekip_yorumu
+  alinti: null
+  metin_id: null
+
+kavramlar: [canlilar]
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-08'
+
+dogrulama_notlari:
+  - >-
+    Rivayetlerin sunnah.com kimlikleri belirlenip (araclar/hadis_al.py) sıhhat bilgisi işlenecek;
+    yerler Risale yayıncısının dipnotundan alındı.
+  - >-
+    Ağaç ve taşların ayrılıp yerlerine dönüşünü anlatan cümle Arapça hadis lafzı içerdiği için
+    karta alınmadı (K-024); yeri: misal-04/c009. Risale aynı hâdiseyi Ya'lâ İbn-i Murre, Gaylan
+    İbn-i Seleme ve İbn-i Mes'ûd'un da haber verdiğini söylüyor (c010); kaynakları tespit
+    edilecek.
+  - >-
+    Teknoloji ufku ekip önerisidir; gözden geçirilecek.
+  - >-
+    Sayfa numarası basılı bir baskıyla eşleştirilecek.

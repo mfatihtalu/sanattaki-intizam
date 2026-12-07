@@ -1,0 +1,88 @@
+id: mucize.agacin-cagriya-gelmesi
+tur: mucize
+
+ad:
+  tr: Çağrılan ağacın gelip yerine dönmesi
+  en: The tree that came when called and returned
+
+oz:
+  tr: >-
+    Resûl-i Ekrem'in çağırdığı ağaç yanına geldi; “git” deyince yerine dönüp yerleşti.
+  en: >-
+    The tree the Noble Messenger called came to him, and when told to go, returned and settled in
+    its place.
+
+peygamber: Hz. Muhammed (asm)
+
+risale_yeri:
+  eser: 19_mektup
+  bolum: Mu'cizât-ı Ahmediye › Dokuzuncu İşâret › Birinci Misâl
+  sayfa: null
+  baski: e-Risale dijital metni (Risale-i Nur eklentisi)
+  metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-01/c001..c007
+
+# Mucizeyi anlatan cümleler, birebir (K-033); Arapça hadis lafzı içeren cümleler alınmadı (K-024).
+risale_metni:
+  - metin: >-
+      Vâdi kenarında bir ağaç vardı. Hazret-i Cebrâil’in i'lâmıyla, Resûl-i Ekrem Aleyhissalâtü
+      Vesselâm o ağacı çağırdı; tâ yanına geldi. Sonra git, dedi. Tekrar gitti, yerine yerleşti.
+    metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-01/c004..c007
+
+# Rivayetler: Risale'nin andığı eserler ve râviler; yerler yayıncının dipnotundan (e-Risale).
+rivayetler:
+  - eser: "Sünen-i İbn Mâce"
+    yer: "Fiten: 23, no. 4028 (yayıncı dipnotu, e-Risale)"
+    ravi: "Enes İbn-i Mâlik, Hazret-i Ali"
+    sihhat: belirlenmedi
+    degerlendiren: null
+    sunnah: null
+  - eser: "Sünen-i Dârimî"
+    yer: "Mukaddime: 3 (yayıncı dipnotu, e-Risale)"
+    ravi: "Enes İbn-i Mâlik, Hazret-i Ali"
+    sihhat: belirlenmedi
+    degerlendiren: null
+    sunnah: null
+  - eser: "Beyhakî"
+    yer: "yer tespit edilecek"
+    ravi: "Enes İbn-i Mâlik, Hazret-i Ali"
+    sihhat: belirlenmedi
+    degerlendiren: null
+    sunnah: null
+  - eser: "Bezzâr ve Beyhakî"
+    yer: "yer tespit edilecek"
+    ravi: "Hazret-i Ömer"
+    sihhat: belirlenmedi
+    degerlendiren: null
+    sunnah: null
+
+# Risale bu mucize türünü (ağaçların emre itaati) mânen mütevâtir sayar: isaret-09/c001, c006.
+tevatur: mutevatir_manevi
+
+ufuk:
+  alan: Robotik ve uzaktan yönetim
+  aciklama: >-
+    Ekip önerisi: Bir çağrıyla yerinden kalkıp gelen ve emirle yerine dönen ağaç, yerinde sabit
+    duran yapıların uzaktan bir komutla yer değiştirip geri dönebildiği bir ufka, uzaktan
+    yönetilen hareketli sistemlere işaret olarak okunabilir.
+  dayanak: ekip_yorumu
+  alinti: null
+  metin_id: null
+
+kavramlar: [canlilar]
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-08'
+
+dogrulama_notlari:
+  - >-
+    Rivayetlerin sunnah.com kimlikleri belirlenip (araclar/hadis_al.py) sıhhat bilgisi işlenecek;
+    yerler Risale yayıncısının dipnotundan alındı.
+  - >-
+    Beyhakî ve Bezzâr rivayetlerinin yeri tespit edilecek.
+  - >-
+    Teknoloji ufku ekip önerisidir; gözden geçirilecek.
+  - >-
+    Sayfa numarası basılı bir baskıyla eşleştirilecek.

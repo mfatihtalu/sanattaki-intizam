@@ -302,6 +302,12 @@ def kart_html(veri: Veri, d: dict) -> str:
             govde.append(f'<p class="soluk"><b>Sınır:</b> {e(" ".join(str(v["gecerlilik"]).split()))}</p>')
     elif tur == "mucize":
         govde.append(f'<p class="oz">{e(v["oz"]["tr"])}</p>')
+        # Risale'nin anlatımı, birebir (K-033)
+        ry = v.get("risale_yeri") or {}
+        parcalar = [e(" ".join(x["metin"].split())) for x in v.get("risale_metni") or []]
+        if parcalar:
+            yer = " › ".join(x for x in (ETIKET.get(ry.get("eser"), ry.get("eser") or ""), ry.get("bolum") or "") if x)
+            govde.append(f'<blockquote>{" … ".join(parcalar)}<br><span class="soluk">{e(yer)} (e-Risale)</span></blockquote>')
         u = v.get("ufuk") or {}
         govde.append(f'<p><b>Teknoloji ufku: {e(u.get("alan", ""))}</b> <span class="soluk">({e(KURAN_ADI.get(u.get("dayanak"), u.get("dayanak") or ""))})</span><br>'
                      f'{e(" ".join(str(u.get("aciklama", "")).split()))}</p>')
@@ -310,6 +316,11 @@ def kart_html(veri: Veri, d: dict) -> str:
         atif = ", ".join(f'{a["sure"]}:{a["ayet"]}' for a in v.get("kuran_atiflari") or [])
         if atif:
             govde.append(f'<p class="soluk">Kur\'an atıfları: {e(atif)}</p>')
+        rivayetler = v.get("rivayetler") or []
+        if rivayetler:
+            satir = "; ".join(e(r["eser"] + (f", {r['yer']}" if r.get("yer") else "") + (f" ({r['ravi']})" if r.get("ravi") else ""))
+                              for r in rivayetler)
+            govde.append(f'<p class="soluk"><b>Rivayetler:</b> {satir} · <b>Tevatür:</b> {e(ETIKET.get(v.get("tevatur"), v.get("tevatur") or ""))}</p>')
     elif tur == "risale":
         govde.append(f'<p class="oz">{e(v["oz"]["tr"])}</p>')
         if v.get("orijinal_ifade"):

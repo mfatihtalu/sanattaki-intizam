@@ -1,0 +1,69 @@
+id: mucize.hurma-salkiminin-gelmesi
+tur: mucize
+
+ad:
+  tr: Hurma salkımının çağrıyla gelmesi
+  en: The date cluster that came when called
+
+oz:
+  tr: >-
+    İman için delil isteyen bir a'rabîye karşı Resûl-i Ekrem bir hurma salkımını çağırdı; salkım
+    ağacın başından kopup geldi ve emirle yerine döndü.
+  en: >-
+    For a bedouin who asked for proof before believing, the Noble Messenger called a cluster of
+    dates; it broke from the top of the palm, came to him, and returned to its place at his
+    command.
+
+peygamber: Hz. Muhammed (asm)
+
+risale_yeri:
+  eser: 19_mektup
+  bolum: Mu'cizât-ı Ahmediye › Dokuzuncu İşâret › Sekizinci Misâl
+  sayfa: null
+  baski: e-Risale dijital metni (Risale-i Nur eklentisi)
+  metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-08/c001..c011
+
+# Mucizeyi anlatan cümleler, birebir (K-033); Arapça hadis lafzı içeren cümleler alınmadı (K-024).
+risale_metni:
+  - metin: >-
+      Resûl‑i Ekrem Aleyhissalâtü Vesselâm çağırdı. O urcun, ağacının başından kopup, Resûl-i Ekrem
+      Aleyhissalâtü Vesselâm’ın yanına atladı, geldi. Sonra emretti, yine yerine gitti.
+    metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-08/c003..c005
+
+# Rivayetler: Risale'nin andığı eserler ve râviler; yerler yayıncının dipnotundan (e-Risale).
+rivayetler:
+  - eser: "Sünen-i Tirmizî"
+    yer: "Menâkıb: 6 (yayıncı dipnotu, e-Risale)"
+    ravi: "Abdullah İbn-i Abbâs"
+    sihhat: belirlenmedi
+    degerlendiren: null
+    sunnah: null
+
+# Risale bu mucize türünü (ağaçların emre itaati) mânen mütevâtir sayar: isaret-09/c001, c006.
+tevatur: mutevatir_manevi
+
+ufuk:
+  alan: Hasat ve taşıma otomasyonu
+  aciklama: >-
+    Ekip önerisi: Salkımın çağrıyla daldan kopup gelmesi ve emirle yerine dönmesi, ürünün bir
+    çağrıyla toplanıp getirildiği hasat ve taşıma otomasyonu ufkuna işaret olarak okunabilir.
+  dayanak: ekip_yorumu
+  alinti: null
+  metin_id: null
+
+kavramlar: [canlilar]
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-08'
+
+dogrulama_notlari:
+  - >-
+    Rivayetlerin sunnah.com kimlikleri belirlenip (araclar/hadis_al.py) sıhhat bilgisi işlenecek;
+    yerler Risale yayıncısının dipnotundan alındı.
+  - >-
+    Teknoloji ufku ekip önerisidir; gözden geçirilecek.
+  - >-
+    Sayfa numarası basılı bir baskıyla eşleştirilecek.

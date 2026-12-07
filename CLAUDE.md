@@ -116,6 +116,7 @@ python -m unittest discover -s testler        # araç testleri
   - Risale ufku kendisi kuruyorsa (ör. 20. Söz'de Hz. Süleyman'ın rüzgârla yolculuğu → havacılık) `dayanak: kaynak_metin`; onay için kısa birebir `alinti` zorunlu.
   - İlke ekip tarafından bu mucizeye uygulanıyorsa (ör. 19. Mektup'taki mucizelerin çoğu) `dayanak: ekip_yorumu`.
   - 19. Mektup'un andığı rivayetler `rivayetler` alanına işlenir; sıhhat bilgisi onayı engellemez.
+  - **19. Mektup (Mu'cizât-ı Ahmediye) kartları (K-033):** her Misal/Hâdise bir kart. `risale_yeri.metin_id` misalin tamamını gösterir; `risale_metni` mucizeyi anlatan cümleleri birebir taşır (her parça `metin` + `metin_id`; Arapça hadis lafzı içeren cümle alınmaz, K-024). `rivayetler`: Risale'nin andığı eser, yayıncı dipnotundaki yer ("(yayıncı dipnotu, e-Risale)") ve `ravi` (metindeki adıyla); dipnot yoksa `yer: yer tespit edilecek` ve doğrulama notu. `sihhat: belirlenmedi`, `sunnah: null` (kimlik sunnah.com'dan doğrulanmadan yazılmaz). `tevatur` Risale'nin o mucize türü için söylediğine göre (yorumda cümle kimliği). `ufuk` ekip önerisi (`ekip_yorumu`). Aktarım İşâret İşâret yapılır; pilot: Dokuzuncu İşâret (ağaç mucizeleri, 8 kart).
 - **Risale:** `temsil` (fiziksel örnek) ile `hakikat` (anlatılan mana) ayrı alanlardır. Onay için `orijinal_ifade` ve `yer.baski` zorunlu (sayfa numarası baskıya göre değişir).
   - Metnin geniş bir hakikati birçok veçheyle anlattığı yerde (ör. Onbeşinci Şuâ'daki "on beş dil") tek cümlelik özetle daraltma: cümlenin tamamını `orijinal_ifade`'ye birebir taşı, her veçheyi `vecheler` alanına ayrı öğe olarak yaz (K-032): `id` (kart içinde tekil), `ad` (metnin kelimesiyle), `metin` (orijinal ifadeden birebir parça, metindeki sırayla). Doğrulayıcı parçaların metinde birebir ve sırayla geçtiğini denetler. Veçhelere bölüş ekip okumasıdır; metin numaralamıyorsa doğrulama notu düş. Hakikati mümkünse metnin kendi sözüyle (`dayanak: kaynak_metin`) yaz.
 
@@ -170,7 +171,7 @@ Mevcut kartlar (hepsi `taslak`):
 
 - Yasa (6): `yasa.larmor`, `yasa.boltzmann-dagilimi`, `yasa.manyetik-rezonans`, `yasa.bloch-denklemleri`, `yasa.faraday-induksiyon`, `yasa.suyun-donarken-genlesmesi` (danışman açtı; itaat sırrının temsili, öğrenci gözden geçirecek)
 - Ayet (28), iki grupta: hiç bakmaz mısınız (5, `ayet.mulk.3-4` dahil), üzerine yemin edilenler (23). Meal Diyanet; vurgular mealde ve Arapçada aynı renkte (K-027); tefsir notları boş (`notlar/ayet-derlemesi.md`).
-- Mucize: `mucize.suleyman-ruzgar`; Risale: `risale.itaat-sirri`
+- Mucize: `mucize.suleyman-ruzgar` ve 19. Mektup Dokuzuncu İşâret'ten 8 kart (ağaç mucizeleri, K-033); Risale: `risale.itaat-sirri`, `risale.tohumlardaki-intizam` (K-032)
 
 Hadis, meal, yeni tür (K-024..K-026): hadis kaynağı sunnah.com (önbellek boş; API anahtarı bekleniyor), Diyanet meali kart ayetleri için hazır ve slaytlarda/sitede tek meal (115 ayet), `anlatir` türü ve `ortak_ayet` keşif yöntemi eklendi (henüz `anlatir` bağlantısı yok: Sebe 12 ve Enbiyâ 81 için ayet kartı yok).
 
