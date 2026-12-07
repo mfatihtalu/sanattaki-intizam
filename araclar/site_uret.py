@@ -112,7 +112,7 @@ def sayfa(veri: Veri, dosya: str, baslik: str, govde: str, bas_ek: str = "", son
     return f"""<!DOCTYPE html>
 <html lang="tr"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{e(baslik)} · Sanattaki İntizam</title>
+<title>{e(baslik)}{"" if dosya == "index.html" else " · Sanattaki İntizam"}</title>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/amiri@5/400.css">
 <link rel="stylesheet" href="{kok}site.css">{bas_ek}
 </head><body>
