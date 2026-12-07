@@ -177,4 +177,9 @@ Kudretin büyük-küçük eşitliğini anlatan sırlar Risale-i Nur eklentisiyle
 Gerekçe: Danışmanın isteği: Risale-i Nur taraması yapılıp kartları eklensin, veçheler ihmal edilmesin.
 Kim: danışman
 
+**K-036 · 2026-12-08 · Fiziğin temel yasaları ve sade canlı görseller**
+Bilim (Maddi) bölümü fiziğin temel yasalarıyla genişletildi: Newton'un üç yasası, evrensel kütle çekimi, enerjinin korunumu (termodinamiğin birinci yasası), termodinamiğin ikinci yasası, Coulomb, Ohm, Snell, Hooke, Arşimet ve Kepler yasaları (12 kart). Kartları danışman açtı (`sorumlu: danisman`); öğrenci gözden geçirecek (K-011); açmadan önce öğrencinin aynı yasalar üzerinde açık bir çalışması olmadığı denetlendi. Kaynaklar orijinal eserlerdir (Newton 1687, Kepler 1609/1619, Coulomb 1785, Ohm 1827, Helmholtz 1847, Clausius 1865 …) ve genel başvuru olarak Feynman Lectures; kaynakçaya cilt/sayfasız eklendi, doğrulama notu düşüldü. Sayısal değerler CODATA'dandır (G, k). Her yasaya sade bir canlı görsel yazıldı: tek hareketli sahne, tek cümlelik başlık, en fazla bir kaydırıcı ve tek satırlık okuma; şematik olan her şey görselin altındaki notta. İki yasa-yasa bağlantısı eklendi (`turetilir`, ekip yorumu): Kepler ← kütle çekimi, Coulomb ← Maxwell. Kalıp etiketleri keşif katmanında yeni `ayni_kalip` adayları doğurur (ör. kütle çekimi ~ Coulomb: ters kare).
+Gerekçe: Danışmanın isteği: önce bilim kartları genişletilsin, temel yasalar basit ve anlaşılır görsellerle anlatılsın; görseller sade, tek bakışta; hepsi bir seferde yayımlansın.
+Kim: danışman
+
 <!-- Yeni kayıtları buraya ekleyin -->
