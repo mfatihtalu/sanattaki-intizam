@@ -182,4 +182,9 @@ Bilim (Maddi) bölümü fiziğin temel yasalarıyla genişletildi: Newton'un ü�
 Gerekçe: Danışmanın isteği: önce bilim kartları genişletilsin, temel yasalar basit ve anlaşılır görsellerle anlatılsın; görseller sade, tek bakışta; hepsi bir seferde yayımlansın.
 Kim: danışman
 
+**K-037 · 2026-12-08 · Sistem incelemesi ve ilk iyileştirmeler**
+Sistemin bütünü incelendi; bulgular, öneriler ve karar bekleyen konular `notlar/sistem-incelemesi.md` dosyasında. Hemen yapılanlar: (1) Kanıtı ancak ekip yorumuna dayanak olabilen keşif yöntemleri (ortak kavram, metin benzerliği) yalnız metinle ya da tefsirle kurulabilen türleri (`anlatir`, `tefsir_eder`, `temsil_olarak_kullanir`) artık önermiyor; aday tablosu bir türün ekip yorumuyla kurulup kurulamayacağını `kuran_izinli`yi de okuyarak gösteriyor (`ekip_yorumu_olur`). Bu, "canlılar" kavramından doğan 16 anlamsız ayet → mucize adayını kaldırdı. (2) `dogrula.py` görseli olmayan yasa kartını ve kartı olmayan görseli uyarıyor (K-030'un denetimi); GitHub görsellerin JavaScript sözdizimini her istekte sınıyor. (3) Maxwell denklemlerinin canlı görseli yazıldı. (4) Sitede **Durum** sayfası (`durum.html`): kart ve bağlantı sayıları, tekrar eden doğrulama işleri, hakem bekleyen bağlantılar, eksikler; kart sayıları için tek kaynak. (5) Mobil düzeltmeler: Manevi'de taşma; Maddi'de dar ekranda önce içerik; canlı görsellerde tuvale sığmayan yazı küçülür.
+Gerekçe: Danışmanın isteği: sistemin tasarımsal ve organizasyonel eksikleri çıkarılsın, rapora dayanarak iyileştirmeler başlatılsın. Karar gerektiren öneriler (şema, süreç, iş bölümü) ayrıca soruldu.
+Kim: danışman (Claude ile)
+
 <!-- Yeni kayıtları buraya ekleyin -->

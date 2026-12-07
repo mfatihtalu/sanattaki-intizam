@@ -174,8 +174,16 @@
     o = o || {};
     ctx.save();
     ctx.fillStyle = o.renk || C.renk.metin;
-    ctx.font = (o.kalin ? "600 " : "") + (o.boyut || 13) + "px system-ui, -apple-system, 'Segoe UI', sans-serif";
-    ctx.textAlign = o.hiza || "left";
+    var boyut = o.boyut || 13, hiza = o.hiza || "left";
+    function yaz() { ctx.font = (o.kalin ? "600 " : "") + boyut + "px system-ui, -apple-system, 'Segoe UI', sans-serif"; }
+    yaz();
+    // Dar ekranda tuvale sığmayan yazı küçültülür (en az 9 px)
+    var Wc = ctx.canvas.clientWidth || ctx.canvas.width / (window.devicePixelRatio || 1);
+    var yer = hiza === "center" ? 2 * Math.min(x, Wc - x) - 8 : hiza === "right" ? x - 4 : Wc - x - 4;
+    if (o.en) yer = Math.min(yer, o.en);           // çağıranın verdiği en büyük genişlik
+    var en = ctx.measureText(s).width;
+    if (yer > 40 && en > yer) { boyut = Math.max(9, Math.floor(boyut * yer / en)); yaz(); }
+    ctx.textAlign = hiza;
     ctx.textBaseline = o.taban || "alphabetic";
     ctx.fillText(s, x, y);
     ctx.restore();

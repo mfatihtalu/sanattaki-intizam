@@ -23,7 +23,7 @@ Dört alan bu çerçeveye şöyle yerleşir:
 
 Günlük çalışma kendi bilgisayarınızda yapılır; sunucu yalnızca ağır işler içindir (bkz. KURULUM.md).
 
-Proje web'de: **https://mfatihtalu.github.io/sanattaki-intizam/** — ana sayfadan **Manevi** bölüme (ayet, mucize, Risale kartları: https://mfatihtalu.github.io/sanattaki-intizam/manevi.html), **Maddi** bölüme (her yasa için canlı görselli bir sayfa ve solda ağaç: https://mfatihtalu.github.io/sanattaki-intizam/maddi/), ilişki haritasına, keşif adaylarına ve veritabanına gidilir. `main`'e her birleştirmeden sonra GitHub hepsini kendisi derleyip yayınlar (birkaç dakika sürer; K-020, K-028, K-030, K-031). Slaytlar sitede yayımlanmaz; aşağıdaki komutlarla yerelde üretilir.
+Proje web'de: **https://mfatihtalu.github.io/sanattaki-intizam/** — ana sayfadan **Manevi** bölüme (ayet, mucize, Risale kartları: https://mfatihtalu.github.io/sanattaki-intizam/manevi.html), **Maddi** bölüme (her yasa için canlı görselli bir sayfa ve solda ağaç: https://mfatihtalu.github.io/sanattaki-intizam/maddi/), ilişki haritasına, keşif adaylarına, **Durum** sayfasına (ilerleme ve açık işler: https://mfatihtalu.github.io/sanattaki-intizam/durum.html) ve veritabanına gidilir. `main`'e her birleştirmeden sonra GitHub hepsini kendisi derleyip yayınlar (birkaç dakika sürer; K-020, K-028, K-030, K-031). Slaytlar sitede yayımlanmaz; aşağıdaki komutlarla yerelde üretilir.
 
 Yerelde üretmek için:
 
@@ -32,7 +32,7 @@ conda activate nizam
 python araclar\dogrula.py                 # kartları ve bağlantıları denetle
 python araclar\korpus_indir.py            # dış korpusları indir ve doğrula (bir kez)
 python araclar\vt_derle.py                # veritabanı: ciktilar\nizam.db
-python araclar\site_uret.py               # web sitesi: ciktilar\index.html, katalog, harita, adaylar, veritabani
+python araclar\site_uret.py               # web sitesi: ciktilar\index.html, manevi, maddi\, harita, adaylar, durum, veritabani
 python araclar\hadis_al.py                # kartların andığı hadisleri sunnah.com'dan al (SUNNAH_API_KEY)
 python -m unittest discover -s testler     # testler
 python araclar\slayt_uret.py              # ciktilar\slaytlar.qmd üret

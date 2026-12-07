@@ -20,7 +20,7 @@
     C.temizle(t);
     var ox = W / 2, oy = H * 0.5, L = Math.min(W, H) * 0.62;
     ctx.fillStyle = "#d8ecf8"; ctx.fillRect(0, oy, W, H - oy);
-    C.yazi(ctx, "hava (n = 1)", 12, 22, { boyut: 13, renk: R.soluk });
+    C.yazi(ctx, "hava (n = 1)", 12, oy - 10, { boyut: 13, renk: R.soluk });
     C.yazi(ctx, "su (n ≈ 1,33)", 12, H - 12, { boyut: 13, renk: R.soluk });
     ctx.strokeStyle = R.gri; ctx.setLineDash([5, 5]);
     ctx.beginPath(); ctx.moveTo(ox, oy - L * 0.8); ctx.lineTo(ox, oy + L * 0.8); ctx.stroke(); ctx.setLineDash([]);

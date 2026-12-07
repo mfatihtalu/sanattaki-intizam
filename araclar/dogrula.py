@@ -462,6 +462,18 @@ def baglantilari_denetle(rapor: Rapor, registry, kimlikler: dict[str, Kart]) -> 
                     rapor.hata(f"{b.konum}: aday yöntemi '{aday.get('yontem')}', kimlikteki '{yontem}' ile uyuşmuyor")
 
 
+def canli_gorselleri_denetle(rapor: Rapor, kimlikler: dict[str, Kart]) -> None:
+    """Her yasa kartının canlı görseli olmalı; her görselin de bir yasa kartı (K-030, K-037)."""
+    dizin = ortak.CANLI_DIZINI
+    yasalar = {k.yol.stem: k for k in kimlikler.values() if k.tur == "yasa"}
+    gorseller = {p.stem for p in dizin.glob("*.js") if p.stem != "ortak"} if dizin.exists() else set()
+    for ad in sorted(set(yasalar) - gorseller):
+        rapor.uyari(f"{yasalar[ad].id}: canlı görsel yok ({ortak.goreli(dizin / (ad + '.js'))}); "
+                    "yeni yasa kartının görseli de yazılır (K-030)")
+    for ad in sorted(gorseller - set(yasalar)):
+        rapor.uyari(f"{ortak.goreli(dizin / (ad + '.js'))}: bu ada sahip bir yasa kartı yok")
+
+
 def aday_kararlarini_denetle(rapor: Rapor, registry, kimlikler: dict[str, Kart]) -> None:
     yol = ortak.ADAY_KARARLARI
     if not yol.exists():
@@ -525,6 +537,7 @@ def dogrula() -> Rapor:
     kimlikler = kartlari_denetle(rapor, registry, bib, kuran)
     baglantilari_denetle(rapor, registry, kimlikler)
     aday_kararlarini_denetle(rapor, registry, kimlikler)
+    canli_gorselleri_denetle(rapor, kimlikler)
     if rapor.kuran_eksik:
         rapor.uyari(
             f"Kur'an metni önbelleğinde {len(set(rapor.kuran_eksik))} ayet eksik; bu ayetlerin slaytında "

@@ -23,7 +23,7 @@
   function ciz() {
     var ctx = t.ctx, W = t.W, H = t.H;
     C.temizle(t);
-    var bx = 14, by = 34, bw = W * 0.68, bh = H - 54;
+    var bx = 14, by = 34, bw = W * 0.68, bh = H - 56;
     ctx.strokeStyle = R.metin; ctx.lineWidth = 2; ctx.strokeRect(bx, by, bw, bh); ctx.lineWidth = 1;
     if (zaman < BOLME) {
       ctx.strokeStyle = R.kirmizi; ctx.lineWidth = 3;
@@ -39,10 +39,10 @@
     var gx = bx + bw + 30, gh = bh, gw = 30;
     ctx.fillStyle = R.yesil; ctx.globalAlpha = 0.85; ctx.fillRect(gx, by + gh * (1 - S), gw, gh * S); ctx.globalAlpha = 1;
     ctx.strokeStyle = R.cizgi; ctx.strokeRect(gx, by, gw, gh);
-    C.yazi(ctx, "entropi", gx + gw / 2, by - 8, { boyut: 12, renk: R.soluk, hiza: "center" });
-    C.yazi(ctx, "sol " + sol + " · sağ " + (N - sol), gx + gw + 10, by + 14, { boyut: 12, renk: R.soluk });
+    C.yazi(ctx, "entropi", gx + gw / 2, by + gh + 14, { boyut: 12, renk: R.soluk, hiza: "center" });
+    C.yazi(ctx, "sol " + sol + " · sağ " + (N - sol), bx, by + bh + 14, { boyut: 12, renk: R.soluk });
     C.yazi(ctx, zaman < BOLME ? "Gaz bir yarıda toplanmış (düşük entropi)" : "Bölme kalktı: gaz yayılıyor, geri toplanmıyor",
-      bx, 22, { boyut: 15, kalin: true });
+      bx, 22, { boyut: 15, kalin: true, en: gx + gw - bx });
   }
   C.dongu(den, kap, function (dt) {
     zaman += dt;

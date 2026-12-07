@@ -139,6 +139,10 @@ Veritabanına bakmak için: Windows'ta **DB Browser for SQLite**, ya da `pip ins
   Kendi kurduğumuz her bağlantı gibi, adaydan doğan bağlantı da `kuran: ekip_yorumu` olur
   (metin kendisi kuruyorsa `kaynak_metin`, okunarak doğrulandıktan sonra).
 - Her aday kanıtını taşır (ortak kavramlar, ortak terimler); inceleme sayfası: `ciktilar/adaylar.html`.
+- Kanıt türü önerilecek türü sınırlar (K-037): ortak kavram ya da benzer kelimeler ancak bir ekip
+  yorumuna dayanak olabilir; bu yöntemler yalnız metinle ya da tefsirle kurulabilen türleri (`anlatir`,
+  `tefsir_eder`, `temsil_olarak_kullanir`) önermez. Bunlar kendi kanıtına dayanan yöntemlerle gelir
+  (`ortak_ayet`, ileride `risale_atfi`).
 - Yöntemlerin bilinen bağlantıları yeniden bulması da ölçülür (`zaten_bagli`): bir yöntemin işe
   yarayıp yaramadığının ilk göstergesi.
 
