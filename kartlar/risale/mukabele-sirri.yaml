@@ -1,0 +1,71 @@
+id: risale.mukabele-sirri
+tur: risale
+
+ad:
+  tr: Mukàbele sırrı
+  en: The mystery of facing
+
+oz:
+  tr: >-
+    Büyük bir dairenin merkezindeki mumun çevredeki aynalara verdiği aks, hepsine müzâhemetsiz,
+    tecezzîsiz, tenâkussuz ve aynı nisbetle ulaşır.
+  en: >-
+    The reflection that a candle at the centre of a great circle gives to the mirrors around it
+    reaches them all without crowding, division or diminution, in one and the same relation.
+
+kategori: kudret_sirri
+
+# Metinden birebir (Risale-i Nur eklentisi, e-Risale); kimliği yer.metin_id'de.
+orijinal_ifade: >-
+  Meselâ: Zîhayat ferdlerden – yani insanlardan – terekküb eden bir dâire‑i azîmenin nokta-i
+  merkeziyesindeki ferdin elinde bir mum ve dâire-i muhîtteki ferdlerin ellerinde de birer
+  âyine farzedilse; nokta-i merkeziyenin muhît aynalarına verdiği feyiz ve cilve-i aks,
+  müzâhemetsiz, tecezzîsiz, tenâkussuz, nisbeti birdir.
+
+# Veçheler (K-032): metnin saydığı yönler, metindeki sırayla; her 'metin' birebir.
+vecheler:
+  - id: muzahemetsiz
+    ad: "müzâhemetsiz"
+    metin: "müzâhemetsiz"
+  - id: tecezzisiz
+    ad: "tecezzîsiz"
+    metin: "tecezzîsiz"
+  - id: tenakussuz
+    ad: "tenâkussuz"
+    metin: "tenâkussuz"
+  - id: nisbeti-bir
+    ad: "nisbeti bir"
+    metin: "nisbeti birdir"
+
+yer:
+  eser: Sözler
+  bolum: Yirmidokuzuncu Söz › İkinci Maksad › Üçüncü Esâs › Üçüncü Mes'ele › İkinci Temsîl
+  sayfa: null
+  baski: e-Risale dijital metni (Risale-i Nur eklentisi)
+  metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-02/c002
+
+# Hakikat: Üçüncü Esâs'ın netice cümlesi ('O'na mukâbildir'); bu sırra karşılık gelişi ekip okumasıdır.
+hakikat:
+  aciklama: >-
+    “Hem, herşeyin lekesiz, perdesiz melekûtiyet ciheti, O’na müteveccihtir, hem O’na mukâbildir.”
+  dayanak: kaynak_metin
+  metin_id: sozler/29/maksad-02/esas-03/ucuncu-esasin-netice-ve-hulasasi/c003
+
+kavramlar: []
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-08'
+
+dogrulama_notlari:
+  - >-
+    Hakikat cümlesinin bu sırra karşılık gelişi ekip okumasıdır.
+  - >-
+    Sırrın adı ve sayısı eserlere göre değişiyor: Nokta ve Yirmidokuzuncu Söz şeffâfiyet,
+    mukàbele, muvâzene, intizam, tecerrüd, itâat; Onuncu Söz Hâtimesi nurâniyet, şeffâfiyet,
+    intizam, imtisal, muvâzene; Yirminci Mektup nurâniyet, şeffâfiyet, mukàbele, muvâzene,
+    intizam, itâat sayıyor.
+  - >-
+    Sayfa numarası basılı bir baskıyla eşleştirilecek (yer.sayfa boş).

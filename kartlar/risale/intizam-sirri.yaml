@@ -1,0 +1,59 @@
+id: risale.intizam-sirri
+tur: risale
+
+ad:
+  tr: İntizam sırrı
+  en: The mystery of order
+
+oz:
+  tr: >-
+    İntizam sayesinde en büyük bir gemi en küçük bir oyuncak gibi çevrilebilir.
+  en: >-
+    Through order, the mightiest ship can be turned as easily as the smallest toy.
+
+kategori: kudret_sirri
+
+# Metinden birebir (Risale-i Nur eklentisi, e-Risale); kimliği yer.metin_id'de.
+orijinal_ifade: >-
+  Meselâ: En azîm bir gemi, en küçük bir oyuncak gibi çevrilebilir.
+
+yer:
+  eser: Sözler
+  bolum: Yirmidokuzuncu Söz › İkinci Maksad › Üçüncü Esâs › Üçüncü Mes'ele › Dördüncü Temsîl
+  sayfa: null
+  baski: e-Risale dijital metni (Risale-i Nur eklentisi)
+  metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-04/c002
+
+temsil:
+  aciklama: >-
+    “Hem “intizam sırrıyla” bir çocuk, parmağıyla gemi sûretindeki oyuncağını çevirdiği gibi,
+    kocaman bir diritnotu da çevirir.”
+  dayanak: kaynak_metin
+  metin_id: sozler/10/hatime/c012
+
+# Hakikat: netice cümlesi (şerîat-ı fıtriye, K-008); intizam ve itaat sırlarına karşılık gelişi ekip okumasıdır.
+hakikat:
+  aciklama: >-
+    “Hem, şerîat-ı fıtriye-i kübrâ olan nizâm-ı fıtrata ve kavânîn-i âdetullâha mutî'dir.”
+  dayanak: kaynak_metin
+  metin_id: sozler/29/maksad-02/esas-03/ucuncu-esasin-netice-ve-hulasasi/c005
+
+kavramlar: [nizam]
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-08'
+
+dogrulama_notlari:
+  - >-
+    Hakikat cümlesinin bu sırra karşılık gelişi ekip okumasıdır; Onuncu Söz Hâtimesi (c019)
+    intizamı 'hikmet ve kaderin intizamâtı' diye anar.
+  - >-
+    Sırrın adı ve sayısı eserlere göre değişiyor: Nokta ve Yirmidokuzuncu Söz şeffâfiyet,
+    mukàbele, muvâzene, intizam, tecerrüd, itâat; Onuncu Söz Hâtimesi nurâniyet, şeffâfiyet,
+    intizam, imtisal, muvâzene; Yirminci Mektup nurâniyet, şeffâfiyet, mukàbele, muvâzene,
+    intizam, itâat sayıyor.
+  - >-
+    Sayfa numarası basılı bir baskıyla eşleştirilecek (yer.sayfa boş).

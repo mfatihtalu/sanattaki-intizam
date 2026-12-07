@@ -1,0 +1,56 @@
+id: risale.nuraniyet-sirri
+tur: risale
+
+ad:
+  tr: Nurâniyet sırrı
+  en: The mystery of luminosity
+
+oz:
+  tr: >-
+    Güneşin cilvesi, bir zerreye kolaylıkla verdiği cilveyi aynı kolaylıkla sayısız şeffaf şeye
+    de verir.
+  en: >-
+    The sun's manifestation gives to countless transparent things, with the same ease, the
+    reflection it gives to a single particle.
+
+kategori: kudret_sirri
+
+# Metinden birebir (Risale-i Nur eklentisi, e-Risale); kimliği yer.metin_id'de.
+orijinal_ifade: >-
+  Nasıl ki, “nurâniyet sırrıyla” güneşin cilvesi – kendi ihtiyarıyla olsa da – bir zerreye
+  sühûletle verdiği cilveyi, aynı sühûletle hadsiz şeffâfata da verir.
+
+yer:
+  eser: Sözler
+  bolum: Onuncu Söz › Hâtime
+  sayfa: null
+  baski: e-Risale dijital metni (Risale-i Nur eklentisi)
+  metin_id: sozler/10/hatime/c010
+
+hakikat:
+  aciklama: >-
+    “Kadîr‑i Mutlak’ın zâtî ve nihâyetsiz ve gayet kemâlde olan kudretinin nurânî tecelliyâtı”
+  dayanak: kaynak_metin
+  metin_id: sozler/10/hatime/c019
+
+kavramlar: []
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-08'
+
+dogrulama_notlari:
+  - >-
+    Nurâniyet sırrı Onuncu Söz Hâtimesi'nde ve Yirminci Mektup'un listesinde geçiyor;
+    Yirmidokuzuncu Söz ve Nokta'da yerinde tecerrüd sırrı var.
+  - >-
+    Orijinal ifade, cümlenin başındaki Arapça ayet parçasından (Nahl 16:60) sonrasıdır.
+  - >-
+    Sırrın adı ve sayısı eserlere göre değişiyor: Nokta ve Yirmidokuzuncu Söz şeffâfiyet,
+    mukàbele, muvâzene, intizam, tecerrüd, itâat; Onuncu Söz Hâtimesi nurâniyet, şeffâfiyet,
+    intizam, imtisal, muvâzene; Yirminci Mektup nurâniyet, şeffâfiyet, mukàbele, muvâzene,
+    intizam, itâat sayıyor.
+  - >-
+    Sayfa numarası basılı bir baskıyla eşleştirilecek (yer.sayfa boş).

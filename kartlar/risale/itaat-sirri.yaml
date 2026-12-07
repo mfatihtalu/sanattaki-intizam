@@ -23,6 +23,29 @@ orijinal_ifade: >-
   İşte bütün kâinâtın “Kün!” emrine itâati, bir tek nefer hükmünde olan bir zerrenin
   itâati gibidir.
 
+# Veçheler (K-032): itaatin hakikatindeki zincir, metindeki sırayla (temsil-06/c003..c007).
+vecheler:
+  - id: nokta-i-kemal
+    ad: "nokta-i kemâl"
+    metin: "herşeyin bir nokta-i kemâli vardır"
+    metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-06/c003
+  - id: meyil
+    ad: "meyil"
+    metin: "O şeyin, o noktaya bir meyli vardır."
+    metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-06/c004
+  - id: ihtiyac
+    ad: "ihtiyaç"
+    metin: "Muzâaf meyil, ihtiyaç olur."
+    metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-06/c005
+  - id: istiyak
+    ad: "iştiyak"
+    metin: "Muzâaf ihtiyaç, iştiyak olur."
+    metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-06/c006
+  - id: incizab
+    ad: "incizab"
+    metin: "Muzâaf iştiyak, incizab olur."
+    metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-06/c007
+
 yer:
   eser: Sözler
   bolum: Yirmidokuzuncu Söz › İkinci Maksad › Üçüncü Esâs › Üçüncü Mes'ele › Altıncı Temsîl
@@ -37,25 +60,22 @@ temsil:
   dayanak: kaynak_metin
   metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-06/c002
 
-# Özetin dayandığı cümleler.
+# Hakikat metnin kendi sözüyle (özet değil).
 hakikat:
   aciklama: >-
-    Bütün kâinatın “Kün” emrine itaati, tek bir zerrenin itaati gibidir; bu yüzden ezelî
-    kudrete nispetle her şey müsavidir, hiçbir şey ona ağır gelmez.
-  dayanak: ekip_ozeti
-  metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-06/c011..c015
+    “İrâde‑i Ezeliye’den gelen “Kün” emr-i ezelîsine mümkinâtın itâati ve imtisalinde, yine
+    irâdenin tecellîsi olan meyil ve ihtiyaç ve şevk ve incizab; birden, beraber mündemicdir.”
+  dayanak: kaynak_metin
+  metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-06/c012
 
 kaynaklar: [nursi_kulliyat, erisale]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-06'
+son_guncelleme: '2026-12-08'
 
 dogrulama_notlari:
   - >-
-    Yirminci Mektup altı sır için okuru Yirmidokuzuncu Söz'den başka haşre dair Onuncu Söz'ün
-    sonuna da gönderiyor; orası okunacak.
-  - >-
-    Diğer beş sır (nuraniyet, şeffafiyet, mukabele, muvazene, intizam) için Yirmidokuzuncu
-    Söz'deki Birinci-Beşinci Temsil'den kartlar açılacak.
-  - Hakikat özeti metinle karşılaştırılıp onaylanacak.
+    Sırrın adı eserlere göre değişiyor: Yirmidokuzuncu Söz, Nokta ve Yirminci Mektup "itâat",
+    Onuncu Söz Hâtimesi ve Yirmi Dokuzuncu Lem'a "imtisal" diyor (K-015).
+  - Sayfa numarası basılı bir baskıyla eşleştirilecek (yer.sayfa boş).

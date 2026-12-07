@@ -172,4 +172,9 @@ Danışman kartlara bakıp şöyle karar verdi: başlık ve tek cümlelik öz uy
 Gerekçe: Danışmanın kararı (yukarıda).
 Kim: danışman
 
+**K-035 · 2026-12-08 · Risale taraması: kudret sırları kartları**
+Kudretin büyük-küçük eşitliğini anlatan sırlar Risale-i Nur eklentisiyle tarandı: Yirmidokuzuncu Söz › İkinci Maksad › Üçüncü Esâs (ve Netice'si), Onuncu Söz Hâtimesi, Yirminci Mektup › Onuncu Kelime ve Nokta › Haşir › Üçüncü Nokta okundu. Eserler sırları farklı sayıyor: Nokta ve Yirmidokuzuncu Söz "şeffâfiyet, mukàbele, muvâzene, intizam, tecerrüd, itâat"; Onuncu Söz Hâtimesi "nurâniyet, şeffâfiyet, intizam, imtisal, muvâzene"; Yirminci Mektup "nurâniyet, şeffâfiyet, mukàbele, muvâzene, intizam, itâat". Bu yüzden yedi sırrın her birine kart açıldı (itaat kartı vardı), bir de çatı kartı: `risale.kudrete-nisbeten-musavat` (Üçüncü Esâs'ın üç mes'elesi: kudret zâtiyedir, melekûtiyete taalluk eder, nisbeti kanunîdir; her biri bir veçhe). Kartlarda orijinal ifade ve temsil birebirdir; temsil mümkünse ikinci bir eserdeki anlatımdan (ör. Onuncu Söz Hâtimesi) alındı; hakikat ekip özeti yerine metnin kendi cümlesidir (Üçüncü Esâs'ın Netice ve Hülâsası veya Onuncu Söz Hâtimesi c019); bu cümlelerin sırlara karşılık gelişi ekip okuması olarak not edildi. Veçheler (K-032): şeffâfiyet ve mukàbelede "müzâhemetsiz, tecezzîsiz, tenâkussuz" (mukàbelede ayrıca "nisbeti bir"), muvâzenede güneşten zerreye ölçek, tecerrüdde beş yön, itaatte "nokta-i kemâl → meyil → ihtiyaç → iştiyak → incizab" zinciri. Sitede orijinal ifadenin dışındaki cümlelerden gelen veçheler kendi metinleriyle numaralı liste olarak gösterilir.
+Gerekçe: Danışmanın isteği: Risale-i Nur taraması yapılıp kartları eklensin, veçheler ihmal edilmesin.
+Kim: danışman
+
 <!-- Yeni kayıtları buraya ekleyin -->
