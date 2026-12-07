@@ -93,12 +93,12 @@ class VeritabaniTesti(unittest.TestCase):
             site = subprocess.run([sys.executable, str(KOK / "araclar/site_uret.py"), "--vt", str(cikti)],
                                   cwd=KOK, capture_output=True, text=True)
             self.assertEqual(site.returncode, 0, site.stdout + site.stderr)
-            for ad in ("index.html", "katalog.html", "harita.html", "adaylar.html", "veritabani.html", "site.css", "adaylar.csv"):
+            for ad in ("index.html", "manevi.html", "harita.html", "adaylar.html", "veritabani.html", "site.css", "adaylar.csv"):
                 self.assertTrue((cikti.parent / ad).exists(), ad)
             kartlar = dogrula.dogrula().kartlar
             yasalar = [k for k in kartlar if k.tur == "yasa"]
-            katalog = (cikti.parent / "katalog.html").read_text(encoding="utf-8")
-            # Katalog: ayet, mucize, Risale; yasalar Bilim sayfalarında (K-030)
+            katalog = (cikti.parent / "manevi.html").read_text(encoding="utf-8")
+            # Manevi: ayet, mucize, Risale; yasalar Maddi sayfalarında (K-030, K-031)
             self.assertEqual(katalog.count('class="kart t-'), len(kartlar) - len(yasalar))
             self.assertNotIn('class="kart t-yasa', katalog)
             self.assertIn('class="v v1"', katalog)
@@ -106,7 +106,7 @@ class VeritabaniTesti(unittest.TestCase):
             for sayfa in cikti.parent.glob("*.html"):
                 self.assertNotIn("slaytlar.html", sayfa.read_text(encoding="utf-8"), sayfa.name)
             # Bilim: dizin + her yasa için bir sayfa; solda ağaç, görsel varsa betikleri
-            bilim = cikti.parent / "bilim"
+            bilim = cikti.parent / "maddi"
             self.assertTrue((bilim / "index.html").exists())
             self.assertTrue((cikti.parent / "canli" / "ortak.js").exists())
             for k in yasalar:

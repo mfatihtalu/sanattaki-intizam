@@ -1,6 +1,6 @@
 /* Sanattaki İntizam — canlı görseller için ortak yardımcılar (K-030).
  *
- * Her yasa sayfası (bilim/<ad>.html) önce bu dosyayı, sonra kendi görselini yükler:
+ * Her yasa sayfası (maddi/<ad>.html) önce bu dosyayı, sonra kendi görselini yükler:
  * gorseller/canli/<kart dosyasının adı>.js (ör. larmor.js). Görsel, sayfadaki #canli kutusuna çizer.
  * Kurallar: sayısal değerler yalnız yasa kartından (kaynaklı) alınır; şematik olan her şey
  * görselin altında "şematik" diye belirtilir. Kütüphane yok; düz JavaScript ve <canvas>.

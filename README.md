@@ -23,7 +23,7 @@ Dört alan bu çerçeveye şöyle yerleşir:
 
 Günlük çalışma kendi bilgisayarınızda yapılır; sunucu yalnızca ağır işler içindir (bkz. KURULUM.md).
 
-Proje web'de: **https://mfatihtalu.github.io/sanattaki-intizam/** — ana sayfadan kataloğa (ayet, mucize, Risale kartları), **Bilim** bölümüne (her yasa için canlı görselli bir sayfa ve solda ağaç: https://mfatihtalu.github.io/sanattaki-intizam/bilim/), ilişki haritasına, keşif adaylarına ve veritabanına gidilir. `main`'e her birleştirmeden sonra GitHub hepsini kendisi derleyip yayınlar (birkaç dakika sürer; K-020, K-028, K-030). Slaytlar sitede yayımlanmaz; aşağıdaki komutlarla yerelde üretilir.
+Proje web'de: **https://mfatihtalu.github.io/sanattaki-intizam/** — ana sayfadan **Manevi** bölüme (ayet, mucize, Risale kartları: https://mfatihtalu.github.io/sanattaki-intizam/manevi.html), **Maddi** bölüme (her yasa için canlı görselli bir sayfa ve solda ağaç: https://mfatihtalu.github.io/sanattaki-intizam/maddi/), ilişki haritasına, keşif adaylarına ve veritabanına gidilir. `main`'e her birleştirmeden sonra GitHub hepsini kendisi derleyip yayınlar (birkaç dakika sürer; K-020, K-028, K-030, K-031). Slaytlar sitede yayımlanmaz; aşağıdaki komutlarla yerelde üretilir.
 
 Yerelde üretmek için:
 

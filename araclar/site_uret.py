@@ -2,8 +2,8 @@
 """Web sitesini üretir (K-028): ciktilar/ altında
 
     index.html        ana sayfa: proje, sayılar, bütün bölümlere bağlantılar
-    katalog.html      Kur'an, mucize ve Risale kartları (ayetler Arapça ve Diyanet mealiyle, vurgular aynı renkte)
-    bilim/            her bilimsel yasa için ayrı sayfa (canlı görsel, denklem, çalışma prensibi...) ve
+    manevi.html      Kur'an, mucize ve Risale kartları (ayetler Arapça ve Diyanet mealiyle, vurgular aynı renkte)
+    maddi/            her bilimsel yasa için ayrı sayfa (canlı görsel, denklem, çalışma prensibi...) ve
                       solda alanlara göre ağaç; görseller gorseller/canli/<kart>.js → canli/ (K-030)
     harita.html       ilişki haritası: kartlar, kavramlar, bağlantılar ve keşif adayları
     adaylar.html      keşif adayları (+ adaylar.csv)
@@ -36,12 +36,12 @@ from slayt_uret import ETIKET
 # GitHub'da derlenirken deponun güncel adı ortamdan gelir (depo yeniden adlandırılırsa bağlantılar bozulmasın)
 DEPO = "https://github.com/" + os.environ.get("GITHUB_REPOSITORY", "mfatihtalu/sanattaki-intizam")
 DOSYA_URL = DEPO + "/blob/main/"
-SAYFALAR = [("index.html", "Ana sayfa"), ("katalog.html", "Katalog"), ("bilim/index.html", "Bilim"),
+SAYFALAR = [("index.html", "Ana sayfa"), ("manevi.html", "Manevi"), ("maddi/index.html", "Maddi"),
             ("harita.html", "İlişki haritası"), ("adaylar.html", "Keşif adayları"), ("veritabani.html", "Veritabanı")]
 CANLI_DIZINI = ortak.KOK / "gorseller" / "canli"   # yasa sayfalarının hareketli görselleri (K-030)
 TUR_ADI = {"ayet": "Kur'an", "mucize": "Mucizeler", "risale": "Risale-i Nur", "yasa": "Bilim", "kavram": "Kavram"}
 TUR_SIRASI = ("ayet", "mucize", "risale", "yasa")
-KATALOG_TURLERI = ("ayet", "mucize", "risale")   # bilimsel yasaların kendi bölümü var (bilim/)
+KATALOG_TURLERI = ("ayet", "mucize", "risale")   # bilimsel yasaların kendi bölümü var (maddi/)
 DURUM_ADI = {"taslak": "taslak", "incelemede": "incelemede", "onayli": "onaylı"}
 ADAY_DURUM = {"bekliyor": "İnceleme bekliyor", "kabul": "Kabul edildi (bağlantı oldu)",
               "bagli": "Kartlar zaten bağlı", "reddedildi": "Reddedildi", "ertelendi": "Ertelendi"}
@@ -91,11 +91,11 @@ class Veri:
 # --- Ortak sayfa iskeleti -------------------------------------------------------
 
 def kart_adresi(veri: "Veri", kid: str, kok: str = "") -> str:
-    """Kartın sitedeki sayfası: yasa → bilim/<ad>.html, diğerleri → katalog.html#<id>."""
+    """Kartın sitedeki sayfası: yasa → maddi/<ad>.html, diğerleri → manevi.html#<id>."""
     d = veri.dugum.get(kid)
     if d and d["tur"] == "yasa":
-        return f"{kok}bilim/{bilim_dosyasi(d)}"
-    return f"{kok}katalog.html#{kid}"
+        return f"{kok}maddi/{bilim_dosyasi(d)}"
+    return f"{kok}manevi.html#{kid}"
 
 
 def bilim_dosyasi(d: dict) -> str:
@@ -112,7 +112,7 @@ def sayfa(veri: Veri, dosya: str, baslik: str, govde: str, bas_ek: str = "", son
     return f"""<!DOCTYPE html>
 <html lang="tr"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{e(baslik)} · Sanattaki İntizam</title>
+<title>{e(baslik)}{"" if dosya == "index.html" else " · Sanattaki İntizam"}</title>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/amiri@5/400.css">
 <link rel="stylesheet" href="{kok}site.css">{bas_ek}
 </head><body>
@@ -182,17 +182,16 @@ pre { background:#2b2a27; color:#f1ede4; padding:.8rem 1rem; border-radius:6px; 
 .lejant span { display:inline-flex; align-items:center; gap:.3rem; margin-right:1rem; font-size:.88rem; }
 .lejant i { display:inline-block; width:12px; height:12px; border-radius:50%; }
 .denklem { font-size:1.15rem; margin:.4rem 0; overflow-x:auto; }
-/* Bilim: sol ağaç + yasa sayfası (K-030) */
+/* Maddi: sol ağaç + yasa sayfası (K-030, K-031) */
 .bilim { display:grid; grid-template-columns:250px minmax(0,1fr); gap:1.6rem; align-items:start; }
 .agac { position:sticky; top:64px; max-height:calc(100vh - 80px); overflow:auto; background:var(--kagit);
   border:1px solid var(--cizgi); border-radius:10px; padding:.8rem .7rem; font-size:.93rem; }
-.agac-kok { display:block; font-weight:700; color:var(--yasa); text-decoration:none; margin:0 0 .5rem .2rem; font-size:1.05rem; }
 .agac input { width:100%; padding:.4rem .55rem; border:1px solid var(--cizgi); border-radius:6px; font:inherit; font-size:.9rem; margin-bottom:.4rem; }
 .agac details { margin:.25rem 0; } .agac summary { cursor:pointer; font-weight:600; color:#3b3428; padding:.2rem .2rem; }
 .agac summary span { color:var(--soluk); font-weight:400; font-size:.8rem; }
 .agac ul { list-style:none; margin:.15rem 0 .3rem; padding:0 0 0 .9rem; border-left:1px solid var(--cizgi); }
 .agac li a { display:block; padding:.22rem .5rem; border-radius:5px; color:#2b261d; text-decoration:none; }
-.agac li a:hover { background:#f4eddc; } .agac li a.aktif, .agac-kok.aktif { background:var(--yasa); color:#fff; }
+.agac li a:hover { background:#f4eddc; } .agac li a.aktif { background:var(--yasa); color:#fff; }
 .yasa h1 { margin-top:0; } .yasa h2 { font-size:1.2rem; margin-top:1.6rem; color:var(--yasa); }
 .yasa .kunye { margin:.2rem 0 1rem; }
 .canli-bolum { background:#fff; border:1px solid var(--cizgi); border-radius:12px; padding:.9rem 1rem 1rem; margin:1rem 0 1.2rem; }
@@ -351,11 +350,7 @@ def katalog(veri: Veri) -> str:
         bolumler.append(f'<section data-bolum="{tur}"><h2>{e(TUR_ADI[tur])} ({len(kartlar)})</h2>{ic}</section>')
     dugmeler = '<button class="secili" data-tur="">Hepsi</button>' + "".join(
         f'<button data-tur="{t}">{e(TUR_ADI[t])}</button>' for t in KATALOG_TURLERI)
-    govde = f"""<h1>Katalog</h1>
-<p class="alt">Kur'an, mucize ve Risale-i Nur kartları. Ayetlerde yemin edilen veya bakılması istenen şeyler, Arapça
-metinde ve Diyanet mealinde aynı renkle gösterilir. Bilimsel yasaların her biri için ayrı sayfa:
-<a href="bilim/index.html">Bilim</a>.</p>
-<div class="suzgec"><input id="ara" type="search" placeholder="Ara: ad, öz, sure…">{dugmeler}</div>
+    govde = f"""<div class="suzgec"><input id="ara" type="search" placeholder="Ara: ad, öz, sure…">{dugmeler}</div>
 {''.join(bolumler)}"""
     betik = """<script>
 (function(){var tur='',ara=document.getElementById('ara');
@@ -370,7 +365,7 @@ document.querySelectorAll('.suzgec button').forEach(function(x){x.classList.remo
 b.classList.add('secili');tur=b.dataset.tur;suz();});});})();
 </script>"""
     mathjax = '\n<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>'
-    return sayfa(veri, "katalog.html", "Katalog", govde, bas_ek=mathjax, son_ek=betik)
+    return sayfa(veri, "manevi.html", "Manevi", govde, bas_ek=mathjax, son_ek=betik)
 
 
 # --- İlişki haritası ------------------------------------------------------------------
@@ -552,8 +547,8 @@ def ana_sayfa(veri: Veri) -> str:
                (bekleyen, "keşif adayı (bekleyen)"), (tanzil, "ayet (Kur'an tam metni)")]
     sayi_html = "".join(f'<div class="sayi"><b>{n:,}</b><span>{e(a)}</span></div>' for n, a in sayilar)
     kutular = [
-        ("katalog.html", "Katalog", "Kur'an, mucize ve Risale kartları: ayetler Arapça ve Diyanet mealiyle, vurgular aynı renkte."),
-        ("bilim/index.html", "Bilim", "Her bilimsel yasa için ayrı sayfa: canlı görsel, denklem, çalışma prensibi; solda alanlara göre ağaç."),
+        ("manevi.html", "Manevi", "Kur'an, mucize ve Risale kartları: ayetler Arapça ve Diyanet mealiyle, vurgular aynı renkte."),
+        ("maddi/index.html", "Maddi", "Her bilimsel yasa için ayrı sayfa: canlı görsel, denklem, çalışma prensibi; solda alanlara göre ağaç."),
         ("harita.html", "İlişki haritası", "Kartlar, kavramlar, bağlantılar ve keşif adayları etkileşimli bir çizgede."),
         ("adaylar.html", "Keşif adayları", "Yöntemlerin önerdiği, insan incelemesi bekleyen ilişkiler ve yöntemlerin isabeti."),
         ("veritabani.html", "Veritabanı", "nizam.db (SQLite): indirme, korpuslar ve lisansları, tablolar, örnek sorgular."),
@@ -578,7 +573,7 @@ her biri kendi ölçütüyle derlenen ve türü belli bağlantılarla birbirine 
     return sayfa(veri, "index.html", "Ana sayfa", govde)
 
 
-# --- Bilim: her yasa için ayrı sayfa, solda ağaç (K-030) ---------------------------
+# --- Maddi: her yasa için ayrı sayfa, solda ağaç (K-030, K-031) --------------------
 
 def bilim_agaci(veri: Veri, aktif: str | None) -> str:
     """Sol ağaç: alan (kartın ilk 'alan' etiketi) → yasa. Arama kutusu ağacı süzer."""
@@ -594,7 +589,7 @@ def bilim_agaci(veri: Veri, aktif: str | None) -> str:
             f'data-ara="{e((d["ad_tr"] or "").lower())}">{e(d["ad_tr"] or d["id"])}</a></li>'
             for d in sorted(gruplar[alan], key=lambda d: (d["ad_tr"] or "").casefold()))
         dallar.append(f'<details open><summary>{e(alan)} <span>{len(gruplar[alan])}</span></summary><ul>{ogeler}</ul></details>')
-    return (f'<aside class="agac"><a class="agac-kok{" aktif" if aktif is None else ""}" href="index.html">Bilim</a>'
+    return (f'<aside class="agac">'
             f'<input type="search" id="agac-ara" placeholder="Yasa ara…" aria-label="Yasa ara">{"".join(dallar)}</aside>')
 
 
@@ -643,7 +638,7 @@ def bilim_sayfasi(veri: Veri, d: dict, onceki: dict | None, sonraki: dict | None
     if k:
         parca.append(f'<h2>Keşif</h2><p><b>{e(", ".join(k.get("kim") or []))}</b> ({e(str(k.get("yil", "")))})'
                      + (f'. {e(" ".join(str(k.get("nasil", "")).split()))}' if k.get("nasil") else "") + "</p>")
-    baglar = kart_bagları(veri, kid).replace('href="bilim/', 'href="').replace('href="katalog.html', 'href="../katalog.html')
+    baglar = kart_bagları(veri, kid).replace('href="maddi/', 'href="').replace('href="manevi.html', 'href="../manevi.html')
     if baglar:
         parca.append(f"<h2>Bağlantılar</h2>{baglar}")
     kavramlar = sorted({b["kavram"] for b in veri.kavram_bag if b["dugum"] == kid})
@@ -661,7 +656,7 @@ def bilim_sayfasi(veri: Veri, d: dict, onceki: dict | None, sonraki: dict | None
         + (f'<a href="{e(bilim_dosyasi(sonraki))}">{e(sonraki["ad_tr"])} →</a>' if sonraki else "") + "</nav>"
     govde = f'<div class="bilim">{bilim_agaci(veri, kid)}<article class="yasa">{"".join(parca)}{gez}</article></div>'
     mathjax = '\n<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>'
-    return sayfa(veri, f"bilim/{bilim_dosyasi(d)}", d["ad_tr"] or kid, govde, bas_ek=mathjax,
+    return sayfa(veri, f"maddi/{bilim_dosyasi(d)}", d["ad_tr"] or kid, govde, bas_ek=mathjax,
                  son_ek=son_ek + AGAC_BETIK, kok="../")
 
 
@@ -673,12 +668,8 @@ def bilim_dizini(veri: Veri) -> str:
         f'<p class="soluk">{e(", ".join(ETIKET.get(a, a) for a in (d["v"].get("etiketler") or {}).get("alan") or []))}'
         f'{" · ▶ canlı görsel" if canli_var(d) else ""}</p></a>' for d in kartlar)
     govde = f"""<div class="bilim">{bilim_agaci(veri, None)}<article class="yasa">
-<h1>Bilim</h1>
-<p class="alt">Şeriat-ı fıtriyenin bilimce keşfedilmiş maddeleri. Her yasanın kendi sayfası var: önce canlı bir
-görsel, sonra denklem, nasıl çalıştığı, nerede kullanıldığı, sınırları ve öteki kartlarla bağlantıları.
-Soldaki ağaçtan istediğinize hemen gidebilirsiniz.</p>
 <div class="kutular">{kutular}</div></article></div>"""
-    return sayfa(veri, "bilim/index.html", "Bilim", govde, son_ek=AGAC_BETIK, kok="../")
+    return sayfa(veri, "maddi/index.html", "Maddi", govde, son_ek=AGAC_BETIK, kok="../")
 
 
 def main() -> int:
@@ -694,23 +685,23 @@ def main() -> int:
     dizin.mkdir(parents=True, exist_ok=True)
     veri = Veri(args.vt)
     (dizin / "site.css").write_text(CSS.strip() + "\n", encoding="utf-8")
-    for ad, uret in (("index.html", ana_sayfa), ("katalog.html", katalog), ("harita.html", harita),
+    for ad, uret in (("index.html", ana_sayfa), ("manevi.html", katalog), ("harita.html", harita),
                      ("veritabani.html", veritabani)):
         (dizin / ad).write_text(uret(veri), encoding="utf-8")
     (dizin / "adaylar.html").write_text(adaylar(veri, dizin), encoding="utf-8")
-    # Bilim: dizin + her yasa için sayfa; canlı görseller
-    (dizin / "bilim").mkdir(exist_ok=True)
-    (dizin / "bilim" / "index.html").write_text(bilim_dizini(veri), encoding="utf-8")
+    # Maddi: dizin + her yasa için sayfa; canlı görseller
+    (dizin / "maddi").mkdir(exist_ok=True)
+    (dizin / "maddi" / "index.html").write_text(bilim_dizini(veri), encoding="utf-8")
     yasalar = sorted(veri.kartlar("yasa"), key=lambda d: (d["ad_tr"] or "").casefold())
     for i, d in enumerate(yasalar):
-        (dizin / "bilim" / bilim_dosyasi(d)).write_text(
+        (dizin / "maddi" / bilim_dosyasi(d)).write_text(
             bilim_sayfasi(veri, d, yasalar[i - 1] if i else None, yasalar[i + 1] if i + 1 < len(yasalar) else None),
             encoding="utf-8")
     (dizin / "canli").mkdir(exist_ok=True)
     for js in CANLI_DIZINI.glob("*.js"):
         (dizin / "canli" / js.name).write_bytes(js.read_bytes())
     canli = sum(1 for d in yasalar if canli_var(d))
-    print(f"✓ Site → {dizin}: index, katalog, bilim/ ({len(yasalar)} yasa, {canli} canlı görsel), harita, adaylar, veritabani")
+    print(f"✓ Site → {dizin}: index, manevi, maddi/ ({len(yasalar)} yasa, {canli} canlı görsel), harita, adaylar, veritabani")
     return 0
 
 
