@@ -1,0 +1,57 @@
+id: risale.tohumlardaki-intizam
+tur: risale
+
+ad:
+  tr: Tohumlardaki intizam
+  en: The order in seeds
+
+oz:
+  tr: >-
+    Nutfe, yumurta, tohum ve çekirdeklerin her biri ince bir nizam ve mizan içinde, sayısız,
+    hızlı ve geniş bir yayılışta hatasız açılarak Sâni'lerinin ilmini ve mehâretini gösterir.
+  en: >-
+    Each sperm, egg, seed and kernel unfolds within a fine order and balance, without error
+    across countless numbers, speed and vast extent, showing the knowledge and skill of its Maker.
+
+kategori: kainat_kanunu
+
+# Metinden birebir alıntı (Risale-i Nur eklentisi, e-Risale); kimliği yer.metin_id'de.
+orijinal_ifade: >-
+  kemâl-i intizam içinde, birbirinden mütemâyiz, ayrı iken kesret ve sür'at ve vüs'at-i mutlaka içinde sehivsiz hatâsız
+
+yer:
+  eser: Şualar
+  bolum: Onbeşinci Şuâ › El-Hüccetü'z-Zehrâ'nın İkinci Makamı › Dört Kudsî Kelime-i Mi'râciye › İkinci Kudsî Kelime-i Mi'râciye
+  sayfa: null
+  baski: e-Risale dijital metni (Risale-i Nur eklentisi)
+  metin_id: sualar/15/makam-02/dort-kudsi-kelime-i-miraciye/ikinci-kudsi-kelime-i-miraciye/c007
+
+temsil:
+  aciklama: >-
+    “Nutfeler, yumurtalar, tohumlar, çekirdekler herbiri birden ilimden gelen bir ince nizâm ve o nizâm‑ı mehâretten gelen tam bir mîzan içinde”
+  dayanak: kaynak_metin
+  metin_id: sualar/15/makam-02/dort-kudsi-kelime-i-miraciye/ikinci-kudsi-kelime-i-miraciye/c007
+
+# Özetin dayandığı cümleler (c003: ilim sıfatıyla Hâlık'ı bilmek; c007: on beş dil).
+hakikat:
+  aciklama: >-
+    Tohum ve çekirdekler, her biri ve hepsi birlikte; nizam, mizan, tanzim, tevzin, temyiz, tezyin
+    gibi cümlede sayılan "on beş dil" ile, kemâl-i intizam içinde ve sayısız, hızlı, geniş bir
+    yayılışta hatasız açılmalarıyla Sâni'lerinin ilmini ve mehâretini güneş gibi bildirir.
+  dayanak: ekip_ozeti
+  metin_id: sualar/15/makam-02/dort-kudsi-kelime-i-miraciye/ikinci-kudsi-kelime-i-miraciye/c003..c007
+
+kavramlar: []
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-08'
+
+dogrulama_notlari:
+  - >-
+    Cümlenin andığı "on beş dil"in hangi ifadelere karşılık geldiği metinle birlikte sayılıp
+    teyit edilecek.
+  - Sayfa numarası basılı bir baskıyla eşleştirilecek (yer.sayfa boş).
+  - Hakikat özeti metinle karşılaştırılıp onaylanacak.
