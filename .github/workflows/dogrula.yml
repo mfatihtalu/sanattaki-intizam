@@ -17,3 +17,6 @@ jobs:
         run: python araclar/dogrula.py
       - name: Testler
         run: python -m unittest discover -s testler -v
+      # Slaytlar siteye konmaz (K-030) ama üreticisi çalışır kalmalı: yalnız kaynağı üretilir.
+      - name: Slayt kaynağı (sınama)
+        run: python araclar/slayt_uret.py --mana --cikti "$RUNNER_TEMP/slaytlar/slaytlar.qmd"
