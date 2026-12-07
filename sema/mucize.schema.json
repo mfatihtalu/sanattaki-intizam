@@ -4,21 +4,43 @@
   "description": "Bir peygamber mucizesi. Esas kaynaklar: Kur'an, 19. Mektup (Mucizat-ı Ahmediye) ve 20. Söz'ün İkinci Makamı; kart bunlardan en az birine dayanır (dogrula.py denetler). Her mucize bir teknoloji ufku olarak okunur ('ufuk' alanı); ufkun somut yasalarla ilişkisi baglantilar/ altında 'ufuk_gosterir' ile kurulur.",
   "type": "object",
   "properties": {
-    "id": { "type": "string", "pattern": "^mucize\\.[a-z0-9]+(-[a-z0-9]+)*$" },
-    "tur": { "const": "mucize" },
-    "ad": { "$ref": "ortak.schema.json#/$defs/iki_dil" },
-    "oz": { "$ref": "ortak.schema.json#/$defs/iki_dil" },
-    "peygamber": { "type": "string", "minLength": 1 },
+    "id": {
+      "type": "string",
+      "pattern": "^mucize\\.[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "tur": {
+      "const": "mucize"
+    },
+    "ad": {
+      "$ref": "ortak.schema.json#/$defs/iki_dil"
+    },
+    "oz": {
+      "$ref": "ortak.schema.json#/$defs/iki_dil"
+    },
+    "peygamber": {
+      "type": "string",
+      "minLength": 1
+    },
     "kuran_atiflari": {
       "type": "array",
       "description": "Mucizenin Kur'an'da geçtiği yerler.",
       "items": {
         "type": "object",
         "properties": {
-          "sure": { "type": "integer", "minimum": 1, "maximum": 114 },
-          "ayet": { "type": "string", "pattern": "^[0-9]+(-[0-9]+)?$" }
+          "sure": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 114
+          },
+          "ayet": {
+            "type": "string",
+            "pattern": "^[0-9]+(-[0-9]+)?$"
+          }
         },
-        "required": ["sure", "ayet"],
+        "required": [
+          "sure",
+          "ayet"
+        ],
         "additionalProperties": false
       }
     },
@@ -26,14 +48,65 @@
       "type": "object",
       "description": "Mucizenin Risale'de ele alındığı yer.",
       "properties": {
-        "eser": { "enum": ["19_mektup", "20_soz_ikinci_makam", "diger"] },
-        "bolum": { "type": ["string", "null"], "description": "ör. 19. Mektup için ilgili İşaret" },
-        "sayfa": { "type": ["string", "null"] },
-        "baski": { "type": ["string", "null"], "description": "Sayfa numarası baskıya göre değişir." },
-        "metin_id": { "$ref": "ortak.schema.json#/$defs/metin_id" }
+        "eser": {
+          "enum": [
+            "19_mektup",
+            "20_soz_ikinci_makam",
+            "diger"
+          ]
+        },
+        "bolum": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "ör. 19. Mektup için ilgili İşaret"
+        },
+        "sayfa": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "baski": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Sayfa numarası baskıya göre değişir."
+        },
+        "metin_id": {
+          "$ref": "ortak.schema.json#/$defs/metin_id"
+        }
       },
-      "required": ["eser", "bolum", "sayfa", "baski"],
+      "required": [
+        "eser",
+        "bolum",
+        "sayfa",
+        "baski"
+      ],
       "additionalProperties": false
+    },
+    "risale_metni": {
+      "type": "array",
+      "description": "Risale'nin mucizeyi anlatan cümleleri, birebir (K-033). Misalin tamamı risale_yeri.metin_id'dedir; Arapça hadis lafzı içeren cümleler alınmaz (K-024), cümle kimliğiyle gösterilir.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "metin": {
+            "type": "string",
+            "minLength": 1
+          },
+          "metin_id": {
+            "$ref": "ortak.schema.json#/$defs/metin_id"
+          }
+        },
+        "required": [
+          "metin",
+          "metin_id"
+        ],
+        "additionalProperties": false
+      }
     },
     "rivayetler": {
       "type": "array",
@@ -41,45 +114,133 @@
       "items": {
         "type": "object",
         "properties": {
-          "eser": { "type": "string" },
-          "yer": { "type": "string", "description": "Kitap/bab/hadis no." },
-          "sihhat": { "enum": ["sahih", "hasen", "zayif", "mevzu", "belirlenmedi"] },
-          "degerlendiren": { "type": ["string", "null"] },
+          "eser": {
+            "type": "string"
+          },
+          "yer": {
+            "type": "string",
+            "description": "Kitap/bab/hadis no."
+          },
+          "ravi": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Risale'nin andığı râvi (ör. sahâbî), metindeki adıyla (K-033)."
+          },
+          "sihhat": {
+            "enum": [
+              "sahih",
+              "hasen",
+              "zayif",
+              "mevzu",
+              "belirlenmedi"
+            ]
+          },
+          "degerlendiren": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
           "sunnah": {
-            "type": ["string", "null"],
+            "type": [
+              "string",
+              "null"
+            ],
             "pattern": "^[a-z0-9]+:[0-9A-Za-z.]+$",
             "description": "sunnah.com kimliği (koleksiyon:numara, ör. bukhari:3583). Metin ve dereceler kaynaklar/hadis-metni.yaml önbelleğinden gelir (K-024)."
           }
         },
-        "required": ["eser", "yer", "sihhat"],
+        "required": [
+          "eser",
+          "yer",
+          "sihhat"
+        ],
         "additionalProperties": false
       }
     },
-    "tevatur": { "enum": ["kuran_nassi", "mutevatir_lafzi", "mutevatir_manevi", "ahad", "belirlenmedi"] },
+    "tevatur": {
+      "enum": [
+        "kuran_nassi",
+        "mutevatir_lafzi",
+        "mutevatir_manevi",
+        "ahad",
+        "belirlenmedi"
+      ]
+    },
     "ufuk": {
       "type": "object",
       "description": "Mucizenin işaret ettiği teknoloji ufku.",
       "properties": {
-        "alan": { "type": "string", "minLength": 1, "description": "ör. Havacılık, Tıp, Malzeme bilimi" },
-        "aciklama": { "type": "string", "minLength": 1 },
+        "alan": {
+          "type": "string",
+          "minLength": 1,
+          "description": "ör. Havacılık, Tıp, Malzeme bilimi"
+        },
+        "aciklama": {
+          "type": "string",
+          "minLength": 1
+        },
         "dayanak": {
-          "enum": ["kaynak_metin", "ekip_yorumu"],
+          "enum": [
+            "kaynak_metin",
+            "ekip_yorumu"
+          ],
           "description": "kaynak_metin: Risale bu ufku kendisi kuruyor (ör. 20. Söz). ekip_yorumu: ilke ekip tarafından bu mucizeye uygulanıyor."
         },
-        "alinti": { "type": ["string", "null"], "description": "Ufku destekleyen kısa, birebir Risale alıntısı. Dayanak kaynak_metin ise onay için zorunlu." },
-        "metin_id": { "$ref": "ortak.schema.json#/$defs/metin_id" }
+        "alinti": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Ufku destekleyen kısa, birebir Risale alıntısı. Dayanak kaynak_metin ise onay için zorunlu."
+        },
+        "metin_id": {
+          "$ref": "ortak.schema.json#/$defs/metin_id"
+        }
       },
-      "required": ["alan", "aciklama", "dayanak", "alinti"],
+      "required": [
+        "alan",
+        "aciklama",
+        "dayanak",
+        "alinti"
+      ],
       "additionalProperties": false
     },
-    "kaynaklar": { "$ref": "ortak.schema.json#/$defs/kaynak_listesi" },
-    "kavramlar": { "$ref": "ortak.schema.json#/$defs/kavram_listesi" },
-    "tefekkur_notu": { "$ref": "ortak.schema.json#/$defs/tefekkur_notu" },
-    "durum": { "$ref": "ortak.schema.json#/$defs/durum" },
-    "sorumlu": { "type": "string" },
-    "son_guncelleme": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
-    "dogrulama_notlari": { "$ref": "ortak.schema.json#/$defs/dogrulama_notlari" }
+    "kaynaklar": {
+      "$ref": "ortak.schema.json#/$defs/kaynak_listesi"
+    },
+    "kavramlar": {
+      "$ref": "ortak.schema.json#/$defs/kavram_listesi"
+    },
+    "tefekkur_notu": {
+      "$ref": "ortak.schema.json#/$defs/tefekkur_notu"
+    },
+    "durum": {
+      "$ref": "ortak.schema.json#/$defs/durum"
+    },
+    "sorumlu": {
+      "type": "string"
+    },
+    "son_guncelleme": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "dogrulama_notlari": {
+      "$ref": "ortak.schema.json#/$defs/dogrulama_notlari"
+    }
   },
-  "required": ["id", "tur", "ad", "oz", "peygamber", "tevatur", "ufuk", "kaynaklar", "durum"],
+  "required": [
+    "id",
+    "tur",
+    "ad",
+    "oz",
+    "peygamber",
+    "tevatur",
+    "ufuk",
+    "kaynaklar",
+    "durum"
+  ],
   "additionalProperties": false
 }
