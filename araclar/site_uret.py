@@ -107,8 +107,6 @@ def sayfa(veri: Veri, dosya: str, baslik: str, govde: str, bas_ek: str = "", son
     bolum = dosya.split("/")[0] + "/" if "/" in dosya else dosya
     nav = "".join(f'<a href="{kok}{d}"{aktif if d == dosya or (d.startswith(bolum) and "/" in d) else ""}>{e(a)}</a>'
                   for d, a in SAYFALAR)
-    git = veri.meta.get("git") or ""
-    surum = f'<a href="{DEPO}/commit/{e(git)}">{e(git[:7])}</a>' if git else ""
     return f"""<!DOCTYPE html>
 <html lang="tr"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -119,8 +117,7 @@ def sayfa(veri: Veri, dosya: str, baslik: str, govde: str, bas_ek: str = "", son
 <header class="ust"><nav>{nav}
 <a href="{DEPO}" class="dis">GitHub ↗</a></nav></header>
 <main>{govde}</main>
-<footer>Derleme: {e((veri.meta.get("derleme") or "")[:16].replace("T", " "))} UTC {("· sürüm " + surum) if surum else ""}
-· Kur'an metni: quran.ai ve <a href="https://tanzil.net">Tanzil Project</a> · Meal: Diyanet İşleri Başkanlığı
+<footer>quran.ai ve <a href="https://tanzil.net">Tanzil Project</a> · Meal: Diyanet İşleri Başkanlığı
 · Risale-i Nur: e-Risale · Hadis: sunnah.com · <b>Kartlar taslaktır; hakem incelemesinden geçmemiştir.</b></footer>
 {son_ek}</body></html>
 """
