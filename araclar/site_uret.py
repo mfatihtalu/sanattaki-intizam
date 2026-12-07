@@ -119,8 +119,7 @@ def sayfa(veri: Veri, dosya: str, baslik: str, govde: str, bas_ek: str = "", son
 <header class="ust"><nav>{nav}
 <a href="{DEPO}" class="dis">GitHub ↗</a></nav></header>
 <main>{govde}</main>
-<footer>Derleme: {e((veri.meta.get("derleme") or "")[:16].replace("T", " "))} UTC {("· sürüm " + surum) if surum else ""}
-· Kur'an metni: quran.ai ve <a href="https://tanzil.net">Tanzil Project</a> · Meal: Diyanet İşleri Başkanlığı
+<footer>{("Sürüm " + surum + " · ") if surum else ""}Kur'an metni: quran.ai ve <a href="https://tanzil.net">Tanzil Project</a> · Meal: Diyanet İşleri Başkanlığı
 · Risale-i Nur: e-Risale · Hadis: sunnah.com · <b>Kartlar taslaktır; hakem incelemesinden geçmemiştir.</b></footer>
 {son_ek}</body></html>
 """
