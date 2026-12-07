@@ -22,38 +22,6 @@ risale_yeri:
   baski: e-Risale dijital metni (Risale-i Nur eklentisi)
   metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-06/c001..c003
 
-# Mucizeyi anlatan cümleler, birebir (K-033); Arapça hadis lafzı içeren cümleler alınmadı (K-024).
-risale_metni:
-  - metin: >-
-      Hazret‑i Ya'lâ, tarîkinde – nakl-i sahîh ile – haber veriyor ki: Bir seferde, talha veya
-      semure denilen bir ağaç geldi, Resûl-i Ekrem Aleyhissalâtü Vesselâm’ın etrafında tavâf eder
-      gibi döndü. Sonra yine yerine gitti.
-    metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-06/c001..c002
-
-# Rivayetler: Risale'nin andığı eserler ve râviler; yerler yayıncının dipnotundan (e-Risale).
-rivayetler:
-  - eser: "Müsned (Ahmed b. Hanbel)"
-    yer: "4:170, 172 (yayıncı dipnotu, e-Risale)"
-    ravi: "Ya'lâ İbn-i Murre"
-    sihhat: belirlenmedi
-    degerlendiren: null
-    sunnah: null
-  - eser: "Hâkim, el-Müstedrek"
-    yer: "2:617 (yayıncı dipnotu, e-Risale)"
-    ravi: "Ya'lâ İbn-i Murre"
-    sihhat: belirlenmedi
-    degerlendiren: null
-    sunnah: null
-  - eser: "Kâdî İyâz, eş-Şifâ"
-    yer: "1:301 (yayıncı dipnotu, e-Risale)"
-    ravi: "Ya'lâ İbn-i Murre"
-    sihhat: belirlenmedi
-    degerlendiren: null
-    sunnah: null
-
-# Risale bu mucize türünü (ağaçların emre itaati) mânen mütevâtir sayar: isaret-09/c001, c006.
-tevatur: mutevatir_manevi
-
 ufuk:
   alan: Bitki hareketi
   aciklama: >-
@@ -73,12 +41,6 @@ sorumlu: danisman
 son_guncelleme: '2026-12-08'
 
 dogrulama_notlari:
-  - >-
-    Rivayetlerin sunnah.com kimlikleri belirlenip (araclar/hadis_al.py) sıhhat bilgisi işlenecek;
-    yerler Risale yayıncısının dipnotundan alındı.
-  - >-
-    Ağacın selâm için izin istediğini bildiren cümle Arapça hadis lafzı içerdiği için karta
-    alınmadı (K-024); yeri: misal-06/c003.
   - >-
     Teknoloji ufku ekip önerisidir; gözden geçirilecek.
   - >-

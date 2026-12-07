@@ -23,34 +23,6 @@ risale_yeri:
   baski: e-Risale dijital metni (Risale-i Nur eklentisi)
   metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-03/c001..c015
 
-# Mucizeyi anlatan cümleler, birebir (K-033); Arapça hadis lafzı içeren cümleler alınmadı (K-024).
-risale_metni:
-  - metin: >-
-      Sonra gitti, iki ağaç yanına. Bir ağacın dalını tuttu, çekti. Ağaç, itâat ederek beraber
-      gitti; öteki ağacın yanına getirdi. Mutî' devenin yularını tutup çekildikte geldiği gibi, o
-      iki ağacı o sûretle yanyana getirdi.
-    metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-03/c004..c007
-  - metin: >-
-      İkisi birleşerek settâre oldular. Arkalarında kazâ‑yı hâcet ettikten sonra onlara emretti,
-      yerlerine gittiler.”
-    metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-03/c009..c010
-  - metin: >-
-      Ben öyle dedim; onlar da birleştiler. Sonra ben beklerken, Resûl‑i Ekrem Aleyhissalâtü
-      Vesselâm çıkageldi. Başıyla sağa sola işâret etti; o iki ağaç yerlerine gittiler.”
-    metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-03/c013..c015
-
-# Rivayetler: Risale'nin andığı eserler ve râviler; yerler yayıncının dipnotundan (e-Risale).
-rivayetler:
-  - eser: "Sahîh-i Müslim"
-    yer: "Zühd: 74, no. 3012 (yayıncı dipnotu, e-Risale)"
-    ravi: "Câbir"
-    sihhat: belirlenmedi
-    degerlendiren: null
-    sunnah: null
-
-# Risale bu mucize türünü (ağaçların emre itaati) mânen mütevâtir sayar: isaret-09/c001, c006.
-tevatur: mutevatir_manevi
-
 ufuk:
   alan: Uyarlanabilir yapılar
   aciklama: >-
@@ -70,9 +42,6 @@ sorumlu: danisman
 son_guncelleme: '2026-12-08'
 
 dogrulama_notlari:
-  - >-
-    Rivayetlerin sunnah.com kimlikleri belirlenip (araclar/hadis_al.py) sıhhat bilgisi işlenecek;
-    yerler Risale yayıncısının dipnotundan alındı.
   - >-
     Teknoloji ufku ekip önerisidir; gözden geçirilecek.
   - >-

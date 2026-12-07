@@ -44,17 +44,6 @@ class DogrulaTesti(unittest.TestCase):
             hatalar = dogrula.dogrula().hatalar
         self.assertTrue(any("kemal-i-intizam" in h and "birebir" in h for h in hatalar), hatalar)
 
-    def test_risale_metni_cumle_kimligi_ister(self):
-        # K-033: mucize kartındaki her Risale metni parçası cümle kimliğiyle gelir
-        def bozuk(k):
-            yol = k / "kartlar/mucize/agacin-cagriya-gelmesi.yaml"
-            t = yol.read_text(encoding="utf-8")
-            t = t.replace("    metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-01/c004..c007\n", "")
-            yol.write_text(t, encoding="utf-8")
-        with gecici_depo(bozuk):
-            hatalar = dogrula.dogrula().hatalar
-        self.assertTrue(any("agacin-cagriya-gelmesi" in h and "metin_id" in h for h in hatalar), hatalar)
-
     def test_tekrarlanan_kavram(self):
         ek = "\n  - id: rezonans\n    ad: {tr: Rezonans}\n    durum: taslak\n"
         with gecici_depo(lambda k: _ekle(k / "kavramlar/ayet-konulari.yaml", ek)):

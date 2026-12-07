@@ -167,4 +167,9 @@ Mu'cizât-ı Ahmediye'deki (Ondokuzuncu Mektup) mucizeler, her Misal/Hâdise bir
 Gerekçe: Danışmanın kararı: hadislerle anlatılan mucizeler kart olarak aktarılsın; her misal ayrı kart, önce bir İşâret'le biçim görülsün; teknoloji ufku için ekip önerisi; Risale metninden mucizeyi anlatan cümleler.
 Kim: danışman
 
+**K-034 · 2026-12-08 · Mucize kartı sadeleşti: rivayet, tevatür ve Risale metni yok**
+Danışman kartlara bakıp şöyle karar verdi: başlık ve tek cümlelik öz uygun; 19. Mektup'taki orijinal ifadenin karta taşınması özü tekrar ediyor, gerek yok, yalnız yeri özün sonunda gösterilsin; teknoloji ufku uygun; rivayetler ve tevatür bilgisine gerek yok, çünkü Risale-i Nur güvenilir bir kaynaktır. Buna göre: K-033'te eklenen `risale_metni` alanı şemadan kaldırıldı; `tevatur` artık zorunlu değil; Risale-i Nur'a dayanan mucizede `rivayetler` ve `tevatur` yazılmaz (alanlar şemada isteğe bağlı kalır); 19. Mektup kartları için rivayet uyarısı kalktı. Sitede mucize kartında başlık, öz (sonunda Risale'deki yeri) ve teknoloji ufku gösterilir; slaytlarda rivayet tablosu ve tevatür yok. Dokuzuncu İşâret'in sekiz kartı buna göre sadeleştirildi.
+Gerekçe: Danışmanın kararı (yukarıda).
+Kim: danışman
+
 <!-- Yeni kayıtları buraya ekleyin -->

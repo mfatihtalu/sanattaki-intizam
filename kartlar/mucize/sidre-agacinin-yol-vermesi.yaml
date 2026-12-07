@@ -22,26 +22,6 @@ risale_yeri:
   baski: e-Risale dijital metni (Risale-i Nur eklentisi)
   metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-05/c001..c005
 
-# Mucizeyi anlatan cümleler, birebir (K-033); Arapça hadis lafzı içeren cümleler alınmadı (K-024).
-risale_metni:
-  - metin: >-
-      O hâlde iken bir sidre ağacına rastgeldi. Ağaç ona yol verip, atını incitmemek için, iki şakk
-      oldu. Resûl-i Ekrem Aleyhissalâtü Vesselâm, hayvan ile içinden geçti. Tâ zamanımıza kadar o
-      ağaç, iki ayak üstünde, muhterem bir vaziyette kaldı.
-    metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-05/c002..c005
-
-# Rivayetler: Risale'nin andığı eserler ve râviler; yerler yayıncının dipnotundan (e-Risale).
-rivayetler:
-  - eser: "İmâm İbn Fûrek'in haberi (Risale'nin andığı)"
-    yer: "yer tespit edilecek"
-    ravi: null
-    sihhat: belirlenmedi
-    degerlendiren: null
-    sunnah: null
-
-# Risale bu mucize türünü (ağaçların emre itaati) mânen mütevâtir sayar: isaret-09/c001, c006.
-tevatur: mutevatir_manevi
-
 ufuk:
   alan: Akıllı malzemeler
   aciklama: >-
@@ -61,11 +41,6 @@ sorumlu: danisman
 son_guncelleme: '2026-12-08'
 
 dogrulama_notlari:
-  - >-
-    Rivayetlerin sunnah.com kimlikleri belirlenip (araclar/hadis_al.py) sıhhat bilgisi işlenecek;
-    yerler Risale yayıncısının dipnotundan alındı.
-  - >-
-    İbn Fûrek'in haberinin kaynağı tespit edilecek.
   - >-
     Teknoloji ufku ekip önerisidir; gözden geçirilecek.
   - >-

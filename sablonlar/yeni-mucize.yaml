@@ -25,19 +25,7 @@ risale_yeri:
   baski: null
   metin_id: null        # Risale-i Nur eklentisinin cümle kimliği veya aralığı (ilk..son)
 
-risale_metni:           # Risale'nin mucizeyi anlatan cümleleri, birebir (K-033); Arapça hadis lafzı
-  - metin: ''           #   içeren cümleleri almayın (K-024), misalin tamamı risale_yeri.metin_id'de
-    metin_id: null
-
-rivayetler:             # 19. Mektup'un andığı rivayetler (yoksa bloğu silin)
-  - eser: ''
-    yer: ''             # kitap/bab/no; Risale yayıncısının dipnotundan alındıysa "(yayıncı dipnotu, e-Risale)"
-    ravi: null          # Risale'nin andığı râvi, metindeki adıyla
-    sihhat: belirlenmedi    # sahih, hasen, zayif, mevzu, belirlenmedi
-    degerlendiren: null
-    sunnah: null          # sunnah.com kimliği, ör. bukhari:3583 (metni araclar/hadis_al.py getirir)
-
-tevatur: belirlenmedi   # kuran_nassi, mutevatir_lafzi, mutevatir_manevi, ahad, belirlenmedi
+# rivayetler ve tevatur: Risale-i Nur'a dayanan mucizede yazılmaz (K-034); Risale güvenilir kaynak.
 
 ufuk:
   alan: ''              # ör. Havacılık, Tıp, Malzeme bilimi, İletişim
