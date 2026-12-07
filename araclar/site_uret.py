@@ -112,11 +112,11 @@ def sayfa(veri: Veri, dosya: str, baslik: str, govde: str, bas_ek: str = "", son
     return f"""<!DOCTYPE html>
 <html lang="tr"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{e(baslik)}{"" if dosya == "index.html" else " · Sanattaki İntizam"}</title>
+<title>{e(baslik)} · Sanattaki İntizam</title>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/amiri@5/400.css">
 <link rel="stylesheet" href="{kok}site.css">{bas_ek}
 </head><body>
-<header class="ust"><a class="marka" href="{kok}index.html">Sanattaki İntizam</a><nav>{nav}
+<header class="ust"><nav>{nav}
 <a href="{DEPO}" class="dis">GitHub ↗</a></nav></header>
 <main>{govde}</main>
 <footer>Derleme: {e((veri.meta.get("derleme") or "")[:16].replace("T", " "))} UTC {("· sürüm " + surum) if surum else ""}
@@ -134,7 +134,6 @@ body { margin:0; background:var(--zemin); color:var(--metin); font:16px/1.55 sys
 a { color:#1f5fbf; } a:hover { text-decoration:underline; }
 header.ust { position:sticky; top:0; z-index:10; display:flex; flex-wrap:wrap; gap:.4rem 1.2rem; align-items:center;
   padding:.6rem 1.4rem; background:#f4eddc; border-bottom:1px solid var(--cizgi); }
-header.ust .marka { font-weight:700; font-size:1.1rem; color:var(--vurgu); text-decoration:none; }
 header.ust nav { display:flex; flex-wrap:wrap; gap:.2rem .9rem; }
 header.ust nav a { color:#3b3428; text-decoration:none; padding:.15rem 0; border-bottom:2px solid transparent; }
 header.ust nav a.aktif { border-color:var(--vurgu); font-weight:600; }
