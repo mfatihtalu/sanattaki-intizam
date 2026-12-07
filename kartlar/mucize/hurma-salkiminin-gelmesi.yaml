@@ -23,25 +23,6 @@ risale_yeri:
   baski: e-Risale dijital metni (Risale-i Nur eklentisi)
   metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-08/c001..c011
 
-# Mucizeyi anlatan cümleler, birebir (K-033); Arapça hadis lafzı içeren cümleler alınmadı (K-024).
-risale_metni:
-  - metin: >-
-      Resûl‑i Ekrem Aleyhissalâtü Vesselâm çağırdı. O urcun, ağacının başından kopup, Resûl-i Ekrem
-      Aleyhissalâtü Vesselâm’ın yanına atladı, geldi. Sonra emretti, yine yerine gitti.
-    metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-08/c003..c005
-
-# Rivayetler: Risale'nin andığı eserler ve râviler; yerler yayıncının dipnotundan (e-Risale).
-rivayetler:
-  - eser: "Sünen-i Tirmizî"
-    yer: "Menâkıb: 6 (yayıncı dipnotu, e-Risale)"
-    ravi: "Abdullah İbn-i Abbâs"
-    sihhat: belirlenmedi
-    degerlendiren: null
-    sunnah: null
-
-# Risale bu mucize türünü (ağaçların emre itaati) mânen mütevâtir sayar: isaret-09/c001, c006.
-tevatur: mutevatir_manevi
-
 ufuk:
   alan: Hasat ve taşıma otomasyonu
   aciklama: >-
@@ -60,9 +41,6 @@ sorumlu: danisman
 son_guncelleme: '2026-12-08'
 
 dogrulama_notlari:
-  - >-
-    Rivayetlerin sunnah.com kimlikleri belirlenip (araclar/hadis_al.py) sıhhat bilgisi işlenecek;
-    yerler Risale yayıncısının dipnotundan alındı.
   - >-
     Teknoloji ufku ekip önerisidir; gözden geçirilecek.
   - >-

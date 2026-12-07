@@ -334,8 +334,6 @@ def kartlari_denetle(rapor: Rapor, registry, bib: set[str] | None, kuran) -> dic
                     rapor.hadis_eksik.append((ref, kid))
                     if onayli:
                         rapor.hata(f"{konum}: '{ref}' hadis önbelleğinde yok (python araclar/hadis_al.py)")
-            if ry.get("eser") == "19_mektup" and not rivayetler:
-                rapor.uyari(f"{konum}: 19. Mektup'un andığı rivayetleri ve râvileri 'rivayetler' alanına işleyin")
             if any(r.get("sihhat") == "belirlenmedi" for r in rivayetler) and onayli:
                 rapor.uyari(f"{konum}: sıhhati belirlenmemiş rivayet var (onayı engellemez; bilgi için)")
             if rivayetler and all(r.get("sihhat") in ("zayif", "mevzu") for r in rivayetler):

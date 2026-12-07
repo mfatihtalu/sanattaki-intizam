@@ -330,20 +330,13 @@ def slayt_mucize(kart: Kart, ctx) -> list[str]:
     ry = v.get("risale_yeri") or {}
     if ry:
         bilgi.append("**Risale:** " + md(", ".join(x for x in (e(ry["eser"]), ry.get("bolum")) if x)))
-    bilgi.append(f"**Tevatür:** {e(v['tevatur'])}")
     s += ["::: {.bant .kaynak}", " · ".join(bilgi), ":::", ""]
 
-    rivayetler = v.get("rivayetler") or []
-    if rivayetler:
-        s += ["| Eser | Yer | Râvi | Sıhhat |", "|---|---|---|---|"]
-        s += [f"| {md(r['eser'])} | {md(r['yer'])} | {md(r.get('ravi') or '')} | {e(r['sihhat'])} |" for r in rivayetler]
-        s.append("")
     s += _mana(kart, ctx["mana"])
     s += _baglanti_satirlari(kart, ctx["baglantilar"], ctx["kimlikler"], ctx["onay"])
     if ry.get("baski"):
         s += ["::: {.kunye}", md(f"Baskı: {ry['baski']}" + (f" · s. {ry['sayfa']}" if ry.get("sayfa") else "")), ":::", ""]
     s += _notlar([
-        ("Risale metni", [x["metin"] for x in v.get("risale_metni") or []] or None),
         ("Kaynaklar", ", ".join(v.get("kaynaklar", []))),
         ("Açık doğrulama notları", v.get("dogrulama_notlari")),
     ])

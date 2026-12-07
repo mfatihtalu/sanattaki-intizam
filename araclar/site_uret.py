@@ -203,6 +203,7 @@ pre { background:#2b2a27; color:#f1ede4; padding:.8rem 1rem; border-radius:6px; 
 .vech { background:#f1ecfd; border-radius:3px; padding:0 .12em; }
 .vech sup { color:var(--risale); font-weight:700; margin-right:.15em; }
 .vech:target { background:#e2d6fb; outline:2px solid var(--risale); }
+.oz .ref { color:var(--soluk); font-size:.88em; white-space:nowrap; }
 .vech-liste { font-size:.9rem; color:var(--soluk); } .vech-liste a { color:var(--risale); text-decoration:none; }
 .mana { background:#edf7f1; border-left:4px solid #24804f; padding:.6rem .9rem; border-radius:4px; margin:1.4rem 0 .6rem; }
 .mana p { margin:.3rem 0 0; }
@@ -301,13 +302,10 @@ def kart_html(veri: Veri, d: dict) -> str:
         if v.get("gecerlilik"):
             govde.append(f'<p class="soluk"><b>Sınır:</b> {e(" ".join(str(v["gecerlilik"]).split()))}</p>')
     elif tur == "mucize":
-        govde.append(f'<p class="oz">{e(v["oz"]["tr"])}</p>')
-        # Risale'nin anlatımı, birebir (K-033)
+        # Öz ve sonunda Risale'deki yeri (K-034)
         ry = v.get("risale_yeri") or {}
-        parcalar = [e(" ".join(x["metin"].split())) for x in v.get("risale_metni") or []]
-        if parcalar:
-            yer = " › ".join(x for x in (ETIKET.get(ry.get("eser"), ry.get("eser") or ""), ry.get("bolum") or "") if x)
-            govde.append(f'<blockquote>{" … ".join(parcalar)}<br><span class="soluk">{e(yer)} (e-Risale)</span></blockquote>')
+        yer = " › ".join(x for x in (ETIKET.get(ry.get("eser"), ry.get("eser") or ""), ry.get("bolum") or "") if x)
+        govde.append(f'<p class="oz">{e(v["oz"]["tr"])}' + (f' <span class="ref">— {e(yer)}</span>' if yer else "") + "</p>")
         u = v.get("ufuk") or {}
         govde.append(f'<p><b>Teknoloji ufku: {e(u.get("alan", ""))}</b> <span class="soluk">({e(KURAN_ADI.get(u.get("dayanak"), u.get("dayanak") or ""))})</span><br>'
                      f'{e(" ".join(str(u.get("aciklama", "")).split()))}</p>')
@@ -316,11 +314,6 @@ def kart_html(veri: Veri, d: dict) -> str:
         atif = ", ".join(f'{a["sure"]}:{a["ayet"]}' for a in v.get("kuran_atiflari") or [])
         if atif:
             govde.append(f'<p class="soluk">Kur\'an atıfları: {e(atif)}</p>')
-        rivayetler = v.get("rivayetler") or []
-        if rivayetler:
-            satir = "; ".join(e(r["eser"] + (f", {r['yer']}" if r.get("yer") else "") + (f" ({r['ravi']})" if r.get("ravi") else ""))
-                              for r in rivayetler)
-            govde.append(f'<p class="soluk"><b>Rivayetler:</b> {satir} · <b>Tevatür:</b> {e(ETIKET.get(v.get("tevatur"), v.get("tevatur") or ""))}</p>')
     elif tur == "risale":
         govde.append(f'<p class="oz">{e(v["oz"]["tr"])}</p>')
         if v.get("orijinal_ifade"):

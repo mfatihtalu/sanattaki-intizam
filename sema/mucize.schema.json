@@ -87,30 +87,9 @@
       ],
       "additionalProperties": false
     },
-    "risale_metni": {
-      "type": "array",
-      "description": "Risale'nin mucizeyi anlatan cümleleri, birebir (K-033). Misalin tamamı risale_yeri.metin_id'dedir; Arapça hadis lafzı içeren cümleler alınmaz (K-024), cümle kimliğiyle gösterilir.",
-      "items": {
-        "type": "object",
-        "properties": {
-          "metin": {
-            "type": "string",
-            "minLength": 1
-          },
-          "metin_id": {
-            "$ref": "ortak.schema.json#/$defs/metin_id"
-          }
-        },
-        "required": [
-          "metin",
-          "metin_id"
-        ],
-        "additionalProperties": false
-      }
-    },
     "rivayetler": {
       "type": "array",
-      "description": "19. Mektup'un andığı rivayetler ve râviler; mümkünse birincil hadis kaynağıyla.",
+      "description": "İsteğe bağlı. Risale-i Nur'a dayanan mucizede yazılmaz; Risale güvenilir kaynak olarak esas alınır (K-034).",
       "items": {
         "type": "object",
         "properties": {
@@ -167,7 +146,8 @@
         "mutevatir_manevi",
         "ahad",
         "belirlenmedi"
-      ]
+      ],
+      "description": "İsteğe bağlı. Risale-i Nur'a dayanan mucizede yazılmaz; Risale güvenilir kaynak olarak esas alınır (K-034)."
     },
     "ufuk": {
       "type": "object",
@@ -237,7 +217,6 @@
     "ad",
     "oz",
     "peygamber",
-    "tevatur",
     "ufuk",
     "kaynaklar",
     "durum"
