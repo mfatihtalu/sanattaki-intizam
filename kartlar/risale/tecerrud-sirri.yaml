@@ -1,0 +1,81 @@
+id: risale.tecerrud-sirri
+tur: risale
+
+ad:
+  tr: Tecerrüd sırrı
+  en: The mystery of abstraction
+
+oz:
+  tr: >-
+    Teşahhuslardan mücerred bir mâhiyet, en küçüğünden en büyüğüne bütün fertlerine eksilmeden ve
+    bölünmeden bakar; dış hususiyetler ona karışmaz.
+  en: >-
+    A quiddity abstracted from individuating features looks upon all its particulars, from the
+    smallest to the greatest, without diminution or division; outward particularities do not
+    interfere with it.
+
+kategori: kudret_sirri
+
+# Metinden birebir (Risale-i Nur eklentisi, e-Risale); kimliği yer.metin_id'de.
+orijinal_ifade: >-
+  Meselâ: Teşahhusâttan mücerred bir mâhiyet, bütün cüz'iyâtına; en küçüğünden en büyüğüne,
+  tenâkus etmeden, tecezzî etmeden bir bakar, girer. Teşahhusât‑ı zâhiriye cihetindeki
+  hususiyetler, müdâhale edip şaşırtmaz. O mâhiyet-i mücerredin nazarını tağyîr etmez.
+
+# Veçheler (K-032): metnin saydığı yönler, metindeki sırayla; her 'metin' birebir.
+vecheler:
+  - id: kucukten-buyuge
+    ad: "en küçüğünden en büyüğüne"
+    metin: "en küçüğünden en büyüğüne"
+  - id: tenakussuz
+    ad: "tenâkus etmeden"
+    metin: "tenâkus etmeden"
+  - id: tecezzisiz
+    ad: "tecezzî etmeden"
+    metin: "tecezzî etmeden"
+  - id: hususiyet-karismaz
+    ad: "hususiyetler müdâhale etmez"
+    metin: "Teşahhusât‑ı zâhiriye cihetindeki hususiyetler, müdâhale edip şaşırtmaz."
+  - id: nazar-degismez
+    ad: "nazarı tağyîr olmaz"
+    metin: "O mâhiyet-i mücerredin nazarını tağyîr etmez."
+
+yer:
+  eser: Sözler
+  bolum: Yirmidokuzuncu Söz › İkinci Maksad › Üçüncü Esâs › Üçüncü Mes'ele › Beşinci Temsîl
+  sayfa: null
+  baski: e-Risale dijital metni (Risale-i Nur eklentisi)
+  metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-05/c002..c004
+
+temsil:
+  aciklama: >-
+    “Meselâ; iğne gibi bir balık, balina balığı gibi o mâhiyet-i mücerredeye mâliktir. Bir mikrop,
+    bir gergedan gibi mâhiyet-i hayvaniyeyi taşıyor.”
+  dayanak: kaynak_metin
+  metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-05/c005..c006
+
+hakikat:
+  aciklama: >-
+    “Hem, mânilerden ve ayrı ayrı hususiyetlerden melekûtiyet ciheti, mücerred ve sâfîdir…”
+  dayanak: kaynak_metin
+  metin_id: sozler/29/maksad-02/esas-03/ucuncu-esasin-netice-ve-hulasasi/c006
+
+kavramlar: []
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-08'
+
+dogrulama_notlari:
+  - >-
+    Tecerrüd sırrı Nokta ve Yirmidokuzuncu Söz'de var; Onuncu Söz Hâtimesi ve Yirminci Mektup'un
+    listesinde yerinde nurâniyet sırrı geçiyor.
+  - >-
+    Sırrın adı ve sayısı eserlere göre değişiyor: Nokta ve Yirmidokuzuncu Söz şeffâfiyet,
+    mukàbele, muvâzene, intizam, tecerrüd, itâat; Onuncu Söz Hâtimesi nurâniyet, şeffâfiyet,
+    intizam, imtisal, muvâzene; Yirminci Mektup nurâniyet, şeffâfiyet, mukàbele, muvâzene,
+    intizam, itâat sayıyor.
+  - >-
+    Sayfa numarası basılı bir baskıyla eşleştirilecek (yer.sayfa boş).

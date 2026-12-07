@@ -1,0 +1,78 @@
+id: risale.seffafiyet-sirri
+tur: risale
+
+ad:
+  tr: Şeffâfiyet sırrı
+  en: The mystery of transparency
+
+oz:
+  tr: >-
+    Güneşin aksi denizin yüzünde de her katresinde de aynı hüviyeti gösterir; şeffaf parçaların
+    hepsinde müzâhemetsiz, tecezzîsiz, tenâkussuz birdir.
+  en: >-
+    The sun's image shows the same identity on the face of the sea and in each drop; in every
+    transparent piece it is one, without crowding, division or diminution.
+
+kategori: kudret_sirri
+
+# Metinden birebir (Risale-i Nur eklentisi, e-Risale); kimliği yer.metin_id'de.
+orijinal_ifade: >-
+  Meselâ: Şemsin feyz‑i tecellîsi olan timsâli ve aksi, denizin yüzünde ve denizin herbir
+  katresinde aynı hüviyeti gösterir. Eğer küre-i arz, perdesiz, güneşe karşı muhtelif cam
+  parçalarından mürekkeb olsa; şemsin aksi, herbir parçada ve bütün zemin yüzünde müzâhemetsiz,
+  tecezzîsiz, tenâkussuz bir olur. Eğer farazâ şems, fâil-i muhtar olsa idi ve feyz-i ziyâsını,
+  timsâl-i aksini, irâdesiyle verse idi; bütün zemin yüzüne verdiği feyzi, bir zerreye verdiği
+  feyzden daha ağır olamazdı.
+
+# Veçheler (K-032): metnin saydığı yönler, metindeki sırayla; her 'metin' birebir.
+vecheler:
+  - id: muzahemetsiz
+    ad: "müzâhemetsiz"
+    metin: "müzâhemetsiz"
+  - id: tecezzisiz
+    ad: "tecezzîsiz"
+    metin: "tecezzîsiz"
+  - id: tenakussuz
+    ad: "tenâkussuz"
+    metin: "tenâkussuz"
+
+yer:
+  eser: Sözler
+  bolum: Yirmidokuzuncu Söz › İkinci Maksad › Üçüncü Esâs › Üçüncü Mes'ele › Birinci Temsîl
+  sayfa: null
+  baski: e-Risale dijital metni (Risale-i Nur eklentisi)
+  metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-01/c002..c004
+
+temsil:
+  aciklama: >-
+    “Hem, “şeffâfiyet sırrıyla” bir zerre‑i şeffâfenin küçük göz bebeği güneşin aksini almasında,
+    denizin geniş yüzüne müsâvîdir.”
+  dayanak: kaynak_metin
+  metin_id: sozler/10/hatime/c011
+
+# Hakikat: Üçüncü Esâs'ın netice cümlesi; şeffafiyet ve mukabele sırlarına karşılık gelişi ekip okumasıdır.
+hakikat:
+  aciklama: >-
+    “Hem, herşeyin lekesiz, perdesiz melekûtiyet ciheti, O’na müteveccihtir, hem O’na mukâbildir.”
+  dayanak: kaynak_metin
+  metin_id: sozler/29/maksad-02/esas-03/ucuncu-esasin-netice-ve-hulasasi/c003
+
+kavramlar: []
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-08'
+
+dogrulama_notlari:
+  - >-
+    Hakikat cümlesinin bu sırra karşılık gelişi ekip okumasıdır; Onuncu Söz Hâtimesi (c019)
+    şeffafiyeti 'melekûtiyet-i eşyanın şeffâfiyeti' diye anar.
+  - >-
+    Sırrın adı ve sayısı eserlere göre değişiyor: Nokta ve Yirmidokuzuncu Söz şeffâfiyet,
+    mukàbele, muvâzene, intizam, tecerrüd, itâat; Onuncu Söz Hâtimesi nurâniyet, şeffâfiyet,
+    intizam, imtisal, muvâzene; Yirminci Mektup nurâniyet, şeffâfiyet, mukàbele, muvâzene,
+    intizam, itâat sayıyor.
+  - >-
+    Sayfa numarası basılı bir baskıyla eşleştirilecek (yer.sayfa boş).
