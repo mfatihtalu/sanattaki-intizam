@@ -45,9 +45,14 @@ class Aday:
 
 
 def _cift(c: Cizge, yontem: str, x: str, y: str, skor: float, kanit: dict,
-          tur_onerisi: str | None = None) -> Aday | None:
+          tur_onerisi: str | None = None, yalniz_ekip_yorumu: bool = False) -> Aday | None:
+    """Kart çiftinden aday kurar; aralarında kurulabilecek bir tür yoksa None.
+    yalniz_ekip_yorumu: yöntemin kanıtı (ortak kavram, benzer kelimeler) ancak bir ekip yorumuna dayanak
+    olabilir; yalnız metinle ya da tefsirle kurulabilen türler (anlatir, tefsir_eder...) önerilmez (K-037)."""
     a, b = sorted((x, y))
     olasi = c.olasi_turler(a, b)
+    if yalniz_ekip_yorumu:
+        olasi = [t for t in olasi if t["ekip_yorumu_olur"]]
     if not olasi:
         return None
     return Aday(yontem, a, b, round(skor, 4), kanit, tur_onerisi, olasi)
@@ -77,7 +82,7 @@ def ortak_kavram(c: Cizge) -> list[Aday]:
             tur = "ayni_kalip"
         kanit = {"ortak_kavramlar": sorted(ortak),
                  "nereden": {k: sorted(c.kart_kavram[x][k] | c.kart_kavram[y][k]) for k in sorted(ortak)}}
-        aday = _cift(c, "ortak_kavram", x, y, skor, kanit, tur)
+        aday = _cift(c, "ortak_kavram", x, y, skor, kanit, tur, yalniz_ekip_yorumu=True)
         if aday:
             sonuc.append(aday)
     return sonuc
@@ -158,7 +163,8 @@ def metin_benzerligi(c: Cizge, en_az: float = 0.12, komsu: int = 3) -> list[Aday
             for diger, y in ters[t]:
                 if diger != kid:
                     toplam[diger] += x * y
-        adaylar = [(d, s) for d, s in toplam.items() if s >= en_az and c.olasi_turler(*sorted((kid, d)))]
+        adaylar = [(d, s) for d, s in toplam.items()
+                   if s >= en_az and any(t["ekip_yorumu_olur"] for t in c.olasi_turler(*sorted((kid, d))))]
         for d, s in sorted(adaylar, key=lambda p: -p[1])[:komsu]:
             skorlar[tuple(sorted((kid, d)))] = s
 
@@ -166,7 +172,7 @@ def metin_benzerligi(c: Cizge, en_az: float = 0.12, komsu: int = 3) -> list[Aday
     for (x, y), s in skorlar.items():
         katki = sorted(((vektor[x][t] * vektor[y][t], t) for t in set(vektor[x]) & set(vektor[y])), reverse=True)
         kanit = {"ortak_terimler": [t for _, t in katki[:8]]}
-        aday = _cift(c, "metin_benzerligi", x, y, s, kanit)
+        aday = _cift(c, "metin_benzerligi", x, y, s, kanit, yalniz_ekip_yorumu=True)
         if aday:
             sonuc.append(aday)
     return sonuc

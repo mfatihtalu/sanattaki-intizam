@@ -35,7 +35,8 @@ class Cizge:
                     if not t.get("yonlu", True) and k > h:
                         continue
                     sonuc.append({"tur": ad, "kaynak": k, "hedef": h,
-                                  "yalniz_kaynak_metin": t.get("kuran_zorunlu") == "kaynak_metin"})
+                                  "yalniz_kaynak_metin": t.get("kuran_zorunlu") == "kaynak_metin",
+                                  "ekip_yorumu_olur": ekip_yorumu_olur(t)})
         return sonuc
 
     def bagli_ciftler(self) -> dict[str, list[Baglanti]]:
@@ -45,6 +46,14 @@ class Cizge:
             cift = cift_kimligi(b.veri["kaynak"], b.veri["hedef"])
             sonuc.setdefault(cift, []).append(b)
         return sonuc
+
+
+def ekip_yorumu_olur(tur: dict) -> bool:
+    """Bu tür bağlantı ekip yorumuyla kurulabilir mi? (kuran_zorunlu / kuran_izinli, K-026, K-037)"""
+    if tur.get("kuran_zorunlu"):
+        return tur["kuran_zorunlu"] == "ekip_yorumu"
+    izinli = tur.get("kuran_izinli")
+    return izinli is None or "ekip_yorumu" in izinli
 
 
 def cift_kimligi(a: str, b: str) -> str:

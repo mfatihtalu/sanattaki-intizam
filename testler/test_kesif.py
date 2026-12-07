@@ -89,6 +89,21 @@ class KesifTesti(unittest.TestCase):
         self.assertTrue(all(a.tur_onerisi == "anlatir" for a in adaylar))
         self.assertEqual(adaylar[0].kanit["ortak_ayetler"], ["34:12"])
 
+    def test_kavram_ortakligi_yalniz_ekip_yorumu_turu_onerir(self):
+        # Ortak kavram, ayet → mucize 'anlatir' bağına dayanak olamaz (yalnız metin ya da tefsir, K-026);
+        # risale → ayet 'tefsir_eder' de yalnız metinle kurulur. Bu çiftler kavramdan önerilmez (K-037).
+        c = cizge()
+        c.kartlar["mucize.m"] = kart("mucize.m", oz={"tr": "Göğe bakmaya davet eden mucize."})
+        c.kartlar["risale.r"] = kart("risale.r", oz={"tr": "Göğe bakmaya davet eden sır."})
+        c.kart_kavram["mucize.m"] = {"gok": {"kart"}}
+        c.kart_kavram["risale.r"] = {"gok": {"kart"}}
+        for a in kesif.ortak_kavram(c) + kesif.metin_benzerligi(c, en_az=0.0):
+            self.assertFalse({a.a.split(".")[0], a.b.split(".")[0]} in ({"ayet", "mucize"}, {"ayet", "risale"}), a.kimlik)
+            self.assertTrue(all(t["ekip_yorumu_olur"] for t in a.olasi_turler), a.kimlik)
+        # Metin kanıtına dayanan ortak_ayet yöntemi 'anlatir'i önermeye devam eder.
+        c.kart_ayet = {"ayet.x.1": [(34, 12, "kart")], "mucize.m": [(34, 12, "atif")]}
+        self.assertEqual([a.tur_onerisi for a in kesif.ortak_ayet(c)], ["anlatir"])
+
     def test_turkce_terimler(self):
         self.assertEqual(kesif.terimler("IŞIK İstanbul'da â"), ["ışık", "istan"])
 

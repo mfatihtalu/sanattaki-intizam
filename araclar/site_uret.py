@@ -7,6 +7,8 @@
                       solda alanlara göre ağaç; görseller gorseller/canli/<kart>.js → canli/ (K-030)
     harita.html       ilişki haritası: kartlar, kavramlar, bağlantılar ve keşif adayları
     adaylar.html      keşif adayları (+ adaylar.csv)
+    durum.html        ilerleme: kart ve bağlantı sayıları, tekrar eden doğrulama işleri, hakem bekleyen
+                      bağlantılar, görseli ya da kavramı eksik kartlar (K-037)
     veritabani.html   veritabanı: indirme, korpuslar ve lisansları, tablolar, örnek sorgular
     site.css          ortak stil
 
@@ -37,8 +39,8 @@ from slayt_uret import ETIKET
 DEPO = "https://github.com/" + os.environ.get("GITHUB_REPOSITORY", "mfatihtalu/sanattaki-intizam")
 DOSYA_URL = DEPO + "/blob/main/"
 SAYFALAR = [("index.html", "Ana sayfa"), ("manevi.html", "Manevi"), ("maddi/index.html", "Maddi"),
-            ("harita.html", "İlişki haritası"), ("adaylar.html", "Keşif adayları"), ("veritabani.html", "Veritabanı")]
-CANLI_DIZINI = ortak.KOK / "gorseller" / "canli"   # yasa sayfalarının hareketli görselleri (K-030)
+            ("harita.html", "İlişki haritası"), ("adaylar.html", "Keşif adayları"), ("durum.html", "Durum"),
+            ("veritabani.html", "Veritabanı")]
 TUR_ADI = {"ayet": "Kur'an", "mucize": "Mucizeler", "risale": "Risale-i Nur", "yasa": "Bilim", "kavram": "Kavram"}
 TUR_SIRASI = ("ayet", "mucize", "risale", "yasa")
 KATALOG_TURLERI = ("ayet", "mucize", "risale")   # bilimsel yasaların kendi bölümü var (maddi/)
@@ -203,14 +205,18 @@ pre { background:#2b2a27; color:#f1ede4; padding:.8rem 1rem; border-radius:6px; 
 .vech { background:#f1ecfd; border-radius:3px; padding:0 .12em; }
 .vech sup { color:var(--risale); font-weight:700; margin-right:.15em; }
 .vech:target { background:#e2d6fb; outline:2px solid var(--risale); }
-.oz .ref { color:var(--soluk); font-size:.88em; white-space:nowrap; }
+.oz .ref { color:var(--soluk); font-size:.88em; }
 .vech-dis { margin:.2rem 0 .6rem; padding-left:1.6rem; } .vech-dis li { margin:.15rem 0; }
 .vech-dis li.vech { background:none; } .vech-dis li::marker { color:var(--risale); font-weight:700; }
 .vech-liste { font-size:.9rem; color:var(--soluk); } .vech-liste a { color:var(--risale); text-decoration:none; }
 .mana { background:#edf7f1; border-left:4px solid #24804f; padding:.6rem .9rem; border-radius:4px; margin:1.4rem 0 .6rem; }
 .mana p { margin:.3rem 0 0; }
 .sayfa-gez { display:flex; justify-content:space-between; gap:1rem; margin-top:2rem; padding-top:1rem; border-top:1px solid var(--cizgi); }
-@media (max-width: 820px) { .bilim { grid-template-columns:minmax(0,1fr); } .agac { position:static; max-height:none; } }
+.durum-tablo td.n { text-align:right; font-variant-numeric:tabular-nums; } .durum-tablo td.sifir { color:var(--soluk); }
+details.liste { margin:.3rem 0; } details.liste summary { cursor:pointer; white-space:nowrap; } details.liste ul { margin:.3rem 0 .6rem; }
+@media (max-width: 820px) { .bilim { grid-template-columns:minmax(0,1fr); } .agac { position:static; max-height:none; order:2; }
+  table.durum-tablo { display:block; overflow-x:auto; } }
+@media (max-width: 480px) { .canli-kaydirici input { width:120px; } }
 """
 
 
@@ -493,7 +499,9 @@ def adaylar(veri: Veri, dizin: Path) -> str:
 
     def turler(a):
         return "<br>".join(f'{e(t["tur"])} ({e(veri.dugum[t["kaynak"]]["tur"])}→{e(veri.dugum[t["hedef"]]["tur"])})'
-                           + (" <i>yalnız kaynak metinle</i>" if t.get("yalniz_kaynak_metin") else "") for t in a["turler_v"])
+                           + ("" if t.get("ekip_yorumu_olur", True) else
+                              " <i>yalnız kaynak metinle</i>" if t.get("yalniz_kaynak_metin") else " <i>ekip yorumuyla kurulamaz</i>")
+                           for t in a["turler_v"])
 
     bolumler = []
     for durum, ad in ADAY_DURUM.items():
@@ -586,6 +594,7 @@ def ana_sayfa(veri: Veri) -> str:
         ("maddi/index.html", "Maddi", "Her bilimsel yasa için ayrı sayfa: canlı görsel, denklem, çalışma prensibi; solda alanlara göre ağaç."),
         ("harita.html", "İlişki haritası", "Kartlar, kavramlar, bağlantılar ve keşif adayları etkileşimli bir çizgede."),
         ("adaylar.html", "Keşif adayları", "Yöntemlerin önerdiği, insan incelemesi bekleyen ilişkiler ve yöntemlerin isabeti."),
+        ("durum.html", "Durum", "İlerleme ve açık işler: tekrar eden doğrulama notları, hakem bekleyen bağlantılar, eksikler."),
         ("veritabani.html", "Veritabanı", "nizam.db (SQLite): indirme, korpuslar ve lisansları, tablolar, örnek sorgular."),
         (f"{DEPO}/blob/main/notlar/karar-gunlugu.md", "Karar günlüğü ↗", "Bütün kararlar ve gerekçeleri (K-001 …)."),
         (f"{DEPO}/blob/main/notlar/mimari.md", "Veri mimarisi ↗", "Katmanlar, kimlikler, korpuslar, keşif döngüsü."),
@@ -606,6 +615,92 @@ her biri kendi ölçütüyle derlenen ve türü belli bağlantılarla birbirine 
 <div class="c-risale"><b>Risale kanunu</b><br>Köprü: fiziksel temsille hakikati anlatır · ölçüt: eser, bölüm, baskı</div>
 </div>"""
     return sayfa(veri, "index.html", "Ana sayfa", govde)
+
+
+# --- Durum: ilerleme ve açık işler (K-037) ----------------------------------------
+
+GEREKEN_HAKEM = {"bilim": "bilim", "ilahiyat": "ilahiyat ya da Risale", "capraz": "bilim + ilahiyat ya da Risale"}
+
+
+def _gereken_hakem(veri: Veri, k: dict) -> str:
+    yk, yh = veri.dugum[k["kaynak"]]["tur"] == "yasa", veri.dugum[k["hedef"]]["tur"] == "yasa"
+    return GEREKEN_HAKEM["bilim" if yk and yh else "capraz" if yk != yh else "ilahiyat"]
+
+
+def durum(veri: Veri) -> str:
+    kartlar = sorted(veri.kartlar(), key=lambda d: (TUR_SIRASI.index(d["tur"]), (d["ad_tr"] or "").casefold()))
+    notlar = {d["id"]: [" ".join(str(n).split()) for n in d["v"].get("dogrulama_notlari") or []] for d in kartlar}
+    kavramli = {b["dugum"] for b in veri.kavram_bag if b["nereden"] == "kart"}
+    gorselsiz = [d for d in kartlar if d["tur"] == "yasa" and not canli_var(d)]
+    bekleyen_bag = [k for k in veri.kenar if not k["onayli"]]
+    bekleyen_aday = sum(1 for a in veri.aday if a["durum"] == "bekliyor")
+    acik = sum(len(v) for v in notlar.values())
+
+    def bag(kid: str) -> str:
+        return f'<a href="{e(kart_adresi(veri, kid))}">{e(veri.ad(kid))}</a>'
+
+    sayilar = [(len(kartlar), "kart"), (sum(d["durum"] == "incelemede" for d in kartlar), "incelemede"),
+               (sum(d["durum"] == "onayli" for d in kartlar), "onaylı"), (acik, "açık doğrulama notu"),
+               (len(veri.kenar), "bağlantı"), (len(bekleyen_bag), "hakem bekleyen bağlantı"),
+               (bekleyen_aday, "karar bekleyen aday"), (len(gorselsiz), "görseli eksik yasa")]
+    sayi_html = "".join(f'<div class="sayi"><b>{n:,}</b><span>{e(a)}</span></div>' for n, a in sayilar)
+
+    def hucre(n: int) -> str:
+        return f'<td class="n{" sifir" if not n else ""}">{n}</td>'
+    satirlar = []
+    for tur in TUR_SIRASI:
+        g = [d for d in kartlar if d["tur"] == tur]
+        satirlar.append(f"<tr><td>{e(TUR_ADI[tur])}</td>" + hucre(len(g))
+                        + "".join(hucre(sum(d["durum"] == s for d in g)) for s in ("taslak", "incelemede", "onayli"))
+                        + hucre(sum(len(notlar[d["id"]]) for d in g)) + hucre(sum(d["id"] in kavramli for d in g)) + "</tr>")
+    tablo = ('<table class="durum-tablo"><tr><th>Tür</th><th>Kart</th><th>Taslak</th><th>İncelemede</th><th>Onaylı</th>'
+             f'<th>Açık not</th><th>Kavramı dolu</th></tr>{"".join(satirlar)}</table>')
+
+    # Aynı not üç ya da daha çok kartta geçiyorsa tek bir iştir
+    sayac = Counter(n for v in notlar.values() for n in set(v))
+    tekrar = [n for n, s in sayac.most_common() if s >= 3]
+    is_html = "".join(
+        f'<tr><td>{e(n)}</td><td class="n">{sayac[n]}</td><td><details class="liste"><summary>kartlar</summary><ul>'
+        + "".join(f"<li>{bag(kid)}</li>" for kid, v in notlar.items() if n in v) + "</ul></details></td></tr>"
+        for n in tekrar)
+    kalan = {kid: [n for n in v if n not in tekrar] for kid, v in notlar.items()}
+    kart_notlari = []
+    for tur in TUR_SIRASI:
+        g = [(d, kalan[d["id"]]) for d in kartlar if d["tur"] == tur and kalan[d["id"]]]
+        if not g:
+            continue
+        ic = "".join(f'<li>{bag(d["id"])} <span class="soluk">({e(d["sorumlu"] or "-")})</span><ul>'
+                     + "".join(f"<li>{e(n)}</li>" for n in v) + "</ul></li>" for d, v in g)
+        kart_notlari.append(f'<details class="liste"><summary>{e(TUR_ADI[tur])}: {sum(len(v) for _, v in g)} not, '
+                            f'{len(g)} kart</summary><ul>{ic}</ul></details>')
+
+    bag_html = "".join(
+        f'<tr><td>{bag(k["kaynak"])} → {bag(k["hedef"])}</td><td>{e(k["tur"])}</td>'
+        f'<td>{e(KURAN_ADI.get(k["kuran"], k["kuran"]))}</td><td>{e(k["guven"] or "-")}</td>'
+        f'<td>{e(_gereken_hakem(veri, k))}</td><td class="n">{k["onay_sayisi"]}</td></tr>' for k in bekleyen_bag)
+    kavramsiz = [d for d in kartlar if d["id"] not in kavramli]
+    eksik = [f'<details class="liste"><summary>Canlı görseli olmayan yasa: {len(gorselsiz)}</summary><ul>'
+             + "".join(f'<li>{bag(d["id"])}</li>' for d in gorselsiz) + "</ul></details>",
+             f'<details class="liste"><summary><code>kavramlar</code> alanı boş kart: {len(kavramsiz)}</summary><ul>'
+             + "".join(f'<li>{bag(d["id"])} <span class="soluk">({e(TUR_ADI[d["tur"]])})</span></li>' for d in kavramsiz)
+             + "</ul></details>"]
+    govde = f"""<h1>Durum</h1>
+<p class="alt">Kartların, bağlantıların ve açık işlerin güncel durumu. Her birleştirmede kartlardan yeniden üretilir;
+ayrıntı: <a href="{DOSYA_URL}notlar/sistem-incelemesi.md">sistem incelemesi</a>.</p>
+<div class="sayilar">{sayi_html}</div>
+<h2>Kartlar</h2>{tablo}
+<h2>Tekrar eden işler</h2>
+<p class="soluk">Aynı doğrulama notu üç ya da daha çok kartta geçiyorsa tek bir iş olarak burada.</p>
+<table class="durum-tablo"><tr><th>İş</th><th>Kart</th><th></th></tr>{is_html}</table>
+<h2>Kart başına kalan notlar</h2>{"".join(kart_notlari) or '<p class="soluk">Yok.</p>'}
+<h2>Hakem bekleyen bağlantılar</h2>
+<p class="soluk">Yasa ile yasa dışı bir kart arasındaki bağlantı, biri bilimden biri ilahiyat ya da Risale alanından
+iki hakem onayı olmadan onaylı sayılmaz (K-006).</p>
+<table class="durum-tablo"><tr><th>Bağlantı</th><th>Tür</th><th>Kuran</th><th>Güven</th><th>Gereken hakem</th><th>Onay</th></tr>
+{bag_html}</table>
+<h2>Eksikler</h2>{"".join(eksik)}
+<p><a href="adaylar.html">Keşif adayları</a>: {bekleyen_aday} aday karar bekliyor.</p>"""
+    return sayfa(veri, "durum.html", "Durum", govde)
 
 
 # --- Maddi: her yasa için ayrı sayfa, solda ağaç (K-030, K-031) --------------------
@@ -638,7 +733,7 @@ li.style.display=gor?'':'none';if(gor)var_++;});d.style.display=var_?'':'none';i
 
 
 def canli_var(d: dict) -> bool:
-    return (CANLI_DIZINI / (Path(d["dosya"]).stem + ".js")).exists()
+    return (ortak.CANLI_DIZINI / (Path(d["dosya"]).stem + ".js")).exists()
 
 
 def bilim_sayfasi(veri: Veri, d: dict, onceki: dict | None, sonraki: dict | None) -> str:
@@ -721,7 +816,7 @@ def main() -> int:
     veri = Veri(args.vt)
     (dizin / "site.css").write_text(CSS.strip() + "\n", encoding="utf-8")
     for ad, uret in (("index.html", ana_sayfa), ("manevi.html", katalog), ("harita.html", harita),
-                     ("veritabani.html", veritabani)):
+                     ("veritabani.html", veritabani), ("durum.html", durum)):
         (dizin / ad).write_text(uret(veri), encoding="utf-8")
     (dizin / "adaylar.html").write_text(adaylar(veri, dizin), encoding="utf-8")
     # Maddi: dizin + her yasa için sayfa; canlı görseller
@@ -733,10 +828,10 @@ def main() -> int:
             bilim_sayfasi(veri, d, yasalar[i - 1] if i else None, yasalar[i + 1] if i + 1 < len(yasalar) else None),
             encoding="utf-8")
     (dizin / "canli").mkdir(exist_ok=True)
-    for js in CANLI_DIZINI.glob("*.js"):
+    for js in ortak.CANLI_DIZINI.glob("*.js"):
         (dizin / "canli" / js.name).write_bytes(js.read_bytes())
     canli = sum(1 for d in yasalar if canli_var(d))
-    print(f"✓ Site → {dizin}: index, manevi, maddi/ ({len(yasalar)} yasa, {canli} canlı görsel), harita, adaylar, veritabani")
+    print(f"✓ Site → {dizin}: index, manevi, maddi/ ({len(yasalar)} yasa, {canli} canlı görsel), harita, adaylar, durum, veritabani")
     return 0
 
 

@@ -42,8 +42,8 @@ sablonlar/            # yeni kart şablonları (yeni-*.yaml) ve slayt stili (sti
 araclar/              # ortak, dogrula, slayt_uret, ayet_cikar; korpus, korpus_indir, hadis_al, cizge, kesif, vt_derle (+ vt_sema.sql), site_uret
 gorseller/canli/      # bilim sayfalarının canlı görselleri: <yasa-dosya-adı>.js + ortak.js (K-030)
 testler/              # unittest; her istekte GitHub'da çalışır
-notlar/               # karar-gunlugu.md, ayet-derlemesi.md, mimari.md (veri mimarisi)
-ciktilar/             # üretilen dosyalar (git'e girmez): site (index, manevi, maddi/, canli/, harita, adaylar, veritabani), nizam.db; yerelde slaytlar
+notlar/               # karar-gunlugu.md, ayet-derlemesi.md, mimari.md (veri mimarisi), sistem-incelemesi.md (K-037)
+ciktilar/             # üretilen dosyalar (git'e girmez): site (index, manevi, maddi/, canli/, harita, adaylar, durum, veritabani), nizam.db; yerelde slaytlar
 veri/                 # ham veri (git'e girmez): veri/korpus/<ad>/ (korpus_indir.py), PDF'ler
 ```
 
@@ -61,12 +61,12 @@ quarto render ciktilar/slaytlar.qmd --to revealjs   # yalnız HTML (hızlı)
 python araclar/ayet_cikar.py 2:44             # ayeti kapsayan kartı siler (bakara.44 de olur) ve qmd'yi üretir; render elle
 python araclar/korpus_indir.py                # dış korpusları indir/doğrula (--kontrol, --guncelle, --yalniz <ad>)
 python araclar/vt_derle.py                    # ciktilar/nizam.db (--tam: Tanzil zorunlu)
-python araclar/site_uret.py                   # site: ciktilar/index.html, manevi, maddi/, harita, adaylar (+csv), veritabani
+python araclar/site_uret.py                   # site: ciktilar/index.html, manevi, maddi/, harita, adaylar (+csv), durum, veritabani
 python araclar/hadis_al.py                    # kartların andığı hadisler → kaynaklar/hadis-metni.yaml (SUNNAH_API_KEY; --liste anahtarsız)
 python -m unittest discover -s testler        # araç testleri
 ```
 
-**Bir değişikliği bitmiş sayma koşulu:** `python araclar/dogrula.py` "✓ Hata yok." demeli; `araclar/`, `sema/` veya `kavramlar/` değiştiyse `python -m unittest discover -s testler` de geçmeli.
+**Bir değişikliği bitmiş sayma koşulu:** `python araclar/dogrula.py` "✓ Hata yok." demeli; `araclar/`, `sema/` veya `kavramlar/` değiştiyse `python -m unittest discover -s testler` de geçmeli; `gorseller/canli/` değiştiyse `node --check` (GitHub da sınar) ve sayfayı tarayıcıda dar ve geniş ekranda açıp bakmak.
 
 ## Veri mimarisi (K-021, K-022, K-023; ayrıntı `notlar/mimari.md`)
 
@@ -75,7 +75,7 @@ python -m unittest discover -s testler        # araç testleri
 - Slaytlardaki Arapça metin hâlâ quran.ai önbelleğidir (K-017); veritabanı onu Tanzil'le harf iskeletinde karşılaştırır. Fark çıkarsa (`capraz_denetim`, GitHub uyarısı) o ayeti `fetch_quran` ile yeniden al ve karşılaştır; önbelleği Tanzil'e göre düzeltme.
 - **Kavramlar:** kartın `kavramlar` alanı sözlükteki kimlikleri alır (`kavramlar/*.yaml`). Yeni kavram için önce sözlüğe ekle (tek cümle tanım, `durum: taslak`). Bir kavramı iki alandan kartlara bağlamak ekip yorumudur; birleştirme isteğinde gerekçesini yaz.
 - **Keşif adayları** (`ciktilar/adaylar.html`, veritabanında `aday`) iddia değil öneridir. Kullanıcı bir adayı kabul ederse bağlantıyı normal kurallarla ekle (tür, yön, `kuran`, dayanak, güven) ve `aday: {kimlik, yontem, skor}` yaz; reddeder veya ertelerse `adaylar/kararlar.yaml`'a gerekçesiyle kaydet. Adaydan doğan bağlantı `ekip_yorumu`dur; metnin kendisi kuruyorsa okunup doğrulandıktan sonra `kaynak_metin`.
-- Yeni keşif yöntemi: `araclar/kesif.py` içindeki `YONTEMLER`'e ekle, test yaz, `notlar/mimari.md` tablosunu güncelle. Yöntem yalnız bağlanabilir çiftleri önerir; dışlanan türleri asla önermez.
+- Yeni keşif yöntemi: `araclar/kesif.py` içindeki `YONTEMLER`'e ekle, test yaz, `notlar/mimari.md` tablosunu güncelle. Yöntem yalnız bağlanabilir çiftleri önerir; dışlanan türleri asla önermez. Kanıtı ancak ekip yorumuna dayanak olabilen yöntemler (ortak kavram, metin benzerliği) yalnız metinle ya da tefsirle kurulabilen türleri (`anlatir`, `tefsir_eder`, `temsil_olarak_kullanir`) önermez (`_cift(..., yalniz_ekip_yorumu=True)`, K-037).
 
 ## Ekip ve iş bölümü
 
@@ -88,8 +88,8 @@ python -m unittest discover -s testler        # araç testleri
 
 ## Web sitesi ve slaytlar
 
-- Web: https://mfatihtalu.github.io/sanattaki-intizam/ (`main`'e her birleştirmede GitHub derleyip yayınlar, K-020, K-028, K-030, K-031; `.github/workflows/site.yml`). Ana sayfa (`index.html`) → **Manevi** `manevi.html` (ayet, mucize, Risale kartları), **Maddi** `maddi/` (her yasa için bir sayfa), `harita.html` (ilişki haritası), `adaylar.html` (keşif adayları), `veritabani.html` (+ `nizam.db`). Site sayfalarını `araclar/site_uret.py` veritabanından üretir; yeni bir görünüm gerekiyorsa oraya eklenir. Kullanıcıya bağlantı verirken bu adresleri kullan; yapılan iş ancak `main`'e birleşince orada görünür.
-- **Maddi (K-030, K-031, K-036):** `maddi/index.html` ve her yasa kartı için `maddi/<dosya-adı>.html` (ör. `maddi/larmor.html`). Bölüm adları Manevi ve Maddi; kart türlerinin adları (Kur'an, Mucizeler, Risale-i Nur, Bilim) değişmez. Solda alanlara göre ağaç (aramalı); sayfada önce canlı görsel, sonra denklem, nasıl çalışır (`calisma_prensibi`), kullanım, sınırlar, keşif, bağlantılar; tefekkür notu ayrı "mana katmanı" kutusunda. Canlı görsel `gorseller/canli/<dosya-adı>.js` dosyasıdır (düz JavaScript, kütüphanesiz; ortak araçlar `gorseller/canli/ortak.js`, `window.Canli`); dosya yoksa sayfa "henüz hazırlanmadı" der. Yeni yasa kartı açılınca görseli de yazılır: kartın kendi değerlerini kullanır, abartılan veya şematik olan her şeyi görselin altındaki notta söyler, `prefers-reduced-motion`'da durur. Görseller sade olur (K-036): yasayı tek bir hareketli sahnede gösterir, üstünde tek cümlelik başlık, en fazla bir kaydırıcı (gerekirse bir kutucuk ya da düğme) ve tek satırlık okuma.
+- Web: https://mfatihtalu.github.io/sanattaki-intizam/ (`main`'e her birleştirmede GitHub derleyip yayınlar, K-020, K-028, K-030, K-031; `.github/workflows/site.yml`). Ana sayfa (`index.html`) → **Manevi** `manevi.html` (ayet, mucize, Risale kartları), **Maddi** `maddi/` (her yasa için bir sayfa), `harita.html` (ilişki haritası), `adaylar.html` (keşif adayları), `durum.html` (ilerleme ve açık işler: tekrar eden doğrulama notları, hakem bekleyen bağlantılar, eksikler; K-037), `veritabani.html` (+ `nizam.db`). Kart ve bağlantı sayıları için tek kaynak Durum sayfasıdır; aşağıdaki "Mevcut durum" yalnız özet. Site sayfalarını `araclar/site_uret.py` veritabanından üretir; yeni bir görünüm gerekiyorsa oraya eklenir. Kullanıcıya bağlantı verirken bu adresleri kullan; yapılan iş ancak `main`'e birleşince orada görünür.
+- **Maddi (K-030, K-031, K-036):** `maddi/index.html` ve her yasa kartı için `maddi/<dosya-adı>.html` (ör. `maddi/larmor.html`). Bölüm adları Manevi ve Maddi; kart türlerinin adları (Kur'an, Mucizeler, Risale-i Nur, Bilim) değişmez. Solda alanlara göre ağaç (aramalı); sayfada önce canlı görsel, sonra denklem, nasıl çalışır (`calisma_prensibi`), kullanım, sınırlar, keşif, bağlantılar; tefekkür notu ayrı "mana katmanı" kutusunda. Canlı görsel `gorseller/canli/<dosya-adı>.js` dosyasıdır (düz JavaScript, kütüphanesiz; ortak araçlar `gorseller/canli/ortak.js`, `window.Canli`); dosya yoksa sayfa "henüz hazırlanmadı" der ve `dogrula.py` uyarır (K-037). Yeni yasa kartı açılınca görseli de yazılır: kartın kendi değerlerini kullanır, abartılan veya şematik olan her şeyi görselin altındaki notta söyler, `prefers-reduced-motion`'da durur. Görseller sade olur (K-036): yasayı tek bir hareketli sahnede gösterir, üstünde tek cümlelik başlık, en fazla bir kaydırıcı (gerekirse bir kutucuk ya da düğme) ve tek satırlık okuma.
 - Slaytlar siteye konmaz (K-030). `slayt_uret.py` yerel kullanım için kalır; doğrulama iş akışı yalnız kaynağını üretip sınar. Kullanıcı yerelde derlediği `ciktilar/slaytlar.html` dosyasını doğrudan açabilir. Birleştirme isteğinin önizlemesi: isteğin Checks → Site → Artifacts. Oturuma bağlı bir `localhost` önizlemesini kalıcı adres olarak önerme. Denklemler için internet gerekir (MathJax CDN).
 - Slaytlarda sayfa açılınca sol menü açık gelir ve ilk bölümün (Kur'an) boş slaytı gösterilir; bölüm slaytlarında yazı yoktur, adları yalnız menüde görünür; menü ☰ ile açılıp kapanır (`sablonlar/menu.html`, `sablonlar/stil.css`).
 - **Basit güncelleme isteklerinde hızlı ol:** yalnız isteneni değiştir; tek komutla üret (site: `python araclar/vt_derle.py && python araclar/site_uret.py`; slayt: `python araclar/slayt_uret.py --mana` ardından `quarto render ciktilar/slaytlar.qmd --to revealjs`); ekran görüntüsü veya ek sınama turu yapma (bunlar yalnız davranışı değiştiren/riskli değişikliklerde ya da istenince); istenmeyen ek değişiklik yapma, gerekirse tek satırla sor; kısa cevap ver.
@@ -188,6 +188,8 @@ Pilotu tamamlamak için:
 - **Araç:** Ayet taraması Claude oturumunda quran.ai'ın `search_quran` ve `fetch_word_concordance` araçlarıyla yapılır; kalıplar ve vav-ı kasem kuralları `notlar/ayet-derlemesi.md` içindedir. Kalan: Quranic Arabic Corpus'un biçimbilimsel etiketleriyle denetim (vav-ı kasem, fiil kökü) ve eksik kalıpların eklenmesi; taramanın kaçırdığı ve yanlış yakaladığı ayetler ölçülür. Öğrencinin ilk bağımsız teknik görevi olarak planlandı.
 
 - **Veri:** sunnah.com API anahtarı (kullanıcı ister), ayrı `hadis` kart türü (şema kararı), QAC dosyasının sunucuya konması, anlamsal keşif yöntemi (sunucuda), slaytların veritabanından okuması.
+
+**Sistem incelemesi (2026-12-08, K-037):** bulgular, öneriler ve karar bekleyen yedi konu `notlar/sistem-incelemesi.md` içinde (tefsir eserleri, `kapsar` türü, ikinci göz kuralı, Risale'de yer bilgisi, iş takibi, Manevi kart sayfaları, hakemler). Başlıca açık: Maddi ile Manevi arasında köprü kavram yok.
 
 Sonraki fazlar: sistematik derleme (dört alan paralel), bağlantıların iki hakemle doğrulanması ve hakemler arası uyumun ölçülmesi (Cohen's kappa), üç katmanlı slaytlar (bilim / temsil / mana), web atlası, yayınlar.
 

@@ -22,6 +22,7 @@ KAYNAKCA = KOK / "kaynaklar" / "kaynakca.bib"
 BAGLANTI_TURLERI = SEMA_DIZINI / "baglanti_turleri.yaml"
 KAVRAM_DIZINI = KOK / "kavramlar"
 ADAY_KARARLARI = KOK / "adaylar" / "kararlar.yaml"
+CANLI_DIZINI = KOK / "gorseller" / "canli"   # yasa sayfalarının canlı görselleri (K-030)
 
 KART_TURLERI = ("yasa", "ayet", "mucize", "risale")
 DURUM_SIRASI = {"taslak": 0, "incelemede": 1, "onayli": 2}

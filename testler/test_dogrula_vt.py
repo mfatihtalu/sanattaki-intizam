@@ -22,6 +22,15 @@ class DogrulaTesti(unittest.TestCase):
     def test_depo_temiz(self):
         self.assertEqual(dogrula.dogrula().hatalar, [])
 
+    def test_canli_gorsel_eksik_ve_sahipsiz(self):
+        # K-030, K-037: görseli olmayan yasa kartı ve kartı olmayan görsel uyarı verir
+        def boz(k):
+            (k / "gorseller/canli/larmor.js").rename(k / "gorseller/canli/boyle-bir-yasa-yok.js")
+        with gecici_depo(boz):
+            uyarilar = dogrula.dogrula().uyarilar
+        self.assertTrue(any(u.startswith("yasa.larmor: canlı görsel yok") for u in uyarilar), uyarilar)
+        self.assertTrue(any("boyle-bir-yasa-yok.js" in u for u in uyarilar), uyarilar)
+
     def test_bilinmeyen_kavram(self):
         with gecici_depo(lambda k: _ekle(k / "kartlar/yasa/larmor.yaml", "\nkavramlar: [boyle-bir-kavram-yok]\n")):
             hatalar = dogrula.dogrula().hatalar
@@ -103,8 +112,15 @@ class VeritabaniTesti(unittest.TestCase):
             site = subprocess.run([sys.executable, str(KOK / "araclar/site_uret.py"), "--vt", str(cikti)],
                                   cwd=KOK, capture_output=True, text=True)
             self.assertEqual(site.returncode, 0, site.stdout + site.stderr)
-            for ad in ("index.html", "manevi.html", "harita.html", "adaylar.html", "veritabani.html", "site.css", "adaylar.csv"):
+            for ad in ("index.html", "manevi.html", "harita.html", "adaylar.html", "durum.html", "veritabani.html",
+                       "site.css", "adaylar.csv"):
                 self.assertTrue((cikti.parent / ad).exists(), ad)
+            # Durum (K-037): kart sayısı ve bütün bağlantılar (hakem onayı bekleyenler) görünür
+            durum = (cikti.parent / "durum.html").read_text(encoding="utf-8")
+            r = dogrula.dogrula()
+            self.assertIn(f"<b>{len(r.kartlar)}</b><span>kart</span>", durum)
+            bekleyen = len(r.baglanti_onay) - sum(1 for v in r.baglanti_onay.values() if v)
+            self.assertEqual(durum.count(" → <a href="), bekleyen)
             kartlar = dogrula.dogrula().kartlar
             yasalar = [k for k in kartlar if k.tur == "yasa"]
             katalog = (cikti.parent / "manevi.html").read_text(encoding="utf-8")

@@ -73,7 +73,7 @@
       C.ok(ctx, o[0], o[1], uc[0], uc[1], R.kirmizi, 3);
       // frekans
       var f = GAMMA_MHZ * alan(i);
-      C.yazi(ctx, C.sayi(f, 1) + " MHz", cx, t.H - 10, { hiza: "center", boyut: 12, renk: R.soluk });
+      C.yazi(ctx, C.sayi(f, 1) + (t.W < 560 ? "" : " MHz"), cx, t.H - 10, { hiza: "center", boyut: 12, renk: R.soluk });
     }
     var b = B0.deger();
     okuma.innerHTML = "<b>f₀ = (γ/2π) · B₀ = 42,58 MHz/T × " + C.sayi(b, 1) + " T = " +
