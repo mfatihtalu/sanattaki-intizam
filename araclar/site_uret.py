@@ -200,6 +200,10 @@ pre { background:#2b2a27; color:#f1ede4; padding:.8rem 1rem; border-radius:6px; 
 .canli-denetim button.canli-oynat { background:var(--yasa); color:#fff; border-color:var(--yasa); }
 .canli-kutucuk { font-size:.92rem; }
 .canli-okuma { font-size:.95rem; margin:.3rem 0; } .canli-not { color:var(--soluk); font-size:.82rem; margin:.4rem 0 0; }
+.vech { background:#f1ecfd; border-radius:3px; padding:0 .12em; }
+.vech sup { color:var(--risale); font-weight:700; margin-right:.15em; }
+.vech:target { background:#e2d6fb; outline:2px solid var(--risale); }
+.vech-liste { font-size:.9rem; color:var(--soluk); } .vech-liste a { color:var(--risale); text-decoration:none; }
 .mana { background:#edf7f1; border-left:4px solid #24804f; padding:.6rem .9rem; border-radius:4px; margin:1.4rem 0 .6rem; }
 .mana p { margin:.3rem 0 0; }
 .sayfa-gez { display:flex; justify-content:space-between; gap:1rem; margin-top:2rem; padding-top:1rem; border-top:1px solid var(--cizgi); }
@@ -310,10 +314,11 @@ def kart_html(veri: Veri, d: dict) -> str:
         govde.append(f'<p class="oz">{e(v["oz"]["tr"])}</p>')
         if v.get("orijinal_ifade"):
             yer = v.get("yer") or {}
-            # Metnin kendi ayraçlarından ("‥", ";") sonra satır başı: zincirleme veçheler okunur kalsın.
-            ifade = e(" ".join(v["orijinal_ifade"].split())).replace("\u2025 ", "\u2025<br>").replace("; ", ";<br>")
+            ifade, liste = risale_ifadesi(kid, v)
             govde.append(f'<blockquote>{ifade}<br>'
                          f'<span class="soluk">{e(yer.get("eser", ""))} › {e(yer.get("bolum", ""))} (e-Risale)</span></blockquote>')
+            if liste:
+                govde.append(f'<p class="vech-liste"><b>Veçheler:</b> {liste}</p>')
         for alan, ad in (("temsil", "Temsil"), ("hakikat", "Hakikat")):
             if (v.get(alan) or {}).get("aciklama"):
                 govde.append(f'<p><b>{ad}:</b> {e(" ".join(v[alan]["aciklama"].split()))}</p>')
@@ -326,6 +331,30 @@ def kart_html(veri: Veri, d: dict) -> str:
             + "".join(govde)
             + (f'<div class="etiketler">{etiket}</div>' if etiket else "")
             + kart_bagları(veri, kid) + "</article>")
+
+
+def risale_ifadesi(kid: str, v: dict) -> tuple[str, str]:
+    """Risale kartının orijinal ifadesi: veçheler (K-032) numaralı ve işaretli; metnin kendi ayraçlarından
+    ("‥", ";") sonra satır başı, böylece zincirleme veçheler okunur kalır. İkinci değer veçhe listesi."""
+    def bol(s: str) -> str:
+        return e(s.replace("\u2025 ", "\u2025\x00").replace("; ", ";\x00")).replace("\x00", "<br>")
+    metin = " ".join(str(v.get("orijinal_ifade") or "").split())
+    yer_id = (v.get("yer") or {}).get("metin_id")
+    parca, liste, i = [], [], 0
+    for n, x in enumerate(v.get("vecheler") or [], 1):
+        hedef = f"{kid}--{x['id']}"
+        liste.append(f'<a href="#{e(hedef)}">{n} {e(x["ad"])}</a>')
+        if x.get("metin_id") not in (None, yer_id):
+            continue
+        p = " ".join(x["metin"].split())
+        j = metin.find(p, i)
+        if j < 0:
+            continue
+        parca.append(bol(metin[i:j]))
+        parca.append(f'<span class="vech" id="{e(hedef)}" title="{e(x["ad"])}"><sup>{n}</sup>{bol(p)}</span>')
+        i = j + len(p)
+    parca.append(bol(metin[i:]))
+    return "".join(parca), " · ".join(liste)
 
 
 def katalog(veri: Veri) -> str:

@@ -117,6 +117,7 @@ python -m unittest discover -s testler        # araç testleri
   - İlke ekip tarafından bu mucizeye uygulanıyorsa (ör. 19. Mektup'taki mucizelerin çoğu) `dayanak: ekip_yorumu`.
   - 19. Mektup'un andığı rivayetler `rivayetler` alanına işlenir; sıhhat bilgisi onayı engellemez.
 - **Risale:** `temsil` (fiziksel örnek) ile `hakikat` (anlatılan mana) ayrı alanlardır. Onay için `orijinal_ifade` ve `yer.baski` zorunlu (sayfa numarası baskıya göre değişir).
+  - Metnin geniş bir hakikati birçok veçheyle anlattığı yerde (ör. Onbeşinci Şuâ'daki "on beş dil") tek cümlelik özetle daraltma: cümlenin tamamını `orijinal_ifade`'ye birebir taşı, her veçheyi `vecheler` alanına ayrı öğe olarak yaz (K-032): `id` (kart içinde tekil), `ad` (metnin kelimesiyle), `metin` (orijinal ifadeden birebir parça, metindeki sırayla). Doğrulayıcı parçaların metinde birebir ve sırayla geçtiğini denetler. Veçhelere bölüş ekip okumasıdır; metin numaralamıyorsa doğrulama notu düş. Hakikati mümkünse metnin kendi sözüyle (`dayanak: kaynak_metin`) yaz.
 
 ## Bağlantı kuralları
 

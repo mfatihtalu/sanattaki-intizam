@@ -157,4 +157,9 @@ Sitenin iki ana bölümünün adı değişti: "Katalog" artık **Manevi** (`mane
 Gerekçe: Danışmanın kararı.
 Kim: danışman
 
+**K-032 · 2026-12-08 · Risale kartında veçheler (`vecheler`)**
+Risale şemasına isteğe bağlı `vecheler` listesi eklendi. Her öğe: `id` (kart içinde tekil kısa kimlik), `ad` (metnin kendi kelimesiyle kısa ad), `metin` (orijinal ifadeden birebir parça), isteğe bağlı `metin_id`. Doğrulayıcı her parçanın orijinal ifadede birebir ve metindeki sırayla geçtiğini, kimliklerin tekil olduğunu denetler. Sitede veçheler orijinal ifadenin içinde numaralı ve işaretli gösterilir (her birinin kendi çapası var: `manevi.html#<kart>--<veçhe>`); slaytlarda konuşmacı notundadır. İlk uygulama: `risale.tohumlardaki-intizam` (Şualar, Onbeşinci Şuâ: nutfe, yumurta, tohum ve çekirdeklerin "on beş dil"i; cümlenin tamamı `orijinal_ifade`'de, on beş veçhe ayrı öğe). Veçhelere bölüş ekip okumasıdır; metin numaralamıyorsa doğrulama notu düşülür.
+Gerekçe: Danışmanın uyarısı: Risale'deki geniş bir hakikati tek cümlelik özetle karta aktarmak onu daraltıyor; her veçhe ayrı öğe olarak durmalı ki ileride ayrı ayrı bilim kartlarına bağlanabilsin.
+Kim: danışman
+
 <!-- Yeni kayıtları buraya ekleyin -->
