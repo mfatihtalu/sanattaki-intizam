@@ -14,6 +14,11 @@ kategori: ''            # kainat_kanunu, kudret_sirri, ictimai_dustur, diger
 
 orijinal_ifade: null    # metinden kısa, birebir alıntı
 
+vecheler: []            # isteğe bağlı (K-032): metnin saydığı veçheler, metindeki sırayla; her biri
+                        #   - id: mizan                # kart içinde tekil kısa kimlik
+                        #     ad: mîzan                # metnin kendi kelimesiyle
+                        #     metin: '...'             # orijinal_ifade'den birebir parça
+
 yer:
   eser: null
   bolum: null

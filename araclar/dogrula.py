@@ -286,6 +286,26 @@ def kartlari_denetle(rapor: Rapor, registry, bib: set[str] | None, kuran) -> dic
             for alan in ("temsil", "hakikat"):
                 if onayli and (v.get(alan) or {}).get("dayanak") == "ekip_ozeti":
                     rapor.uyari(f"{konum}: '{alan}' hâlâ ekip özetine dayanıyor; mümkünse metne bağlayın")
+            # Veçheler (K-032): kimlik tekil; metin orijinal ifadeden birebir parça, metindeki sırayla
+            vecheler = v.get("vecheler") or []
+            ifade = " ".join(str(v.get("orijinal_ifade") or "").split())
+            yer_id = (v.get("yer") or {}).get("metin_id")
+            onceki, gorulen_vech = -1, set()
+            for x in vecheler:
+                if x["id"] in gorulen_vech:
+                    rapor.hata(f"{konum}: veçhe kimliği '{x['id']}' tekrarlanmış")
+                gorulen_vech.add(x["id"])
+                if x.get("metin_id") not in (None, yer_id):
+                    continue  # başka cümleden; orijinal ifadeyle karşılaştırılmaz
+                parca = " ".join(x["metin"].split())
+                yer_ = ifade.find(parca, onceki + 1)
+                if yer_ < 0:
+                    if parca in ifade:
+                        rapor.uyari(f"{konum}: veçhe '{x['id']}' metindeki sırada değil")
+                    else:
+                        rapor.hata(f"{konum}: veçhe '{x['id']}' metni orijinal ifadede birebir geçmiyor")
+                    continue
+                onceki = yer_
             # Cümle kimlikleri (K-016)
             if onayli and v.get("orijinal_ifade") and not (v.get("yer") or {}).get("metin_id"):
                 rapor.hata(f"{konum}: 'onayli' Risale kartında orijinal ifadenin cümle kimliği (yer.metin_id) zorunlu")

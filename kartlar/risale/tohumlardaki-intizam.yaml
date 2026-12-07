@@ -43,6 +43,55 @@ orijinal_ifade: >-
   dil ile ustalarının hàrika mehâretini ve mu'cizâtlı ilmini göze gösterip Allâmü'l-Guyûb,
   Vâcibü'l-Vücûd Sâni'lerini güneş gibi bildiriyorlar.
 
+# Veçheler (K-032): cümlenin "on beş dil" dediği veçheler, metindeki sırayla; her 'metin'
+# orijinal_ifade'den birebir parçadır. On beşe bölüş ekip okumasıdır (doğrulama notuna bakın).
+vecheler:
+  - id: nizam
+    ad: "nizâm"
+    metin: "ilimden gelen bir ince nizâm"
+  - id: mizan
+    ad: "mîzan"
+    metin: "o nizâm‑ı mehâretten gelen tam bir mîzan"
+  - id: tanzim
+    ad: "tanzim"
+    metin: "o mîzan, yeni bir tanzim"
+  - id: olcu-tevzin
+    ad: "ölçü ve tevzîn"
+    metin: "o ise, taze bir ölçü ve tevzîn"
+  - id: temyiz
+    ad: "temyiz, terbiye ve fârika alâmetleri"
+    metin: "o dahi, bir temyiz ve terbiye ve müteşâbih emsâlinden kasdî fârika alâmetleri"
+  - id: tezyin
+    ad: "tezyîn"
+    metin: "o da, san'atlı bir tezyîn ve süslemek"
+  - id: cihazat-tasvir
+    ad: "cihâzât ve tasvir"
+    metin: "bu dahi, hakîmâne, lâyık, mükemmel cihâzât ve tasvir"
+  - id: ihtilaf
+    ad: "rızıkta ihtilâf"
+    metin: "bu ise, kerîmâne, rızık isteyenlerin zevklerini memnun etmek için, o mahlûkların ve meyvelerin etleri ve yenilen kısımları ihtilâf"
+  - id: nakis-zinet
+    ad: "nakış ve zînet"
+    metin: "bu ise, alîmâne, mu'cizâne, ayrı ayrı nakışlar, zînetler"
+  - id: koku-tat
+    ad: "koku ve tat"
+    metin: "bu da, ayrı ayrı güzel, hoş kokular ve lezzetli tatlar"
+  - id: kemal-i-intizam
+    ad: "kemâl-i intizam"
+    metin: "kemâl-i intizam"
+  - id: temayuz
+    ad: "mütemâyiz"
+    metin: "birbirinden mütemâyiz, ayrı iken"
+  - id: kesret-surat-vusat
+    ad: "kesret, sür'at ve vüs'at"
+    metin: "kesret ve sür'at ve vüs'at-i mutlaka"
+  - id: hatasiz-inkisaf
+    ad: "sehivsiz, hatâsız inkişaf"
+    metin: "sehivsiz hatâsız, bütün onların sûretlerinin inkişafları"
+  - id: devam
+    ad: "devam"
+    metin: "her mevsimde o hàrika hâlin devamı"
+
 yer:
   eser: Şualar
   bolum: Onbeşinci Şuâ › El-Hüccetü'z-Zehrâ'nın İkinci Makamı › Dört Kudsî Kelime-i Mi'râciye › İkinci Kudsî Kelime-i Mi'râciye
@@ -78,7 +127,7 @@ son_guncelleme: '2026-12-08'
 
 dogrulama_notlari:
   - >-
-    Metin "on beş dil" diyor ama veçheleri numaralamıyor; özdeki sıralama ekip okumasıdır. Veçhelerin
-    hangi on beş ifadeye karşılık geldiği (ör. "temyiz ve terbiye ve fârika alâmetleri" ile "kesret ve
-    sür'at ve vüs'at" birer mi, üçer mi sayılır) metinle birlikte teyit edilecek.
+    Metin "on beş dil" diyor ama veçheleri numaralamıyor; 'vecheler' alanındaki on beşe bölüş ekip
+    okumasıdır. Hangi ifadelerin birer veçhe sayıldığı (ör. "temyiz ve terbiye ve fârika alâmetleri" ile
+    "kesret ve sür'at ve vüs'at" birer mi, üçer mi) metinle birlikte teyit edilecek.
   - Sayfa numarası basılı bir baskıyla eşleştirilecek (yer.sayfa boş).

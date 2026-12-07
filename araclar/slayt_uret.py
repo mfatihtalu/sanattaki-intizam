@@ -246,6 +246,7 @@ def slayt_risale(kart: Kart, ctx) -> list[str]:
     s += _baglanti_satirlari(kart, ctx["baglantilar"], ctx["kimlikler"], ctx["onay"])
     s += ["::: {.kunye}", md(f"Kategori: {e(v.get('kategori'))}" + (f" · Baskı: {yer['baski']}" if yer.get("baski") else "")), ":::", ""]
     s += _notlar([
+        ("Veçheler", [f"{i}. {x['ad']}: {x['metin']}" for i, x in enumerate(v.get("vecheler") or [], 1)] or None),
         ("Kaynaklar", ", ".join(v.get("kaynaklar", []))),
         ("Açık doğrulama notları", v.get("dogrulama_notlari")),
     ])

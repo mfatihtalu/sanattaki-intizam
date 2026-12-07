@@ -34,6 +34,16 @@ class DogrulaTesti(unittest.TestCase):
             hatalar = dogrula.dogrula().hatalar
         self.assertTrue(any("boyle_kalip_yok" in h for h in hatalar), hatalar)
 
+    def test_vech_metni_orijinal_ifadede_olmali(self):
+        # K-032: her veçhenin metni orijinal ifadeden birebir parça olmalı
+        def bozuk(k):
+            yol = k / "kartlar/risale/tohumlardaki-intizam.yaml"
+            t = yol.read_text(encoding="utf-8").replace('metin: "kemâl-i intizam"', 'metin: "metinde olmayan söz"')
+            yol.write_text(t, encoding="utf-8")
+        with gecici_depo(bozuk):
+            hatalar = dogrula.dogrula().hatalar
+        self.assertTrue(any("kemal-i-intizam" in h and "birebir" in h for h in hatalar), hatalar)
+
     def test_tekrarlanan_kavram(self):
         ek = "\n  - id: rezonans\n    ad: {tr: Rezonans}\n    durum: taslak\n"
         with gecici_depo(lambda k: _ekle(k / "kavramlar/ayet-konulari.yaml", ek)):
