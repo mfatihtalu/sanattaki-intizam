@@ -152,4 +152,9 @@ Slaytlar artık sitede yayımlanmıyor (`slaytlar.html` yok; iş akışının ad
 Gerekçe: Danışmanın kararı: eski slayt sayfası kalkmalı; bilimsel hakikat hareketli görsellerle hızlıca anlaşılmalı ve her yasaya ağaçtan hemen erişilmeli.
 Kim: danışman
 
+**K-031 · 2026-12-07 · Bölüm adları: Manevi ve Maddi**
+Sitenin iki ana bölümünün adı değişti: "Katalog" artık **Manevi** (`manevi.html`: ayet, mucize, Risale kartları), "Bilim" artık **Maddi** (`maddi/index.html` ve her yasa için `maddi/<dosya-adı>.html`). Menü, ana sayfa, sayfa başlıkları ve adresler buna göre güncellendi; eski adresler (`katalog.html`, `bilim/`) artık üretilmiyor. Kart türlerinin adları (Kur'an, Mucizeler, Risale-i Nur, Bilim) ve haritadaki tür adları değişmedi.
+Gerekçe: Danışmanın kararı.
+Kim: danışman
+
 <!-- Yeni kayıtları buraya ekleyin -->

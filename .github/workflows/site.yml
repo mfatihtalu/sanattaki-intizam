@@ -2,7 +2,7 @@ name: Site
 
 # Veritabanını ve web sitesini derler, GitHub Pages'te yayınlar (K-020, K-021, K-028, K-030).
 #   * main'e her birleştirmede ve elle ("Run workflow"): derlenir ve yayınlanır.
-#     Ana sayfa: https://mfatihtalu.github.io/sanattaki-intizam/  (katalog.html, bilim/, harita.html,
+#     Ana sayfa: https://mfatihtalu.github.io/sanattaki-intizam/  (manevi.html, maddi/, harita.html,
 #     adaylar.html, veritabani.html, nizam.db)
 #   * Birleştirme isteklerinde: yalnız derlenir (yayınlanmaz); sonuç "site" dosyası olarak indirilebilir.
 # Slaytlar siteye konmaz (K-030); gerekince yerelde slayt_uret.py ve Quarto ile üretilir.
