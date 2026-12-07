@@ -5,19 +5,43 @@ ad:
   tr: Tohumlardaki intizam
   en: The order in seeds
 
+# Öz, cümlenin saydığı veçheleri metnin sırasıyla ve kendi kelimeleriyle tek cümlede toplar;
+# metnin tamamı orijinal_ifade'dedir.
 oz:
   tr: >-
-    Nutfe, yumurta, tohum ve çekirdeklerin her biri ince bir nizam ve mizan içinde, sayısız,
-    hızlı ve geniş bir yayılışta hatasız açılarak Sâni'lerinin ilmini ve mehâretini gösterir.
+    Nutfe, yumurta, tohum ve çekirdeklerin her biri ve hepsi birlikte; ilimden gelen ince nizâm,
+    onun içinde tam bir mîzan, yeni bir tanzim, taze bir ölçü ve tevzîn, temyiz ve terbiye ile
+    benzerlerinden ayıran kasdî fârika alâmetleri, san'atlı tezyîn, hakîmâne cihâzât ve tasvir,
+    rızık isteyenler için etlerde ve yenilen kısımlarda ihtilâf, ayrı ayrı nakış ve zînetler, ayrı
+    ayrı koku ve tatlar ile birbirinin içinde; kemâl-i intizam içinde birbirinden mütemâyiz olarak,
+    kesret, sür'at ve vüs'at-i mutlaka içinde sehivsiz ve hatâsız inkişaf edip bu hâli her mevsimde
+    sürdürerek, bu on beş dille ustalarının mehâretini ve ilmini güneş gibi bildirir.
   en: >-
-    Each sperm, egg, seed and kernel unfolds within a fine order and balance, without error
-    across countless numbers, speed and vast extent, showing the knowledge and skill of its Maker.
+    Each sperm, egg, seed and kernel, singly and together, makes its Maker's skill and knowledge known
+    like the sun in fifteen nested tongues: a fine order coming from knowledge, a full balance within
+    it, a new arrangement, a fresh measure and apportioning, a distinguishing and nurturing with
+    deliberate marks setting it apart from its likes, an artful adornment, wise equipment and form,
+    variety in flesh and edible parts to please those who seek sustenance, distinct embroideries and
+    ornaments, distinct scents and tastes; unfolding distinct from one another in perfect order,
+    without lapse or error amid absolute abundance, speed and extent, and continuing so every season.
 
 kategori: kainat_kanunu
 
-# Metinden birebir alıntı (Risale-i Nur eklentisi, e-Risale); kimliği yer.metin_id'de.
+# Cümlenin tamamı, birebir (Risale-i Nur eklentisi, e-Risale). Sitede her "‥" ve ";" sonrası
+# yeni satırda gösterilir: veçheler metnin kendi zinciriyle ("o mîzan, … o ise, … o dahi, …") okunur.
 orijinal_ifade: >-
-  kemâl-i intizam içinde, birbirinden mütemâyiz, ayrı iken kesret ve sür'at ve vüs'at-i mutlaka içinde sehivsiz hatâsız
+  Evet, meselâ: Nutfeler, yumurtalar, tohumlar, çekirdekler herbiri birden ilimden gelen bir ince
+  nizâm ve o nizâm‑ı mehâretten gelen tam bir mîzan içinde‥ o mîzan, yeni bir tanzim; o ise, taze
+  bir ölçü ve tevzîn içinde‥ o dahi, bir temyiz ve terbiye ve müteşâbih emsâlinden kasdî fârika
+  alâmetleri içinde‥ o da, san'atlı bir tezyîn ve süslemek içinde‥ bu dahi, hakîmâne, lâyık,
+  mükemmel cihâzât ve tasvir içinde‥ bu ise, kerîmâne, rızık isteyenlerin zevklerini memnun etmek
+  için, o mahlûkların ve meyvelerin etleri ve yenilen kısımları ihtilâf içinde; bu ise, alîmâne,
+  mu'cizâne, ayrı ayrı nakışlar, zînetler içinde‥ bu da, ayrı ayrı güzel, hoş kokular ve lezzetli
+  tatlar içinde ki; kemâl-i intizam içinde, birbirinden mütemâyiz, ayrı iken kesret ve sür'at ve
+  vüs'at-i mutlaka içinde sehivsiz hatâsız, bütün onların sûretlerinin inkişafları ve her
+  mevsimde o hàrika hâlin devamı içinde bütün o mübâreklerin herbiri ve beraber, bu mezkûr on beş
+  dil ile ustalarının hàrika mehâretini ve mu'cizâtlı ilmini göze gösterip Allâmü'l-Guyûb,
+  Vâcibü'l-Vücûd Sâni'lerini güneş gibi bildiriyorlar.
 
 yer:
   eser: Şualar
@@ -26,22 +50,25 @@ yer:
   baski: e-Risale dijital metni (Risale-i Nur eklentisi)
   metin_id: sualar/15/makam-02/dort-kudsi-kelime-i-miraciye/ikinci-kudsi-kelime-i-miraciye/c007
 
+# Metnin kendi nitelemesi: tohum ve çekirdekler, zîhayatın mukadderât ve programlarının kutucuklarıdır.
 temsil:
   aciklama: >-
-    “Nutfeler, yumurtalar, tohumlar, çekirdekler herbiri birden ilimden gelen bir ince nizâm ve o nizâm‑ı mehâretten gelen tam bir mîzan içinde”
+    “bütün zîrûhun masûm, mübârek yavrularını ve bütün zîhayatın mukadderât ve programlarının
+    kutucukları olan tohum ve çekirdekleri”
+  dayanak: kaynak_metin
+  metin_id: sualar/15/makam-02/dort-kudsi-kelime-i-miraciye/ikinci-kudsi-kelime-i-miraciye/c003
+
+# Hakikat metnin kendi sözüyle (özet değil).
+hakikat:
+  aciklama: >-
+    “bütün o mübâreklerin herbiri ve beraber, bu mezkûr on beş dil ile ustalarının hàrika mehâretini
+    ve mu'cizâtlı ilmini göze gösterip Allâmü'l-Guyûb, Vâcibü'l-Vücûd Sâni'lerini güneş gibi
+    bildiriyorlar.”
   dayanak: kaynak_metin
   metin_id: sualar/15/makam-02/dort-kudsi-kelime-i-miraciye/ikinci-kudsi-kelime-i-miraciye/c007
 
-# Özetin dayandığı cümleler (c003: ilim sıfatıyla Hâlık'ı bilmek; c007: on beş dil).
-hakikat:
-  aciklama: >-
-    Tohum ve çekirdekler, her biri ve hepsi birlikte; nizam, mizan, tanzim, tevzin, temyiz, tezyin
-    gibi cümlede sayılan "on beş dil" ile, kemâl-i intizam içinde ve sayısız, hızlı, geniş bir
-    yayılışta hatasız açılmalarıyla Sâni'lerinin ilmini ve mehâretini güneş gibi bildirir.
-  dayanak: ekip_ozeti
-  metin_id: sualar/15/makam-02/dort-kudsi-kelime-i-miraciye/ikinci-kudsi-kelime-i-miraciye/c003..c007
-
-kavramlar: []
+# nizâm, ilim ve canlıların tohumları metinde açıkça geçer.
+kavramlar: [nizam, bilgi, canlilar]
 
 kaynaklar: [nursi_kulliyat, erisale]
 
@@ -51,7 +78,7 @@ son_guncelleme: '2026-12-08'
 
 dogrulama_notlari:
   - >-
-    Cümlenin andığı "on beş dil"in hangi ifadelere karşılık geldiği metinle birlikte sayılıp
-    teyit edilecek.
+    Metin "on beş dil" diyor ama veçheleri numaralamıyor; özdeki sıralama ekip okumasıdır. Veçhelerin
+    hangi on beş ifadeye karşılık geldiği (ör. "temyiz ve terbiye ve fârika alâmetleri" ile "kesret ve
+    sür'at ve vüs'at" birer mi, üçer mi sayılır) metinle birlikte teyit edilecek.
   - Sayfa numarası basılı bir baskıyla eşleştirilecek (yer.sayfa boş).
-  - Hakikat özeti metinle karşılaştırılıp onaylanacak.

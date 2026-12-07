@@ -310,7 +310,9 @@ def kart_html(veri: Veri, d: dict) -> str:
         govde.append(f'<p class="oz">{e(v["oz"]["tr"])}</p>')
         if v.get("orijinal_ifade"):
             yer = v.get("yer") or {}
-            govde.append(f'<blockquote>{e(" ".join(v["orijinal_ifade"].split()))}<br>'
+            # Metnin kendi ayraçlarından ("‥", ";") sonra satır başı: zincirleme veçheler okunur kalsın.
+            ifade = e(" ".join(v["orijinal_ifade"].split())).replace("\u2025 ", "\u2025<br>").replace("; ", ";<br>")
+            govde.append(f'<blockquote>{ifade}<br>'
                          f'<span class="soluk">{e(yer.get("eser", ""))} › {e(yer.get("bolum", ""))} (e-Risale)</span></blockquote>')
         for alan, ad in (("temsil", "Temsil"), ("hakikat", "Hakikat")):
             if (v.get(alan) or {}).get("aciklama"):
