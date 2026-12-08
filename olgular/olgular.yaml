@@ -84,6 +84,8 @@ olgular:
     tanim: Gece ile gündüzün birbiri ardınca gelip birbirini örtmesi.
     alan: [yer_uzay]
     durum: taslak
+    yerler:
+      - {bolum: "Sözler › Sekizinci Söz", metin_id: sozler/8/c155, ozellik: "Gece ve gündüz, ömür ağacının köklerini kesen siyah ve beyaz iki hayvan gibi ömrü azar azar tüketir; mü'min için îkaz-ı İlâhî ve iltifat-ı Rahmânî olur.", esma: [{isimler: [allah, rahman], ifade: "îkazât-ı İlâhiye ve iltifatât-ı Rahmâniye", metin_id: sozler/8/c159}]}
     cevsen:
       - {isimler: [mukallib], bab: 61, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c140, ifade: "يَا مَنْ يُقَلِّبُ الَّيْلَ وَ النَّهَارَ"}
       - {isimler: [rabb], bab: 53, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c122, ifade: "يَا رَبَّ الَّيْلِ وَ النَّهَارِ"}
@@ -252,6 +254,8 @@ olgular:
     tanim: Titreşen cisimlerin ses çıkarması.
     alan: [mekanik, optik_dalgalar]
     durum: taslak
+    yerler:
+      - {bolum: "Sözler › Sekizinci Söz", metin_id: sozler/8/c177, ozellik: "Okunan her kelime havanın dalgalanmalarında aynalardaki gibi çoğalarak temessül eder; bu, Rahmân'ın izniyledir.", esma: [{isimler: [rahman], ifade: "بِاِذْنِ الرَّحْمٰنِ", metin_id: sozler/8/c177}]}
     cevsen:
       - {isimler: [hamid], bab: 66, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c152, ifade: "يَا مَنْ يُسَبِّحُ الرَّعْدُ بِحَمْدِه۪"}
 
@@ -322,6 +326,12 @@ olgular:
       - {isimler: [falik], bab: 20, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c046, ifade: "يَا فَالِقَ الْحَبِّ"}
     yerler:
       - {bolum: "Sözler › Altıncı Söz › Birinci Kâr", metin_id: sozler/6/kar-01/c004..c005, ozellik: "Tohum görünüşte çürür, sonra çiçek açıp başak verir; Bâkî'ye verilen fânî ömür bâkî meyve verir.", esma: [{isimler: [kayyum, baki, celil], ifade: "Kayyûm‑u Bâkî olan Zât-ı Zülcelâl’e", metin_id: sozler/6/kar-01/c002}]}
+
+  - id: topraktan-bitkiler
+    ad: {tr: "Topraktan bitkilerin bitmesi", en: "Plants growing from soil"}
+    tanim: Bitkilerin aynı topraktan beslenerek birbirinden farklı gövde, yaprak ve meyveler oluşturması.
+    alan: [biyoloji, kimya]
+    durum: taslak
 
   - id: koklerin-tasi-delmesi
     ad: {tr: "Yumuşak köklerin taşı delmesi", en: "Soft roots piercing stone"}
@@ -423,6 +433,14 @@ olgular:
     cevsen:   # isim danışmanın okuması (K-059)
       - {isimler: [halik], bab: 83, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c190, ifade: "يَا مَنْ جَعَلَ مِنَ الْمَٓاءِ بَشَرًا"}
 
+  - id: sudan-canlilar
+    ad: {tr: "Canlıların sudan yaratılması", en: "Living things made from water"}
+    tanim: Canlıların bedeninin ve oluşumunun suya dayanması.
+    alan: [biyoloji, kimya]
+    durum: taslak
+    cevsen:   # isim danışmanın okuması (K-059)
+      - {isimler: [halik], bab: 83, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c190, ifade: "يَا مَنْ جَعَلَ مِنَ الْمَٓاءِ بَشَرًا"}
+
   - id: insanin-sekillenmesi
     ad: {tr: "İnsanın şekillenmesi", en: "The shaping of man"}
     tanim: İnsan bedeninin düzgün bir biçimde şekillendirilmesi.
@@ -478,3 +496,9 @@ olgular:
     durum: taslak
     yerler:
       - {bolum: "Sözler › Yedinci Söz", metin_id: sozler/7/c089..c090, ozellik: "İhtiyaç iştaha dönüşür, iştah nimeti lezzetli kılar; Cevvâd-ı Kerîm'in misafirine fakr ağır gelmez.", esma: [{isimler: [cevvad, kerim], ifade: "Cevvâd-ı Kerîm’in", metin_id: sozler/7/c088}, {isimler: [rezzak, rahim], ifade: "Rezzâk‑ı Rahîm’in", metin_id: sozler/7/c086}]}
+
+  - id: besinin-bedene-donusmesi
+    ad: {tr: "Besinin bedene dönüşmesi", en: "Food turning into the body"}
+    tanim: Yenen besinlerin sindirilip canlının kendine özgü doku ve organlarına dönüşmesi.
+    alan: [biyoloji, kimya]
+    durum: taslak

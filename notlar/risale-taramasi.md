@@ -41,9 +41,16 @@ de kart olur. Bilim kanadı aynı toplamayı yasalar için yapar; iki düğüm b
 | Beşinci Söz | `risale.iki-vazife` | — | — | — | — | Nahl 128 |
 | Altıncı Söz | — (emânetin satışı; olgular yalnız örnek, K-051) | — (Tevbe 111: maddi dayanak yok, K-048) | — | — | değişip geçme, tohumun çürüyüp filizlenmesi, görme, tat alma | Tevbe 111 |
 | Yedinci Söz | — (iki tılsım, iki ilâç; olgular yalnız örnek, K-051) | — | — | — | değişip geçme, görüntünün yenilenmesi, baharda canlanma, açlık ve iştah | Bakara 117, Bakara 156; Âl-i İmrân 114, Lokmân 33 (Fihrist) |
+| Sekizinci Söz | `risale.birden-her-sey` (bir şeyden her şey, her şeyden bir şey; c161–c163) | — (Bakara 255, Âl-i İmrân 19: maddi dayanak yok, K-048) | — ("Ene inde zanni abdî bî": maddi dayanak yok, K-048) | — | gece ile gündüzün ardışması, ses (havanın dalgalarında kelimelerin temessülü) | Bakara 255, Âl-i İmrân 19, Hûd 56 |
 
 Not (K-051): "zevâl tazelenmedir" hakikati (Yedinci Söz'de aynaların ve sinema perdelerinin tazelenmesiyle) Risale'de
 tekrar ediyor; metin onu bir olgunun işleyişine dayandırdığı yere gelince kart açılır, bu yer de o karta eklenir.
 
 
-Sıradaki: Sekizinci Söz.
+Not (Sekizinci Söz): iki kardeş temsili (kuyu, ağaç, arslan, ejderha) dünyanın, ömrün ve ölümün temsilidir; maddi dayanak
+yalnız temsilin çözümündeki "bir şeyi her şey, her şeyi bir şey yapmak" hakikatidir (toprak → bitkiler, su → hayvanlar,
+besin → beden). Yeni olgular: topraktan bitkilerin bitmesi, canlıların sudan yaratılması (Cevşen: "yâ men ceale mine'l-mâi
+beşerâ", Hâlık, K-059 okuması), besinin bedene dönüşmesi (Cevşen'de olgunun işi anılmıyor). Gece ve gündüz yerinin ismi
+paragraftan okundu (c159); danışman gözden geçirecek.
+
+Sıradaki: Dokuzuncu Söz.

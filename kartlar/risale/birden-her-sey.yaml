@@ -1,0 +1,72 @@
+id: risale.birden-her-sey
+tur: risale
+
+ad:
+  tr: Bir şeyden her şey, her şeyden bir şey
+  en: Everything from one thing, one thing from everything
+
+oz:
+  tr: >-
+    Bir şeyden her şeyi, her şeyden bir şeyi yapmak, her şeyin Yaratıcısına has bir nişandır.
+  en: >-
+    Making everything from one thing and one thing from everything is a mark proper to the Creator of all
+    things.
+
+kategori: iman_hakikati
+
+# Metinden birebir (Risale-i Nur eklentisi, e-Risale; cite ile denetlendi); kimliği yer.metin_id'de.
+orijinal_ifade: >-
+  Evet, bir şeyi herşey ve herşeyi bir şey yapmak; herşeyin Hàlık’ına hàs ve Kàdir-i Külli Şey’e mahsûs
+  bir nişandır, bir âyettir.
+
+# Veçheler (K-032, K-045): her 'metin' kendi cümlesinden birebir. Bölüş ekip okumasıdır.
+vecheler:
+  - id: birden-her-sey
+    ad: bir tek şeyden herşeyi yapmak
+    metin: "“Bir tek şeyden herşeyi yapmak” yani; bir topraktan bütün nebâtât ve meyveleri yapmak; hem bir sudan bütün hayvanatı halketmek; hem basit bir yemekten bütün cihâzât-ı hayvaniyeyi icâd etmek"
+    metin_id: sozler/8/c162
+  - id: herseyden-bir-sey
+    ad: herşeyi bir tek şey yapmak
+    metin: "“Herşeyi bir tek şey yapmak” yani; zîhayatın yediği gayet muhtelifü'l-cins taamlardan o zîhayata bir lahm-ı mahsûs yapmak, bir cild-i basit dokumak"
+    metin_id: sozler/8/c162
+
+yer:
+  eser: Sözler
+  bolum: Sekizinci Söz
+  metin_id: sozler/8/c161..c163
+
+yerler: []
+
+# Metnin bu hakikati anlatırken andığı ayetler (Söz'ün başındaki ayetler; maddi dayanakları yok, K-048)
+kuran_atiflari:
+  - {sure: 2, ayet: '255', metin_id: sozler/8/c002}
+  - {sure: 3, ayet: '19', metin_id: sozler/8/c002}
+
+temsil:
+  aciklama: >-
+    “Sonra ağacın başına baktı, gördü ki incir ağacıdır. Fakat başında binlerle ağacın meyveleri vardır.”
+  dayanak: kaynak_metin
+  metin_id: sozler/8/c085..c086
+
+# Maddi olgular (K-049): olgu sözlüğündeki kimlikler (olgular/olgular.yaml); olgu, hakikat ile yasa arasında köprüdür.
+olgular:
+  - {olgu: topraktan-bitkiler, metin_id: sozler/8/c162, ozellik: "Bir topraktan bütün bitkiler ve meyveler yapılır; bir şeyden her şeyi yapmak Ehad-i Samed'in sikkesidir.", rol: dayanak, esma: [{isimler: [ehad, samed], ifade: "Zât-ı Ehad-i Samed", metin_id: sozler/8/c162}, {isimler: [halik, kadir], ifade: "herşeyin Hàlık’ına hàs ve Kàdir-i Külli Şey’e mahsûs", metin_id: sozler/8/c163}]}
+  - {olgu: sudan-canlilar, metin_id: sozler/8/c162, ozellik: "Bir sudan bütün hayvanlar yaratılır; bir şeyden her şeyi yapmak Ehad-i Samed'in sikkesidir.", rol: dayanak, esma: [{isimler: [ehad, samed], ifade: "Zât-ı Ehad-i Samed", metin_id: sozler/8/c162}, {isimler: [halik, kadir], ifade: "herşeyin Hàlık’ına hàs ve Kàdir-i Külli Şey’e mahsûs", metin_id: sozler/8/c163}]}
+  - {olgu: besinin-bedene-donusmesi, metin_id: sozler/8/c162, ozellik: "Basit bir yemekten bütün beden cihazları, pek farklı yemeklerden canlıya has tek bir et ve deri yapılır; bir şeyden her şey, her şeyden bir şey.", rol: dayanak, esma: [{isimler: [ehad, samed], ifade: "Zât-ı Ehad-i Samed", metin_id: sozler/8/c162}, {isimler: [halik, kadir], ifade: "herşeyin Hàlık’ına hàs ve Kàdir-i Külli Şey’e mahsûs", metin_id: sozler/8/c163}]}
+
+hakikat:
+  aciklama: >-
+    “Ve o ağacın birliğiyle beraber, muhtelif başka başka meyveler vermesi ise; kudret‑i Samedâniye’nin
+    sikkesine ve Rubûbiyet-i İlâhiye’nin hâtemine ve saltanat-ı Ulûhiyet’in tuğrâsına işârettir.”
+  dayanak: kaynak_metin
+  metin_id: sozler/8/c161
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-09'
+dogrulama_notlari:
+  - >-
+    Veçhelere bölüş ve olgu adları ekip okumasıdır (K-045); gözden geçirilecek. Hakikat Risale'de başka
+    yerlerde de geçiyor; tarama oralara gelince yerler bu karta eklenecek.
