@@ -47,6 +47,8 @@ olgular:
     tanim: Yıldızların gökte belirli yerlerde ve kümelerde görünüp doğması ve batması.
     alan: [yer_uzay]
     durum: taslak
+    cevsen:   # isim danışmanın okuması (K-059)
+      - {isimler: [bedi], bab: 83, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c190, ifade: "يَا مَنْ جَعَلَ فِى السَّمَٓاءِ بُرُوجًا"}
 
   - id: gezegenler
     ad: {tr: "Gezegenlerin görünür hareketi", en: "The apparent motion of the planets"}
@@ -114,6 +116,8 @@ olgular:
     tanim: Dağların yeryüzünde yüksek ve sabit kütleler olarak durması.
     alan: [yer_uzay]
     durum: taslak
+    cevsen:   # isim danışmanın okuması (K-059)
+      - {isimler: [kayyum], bab: 67, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c154, ifade: "يَا مَنْ جَعَلَ الْجِبَالَ اَوْتَادًا"}
 
   - id: sarsinti
     ad: {tr: "Yerin ve dağların sarsılması", en: "Shaking of the ground and mountains"}
@@ -408,12 +412,16 @@ olgular:
     tanim: Canlıların erkek ve dişi olarak iki cins hâlinde yaratılması.
     alan: [biyoloji]
     durum: taslak
+    cevsen:   # isim danışmanın okuması (K-059)
+      - {isimler: [bari], bab: 67, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c155, ifade: "يَا مَنْ جَعَلَ الْاَشْيَٓاءَ اَزْوَاجًا"}
 
   - id: dogum-ve-nesil
     ad: {tr: "Doğum ve nesil", en: "Birth and lineage"}
     tanim: Canlıların doğurup doğurulmasıyla neslin sürmesi.
     alan: [biyoloji]
     durum: taslak
+    cevsen:   # isim danışmanın okuması (K-059)
+      - {isimler: [halik], bab: 83, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c190, ifade: "يَا مَنْ جَعَلَ مِنَ الْمَٓاءِ بَشَرًا"}
 
   - id: insanin-sekillenmesi
     ad: {tr: "İnsanın şekillenmesi", en: "The shaping of man"}

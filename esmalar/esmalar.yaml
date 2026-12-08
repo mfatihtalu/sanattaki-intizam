@@ -258,3 +258,8 @@ esmalar:
     ad: {tr: "Şefîk", en: "ash-Shafīq (the Compassionate)"}
     cevsen: {bab: 58, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c133, ifade: "يَا شَف۪يقَ مَنْ لَا شَف۪يقَ لَهُ"}
     durum: taslak
+
+  - id: bari
+    ad: {tr: "Bârî", en: "al-Bāriʾ (the Maker of all from nothing)"}
+    cevsen: {bab: 79, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c181, ifade: "يَا بَارِىَٔ الذَّرِّ وَ النَّسَمِ"}
+    durum: taslak

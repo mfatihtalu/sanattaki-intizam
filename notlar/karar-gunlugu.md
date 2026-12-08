@@ -292,4 +292,9 @@ Esmâ sayfasında bazı isimlerin "Cevşen'de olguyla birlikte" ifadeleri ismin 
 Gerekçe: Danışmanın tespiti: bazı Cevşen ifadeleri altında yazıldıkları ismin manasını çağrıştırmıyor.
 Kim: danışman
 
+**K-059 · 2026-12-08 · "Kılan" ifadelerinin isimleri**
+K-058 ile ismi kalmayan dört olgunun Cevşen ifadesindeki ismi danışman okudu: dağları kazık kılan (67. bab) → Kayyûm; gökte burçlar kılan (83. bab) → Bedî'; eşyayı çift kılan (67. bab) → Bârî; sudan beşer kılan (83. bab) → Hâlık. Bârî sözlüğe Cevşen'deki yeriyle girdi: "yâ Bârie'z-zerri ve'n-neseme" (79. bab); sözlükte 45 isim. Satırların yanında "isim danışmanın okuması" notu var. 57 olgunun hepsi yine en az bir isme dayanıyor.
+Gerekçe: Danışmanın okuması (K-058'in istediği karar).
+Kim: danışman
+
 <!-- Yeni kayıtları buraya ekleyin -->
