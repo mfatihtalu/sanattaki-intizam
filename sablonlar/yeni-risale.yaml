@@ -38,7 +38,7 @@ temsil:                 # fiziksel örnek; yoksa bu bloğu silin
 
 olgular: []            # metnin vurguladığı maddi olgular (K-049): olgular/olgular.yaml'daki kimlik ve cümle kimliği;
                        # özellik: metnin olguda vurguladığı özellik; rol: dayanak | ornek (K-051)
-                       # Esmâ (K-053): bağlamda (cümle → paragraf → bölüm) anılan isim:
+                       # Zorunlu (K-057): ozellik, rol ve Esmâ (isim ya da not, yalnız biri). Esmâ (K-053): bağlamda (cümle → paragraf → bölüm) anılan isim:
                        #   esma: [{isimler: [kadir, celil], ifade: 'Kadîr‑i Zülcelâl', metin_id: ...}]
                        #   ya da esma_notu: isim bağlamda anılmıyor
                        #   - {olgu: koklerin-tasi-delmesi, metin_id: ..., ozellik: '...', rol: dayanak}

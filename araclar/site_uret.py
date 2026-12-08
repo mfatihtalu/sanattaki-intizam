@@ -852,6 +852,7 @@ def esma_sayfasi(veri: Veri) -> str:
         kartlar.append(
             f'<article class="kart t-esma" id="{e(d["id"])}" data-ara="{e(ara)}"><h3>{e(d["ad_tr"] or d["id"])}</h3>'
             f'<div class="kunye"><span class="rozet">{e(d["ad_en"] or "")}</span>'
+            f'<span class="rozet">{e(DURUM_ADI.get(d["durum"], d["durum"] or ""))}</span>'
             f'<a href="{DOSYA_URL}{e(d["dosya"])}">sözlük dosyası</a></div>'
             + cy_html + not_html
             + (f'<p><b>Risale\'nin bu isme dayandırdığı fen:</b></p><ul class="kaynak">{fen_html}</ul>' if fen_html else "")

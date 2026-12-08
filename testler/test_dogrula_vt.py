@@ -174,16 +174,17 @@ class DogrulaTesti(unittest.TestCase):
         bilinmeyen = lambda k: kart(k, "isimler: [aziz, alim]", "isimler: [aziz, yokisim]")  # noqa: E731
         yanlis_meal = lambda k: kart(k, '"güçlü ve bilgin olan"', '"mealde olmayan söz"')  # noqa: E731
         ikisi = lambda k: kart(k, "arapca: ['36:38:7-8']}]", "arapca: ['36:38:7-8']}], esma_notu: isim bağlamda anılmıyor")  # noqa: E731
-        with gecici_depo(esmasiz):
-            r = dogrula.dogrula()
-            self.assertEqual(r.hatalar, [])
-            self.assertTrue(any("yasin.38" in u and "K-053" in u for u in r.uyarilar), r.uyarilar)
+        with gecici_depo(esmasiz):   # K-057: Esmâ zorunlu
+            self.assertTrue(any("yasin.38" in h and "esma_notu" in h for h in dogrula.dogrula().hatalar))
         with gecici_depo(bilinmeyen):
             self.assertTrue(any("yokisim" in h for h in dogrula.dogrula().hatalar))
         with gecici_depo(yanlis_meal):
             self.assertTrue(any("mealde olmayan söz" in h for h in dogrula.dogrula().hatalar))
         with gecici_depo(ikisi):
-            self.assertTrue(any("yasin.38" in u and "esma_notu" in u for u in dogrula.dogrula().uyarilar))
+            self.assertTrue(any("yasin.38" in h and "tam olarak biri" in h for h in dogrula.dogrula().hatalar))
+        rolsuz = lambda k: kart(k, ", rol: dayanak", "")  # noqa: E731
+        with gecici_depo(rolsuz):   # K-057: özellik ve rol zorunlu
+            self.assertTrue(any("yasin.38" in h and "'rol'" in h for h in dogrula.dogrula().hatalar))
 
     def test_cevsen(self):
         # K-054: Cevşen yerinde bab cümle kimliğiyle uyuşmalı; olgunun Cevşen ifadesindeki isim sözlükte olmalı

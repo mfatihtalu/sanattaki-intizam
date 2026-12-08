@@ -117,9 +117,24 @@
           }
         },
         "required": [
-          "olgu"
+          "olgu",
+          "ozellik",
+          "rol"
         ],
-        "additionalProperties": false
+        "additionalProperties": false,
+        "oneOf": [
+          {
+            "required": [
+              "esma"
+            ]
+          },
+          {
+            "required": [
+              "esma_notu"
+            ]
+          }
+        ],
+        "$comment": "K-057: özellik, rol ve Esmâ (ya isim ya 'isim bağlamda anılmıyor' notu, ikisinden yalnız biri) zorunlu."
       }
     },
     "olgu_ozelligi": {

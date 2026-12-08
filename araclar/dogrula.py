@@ -46,6 +46,9 @@ def _sema_hatasi_metni(h, liste: bool = False) -> str:
         m = re.search(r"'(.+?)' is a required property", h.message)
         alan = m.group(1) if m else h.message
         return f"{yol}: zorunlu alan eksik: '{alan}'"
+    if v == "oneOf" and all(set(s) == {"required"} and len(s["required"]) == 1 for s in h.validator_value):
+        secenek = " ya da ".join(f"'{s['required'][0]}'" for s in h.validator_value)
+        return f"{yol}: {secenek} alanlarından tam olarak biri yazılmalı (K-057)"
     if v == "additionalProperties":
         m = re.findall(r"'([^']+)'", h.message)
         return f"{yol}: tanımsız alan: {', '.join(m) or h.message} (yazım hatası olabilir)"
@@ -225,12 +228,7 @@ def esma_atfini_denetle(rapor: Rapor, konum: str, olgu: str, x: dict, kapsam: se
                         meal_metni: str | None = None) -> None:
     """Bir olgu atfının ya da kartsız yerin Esmâ'sı (K-053): isimler sözlükte; ya isim ya da
     'isim bağlamda anılmıyor' notu; ayette Arapça kelimeler kartın ayetlerinde, meal sözü Diyanet mealinde."""
-    esma = x.get("esma") or []
-    if not esma and not x.get("esma_notu"):
-        rapor.uyari(f"{konum}: olgu '{olgu}' için Esmâ yok: bağlamdaki ismi 'esma'ya ya da "
-                    "'esma_notu: isim bağlamda anılmıyor' yazın (K-053)")
-    if esma and x.get("esma_notu"):
-        rapor.uyari(f"{konum}: olgu '{olgu}': hem 'esma' hem 'esma_notu' var")
+    esma = x.get("esma") or []   # isim ya da not, yalnız biri: şema denetler (K-057)
     for e in esma:
         for isim in e.get("isimler") or []:
             if isim not in rapor.esmalar:

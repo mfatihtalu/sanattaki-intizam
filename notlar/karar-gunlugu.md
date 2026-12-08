@@ -282,4 +282,9 @@ Hiçbir katmanda ismi yazılmamış dört olgunun ismini danışman okudu: deven
 Gerekçe: Danışmanın okuması; her olgu bir isme dayanır (K-053).
 Kim: danışman
 
+**K-057 · 2026-12-08 · Özellik, rol ve isim zorunlu**
+Bütün olgu atıflarında özellik, rol ve Esmâ dolduğu için şemada zorunlu oldu: kart atfında `ozellik` ve `rol` gerekli; Esmâ'dan ya isim (`esma`) ya da `esma_notu: isim bağlamda anılmıyor` yazılır, ikisinden tam olarak biri (`sema/ortak.schema.json`, `olgu_atiflari`). Kartsız yerde (`olgular/olgular.yaml`, `yerler`) özellik zaten zorunluydu; Esmâ da aynı kuralla zorunlu oldu; yer her zaman örnektir, rol yazılmaz. Doğrulayıcının bu iki uyarısı şema hatasına dönüştü ("'esma' ya da 'esma_notu' alanlarından tam olarak biri yazılmalı"). Esmâ sayfasında her ismin durumu (taslak, onaylı) görünür.
+Gerekçe: Danışmanın kararı; köprünün taşıyıcısı olan alanlar eksik kalmasın.
+Kim: danışman
+
 <!-- Yeni kayıtları buraya ekleyin -->

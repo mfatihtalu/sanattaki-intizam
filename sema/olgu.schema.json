@@ -69,7 +69,20 @@
                 "metin_id",
                 "ozellik"
               ],
-              "additionalProperties": false
+              "additionalProperties": false,
+              "oneOf": [
+                {
+                  "required": [
+                    "esma"
+                  ]
+                },
+                {
+                  "required": [
+                    "esma_notu"
+                  ]
+                }
+              ],
+              "$comment": "K-057: kartsız yerde özellik ve Esmâ (isim ya da not, yalnız biri) zorunlu; yer her zaman örnektir, rol yazılmaz."
             }
           },
           "cevsen": {
