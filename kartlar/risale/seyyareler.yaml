@@ -1,0 +1,59 @@
+id: risale.seyyareler
+tur: risale
+
+ad:
+  tr: Gizlenip görünen seyyâreler
+  en: The planets that hide and reappear
+
+oz:
+  tr: >-
+    Tekvîr 15-16'daki yemin, Güneş'in dairesinden çıkıp sabit yıldızlar arasında görünen ve yine
+    dönüp gizlenen gezegenlere işaret eder; onları kusursuz bir düzenle döndüren Zât'ın
+    haşmetini gösterir.
+  en: >-
+    The oath in At-Takwīr 15-16 points to the planets that emerge from the Sun's circle, appear
+    among the fixed stars and return to hide again, showing the majesty of the One who turns them
+    in perfect order.
+
+kategori: kainat_kanunu
+
+# Metinden birebir (Risale-i Nur eklentisi, e-Risale); kimliği yer.metin_id'de.
+orijinal_ifade: >-
+  Evet, seyyâr yıldızlara ve istitar ve intişarlarına işâret eden şu âyet, gayet àlî bir
+  nakş‑ı san'at ve àlî bir levha-i ibret, nazar-ı temâşâya gösteriyor.
+
+yer:
+  eser: Mektubat
+  bolum: Üçüncü Mektûb
+  sayfa: null
+  baski: e-Risale dijital metni (Risale-i Nur eklentisi)
+  metin_id: mektubat/3/c007
+
+temsil:
+  aciklama: >-
+    “Evet şu seyyâreler, kumandanları olan güneşin dâiresinden çıkıyorlar, sâbit yıldızlar
+    dâiresine girerek semâda yeni yeni nakışları ve san'atları gösteriyorlar.”
+  dayanak: kaynak_metin
+  metin_id: mektubat/3/c008
+
+hakikat:
+  aciklama: >-
+    “Şimdi şu “Hunnes, Künnes” tâbir edilen seyyârelerle şu zeminimizi kâinât fezâsında birer
+    gemi, birer tayyare sûretinde kemâl‑i intizamla döndüren ve seyr ü seyahat ettiren Zâtın
+    haşmet-i Rubûbiyet’ini ve şa'şaa-i saltanat-ı Ulûhiyet’ini güneş gibi parlaklığıyla
+    gösteriyorlar.”
+  dayanak: kaynak_metin
+  metin_id: mektubat/3/c013
+
+kavramlar: []
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-08'
+
+dogrulama_notlari:
+  - >-
+    Mektûb aynı yerde Kamer'i ve Yâsîn 39'u da anlatır (c016-c019); o ayetin kartı yok.
+  - Sayfa numarası basılı bir baskıyla eşleştirilecek (yer.sayfa boş).

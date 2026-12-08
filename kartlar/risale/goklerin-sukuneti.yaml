@@ -1,0 +1,88 @@
+id: risale.goklerin-sukuneti
+tur: risale
+
+ad:
+  tr: Göğün sükûneti, hareketi ve mîzanı
+  en: The stillness, motion and balance of the heavens
+
+oz:
+  tr: >-
+    Kâf 6 nazarı göğün yüzüne çevirir: dev ve hızlı yıldızların sükûnet içindeki sessizliği,
+    hikmetli hareketleri ve dakik mîzanı, onları emriyle yöneten Kadîr'in kudretini ve yıldızların
+    itaatini gösterir.
+  en: >-
+    Qāf 6 turns the gaze to the face of the sky: the silent stillness, wise motion and precise
+    balance of vast, swift stars show the power of the One who governs them by His command and the
+    obedience of the stars.
+
+kategori: kainat_kanunu
+
+# Metinden birebir (Risale-i Nur eklentisi, e-Risale); kimliği yer.metin_id'de.
+orijinal_ifade: >-
+  Yani; âyet‑i kerîme, nazar-ı dikkati, semânın zînetli ve güzel yüzüne çeviriyor.
+
+# Veçheler (K-032): Zeyl'in Kâf 6'yı açtığı dört yön, metindeki sırayla; her biri kendi cümlesinden
+# birebir (metin_id'leriyle).
+vecheler:
+  - id: sukunet
+    ad: "sükûnet içinde sükût"
+    metin: >-
+      Tâ dikkat-i nazar ile, semânın yüzünde fevkalâde sükûnet içinde bir sükûtu görüp, bir
+      Kadîr-i Mutlak’ın emir ve teshìriyle o vaziyeti aldığını anlasın.
+    metin_id: sozler/32/mevkif-01/zeyl/c006
+  - id: hareket
+    ad: "hikmet içinde hareket"
+    metin: >-
+      Hem, semânın yüzünde, hikmet içinde bir hareketi görmeği âyet emrediyor.
+    metin_id: sozler/32/mevkif-01/zeyl/c012
+  - id: parlama
+    ad: "haşmet içinde parlamak, zînet içinde tebessüm"
+    metin: >-
+      Hem, semâvât yüzünde öyle bir haşmet içinde bir parlamak ve bir zînet içinde bir tebessüm
+      var ki; Sâni'‑i Zülcelâl’in ne kadar muazzam bir saltanatı, ne kadar güzel bir san'atı
+      olduğunu gösterir.
+    metin_id: sozler/32/mevkif-01/zeyl/c015
+  - id: intizam
+    ad: "intizam ve mîzan"
+    metin: >-
+      Semânın yüzündeki mahlûkatın intizamını, dakîk mîzanlar içinde masnûâtın mevzûniyetini gör
+      ve anla ki: Onların Sâni'i ne kadar Kadîr ve ne kadar Hakîm olduğunu bil.
+    metin_id: sozler/32/mevkif-01/zeyl/c017
+
+yer:
+  eser: Sözler
+  bolum: Otuzikinci Söz › Birinci Mevkıf › Birinci Mevkıfın Küçük Bir Zeyli
+  sayfa: null
+  baski: e-Risale dijital metni (Risale-i Nur eklentisi)
+  metin_id: sozler/32/mevkif-01/zeyl/c005
+
+temsil:
+  aciklama: >-
+    “Nasıl ki, bir fabrikanın çarklarını ve dolaplarını bir hikmet içinde çeviren bir san'atkâr,
+    fabrikanın azamet ve intizamı derecesinde derece‑i san'at ve mehâretini gösterir; öyle de;
+    koca Güneş’e, seyyârât ile beraber fabrika vaziyetini veren ve o müdhiş azîm küreleri sapan
+    taşları misillû ve fabrika çarkları gibi etrafında döndüren bir Kadîr-i Zülcelâl’in derece-i
+    kudret ve hikmeti, o nisbette nazara tezâhür eder.”
+  dayanak: kaynak_metin
+  metin_id: sozler/32/mevkif-01/zeyl/c014
+
+hakikat:
+  aciklama: >-
+    “İşte sükûnet içindeki sükût‑u ecrâmdan, Sâni'-i Zülcelâl’in ve Kadîr-i Zülkemâl’in derece-i
+    kudret ve teshìrini ve nücûmun O’na derece-i inkıyad ve itâatini anla.”
+  dayanak: kaynak_metin
+  metin_id: sozler/32/mevkif-01/zeyl/c011
+
+kavramlar: []
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-08'
+
+dogrulama_notlari:
+  - >-
+    Veçheler, Zeyl'in Kâf 6'nın "bir nev'i tercümesi" dediği Arapça cümlenin (c002) parçalarını
+    Türkçe açtığı yerlerdir; bölüş metnin kendi sırasını izler (ekip okuması).
+  - Sayfa numarası basılı bir baskıyla eşleştirilecek (yer.sayfa boş).

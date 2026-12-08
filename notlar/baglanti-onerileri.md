@@ -2,9 +2,13 @@
 
 Sistem incelemesinin (K-037) ikinci adımı. 65 kartın hepsi okundu. Ayet kartlarındaki ayetlerin Risale-i
 Nur'da nerede anıldığı eklentiyle tarandı (`find_ayah`); bulunan yerler bağlamında okundu ve aşağıdaki
-her alıntı eklentinin `cite` aracıyla birebir denetlendi. **Hiçbir bağlantı henüz eklenmedi.** Kabul
-edilenler normal kurallarla (`kuran`, dayanak, güven, `metin_id`) eklenecek; yasa ile yasa dışı kart
-arasındaki her bağlantı iki hakem onayı bekler (K-006).
+her alıntı eklentinin `cite` aracıyla birebir denetlendi. Yasa ile yasa dışı kart arasındaki her
+bağlantı iki hakem onayı bekler (K-006).
+
+**Durum (2026-12-08):** Danışmanın kararıyla A ve B'deki 16 bağlantı, gereken üç ayet kartı ve beş
+Risale kartıyla birlikte eklendi: `baglantilar/kopruler.yaml`. A8'in Risale kartının kimliği
+`risale.dort-yuz-bin-taife` oldu. C (yeni yasa kartları) ve D (yasa–yasa, öğrencinin gözden
+geçirmesi) bekliyor.
 
 - **Metnin kendisinin kurduğu** (`kaynak_metin`): Risale metni ilişkiyi açıkça söylüyor; okundu.
 - **Ekip yorumu** (`ekip_yorumu`): ilişkiyi biz öneriyoruz; gerekçesi yazılı.

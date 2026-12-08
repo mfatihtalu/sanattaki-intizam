@@ -145,14 +145,15 @@ class VeritabaniTesti(unittest.TestCase):
             ozel = dict(meal)
             ozel[(67, 3)] = "farklı bir çeviri"
             sentetik_tanzil(veri / "korpus/tanzil-tr-diyanet/tr.diyanet.txt", ozel=ozel)
-            for ek, meal_satiri in (((), 115 + 6236), (("--yayin",), 115)):
+            n = len(meal)   # kart ayetlerinin Diyanet seçkisi (kaynaklar/meal-diyanet.yaml)
+            for ek, meal_satiri in (((), n + 6236), (("--yayin",), n)):
                 cikti = Path(d) / ("y" if ek else "t") / "nizam.db"
                 sonuc = self._derle(veri, cikti, "--tam", *ek)
                 self.assertEqual(sonuc.returncode, 0, sonuc.stdout + sonuc.stderr)
                 db = sqlite3.connect(cikti)
                 self.assertEqual(db.execute("SELECT COUNT(*) FROM meal").fetchone()[0], meal_satiri)
                 self.assertEqual(db.execute(
-                    "SELECT COUNT(*), SUM(esit) FROM capraz_denetim WHERE tur = 'meal'").fetchone(), (115, 114))
+                    "SELECT COUNT(*), SUM(esit) FROM capraz_denetim WHERE tur = 'meal'").fetchone(), (n, n - 1))
                 self.assertEqual(db.execute("SELECT COUNT(*) FROM meal_ara WHERE meal_ara MATCH 'yörüngeler'"
                                             ).fetchone()[0] >= 2, True)
                 db.close()
