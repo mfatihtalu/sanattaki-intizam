@@ -605,10 +605,10 @@ def ana_sayfa(veri: Veri) -> str:
     bekleyen = sum(1 for a in veri.aday if a["durum"] == "bekliyor")
     tanzil = next((k["satir_sayisi"] for k in veri.korpus if k["ad"] == "tanzil-uthmani"), 0)
     # Her sayı, gösterdiği şeyin sayfasına gider; Manevi'deki türler adresteki #tür ile süzülür
-    sayilar = [(say["ayet"], "ayet kartı", "manevi.html#ayet"), (say["mucize"], "mucize kartı", "manevi.html#mucize"),
-               (say["risale"], "Risale kartı", "manevi.html#risale"), (say["yasa"], "bilimsel yasa", "maddi/index.html"),
-               (say["kavram"], "kavram", "harita.html"), (len(veri.kenar), "bağlantı", "harita.html"),
-               (bekleyen, "keşif adayı (bekleyen)", "adaylar.html")]
+    sayilar = [(say["ayet"], "Ayetler", "manevi.html#ayet"), (say["mucize"], "Mucizeler", "manevi.html#mucize"),
+               (say["risale"], "RisoNur", "manevi.html#risale"), (say["yasa"], "Bilimsel", "maddi/index.html"),
+               (say["kavram"], "Kavramlar", "harita.html"), (len(veri.kenar), "Bağlantılar", "harita.html"),
+               (bekleyen, "Keşif adayı", "adaylar.html")]
     if tanzil:   # Tanzil yalnız tam derlemede (GitHub) vardır; yerel derlemede sıfır göstermek yanıltır
         sayilar.append((tanzil, "ayet (Kur'an tam metni)", "veritabani.html"))
     sayi_html = "".join(f'<a class="sayi" href="{e(h)}"><b>{n:,}</b><span>{e(a)}</span></a>' for n, a, h in sayilar)
