@@ -148,8 +148,11 @@ a.kutu:hover { box-shadow:0 3px 12px rgba(80,60,20,.12); text-decoration:none; }
 .kutu h3 { margin:.1rem 0 .35rem; font-size:1.1rem; color:var(--vurgu); } .kutu p { margin:0; color:#4a4438; font-size:.93rem; }
 .sayilar { display:grid; grid-template-columns:repeat(auto-fill,minmax(128px,1fr)); gap:.7rem; margin:1rem 0; }
 .sayi { background:var(--kagit); border:1px solid var(--cizgi); border-radius:10px; padding:.7rem .9rem; }
+a.sayi, a.sayi:hover { display:block; color:inherit; text-decoration:none; } a.sayi:hover { box-shadow:0 3px 12px rgba(80,60,20,.12); }
+a.sayi b { color:var(--vurgu); }
+.cerceve-giris { font-size:1.08rem; margin:.4rem 0 .9rem; }
 .sayi b { display:block; font-size:1.7rem; line-height:1.1; } .sayi span { color:var(--soluk); font-size:.85rem; }
-.cerceve { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:.7rem; }
+.cerceve { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:.7rem; margin-bottom:1.2rem; }
 .cerceve div { background:var(--kagit); border-left:4px solid; padding:.6rem .8rem; border-radius:4px; font-size:.93rem; }
 .c-ayet { border-color:var(--ayet)!important; } .c-mucize { border-color:var(--mucize)!important; }
 .c-risale { border-color:var(--risale)!important; } .c-yasa { border-color:var(--yasa)!important; }
@@ -403,7 +406,10 @@ s.style.display=s.querySelector('article.kart:not([style*="none"])')?'':'none';}
 ara.addEventListener('input',suz);
 document.querySelectorAll('.suzgec button').forEach(function(b){b.addEventListener('click',function(){
 document.querySelectorAll('.suzgec button').forEach(function(x){x.classList.remove('secili');});
-b.classList.add('secili');tur=b.dataset.tur;suz();});});})();
+b.classList.add('secili');tur=b.dataset.tur;suz();});});
+function adres(){var h=location.hash.slice(1),b=document.querySelector('.suzgec button[data-tur="'+h+'"]');
+if(b){b.click();}}
+window.addEventListener('hashchange',adres);adres();})();
 </script>"""
     mathjax = '\n<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>'
     return sayfa(veri, "manevi.html", "Manevi", govde, bas_ek=mathjax, son_ek=betik)
@@ -444,7 +450,9 @@ def harita(veri: Veri) -> str:
                          "title": f'aday · {a["yontem"]} · skor {a["skor"]:.2f}'})
     lejant = "".join(f'<span><i style="background:{RENK[t]}"></i>{e(TUR_ADI[t])}</span>' for t in (*TUR_SIRASI, "kavram"))
     govde = f"""<h1>İlişki haritası</h1>
-<p class="alt">Kartlar, kavramlar ve aralarındaki ilişkiler. Düğüme tıklayınca adı, çift tıklayınca kartın sayfası açılır.
+<p class="alt">Bilimsel yasalar, Kur'anî hakikatler, peygamber mucizeleri ve Risale-i Nur'daki kanunlar:
+her biri kendi ölçütüyle derlenen ve türü belli bağlantılarla birbirine bağlanan bir bilgi çizgesi.</p>
+<p class="soluk">Kartlar, kavramlar ve aralarındaki ilişkiler. Düğüme tıklayınca adı, çift tıklayınca kartın sayfası açılır.
 Düz çizgi: metnin kurduğu bağlantı · kesik çizgi: ekip yorumu · turuncu kesik: incelenmemiş keşif adayı · ince gri: kavram bağı.</p>
 <div class="suzgec"><label><input type="checkbox" id="k-kavram" checked> Kavram bağları</label>
 <label><input type="checkbox" id="k-aday" checked> Keşif adayları</label><span class="lejant">{lejant}</span></div>
@@ -585,35 +593,23 @@ def ana_sayfa(veri: Veri) -> str:
     say = Counter(d["tur"] for d in veri.dugum.values())
     bekleyen = sum(1 for a in veri.aday if a["durum"] == "bekliyor")
     tanzil = next((k["satir_sayisi"] for k in veri.korpus if k["ad"] == "tanzil-uthmani"), 0)
-    sayilar = [(say["ayet"], "ayet kartı"), (say["mucize"], "mucize kartı"), (say["risale"], "Risale kartı"),
-               (say["yasa"], "bilimsel yasa"), (say["kavram"], "kavram"), (len(veri.kenar), "bağlantı"),
-               (bekleyen, "keşif adayı (bekleyen)"), (tanzil, "ayet (Kur'an tam metni)")]
-    sayi_html = "".join(f'<div class="sayi"><b>{n:,}</b><span>{e(a)}</span></div>' for n, a in sayilar)
-    kutular = [
-        ("manevi.html", "Manevi", "Kur'an, mucize ve Risale kartları: ayetler Arapça ve Diyanet mealiyle, vurgular aynı renkte."),
-        ("maddi/index.html", "Maddi", "Her bilimsel yasa için ayrı sayfa: canlı görsel, denklem, çalışma prensibi; solda alanlara göre ağaç."),
-        ("harita.html", "İlişki haritası", "Kartlar, kavramlar, bağlantılar ve keşif adayları etkileşimli bir çizgede."),
-        ("adaylar.html", "Keşif adayları", "Yöntemlerin önerdiği, insan incelemesi bekleyen ilişkiler ve yöntemlerin isabeti."),
-        ("durum.html", "Durum", "İlerleme ve açık işler: tekrar eden doğrulama notları, hakem bekleyen bağlantılar, eksikler."),
-        ("veritabani.html", "Veritabanı", "nizam.db (SQLite): indirme, korpuslar ve lisansları, tablolar, örnek sorgular."),
-        (f"{DEPO}/blob/main/notlar/karar-gunlugu.md", "Karar günlüğü ↗", "Bütün kararlar ve gerekçeleri (K-001 …)."),
-        (f"{DEPO}/blob/main/notlar/mimari.md", "Veri mimarisi ↗", "Katmanlar, kimlikler, korpuslar, keşif döngüsü."),
-        (DEPO, "GitHub deposu ↗", "Kartların YAML dosyaları, araçlar, şemalar ve birleştirme istekleri."),
-    ]
-    kutu_html = "".join(f'<a class="kutu" href="{e(h)}"><h3>{e(b)}</h3><p>{e(a)}</p></a>' for h, b, a in kutular)
-    govde = f"""<h1>Sanattaki İntizam</h1>
-<p class="alt">Bilimsel yasalar, Kur'anî hakikatler, peygamber mucizeleri ve Risale-i Nur'daki kanunlar:
-her biri kendi ölçütüyle derlenen ve türü belli bağlantılarla birbirine bağlanan bir bilgi çizgesi.</p>
-<div class="sayilar">{sayi_html}</div>
-<div class="kutular">{kutu_html}</div>
-<h2>Çerçeve: iki kitap</h2>
-<p>Kâinat ve Kur'an aynı Zât'ın eserleridir: kâinat kudretinin, Kur'an kelâmının eseri. Biri diğerini tefsir eder.</p>
+    # Her sayı, gösterdiği şeyin sayfasına gider; Manevi'deki türler adresteki #tür ile süzülür
+    sayilar = [(say["ayet"], "ayet kartı", "manevi.html#ayet"), (say["mucize"], "mucize kartı", "manevi.html#mucize"),
+               (say["risale"], "Risale kartı", "manevi.html#risale"), (say["yasa"], "bilimsel yasa", "maddi/index.html"),
+               (say["kavram"], "kavram", "harita.html"), (len(veri.kenar), "bağlantı", "harita.html"),
+               (bekleyen, "keşif adayı (bekleyen)", "adaylar.html")]
+    if tanzil:   # Tanzil yalnız tam derlemede (GitHub) vardır; yerel derlemede sıfır göstermek yanıltır
+        sayilar.append((tanzil, "ayet (Kur'an tam metni)", "veritabani.html"))
+    sayi_html = "".join(f'<a class="sayi" href="{e(h)}"><b>{n:,}</b><span>{e(a)}</span></a>' for n, a, h in sayilar)
+    govde = f"""<p class="cerceve-giris">Kâinat ve Kur'an, aynı Zât'ın iki eseri. Biri kudretinin, diğeri kelâmının eseri.
+Biri diğerini tefsir eder.</p>
 <div class="cerceve">
 <div class="c-yasa"><b>Bilimsel yasa</b><br>Şeriat-ı fıtriyenin bilimce keşfedilmiş maddeleri · ölçüt: deney, matematik, orijinal kaynak</div>
 <div class="c-ayet"><b>Ayet</b><br>Kelâm; kâinata bakmaya davet eder · ölçüt: tefsir usulü</div>
 <div class="c-mucize"><b>Mucize</b><br>Hârik-ı âdet; her biri bir teknoloji ufku · esas: Kur'an, 19. Mektup, 20. Söz</div>
 <div class="c-risale"><b>Risale kanunu</b><br>Köprü: fiziksel temsille hakikati anlatır · ölçüt: eser, bölüm, baskı</div>
-</div>"""
+</div>
+<div class="sayilar">{sayi_html}</div>"""
     return sayfa(veri, "index.html", "Ana sayfa", govde)
 
 
