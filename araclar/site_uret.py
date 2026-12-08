@@ -859,17 +859,9 @@ def esma_sayfasi(veri: Veri) -> str:
             + (f'<p><b>Cevşen\'de olguyla birlikte:</b> {len(cv_satir)}</p><ul class="kaynak">{"".join(cv_satir)}</ul>' if cv_satir else "")
             + (f'<p><b>Metinlerde bağlamda anıldığı olgular:</b> {len(olgular)}</p><ul class="kaynak">{"".join(satir)}</ul>' if satir else "")
             + ("" if satir or cv_satir else '<p class="soluk">Henüz bir olguda anılmadı.</p>') + "</article>")
-    notlu = sum(1 for b in veri.olgu_bag if b["esma_notu"]) + sum(1 for y in veri.olgu_yer if y["esma_notu"])
     govde = f"""<h1>Esmâ</h1>
 <p class="alt">Temel katman: “Herbir şeyin hakikati, bir isme veyâhut çok esmâya istinâd eder.” (Sözler, Otuzikinci Söz,
-Üçüncü Mevkıf; e-Risale). Her olgunun yanında, bağlamında metnin kendisinin andığı isim ve sözü yazar; metin bir isim
-anmıyorsa “isim bağlamda anılmıyor” notu düşülür, isim tahminle yazılmaz ({notlu} yer). Risale her fennin bir isme
-dayandığını da söyler; o bağ, Faz 2'de olgudan yasaya giden yolun metindeki dayanağıdır (K-053).</p>
-<p class="alt">İsimler Cevşenü'l-Kebîr'den öğrenilir: Risale, bu münâcâtta binbir isimle Hâlık'ın emsalsiz bir tarzda
-tavsif ve tarif edildiğini söyler (Şuâlar, Onbeşinci Şuâ). Her ismin Cevşen'deki yeri ve Cevşen'in bir olguyu kendi
-kelimesiyle ya da olguda görünen işi andığı ifadeler (ör. “Ey taneyi yaran”; canlanmada ihyâ) yazılır; ifade fiil
-kalıbındaysa isim, manayı taşıyan kelimeden okunur ve ifade o ismin manasını çağrıştırır; “kılmak” gibi genel
-fiilden isim türetilmez. Eşleme ekip okumasıdır (K-054, K-055, K-058; Arapça metin eklentiden birebir, risaleoku.com).</p>
+Üçüncü Mevkıf; e-Risale).</p>
 <div class="suzgec"><input id="ara" type="search" placeholder="Ara: isim, olgu…"></div>
 {"".join(kartlar)}"""
     betik = """<script>
