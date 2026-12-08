@@ -161,7 +161,6 @@ a.sayi b { color:var(--vurgu); }
 .kanat { border:1px solid var(--cizgi); border-top:4px solid; border-radius:10px; padding:.7rem .9rem .5rem; background:#fffdf8; }
 .kanat h2 { margin:0 0 .2rem; font-size:1rem; letter-spacing:.04em; text-transform:uppercase; }
 .kanat .sayilar { margin:.5rem 0; grid-template-columns:repeat(auto-fill,minmax(110px,1fr)); }
-.kanat p { margin:.2rem 0 0; color:var(--soluk); font-size:.85rem; }
 .k-manevi { border-top-color:var(--ayet); } .k-manevi h2 { color:var(--ayet); }
 .k-kopru { border-top-color:var(--olgu); background:#fff8ec; } .k-kopru h2 { color:var(--olgu); }
 .k-maddi { border-top-color:var(--yasa); } .k-maddi h2 { color:var(--yasa); }
@@ -169,11 +168,6 @@ a.sayi b { color:var(--vurgu); }
 .cizge-sayilar h2 { font-size:1rem; letter-spacing:.04em; text-transform:uppercase; color:var(--soluk); margin:0; }
 @media (max-width: 820px) { .kopru { grid-template-columns:minmax(0,1fr); } .kopru .ok { justify-self:center; transform:rotate(90deg); line-height:1; } }
 .sayi b { display:block; font-size:1.7rem; line-height:1.1; } .sayi span { color:var(--soluk); font-size:.85rem; }
-.cerceve { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:.7rem; margin-bottom:1.2rem; }
-.cerceve div { background:var(--kagit); border-left:4px solid; padding:.6rem .8rem; border-radius:4px; font-size:.93rem; }
-.c-ayet { border-color:var(--ayet)!important; } .c-hadis { border-color:var(--hadis)!important; }
-.c-risale { border-color:var(--risale)!important; } .c-yasa { border-color:var(--yasa)!important; }
-.c-olgu { border-color:var(--olgu)!important; }
 .olgular a { color:var(--olgu); }
 .kart.t-olgu { border-left-color:var(--olgu); }
 .kart.t-olgu ul.kaynak { margin:.3rem 0 .2rem; padding-left:1.2rem; } .kart.t-olgu ul.kaynak li { margin:.12rem 0; }
@@ -689,22 +683,12 @@ def ana_sayfa(veri: Veri) -> str:
         cizge.append((tanzil, "ayet (Kur'an tam metni)", "veritabani.html"))
     govde = f"""<p class="cerceve-giris">Kâinat ve Kur'an, aynı Zât'ın birbirini tefsir eden iki eseri. Biri kudretin eseri,
 diğeri kelâmın.</p>
-<div class="cerceve">
-<div class="c-ayet"><b>Ayet</b><br>Kelâm; kâinata bakmaya davet eder · tefsir: Risale-i Nur</div>
-<div class="c-hadis"><b>Hadis</b><br>Risale'nin andığı ve açıkladığı hadisler · ölçüt: Risale'deki yer, sunnah.com</div>
-<div class="c-risale"><b>Risale</b><br>Köprü: fiziksel temsille hakikati anlatır · ölçüt: eser, bölüm, cümle kimliği</div>
-<div class="c-olgu"><b>Olgu</b><br>Köprü: ayet, hadis ve Risale'nin vurguladığı maddi olgu; bir yanı manevi hakikat, öbür yanı bilimsel yasa</div>
-<div class="c-yasa"><b>Bilimsel yasa</b><br>Şeriat-ı fıtriyenin bilimce keşfedilmiş maddeleri · ölçüt: deney, matematik, orijinal kaynak</div>
-</div>
 <div class="kopru">
-<section class="kanat k-manevi"><h2>Manevi</h2><div class="sayilar">{manevi}</div>
-<p>Ayet, hadis ve Risale'nin anlattığı hakikatler</p></section>
+<section class="kanat k-manevi"><h2>Manevi</h2><div class="sayilar">{manevi}</div></section>
 <div class="ok" aria-hidden="true">⟷</div>
-<section class="kanat k-kopru"><h2>Köprü</h2><div class="sayilar">{kopru}</div>
-<p>Bu metinlerin vurguladığı maddi olgular: bir yanı manevi hakikat, öbür yanı bilimsel yasa</p></section>
+<section class="kanat k-kopru"><h2>Köprü</h2><div class="sayilar">{kopru}</div></section>
 <div class="ok" aria-hidden="true">⟷</div>
-<section class="kanat k-maddi"><h2>Maddi</h2><div class="sayilar">{maddi}</div>
-<p>Olguları açıklayan bilimsel yasalar</p></section>
+<section class="kanat k-maddi"><h2>Maddi</h2><div class="sayilar">{maddi}</div></section>
 </div>
 <section class="cizge-sayilar"><h2>Çizge ve keşif</h2><div class="sayilar">{kutular(cizge)}</div></section>"""
     return sayfa(veri, "index.html", "Ana sayfa", govde)
