@@ -309,7 +309,7 @@ Olguların sekiz bilim alanı yalnız Risale'nin adını andığı fenlerle eşl
 - Mekanik ve mühendislik → fenn-i makine (Hakem: Otuzuncu Lem'a; "makine-i Rabbâniye": Onüçüncü Söz).
 - Kimya → fenn-i kimya (Hakem: Otuzuncu Lem'a).
 - Optik ve dalgalar, termodinamik, bilgi ve sinyal: Risale'de adı anılan bir fen bulunamadı; eşlenmedi.
-Hikmet (Hakîm) ve hendese (Adl, Mukaddir) fen olarak kayıtlı, sekiz alandan birine eşlenmedi. Yeni isim: Hakem (Cevşen'de fiille: "yâ men hakeme bi-tedbîrih", 81. bab; taslak). Veritabanında `fen_alan` tablosu; Maddi sayfasında "Bilim alanları ve Risale'nin fenleri" listesi, Esmâ sayfasında her ismin fenleri ve alanları.
+Hikmet (Hakîm) ve hendese (Adl, Mukaddir) fen olarak kayıtlı, sekiz alandan birine eşlenmedi. Yeni isim: Hakem (Cevşen'de fiille: "yâ men hakeme bi-tedbîrih", 81. bab); danışman onayladı (2026-12-09), sözlükteki 46 ismin hepsi onaylı. Veritabanında `fen_alan` tablosu; Maddi sayfasında "Bilim alanları ve Risale'nin fenleri" listesi, Esmâ sayfasında her ismin fenleri ve alanları.
 Gerekçe: Danışmanın isteği; isim → olgu → yasa → fen → isim halkasının Risale'deki dayanağı.
 Kim: danışman
 

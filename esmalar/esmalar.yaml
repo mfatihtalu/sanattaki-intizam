@@ -258,7 +258,7 @@ esmalar:
     ad: {tr: "Hakem", en: "al-Ḥakam (the Judge)"}
     cevsen: {bab: 81, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c185, ifade: "يَا مَنْ حَكَمَ بِتَدْب۪يرِه۪"}
     not: "Cevşen'de isim kalıbıyla değil, fiille anılır: tedbiriyle hükmeden (81. bab). Risale her fennin bu ismin bir cilvesini tarif ettiğini söyler (Otuzuncu Lem'a, Üçüncü Nükte)."
-    durum: taslak
+    durum: onayli   # danışman onayı, 2026-12-09 (K-061)
 
 # --- Fenler (K-061) -------------------------------------------------------------------------------
 fenler:
