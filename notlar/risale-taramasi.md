@@ -24,5 +24,11 @@ de kart olur. Bilim kanadı aynı toplamayı yasalar için yapar; iki düğüm b
 | Bölüm | Hakikat kartı | Ayet kartı | Hadis kartı | Yer eklenen kart | Yalnız atıfta kalan ayetler |
 |---|---|---|---|---|---|
 | Birinci Söz (ve Ondördüncü Lem'a'nın İkinci Makamı) | `risale.besmele-sirlari` | Fâtiha 1, Fâtiha 5, Rûm 22 | `hadis.rahman-suretinde-insan` | `risale.dort-yuz-bin-taife` (Üçüncü Sır) | Bakara 60, Enbiyâ 69, Neml 29-30, Nahl 60, Şûrâ 11, Rûm 27 |
+| İkinci Söz | `risale.imandaki-saadet` | Bakara 3 | — | — | — |
+| Üçüncü Söz | `risale.ibadetin-saadeti` | Bakara 21 | — | — | — |
+| Dördüncü Söz | `risale.namaz-bileti` | — (Nisâ 103 Fihrist'te; kartı Yirmibirinci Söz'de açılacak) | `hadis.namaz-dinin-diregi` | — | Nisâ 103 (Fihrist) |
+| Beşinci Söz | `risale.iki-vazife` | Nahl 128 | — | — | — |
 
-Sıradaki: İkinci Söz.
+Not: Bakara 3 ve 21'i İşârâtü'l-İ'câz ayrıca tefsir eder; tarama oraya gelince bu ayet kartlarına not eklenir.
+
+Sıradaki: Altıncı Söz.

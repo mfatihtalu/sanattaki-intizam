@@ -1,0 +1,56 @@
+id: ayet.bakara.3
+tur: ayet
+
+ad:
+  tr: Gaybe imân
+  en: Belief in the unseen
+
+oz:
+  tr: >-
+    Onlar gaybe inanır, namazı kılar ve kendilerine verilen rızıktan yerli yerince harcarlar.
+  en: >-
+    They believe in the unseen, keep up the prayer and spend fittingly of what they have been given.
+
+sure:
+  numara: 2
+  ad: Bakara
+
+ayetler:
+  baslangic: 3
+  bitis: 3
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [diger]
+
+# Vurgu: Risale'nin üzerinde durduğu ifade (K-027); mealde ve Arapçada aynı renk.
+vurgu:
+  - meal: "gaybe inanırlar"
+    arapca: ['2:3:2-3']
+
+konu: [iman]
+
+# Tefsir yalnız Risale-i Nur (K-044): Risale'nin bu ayeti anlattığı yer; not ekip özetidir.
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      İkinci Söz: Ayetin imân hakkındaki sırrını iki yolcu temsîliyle açar: imânsız göze dünya bir
+      mâtemhâne, canlılar ecel pençesinde kimsesiz görünür; mü'mine dünya bir zikirhâne-i Rahmân, ölüm terhis, doğum vazifeye
+      geliştir. İmân bir Cennet çekirdeği taşır; selâmet ve emniyet imândadır.
+    metin_id: sozler/2/c033..c054
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-08'
+
+dogrulama_notlari:
+  - >-
+    Risale bu ayeti İşârâtü'l-İ'câz'da (Bakara 3. Âyetin Tefsiri: Îmân-ı Bilgayb, Sadaka) ayrıca tefsir
+    eder; tarama oraya gelince not olarak eklenecek.

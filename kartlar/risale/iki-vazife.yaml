@@ -1,0 +1,83 @@
+id: risale.iki-vazife
+tur: risale
+
+ad:
+  tr: İki vazife
+  en: The two duties
+
+oz:
+  tr: >-
+    Hayatı verip beslemek Allah'ın, O'na ibâdet ve tevekkül insanın vazifesidir; insanın fıtratı ibâdet için
+    yaratıldığını gösterir.
+  en: >-
+    Giving and sustaining life is God's duty, worshipping and trusting Him is man's; man's nature shows he
+    was created for worship.
+
+kategori: iman_hakikati
+
+# Metinden birebir (Risale-i Nur eklentisi, e-Risale; cite ile denetlendi); kimliği yer.metin_id'de.
+orijinal_ifade: >-
+  Ve o iki vazife ise; birisi: Hayatı verip beslemektir. Diğeri: Hayatı verene ve besleyene perestiş edip
+  yalvarmaktır. O’na tevekkül edip emniyet etmektir.
+
+# Veçheler (K-032, K-045): her 'metin' kendi cümlesinden birebir. Bölüş ekip okumasıdır.
+vecheler:
+  - id: zayif-beslenir
+    ad: en zaîf en iyi beslenir
+    metin: "En zaîf, en aptal hayvan, en iyi beslenir."
+    metin_id: sozler/5/c046
+  - id: acz-ile-rizik
+    ad: acz ve za'f ile rızık
+    metin: "vâsıta‑i rızk-ı helâl, iktidar ve ihtiyar ile olmadığını; belki, acz ve za'f ile olduğunu"
+    metin_id: sozler/5/c049
+  - id: helal-kazanc
+    ad: helâl kazanç da ibâdet
+    metin: "başkalara bâr olmamak için kendisi bizzat gitmek güzeldir, mertliktir; o dahi bir ibâdettir"
+    metin_id: sozler/5/c051
+  - id: fitrat
+    ad: fıtrat
+    metin: "insan ibâdet için halk olunduğunu, fıtratı ve cihâzât-ı maneviyesi gösteriyor"
+    metin_id: sozler/5/c052
+  - id: hayvanatin-sultani
+    ad: hayvanâtın sultanı
+    metin: "hayvanatın sultanı ve kumandanı hükmündedir"
+    metin_id: sozler/5/c054
+
+yer:
+  eser: Sözler
+  bolum: Beşinci Söz
+  metin_id: sozler/5/c040..c042
+
+yerler: []
+
+# Metnin bu hakikati anlatırken andığı ayetler (Nahl 128'in kartı var: ayet.nahl.128)
+kuran_atiflari:
+  - {sure: 16, ayet: '128', metin_id: sozler/5/c002}
+
+temsil:
+  aciklama: >-
+    “Seferberlikte bir taburda, biri muallem vazife‑perver; diğeri acemî nefis-perver iki asker beraber
+    bulunuyordu.”
+  dayanak: kaynak_metin
+  metin_id: sozler/5/c004
+
+# Bilim kanadına köprü listesi (K-045); adlar ekip okumasıdır, bağlantı değildir.
+olgular:
+  - {ad: 'En zayıf canlıların en iyi beslenmesi (meyve kurtları, balıklar, yavrular)', metin_id: sozler/5/c046..c048}
+  - {ad: 'Rızkın güçle değil aczle gelmesi (balık ve tilki, yavru ve canavar, ağaç ve hayvan)', metin_id: sozler/5/c049}
+
+hakikat:
+  aciklama: >-
+    “Eğer hayat-ı uhreviyeyi gaye-i maksad yapsan ve şu hayatı dahi ona vesile ve mezraa etsen ve ona göre
+    çalışsan, o vakit hayvanatın büyük bir kumandanı hükmünde ve şu dünyada Cenâb-ı Hakk’ın nâzlı ve
+    niyâzdâr bir abdi, mükerrem ve muhterem bir misâfiri olursun.”
+  dayanak: kaynak_metin
+  metin_id: sozler/5/c057
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-08'
+dogrulama_notlari:
+  - Veçhelere bölüş ve olgu adları ekip okumasıdır (K-045); gözden geçirilecek.
