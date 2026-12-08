@@ -1,0 +1,58 @@
+id: hadis.taslar-ve-daglar
+tur: hadis
+
+ad:
+  tr: Taşlar ve dağlar
+  en: Stones and mountains
+
+oz:
+  tr: 'Taşlar, dağlar ve cansızlar onu tanıdı: tesbih etti, selâm verdi, emrine uydu.'
+  en: 'Stones, mountains and lifeless things knew him: they glorified God, greeted him and obeyed.'
+
+risale_yeri:
+  eser: Mektubat
+  bolum: 'Ondokuzuncu Mektûb › Mu''cizât-ı Ahmediye › Onbirinci ve Onikinci İşâret'
+  metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-11/c001..c002
+
+vecheler:
+  - id: konusmasi
+    ad: 'Konuşması ve selâmı'
+    oz:
+      tr: 'Yemek ve çakıl tesbih etti, taş ve dağ selâm verdi, duvarlar âmin dedi, zehirli et haber verdi.'
+      en: 'Food and pebbles glorified God, stones and hills greeted him, walls said amen, poisoned meat warned him.'
+    yerler:
+      - {bolum: 'Birinci Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-11/misal-01/c001}
+      - {bolum: 'İkinci Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-11/misal-02/c001..c007}
+      - {bolum: 'Üçüncü Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-11/misal-03/c001..c005}
+      - {bolum: 'Dördüncü Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-11/misal-04/c001..c003}
+      - {bolum: 'Sekizinci Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-11/misal-08/c001..c016}
+      - {bolum: 'Onikinci İşâret › İkinci Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-12/misal-02/c001..c016}
+    olgular: [{olgu: ses, ozellik: "Cansız şeyler konuşmaz; burada yemek ve çakıl tesbih etti, taş ve dağ selâm verdi.", rol: dayanak, esma_notu: isim bağlamda anılmıyor}]
+  - id: emre-uymasi
+    ad: 'Emre uyması'
+    oz:
+      tr: 'Dağ ve minber titredi, putlar işaretiyle düştü, bir avuç toprak her düşmanın gözüne ulaştı.'
+      en: 'A mountain and the pulpit trembled, idols fell at his sign, a handful of dust reached every enemy eye.'
+    yerler:
+      - {bolum: 'Beşinci Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-11/misal-05/c001..c012}
+      - {bolum: 'Altıncı Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-11/misal-06/c001..c002}
+      - {bolum: 'Yedinci Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-11/misal-07/c001..c003}
+      - {bolum: 'Onikinci İşâret › Birinci Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-12/misal-01/c001..c008}
+    olgular: [{olgu: sarsinti, ozellik: "Dağlar yer sarsıntısıyla titrer; burada dağ ve minber onun için titredi.", rol: dayanak, esma: [{isimler: [allah], ifade: "Allah beni tâzib eder", metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-11/misal-05/c007}]}]
+  - id: degnegin-donusmesi
+    ad: 'Değneğin ışık ve kılıç olması'
+    oz:
+      tr: 'Verdiği değnek karanlıkta ışık saçtı, bir başkası kılıç oldu.'
+      en: 'A staff he gave shone in the dark; another became a sword.'
+    yerler:
+      - {bolum: 'Onikinci İşâret › Üçüncü Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-12/misal-03/c001..c026}
+    olgular: [{olgu: isik-kaynagi, ozellik: "Işığı yalnız bazı cisimler kendiliğinden yayar; burada verdiği değnek karanlıkta ışık saçtı, bir başkası kılıç oldu.", rol: dayanak, esma: [{isimler: [allah], ifade: "biiznillâh", metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-12/misal-03/c012}]}]
+
+kavramlar: []
+kaynaklar: [nursi_kulliyat, erisale]
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-08'
+dogrulama_notlari:
+  - >-
+    Veçhelere bölüş ekip okumasıdır (K-038, K-039).

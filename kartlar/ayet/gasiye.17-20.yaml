@@ -53,12 +53,16 @@ anahtar_kelimeler:
 konu: [nazar, canlılar, gök, yer]
 
 tefsir_notlari:
-  - kaynak: Taberî, Câmiu'l-beyân
+  - kaynak: Risale-i Nur (e-Risale)
     not: null
-  - kaynak: Fahreddin er-Râzî, Mefâtîhu'l-gayb
-    not: null
-  - kaynak: Elmalılı Hamdi Yazır, Hak Dini Kur'an Dili
-    not: null
+    metin_id: null
+
+# Maddi olgular (K-049): olgu sözlüğündeki kimlikler (olgular/olgular.yaml); olgu, hakikat ile yasa arasında köprüdür.
+olgular:
+  - {olgu: deve, arapca: ['88:17:4-6'], ozellik: "Devenin nasıl yaratıldığına bakmaya çağrılır.", rol: dayanak, esma_notu: isim bağlamda anılmıyor}
+  - {olgu: gok, arapca: ['88:18:2-4'], ozellik: "Göğün nasıl yükseltildiğine bakmaya çağrılır.", rol: dayanak, esma_notu: isim bağlamda anılmıyor}
+  - {olgu: daglar, arapca: ['88:19:2-4'], ozellik: "Dağların nasıl dikildiğine bakmaya çağrılır.", rol: dayanak, esma_notu: isim bağlamda anılmıyor}
+  - {olgu: yer, arapca: ['88:20:2-4'], ozellik: "Yerin nasıl yayıldığına bakmaya çağrılır.", rol: dayanak, esma_notu: isim bağlamda anılmıyor}
 
 kaynaklar: [quran_ai, diyanet_meali]
 
@@ -67,4 +71,4 @@ sorumlu: danisman
 son_guncelleme: '2026-12-07'
 
 dogrulama_notlari:
-  - Tefsir notları doldurulacak (en az iki tefsir).
+  - Risale tefsir notu doldurulacak; Risale ayete değinmiyorsa not bunu söyler (K-044).

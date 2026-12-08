@@ -1,0 +1,56 @@
+id: hadis.bereket
+tur: hadis
+
+ad:
+  tr: Bereket
+  en: Abundance
+
+oz:
+  tr: 'Az yemek onun bereketiyle çoğaldı; kalabalıklar doydu, erzak tükenmedi.'
+  en: 'Little food multiplied through his blessing; crowds were fed and provisions did not run out.'
+
+risale_yeri:
+  eser: Mektubat
+  bolum: 'Ondokuzuncu Mektûb › Mu''cizât-ı Ahmediye › Yedinci Nükteli İşâret'
+  metin_id: mektubat/19/mucizat-i-ahmediye-asm/yedinci-nukteli-isaret/mukaddime/c001..c003
+
+vecheler:
+  - id: az-yemegin-cogalmasi
+    ad: 'Az yemeğin çoğalması'
+    oz:
+      tr: 'Birkaç kişilik yemek ve bir kadeh süt yüzlerce, binlerce kişiyi doyurdu.'
+      en: 'A meal for a few and a single cup of milk fed hundreds, even a thousand.'
+    yerler:
+      - {bolum: 'Birinci Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/yedinci-nukteli-isaret/misal-01/c001..c010}
+      - {bolum: 'İkinci Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/yedinci-nukteli-isaret/misal-02/c001..c007}
+      - {bolum: 'Üçüncü Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/yedinci-nukteli-isaret/misal-03/c001..c012}
+      - {bolum: 'Dördüncü Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/yedinci-nukteli-isaret/misal-04/c001..c007}
+      - {bolum: 'Beşinci Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/yedinci-nukteli-isaret/misal-05/c001..c006}
+      - {bolum: 'Altıncı Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/yedinci-nukteli-isaret/misal-06/c001..c003}
+      - {bolum: 'Sekizinci Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/yedinci-nukteli-isaret/misal-08/c001..c003}
+      - {bolum: 'Dokuzuncu Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/yedinci-nukteli-isaret/misal-09/c001..c008}
+      - {bolum: 'Onuncu Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/yedinci-nukteli-isaret/misal-10/c001..c009}
+      - {bolum: 'Onbirinci Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/yedinci-nukteli-isaret/misal-11/c001..c006}
+      - {bolum: 'Onikinci Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/yedinci-nukteli-isaret/misal-12/c001..c007}
+      - {bolum: 'Onbeşinci Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/yedinci-nukteli-isaret/misal-15/c001..c014}
+      - {bolum: 'Onaltıncı Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/yedinci-nukteli-isaret/misal-16/c001..c019}
+    olgular: [{olgu: maddenin-miktari, ozellik: "Yemek dışarıdan eklenmedikçe çoğalmaz; burada birkaç kişilik yemek yüzlerce, binlerce kişiyi doyurdu.", rol: dayanak, esma: [{isimler: [rahim, kerim], ifade: "Zât-ı Rahîm ve Kerîm’in", metin_id: mektubat/19/mucizat-i-ahmediye-asm/yedinci-nukteli-isaret/bir-nukte-i-muhimme/c013}, {isimler: [hak], ifade: "Cenâb-ı Hak", metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-10/c042}]}]
+  - id: erzakin-tukenmemesi
+    ad: 'Erzakın tükenmemesi'
+    oz:
+      tr: 'Verilen arpa, hurma ve harman alındıkça eksilmedi.'
+      en: 'The barley, dates and harvest he gave did not diminish as they were taken.'
+    yerler:
+      - {bolum: 'Yedinci Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/yedinci-nukteli-isaret/misal-07/c001..c008}
+      - {bolum: 'Onüçüncü Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/yedinci-nukteli-isaret/misal-13/c001..c013}
+      - {bolum: 'Ondördüncü Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/yedinci-nukteli-isaret/misal-14/c001..c011}
+    olgular: [{olgu: maddenin-miktari, ozellik: "Alınan erzak eksilir; burada arpa, hurma ve harman alındıkça eksilmedi.", rol: dayanak, esma: [{isimler: [rahim, kerim], ifade: "Zât-ı Rahîm ve Kerîm’in", metin_id: mektubat/19/mucizat-i-ahmediye-asm/yedinci-nukteli-isaret/bir-nukte-i-muhimme/c013}]}]
+
+kavramlar: []
+kaynaklar: [nursi_kulliyat, erisale]
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-08'
+dogrulama_notlari:
+  - >-
+    Veçhelere bölüş ekip okumasıdır (K-038, K-039).

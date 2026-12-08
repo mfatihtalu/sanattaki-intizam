@@ -50,13 +50,18 @@ anahtar_kelimeler:
 konu: [gök ve gök cisimleri, nizam]
 
 tefsir_notlari:
-  - kaynak: Taberî, Câmiu'l-beyân
+  - kaynak: Risale-i Nur (e-Risale)
     not: null
-  - kaynak: Fahreddin er-Râzî, Mefâtîhu'l-gayb
-    not: null
+    metin_id: null
 
 # Risale-i Nur bu ayeti câzibe kanunuyla açıklar (Yirmibeşinci Söz, Otuzüçüncü Söz Yirmibirinci
-# Pencere): bağlantı baglantilar/kopruler.yaml içinde (tefsir_eder).
+# Pencere): tefsir notuna ve bağlantı aşamasında (K-040)
+# tefsir_eder bağlantısına girecek.
+
+# Maddi olgular (K-049): olgu sözlüğündeki kimlikler (olgular/olgular.yaml); olgu, hakikat ile yasa arasında köprüdür.
+olgular:
+  - {olgu: gunes, arapca: ['36:38:1'], ozellik: "Güneş yörüngesinde yürüyüp gider; bu, Azîz ve Alîm olanın takdiridir.", rol: dayanak, esma: [{isimler: [aziz, alim], meal: "güçlü ve bilgin olan", arapca: ['36:38:7-8']}]}
+  - {olgu: yorungeler, arapca: ['36:38:3-4'], ozellik: "Güneşin kendi yörüngesinde akması; Azîz ve Alîm olanın takdiri.", rol: dayanak, esma: [{isimler: [aziz, alim], meal: "güçlü ve bilgin olan", arapca: ['36:38:7-8']}]}
 
 kaynaklar: [quran_ai, diyanet_meali]
 
@@ -65,7 +70,7 @@ sorumlu: danisman
 son_guncelleme: '2026-12-08'
 
 dogrulama_notlari:
-  - Tefsir notları doldurulacak (en az iki tefsir).
+  - Risale tefsir notu doldurulacak; Risale ayete değinmiyorsa not bunu söyler (K-044).
   - >-
-    "li-müstekarrin lehâ" için tefsirlerdeki anlamlar (karar yeri, belirlenmiş süre, yörünge)
-    tefsir notlarında ayrıca yazılmalı; Diyanet meali "yörüngesinde" der.
+    "li-müstekarrin lehâ"nın Risale'deki açıklaması (Yirmibeşinci Söz, câzibe kanunu) tefsir
+    notuna yazılmalı; Diyanet meali "yörüngesinde" der (K-044).

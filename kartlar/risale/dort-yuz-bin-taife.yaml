@@ -53,6 +53,10 @@ yer:
   baski: e-Risale dijital metni (Risale-i Nur eklentisi)
   metin_id: sozler/33/pencere-03/c001
 
+# Aynı hakikatin öteki yerleri (K-045)
+yerler:
+  - {bolum: "Birinci Söz › Ondördüncü Lem'a'nın İkinci Makamı › Üçüncü Sır", metin_id: sozler/1/makam-02/sir-03/c030..c031}
+
 hakikat:
   aciklama: >-
     “Hadsiz bir kudret ve muhît bir ilim ve nihâyetsiz bir hikmet sâhibinden başka kimin haddi
@@ -62,6 +66,10 @@ hakikat:
 
 kavramlar: []
 
+# Maddi olgular (K-049): olgu sözlüğündeki kimlikler (olgular/olgular.yaml); olgu, hakikat ile yasa arasında köprüdür.
+olgular:
+  - {olgu: canli-turleri, metin_id: sozler/33/pencere-03/c001, ozellik: "Dört yüz bin türün her biri ayrı rızık, sûret, silah ve elbiseyle, hiçbiri şaşırılmadan beslenir ve yönetilir: Vâhid-i Ehad'in sikkesi.", rol: dayanak, esma: [{isimler: [vahid, ehad], ifade: "Vâhid-i Ehad", metin_id: sozler/33/pencere-03/c001}]}
+
 kaynaklar: [nursi_kulliyat, erisale]
 
 durum: taslak
@@ -70,4 +78,3 @@ son_guncelleme: '2026-12-08'
 
 dogrulama_notlari:
   - Veçheler, metnin saydığı altı idare yönüdür (ekip okuması; metin numaralamıyor).
-  - Sayfa numarası basılı bir baskıyla eşleştirilecek (yer.sayfa boş).

@@ -1,4 +1,4 @@
-"""Hadis (sunnah.com, K-024), Diyanet meali (K-025) ve ayet → mucize bağlantısı (K-026)."""
+"""Hadis (sunnah.com, K-024), Diyanet meali (K-025) ve ayet → hadis bağlantısı (K-026, K-047)."""
 from __future__ import annotations
 
 import io
@@ -27,8 +27,14 @@ def _ekle(yol: Path, metin: str) -> None:
     yol.write_text(yol.read_text(encoding="utf-8") + metin, encoding="utf-8")
 
 
-RIVAYET = ("\nrivayetler:\n  - eser: deneme\n    yer: deneme\n    sihhat: belirlenmedi\n"
-           "    degerlendiren: null\n    sunnah: '{ref}'\n")
+HADIS_KARTI = "kartlar/hadis/su.yaml"
+
+
+def _sunnah(ref: str):
+    def degistir(k: Path) -> None:
+        yol = k / HADIS_KARTI
+        yol.write_text(yol.read_text(encoding="utf-8") + f"sunnah: '{ref}'\n", encoding="utf-8")
+    return degistir
 
 
 class SunnahTesti(unittest.TestCase):
@@ -72,10 +78,10 @@ class SunnahTesti(unittest.TestCase):
             self.assertEqual(yol, "hadiths/refs")
             return {"count": 1, "missing": [], "data": [sentetik_hadis("bukhari", "1")]}
 
-        with gecici_depo(lambda k: _ekle(k / "kartlar/mucize/suleyman-ruzgar.yaml", RIVAYET.format(ref="bukhari:1"))):
+        with gecici_depo(_sunnah("bukhari:1")):
             r = dogrula.dogrula()
             self.assertEqual(r.hatalar, [])
-            self.assertEqual(r.hadis_eksik, [("bukhari:1", "mucize.suleyman-ruzgar")])
+            self.assertEqual(r.hadis_eksik, [("bukhari:1", "hadis.su")])
             with mock.patch.dict(os.environ, {"SUNNAH_API_KEY": "x"}), mock.patch.object(korpus, "sunnah_api", sahte), \
                     mock.patch.object(sys, "argv", ["hadis_al.py"]), redirect_stdout(io.StringIO()):
                 self.assertEqual(hadis_al.main(), 0)
@@ -85,7 +91,7 @@ class SunnahTesti(unittest.TestCase):
             self.assertEqual(dogrula.dogrula().hadis_eksik, [])
 
     def test_bilinmeyen_koleksiyon(self):
-        with gecici_depo(lambda k: _ekle(k / "kartlar/mucize/suleyman-ruzgar.yaml", RIVAYET.format(ref="boyleyok:1"))):
+        with gecici_depo(_sunnah("boyleyok:1")):
             hatalar = dogrula.dogrula().hatalar
         self.assertTrue(any("boyleyok" in h for h in hatalar), hatalar)
 
@@ -110,7 +116,7 @@ class MealTesti(unittest.TestCase):
 
 
 class AnlatirTesti(unittest.TestCase):
-    BAG = ("\n- kaynak: ayet.mulk.3-4\n  hedef: mucize.suleyman-ruzgar\n  tur: anlatir\n"
+    BAG = ("\n- kaynak: ayet.mulk.3-4\n  hedef: hadis.agaclar\n  tur: anlatir\n"
            "  kuran: {kuran}\n  dayanak: {dayanak}\n  guven: orta\n  onaylar: []\n")
 
     def test_ekip_yorumu_olmaz(self):

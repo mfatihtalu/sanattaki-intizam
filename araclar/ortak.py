@@ -21,10 +21,12 @@ BAGLANTI_DIZINI = KOK / "baglantilar"
 KAYNAKCA = KOK / "kaynaklar" / "kaynakca.bib"
 BAGLANTI_TURLERI = SEMA_DIZINI / "baglanti_turleri.yaml"
 KAVRAM_DIZINI = KOK / "kavramlar"
+OLGU_DIZINI = KOK / "olgular"         # olgu sözlüğü: manevi hakikat ile yasa arasında köprü (K-049)
+ESMA_DIZINI = KOK / "esmalar"         # Esmâ sözlüğü: olguların dayandığı isimler, temel katman (K-053)
 ADAY_KARARLARI = KOK / "adaylar" / "kararlar.yaml"
 CANLI_DIZINI = KOK / "gorseller" / "canli"   # yasa sayfalarının canlı görselleri (K-030)
 
-KART_TURLERI = ("yasa", "ayet", "mucize", "risale")
+KART_TURLERI = ("yasa", "ayet", "hadis", "risale")
 DURUM_SIRASI = {"taslak": 0, "incelemede": 1, "onayli": 2}
 
 
@@ -133,10 +135,42 @@ def baglantilari_yukle() -> tuple[list[tuple[Path, object]], list[str]]:
 
 def kavram_dosyalarini_yukle() -> tuple[list[tuple[Path, object]], list[str]]:
     """kavramlar/*.yaml dosyalarını ham hâliyle döndürür (şema doğrulaması dogrula.py'de)."""
+    return sozluk_dosyalarini_yukle(KAVRAM_DIZINI)
+
+
+def olgu_dosyalarini_yukle() -> tuple[list[tuple[Path, object]], list[str]]:
+    """olgular/*.yaml dosyalarını (olgu sözlüğü, K-049) ham hâliyle döndürür."""
+    return sozluk_dosyalarini_yukle(OLGU_DIZINI)
+
+
+# Cevşenü'l-Kebîr (K-054): her babın kapanış cümlesi ("sübhâneke … el-emân el-emân … ﴿n﴾");
+# bir cümlenin babı, kapanışı o cümleden önce gelmeyen ilk babdır.
+CEVSEN_ONEKI = "hizbu-envaril-hakaik/cevsen-ul-kebir/c"
+CEVSEN_BAB_SONLARI = (
+    3, 5, 7, 10, 12, 15, 17, 20, 22, 25, 27, 30, 32, 34, 36, 39, 41, 43, 45, 47, 49, 51, 54, 56, 58, 60, 63, 65, 67, 69,
+    71, 73, 75, 78, 80, 83, 85, 88, 90, 93, 95, 98, 100, 103, 105, 107, 109, 111, 113, 115, 118, 120, 123, 125, 127, 129,
+    132, 134, 137, 139, 142, 144, 147, 149, 151, 153, 156, 158, 160, 162, 165, 167, 169, 171, 173, 175, 177, 180, 182,
+    184, 186, 189, 191, 194, 196, 199, 201, 203, 205, 208, 210, 212, 214, 216, 218, 220, 223, 225, 227, 229)
+
+
+def cevsen_babi(metin_id: str) -> int | None:
+    """Cevşen cümle kimliğinin babı (1-100); Cevşen dışı ya da münâcâttan sonraki cümle için None."""
+    if not metin_id.startswith(CEVSEN_ONEKI):
+        return None
+    n = int(metin_id[len(CEVSEN_ONEKI):])
+    return next((i + 1 for i, son in enumerate(CEVSEN_BAB_SONLARI) if son >= n), None)
+
+
+def esma_dosyalarini_yukle() -> tuple[list[tuple[Path, object]], list[str]]:
+    """esmalar/*.yaml dosyalarını (Esmâ sözlüğü, K-053) ham hâliyle döndürür."""
+    return sozluk_dosyalarini_yukle(ESMA_DIZINI)
+
+
+def sozluk_dosyalarini_yukle(dizin: Path) -> tuple[list[tuple[Path, object]], list[str]]:
     dosyalar: list[tuple[Path, object]] = []
     hatalar: list[str] = []
-    if KAVRAM_DIZINI.exists():
-        for yol in sorted(list(KAVRAM_DIZINI.glob("*.yaml")) + list(KAVRAM_DIZINI.glob("*.yml"))):
+    if dizin.exists():
+        for yol in sorted(list(dizin.glob("*.yaml")) + list(dizin.glob("*.yml"))):
             try:
                 dosyalar.append((yol, yaml_oku(yol)))
             except yaml.YAMLError as e:
@@ -361,9 +395,41 @@ def hadis_metni_yukle(yol: Path | None = None) -> tuple[dict[str, dict] | None, 
 
 
 def hadis_atiflari(kart: "Kart") -> list[str]:
-    """Kartın andığı hadislerin sunnah.com kimlikleri (mucize kartının 'rivayetler[].sunnah')."""
-    return [r["sunnah"] for r in kart.veri.get("rivayetler") or []
-            if isinstance(r, dict) and isinstance(r.get("sunnah"), str)]
+    """Kartın andığı hadislerin sunnah.com kimlikleri (hadis kartının 'sunnah' alanı)."""
+    return [kart.veri["sunnah"]] if isinstance(kart.veri.get("sunnah"), str) else []
+
+
+
+def kart_olgu_atiflari(veri: dict) -> list[tuple[dict, dict | None]]:
+    """Kartın olgu atıfları (K-049): (atıf, veçhe) çiftleri; kart düzeyindekilerde veçhe None.
+    Hadis tema kartında ve derleme ayet kartında atıf veçhede de durabilir (yeri veçhenin yeridir)."""
+    sonuc = [(x, None) for x in veri.get("olgular") or [] if isinstance(x, dict)]
+    for vc in veri.get("vecheler") or []:
+        if isinstance(vc, dict):
+            sonuc += [(x, vc) for x in vc.get("olgular") or [] if isinstance(x, dict)]
+    return sonuc
+
+def derleme_mi(veri: dict) -> bool:
+    """Derleme ayet kartı mı (K-047, ör. ayet.mucizeler): ayetler veçhelerde, kartın kendi aralığı yok."""
+    return bool(veri.get("vecheler")) and not veri.get("sure")
+
+
+def ayet_parcalari(veri: dict) -> list[dict]:
+    """Ayet kartının ayet aralıkları; her biri {'sure': {...}, 'ayetler': {...}, 'vurgu': ...}.
+    Tekil kart kendisini, derleme kartı veçhelerinin 'ayet_yerleri'ni verir (K-047)."""
+    if derleme_mi(veri):
+        return [y for x in veri["vecheler"] for y in x.get("ayet_yerleri") or []]
+    return [veri]
+
+
+def parca_ayetleri(parca: dict) -> list[tuple[int, int]]:
+    """Bir ayet aralığının (sure, ayet) çiftleri; alanlar eksik ya da bozuksa boş."""
+    sure = (parca.get("sure") or {}).get("numara")
+    ay = parca.get("ayetler") or {}
+    bas, son = ay.get("baslangic"), ay.get("bitis")
+    if not all(isinstance(x, int) for x in (sure, bas, son)):
+        return []
+    return [(sure, a) for a in range(bas, son + 1)]
 
 
 def ayet_listesi(ayetler: list[tuple[int, int]]) -> str:
@@ -380,3 +446,39 @@ def ayet_listesi(ayetler: list[tuple[int, int]]) -> str:
         i += 1
     return ", ".join(parcalar)
 
+
+
+_SIRA_SAYI = {ad: i for i, ad in enumerate(
+    ["Birinci", "İkinci", "Üçüncü", "Dördüncü", "Beşinci", "Altıncı", "Yedinci", "Sekizinci", "Dokuzuncu",
+     "Onuncu", "Onbirinci", "Onikinci", "Onüçüncü", "Ondördüncü", "Onbeşinci", "Onaltıncı", "Onyedinci",
+     "Onsekizinci", "Ondokuzuncu", "Yirminci"], 1)}
+
+
+def yer_ozeti(bolumler: list[str]) -> str:
+    """Veçhe yerlerini kısa yazar (K-039): 'Birinci Misâl, İkinci Misâl, Dördüncü Misâl' → 'Misâl 1–2, 4'.
+    Sıra sayısıyla biten bölüm adları ('… Misâl', '… Hâdise') ön ekine göre toplanır; ötekiler bir kez yazılır."""
+    gruplar: dict[str, list[int]] = {}
+    sira: list[str] = []
+    for b in dict.fromkeys(bolumler):
+        m = re.fullmatch(r"(.*?)(\S+) (Misâl|Hâdise)", b)
+        if m and m.group(2) in _SIRA_SAYI:
+            anahtar = f"{m.group(1)}{m.group(3)}"
+            if anahtar not in gruplar:
+                gruplar[anahtar] = []
+                sira.append(anahtar)
+            gruplar[anahtar].append(_SIRA_SAYI[m.group(2)])
+        else:
+            sira.append(b)
+    parca = []
+    for s in sira:
+        if s not in gruplar:
+            parca.append(s)
+            continue
+        say = sorted(set(gruplar[s]))
+        araliklar, bas = [], say[0]
+        for onceki, x in zip(say, say[1:] + [None]):
+            if x != onceki + 1:
+                araliklar.append(str(bas) if bas == onceki else f"{bas}–{onceki}")
+                bas = x
+        parca.append(f"{s} {', '.join(araliklar)}")
+    return ", ".join(parca)

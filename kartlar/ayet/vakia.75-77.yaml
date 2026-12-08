@@ -41,12 +41,13 @@ anahtar_kelimeler:
 konu: [kasem, gök ve gök cisimleri, kitap ve yazı]
 
 tefsir_notlari:
-  - kaynak: Taberî, Câmiu'l-beyân
+  - kaynak: Risale-i Nur (e-Risale)
     not: null
-  - kaynak: Fahreddin er-Râzî, Mefâtîhu'l-gayb
-    not: null
-  - kaynak: Elmalılı Hamdi Yazır, Hak Dini Kur'an Dili
-    not: null
+    metin_id: null
+
+# Maddi olgular (K-049): olgu sözlüğündeki kimlikler (olgular/olgular.yaml); olgu, hakikat ile yasa arasında köprüdür.
+olgular:
+  - {olgu: yildizlar, arapca: ['56:75:3-4'], ozellik: "Yıldızların yerleri; bunun büyük bir yemin olduğu söylenir.", rol: dayanak, esma_notu: isim bağlamda anılmıyor}
 
 kaynaklar: [quran_ai, diyanet_meali]
 
@@ -55,9 +56,9 @@ sorumlu: danisman
 son_guncelleme: '2026-12-07'
 
 dogrulama_notlari:
-  - Tefsir notları doldurulacak (en az iki tefsir).
-  - '''Lâ uksimu''daki ''lâ''nın te''kid mi, red mi olduğu tefsirlerden kontrol edilecek.'
-  - Yemin edilenlerin anlamları (anahtar kelimeler) tefsirlerle karşılaştırılacak.
+  - Risale tefsir notu doldurulacak; Risale ayete değinmiyorsa not bunu söyler (K-044).
+  - '''Lâ uksimu''daki ''lâ''nın te''kid mi, red mi olduğu Risale''de anılıyorsa ondan kontrol edilecek (K-044).'
+  - Yemin edilenlerin anlamları (anahtar kelimeler) Risale'de anılıyorsa onunla karşılaştırılacak (K-044).
   - >-
-    'Nücûm'un yıldızlar ya da Kur'an'ın parça parça inişi olarak yorumları tefsirlerden kontrol
-    edilecek.
+    'Nücûm'un yıldızlar ya da Kur'an'ın parça parça inişi olarak yorumları Risale'de anılıyorsa ondan kontrol
+    edilecek (K-044).

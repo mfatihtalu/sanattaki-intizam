@@ -1,14 +1,18 @@
-# Bağlantı önerileri: Kur'an, mucize, Risale ve yasalar · 2026-12-08
+# Bağlantı önerileri: Kur'an, hadis, Risale ve yasalar · 2026-12-08
 
 Sistem incelemesinin (K-037) ikinci adımı. 65 kartın hepsi okundu. Ayet kartlarındaki ayetlerin Risale-i
 Nur'da nerede anıldığı eklentiyle tarandı (`find_ayah`); bulunan yerler bağlamında okundu ve aşağıdaki
 her alıntı eklentinin `cite` aracıyla birebir denetlendi. Yasa ile yasa dışı kart arasındaki her
 bağlantı iki hakem onayı bekler (K-006).
 
+**Not (K-050):** Lokmân 28 ayet kartı silindi; A1 ve A2 ancak kart yeniden açılırsa kurulabilir. İtaat sırrı kartı duruyor.
+
 **Durum (2026-12-08):** Danışmanın kararıyla A ve B'deki 16 bağlantı, gereken üç ayet kartı ve beş
 Risale kartıyla birlikte eklendi: `baglantilar/kopruler.yaml`. A8'in Risale kartının kimliği
 `risale.dort-yuz-bin-taife` oldu. C (yeni yasa kartları) ve D (yasa–yasa, öğrencinin gözden
 geçirmesi) bekliyor.
+
+**Güncelleme (K-040, 2026-12-08):** Bütün bağlantılar Faz 2'ye kadar kaldırıldı; önce Maddi ve Manevi kartlar tamamlanacak. A ve B'nin eklenmiş hâli `37de226` commit'indeki `baglantilar/kopruler.yaml` dosyasında duruyor; Faz 2'de oradan geri alınabilir. Kartlar (üç ayet, beş Risale) yerinde kaldı.
 
 - **Metnin kendisinin kurduğu** (`kaynak_metin`): Risale metni ilişkiyi açıkça söylüyor; okundu.
 - **Ekip yorumu** (`ekip_yorumu`): ilişkiyi biz öneriyoruz; gerekçesi yazılı.
@@ -111,8 +115,9 @@ Kudret sırlarının temsilleri fiziksel olgular; ama tam karşılıkları olan 
 | C3 | `risale.seffafiyet-sirri` → `yasa.yansima-yasasi` | `temsil_olarak_kullanir` | `kaynak_metin` | yüksek | Güneşin aksi her damlada ve her cam parçasında tam olarak görünür. Aynı temsil `yasa.snell-yasasi` ile de bağlanabilir (orta). |
 | C4 | `risale.mukabele-sirri` → `yasa.yansima-yasasi` | `temsil_olarak_kullanir` | `kaynak_metin` | yüksek | Merkezdeki mum, çevredeki her aynada eksiksiz görünür. |
 | C5 | `risale.nuraniyet-sirri` → `yasa.maxwell-denklemleri` | `temsil_olarak_kullanir` | `kaynak_metin` | orta | Temsil güneş ışığı; ışığın yasası Maxwell denklemleri. Daha dar bir hedef (ışığın yayılması) kartı açılırsa ona bağlanmalı. |
-| C6 | `mucize.suleyman-ruzgar` → `yasa.aerodinamik-kaldirma` (Bernoulli) | `ufuk_gosterir` | `kaynak_metin` | yüksek | Havacılık ufkunu 20. Söz kendisi kuruyor; şema bu örneği kendisi veriyor (K-010). |
 | C7 | `yasa.genetik-kod` → `risale.tohumlardaki-intizam` | `ornekler` | `ekip_yorumu` | orta | Kartın temsil alıntısında metin tohumları canlıların "programlarının kutucukları" diye anıyor. |
+
+C6, teknoloji ufku ve ona bağlı bağlantı türü kaldırıldığı için çıkarıldı (K-047).
 
 ## D. Yasa–yasa (öğrencinin gözden geçirmesi için)
 
@@ -141,9 +146,8 @@ Alanlar arası keşfin çalışması için gereken ortak düğümler. Kartlara b
 
 ## Önermediklerim
 
-- **Ağaç mucizeleri ↔ yasalar.** Ufukları mühendisliğe işaret ediyor (robotik, algılayıcılar, akıllı
-  malzeme); karşılık gelen temel bir yasa kartı yok. Hepsini `adeti_asar` ile eylemsizliğe bağlamak bilgi
-  katmaz.
+- **Ağaçlar (hadis kartı) ↔ yasalar.** Karşılık gelen temel bir yasa kartı yok; hepsini `adeti_asar` ile
+  eylemsizliğe bağlamak bilgi katmaz.
 - **Lem'alar'daki esîr (ether) pasajı.** Dönemin fiziğidir; yasa kartına bağlanmadı.
 - **`yasa.larmor` → `ayet.mulk.3-4` (mevcut, düşük güven).** Silinmesin (kural), ama A8 ile Mülk 3-4'e
   metnin kendi köprüsü kurulursa bu bağ ikincil kalır.

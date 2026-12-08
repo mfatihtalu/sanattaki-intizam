@@ -1,0 +1,65 @@
+id: hadis.agaclar
+tur: hadis
+
+ad:
+  tr: Ağaçlar
+  en: Trees
+
+oz:
+  tr: Ağaçlar Resûl-i Ekrem'in emrini insanlar gibi dinledi; yerinden çıkıp geldi, konuştu, ayrılığına ağladı.
+  en: Trees heeded the Noble Messenger's command as people do; they came, spoke and wept at his absence.
+
+risale_yeri:
+  eser: Mektubat
+  bolum: Ondokuzuncu Mektûb › Mu'cizât-ı Ahmediye › Dokuzuncu ve Onuncu İşâret
+  metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/c001..c007
+
+vecheler:
+  - id: emre-uyup-hareket-etmesi
+    ad: Emre uyup hareket etmesi
+    oz:
+      tr: Yerinden çıkıp geldi, birleşip perde oldu, ikiye ayrılıp yol verdi.
+      en: It left its place and came, joined to form a screen, and split to make way.
+    yerler:
+      - {bolum: Birinci Misâl, metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-01/c001..c007}
+      - {bolum: İkinci Misâl, metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-02/c001..c021}
+      - {bolum: Üçüncü Misâl, metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-03/c001..c015}
+      - {bolum: Dördüncü Misâl, metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-04/c001..c010}
+      - {bolum: Beşinci Misâl, metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-05/c001..c005}
+      - {bolum: Altıncı Misâl, metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-06/c001..c003}
+      - {bolum: Yedinci Misâl, metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-07/c001..c005}
+      - {bolum: Sekizinci Misâl, metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-08/c001..c011}
+    olgular: [{olgu: agaclarin-hareketi, ozellik: "Ağaç kökleriyle yerinde durur; burada yerinden çıkıp geldi, Hak'tan izin isteyip selâm verdi, ikiye ayrılıp yol verdi.", rol: dayanak, esma: [{isimler: [hak], ifade: "Cenâb‑ı Hak’tan istedi", metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-06/c003}, {isimler: [celil], ifade: "Zât-ı Zülcelâl’e kasem ederim", metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-04/c009}]}]
+  - id: konusmasi
+    ad: Konuşması
+    oz:
+      tr: Şehâdet etti, selâm verdi, cinlerin gelişini haber verdi.
+      en: It bore witness, gave greeting, and announced the coming of the jinn.
+    yerler:
+      - {bolum: İkinci Misâl, metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-02/c001..c021}
+      - {bolum: Altıncı Misâl, metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-06/c001..c003}
+      - {bolum: Yedinci Misâl, metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-07/c001..c005}
+    olgular: [{olgu: ses, ozellik: "Ağaçtan konuşma sesi çıkmaz; burada şehâdet etti, selâm verdi.", rol: dayanak, esma: [{isimler: [hak], ifade: "Cenâb‑ı Hak’tan istedi", metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-06/c003}]}]
+
+  - id: diregin-aglamasi
+    ad: Kuru direğin ağlaması
+    oz:
+      tr: Minbere geçince dayandığı kuru hurma direği inleyerek ağladı; eli değince sustu.
+      en: When he moved to the pulpit, the dry palm trunk he leaned on wept aloud until he touched it.
+    yerler:
+      - {bolum: Onuncu İşâret, metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-10/c001..c020}
+    olgular: [{olgu: ses, ozellik: "Kuru direk ses çıkarmaz; burada zikr-i İlâhî'den ayrıldığı için inleyerek ağladı, eli değince sustu.", rol: dayanak, esma: [{isimler: [allah], ifade: "zikr‑i İlâhî’nin", metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-10/c021}]}]
+
+kavramlar: [canlilar]
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-08'
+
+dogrulama_notlari:
+  - >-
+    Veçhelere bölüş ekip okumasıdır: İşâret bu hâdiseleri "ağaçların insanlar gibi emrini dinlemeleri ve
+    yerinden kalkıp yanına geldikleridir" diye tanımlar (isaret-09/c001); misaller çeşitlerine göre
+    toplandı (K-038).

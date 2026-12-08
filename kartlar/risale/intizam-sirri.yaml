@@ -40,6 +40,10 @@ hakikat:
 
 kavramlar: [nizam]
 
+# Maddi olgular (K-049): olgu sözlüğündeki kimlikler (olgular/olgular.yaml); olgu, hakikat ile yasa arasında köprüdür.
+olgular:
+  - {olgu: kucuk-kuvvetle-gemi, metin_id: sozler/10/hatime/c012, ozellik: "Düzen sayesinde bir çocuk parmağıyla oyuncak gemiyi çevirdiği gibi kocaman bir zırhlıyı da çevirir; Kadîr-i Mutlak'a nisbeten az ile çok müsâvîdir.", rol: dayanak, esma: [{isimler: [kadir], ifade: "Kadîr‑i Mutlak", metin_id: sozler/10/hatime/c019}]}
+
 kaynaklar: [nursi_kulliyat, erisale]
 
 durum: taslak
@@ -55,5 +59,3 @@ dogrulama_notlari:
     mukàbele, muvâzene, intizam, tecerrüd, itâat; Onuncu Söz Hâtimesi nurâniyet, şeffâfiyet,
     intizam, imtisal, muvâzene; Yirminci Mektup nurâniyet, şeffâfiyet, mukàbele, muvâzene,
     intizam, itâat sayıyor.
-  - >-
-    Sayfa numarası basılı bir baskıyla eşleştirilecek (yer.sayfa boş).

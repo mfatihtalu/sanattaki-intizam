@@ -47,6 +47,10 @@ hakikat:
 
 kavramlar: []
 
+# Maddi olgular (K-049): olgu sözlüğündeki kimlikler (olgular/olgular.yaml); olgu, hakikat ile yasa arasında köprüdür.
+olgular:
+  - {olgu: gezegenler, metin_id: mektubat/3/c008, ozellik: "Seyyâreler güneşin dairesinden çıkıp sabit yıldızlar dairesine girer, gökte yeni yeni nakışlar gösterir; Rubûbiyet'in haşmetini ve Ulûhiyet'in saltanatını gösterir.", rol: dayanak, esma: [{isimler: [rabb, allah], ifade: "haşmet-i Rubûbiyet’ini ve şa'şaa-i saltanat-ı Ulûhiyet’ini", metin_id: mektubat/3/c013}]}
+
 kaynaklar: [nursi_kulliyat, erisale]
 
 durum: taslak
@@ -56,4 +60,3 @@ son_guncelleme: '2026-12-08'
 dogrulama_notlari:
   - >-
     Mektûb aynı yerde Kamer'i ve Yâsîn 39'u da anlatır (c016-c019); o ayetin kartı yok.
-  - Sayfa numarası basılı bir baskıyla eşleştirilecek (yer.sayfa boş).

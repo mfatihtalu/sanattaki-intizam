@@ -1,5 +1,7 @@
-# Yeni Risale kanun/sır/düstur kartı şablonu
+# Yeni Risale hakikat/sır/düstur/kanun kartı şablonu
 # Kopyalayın: kartlar/risale/<ad>.yaml
+# Kart birimi hakikattir (K-045): aynı hakikati anlatan yerler tek kartta toplanır; yeni yer bulununca
+# yeni kart açmak yerine 'yerler'e eklenir. Öz tek ve kısa cümle.
 id: risale.ornek-ad
 tur: risale
 
@@ -10,26 +12,38 @@ oz:
   tr: ''
   en: ''
 
-kategori: ''            # kainat_kanunu, kudret_sirri, ictimai_dustur, diger
+kategori: ''            # iman_hakikati, kainat_kanunu, kudret_sirri, ictimai_dustur, diger
 
 orijinal_ifade: null    # metinden kısa, birebir alıntı
 
-vecheler: []            # isteğe bağlı (K-032): metnin saydığı veçheler, metindeki sırayla; her biri
+vecheler: []            # isteğe bağlı (K-032): hakikatin veçheleri, metindeki sırayla; her biri
                         #   - id: mizan                # kart içinde tekil kısa kimlik
                         #     ad: mîzan                # metnin kendi kelimesiyle
-                        #     metin: '...'             # orijinal_ifade'den birebir parça
+                        #     metin: '...'             # birebir parça (orijinal_ifade'den ya da kendi cümlesinden)
+                        #     metin_id: null           # başka cümledense o cümlenin kimliği
 
 yer:
   eser: null
   bolum: null
-  sayfa: null
-  baski: null           # sayfa numarası baskıya göre değişir
-  metin_id: null        # Risale-i Nur eklentisinin cümle kimliği, ör. sozler/29/.../c011
+  metin_id: null        # Risale-i Nur eklentisinin cümle kimliği, ör. sozler/29/.../c011 (yer bilgisi budur, K-043)
+
+yerler: []             # aynı hakikatin öteki yerleri (K-045): - {bolum: '...', metin_id: ...}
+
+kuran_atiflari: []     # metnin bu hakikati anlatırken andığı ayetler: - {sure: 1, ayet: '1', metin_id: ...}
 
 temsil:                 # fiziksel örnek; yoksa bu bloğu silin
   aciklama: ''
   dayanak: kaynak_metin # kaynak_metin veya ekip_ozeti
   metin_id: null
+
+olgular: []            # metnin vurguladığı maddi olgular (K-049): olgular/olgular.yaml'daki kimlik ve cümle kimliği;
+                       # özellik: metnin olguda vurguladığı özellik; rol: dayanak | ornek (K-051)
+                       # Zorunlu (K-057): ozellik, rol ve Esmâ (isim ya da not, yalnız biri). Esmâ (K-053): bağlamda (cümle → paragraf → bölüm) anılan isim:
+                       #   esma: [{isimler: [kadir, celil], ifade: 'Kadîr‑i Zülcelâl', metin_id: ...}]
+                       #   ya da esma_notu: isim bağlamda anılmıyor
+                       #   - {olgu: koklerin-tasi-delmesi, metin_id: ..., ozellik: '...', rol: dayanak}
+                       # Kart yalnız dayanak olgusu olan hakikate açılır; olgu yalnız örnekse kart açma,
+                       # yeri olgu sözlüğünde 'yerler'e yaz (sözlükte yoksa önce oraya ekle).
 
 hakikat:
   aciklama: ''

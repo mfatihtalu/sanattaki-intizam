@@ -24,6 +24,7 @@ _ARALIK = re.compile(r"^(\d+):(\d+)(?:-(\d+))?$")
 
 
 def _aralik(k: ortak.Kart) -> tuple[int, int, int]:
+    # Derleme kartının (K-047) kendi aralığı yok; ayeti veçhesinden elle çıkarılır
     a = k.veri.get("ayetler") or {}
     return (k.veri.get("sure") or {}).get("numara"), a.get("baslangic", 0), a.get("bitis", -1)
 

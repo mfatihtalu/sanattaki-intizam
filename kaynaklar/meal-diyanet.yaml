@@ -5,7 +5,7 @@
 # mealin tamamı depoya konmaz ve yayımlanmaz.
 #
 # Bu baskı birbirine bağlı ayetleri tek cümleyle çevirir ve aynı cümleyi gruptaki her ayete yazar
-# (ör. 37:1-4). Ayetler burada da tek tek tutulur; aynı metin YAML çapası (&) ve takma adıyla (*)
+# (ör. 52:1-8). Ayetler burada da tek tek tutulur; aynı metin YAML çapası (&) ve takma adıyla (*)
 # tekrar edilir. Bir aralık gösterilirken art arda gelen aynı metin bir kez yazılır.
 #
 # Eksik ayet: python araclar/dogrula.py fetch_translation'a verilecek biçimde listeler.
@@ -19,13 +19,9 @@ alinma_tarihi: '2026-12-07'
 
 ayetler:
   '7:185': "Göklerin ve yerin hükümranlığını, Allah'ın yarattığı her şeyi ve ecellerinin yaklaşmış olması ihtimalini düşünmüyorlar mı? Bundan sonra hangi söze inanacaklar?"
-  '31:28': "Ey insanlar! Sizin yaratılmanız ve tekrar dirilmeniz tek bir nefsin yaratılması ve tekrar diriltilmesi gibidir. Şüphesiz Allah işitendir, görendir."
   '32:27': "Kuru yerlere suyu gönderip onunla hayvanlarının ve kendilerinin yedikleri ekinleri çıkardığımızı görmezler mi? Görmüyorlar mı?"
+  '34:12': "Gündüz estiğinde bir aylık mesafeye gidip, akşam da bir aylık mesafeden gelen rüzgarı Süleyman'ın buyruğu altına verdik. Onun için su gibi erimiş bakır akıttık. Rabbinin izniyle, yanında iş gören cinleri onun buyruğu altına verdik ki, bunlar içinde buyruğumuzdan çıkan olursa ona alevli ateşin azabını tattırırdık."
   '36:38': "Güneş de yörüngesinde yürüyüp gitmektedir. Bu, güçlü ve bilgin olan Allah'ın kanunudur."
-  '37:1': &s37 "Sıra Sıra duran ve önlerindekini sürdükçe süren ve Allah'ı andıkça anan meleklere and olsun ki, sizin Tanrınız birdir; göklerin, yerin ve ikisi arasında bulunanların -doğuların da- Rabbidir."
-  '37:2': *s37
-  '37:3': *s37
-  '37:4': *s37
   '50:6': "Onlar, üstlerindeki göğü nasıl yapmışız, süslemişizdir bir bakmazlar mı? Onda hiçbir çatlak da yoktur."
   '51:1': &s51a "Esip savuran rüzgarlara, yağmur yüklü bulutlara, kolayca süzülen gemiler ve işleri yöneten meleklere and olsun ki, size söz verilen kıyametin kopması şüphesiz gerçektir. Ödeşme günü gelecektir."
   '51:2': *s51a
@@ -56,24 +52,10 @@ ayetler:
   '56:77': "Doğrusu bu Kitap, sadece arınmış olanların dokunabileceği, saklı bir Kitap'da mevcutken Alemlerin Rabbi tarafından indirilmiş olan Kuranı Kerim'dir."
   '67:3': "Gökleri yedi kat üzerine yaratan O'dur. Rahman'ın bu yaratmasında bir düzensizlik bulamazsın. Gözünü bir çevir bak, bir çatlak görebilir misin?"
   '67:4': "Bir aksaklık bulmak için gözünü tekrar tekrar çevir bak; ama göz umduğunu bulamayıp bitkin ve yorgun düşer."
-  '68:1': &s68 "Nun; kalem ve onunla yazılanlara and olsun ki, sen Rabbinin nimetine uğramış bir kimsesin, deli (cinlenmiş) değilsin."
-  '68:2': *s68
   '74:32': &s74 "Hayır, hayır öğüt almazlar. Aya, dönüp gelen geceye, ağarmakta olan sabaha and olsun ki, içinizden öne geçmek veya geri kalmak isteyen kimseye, insanoğlunu uyarıcı olarak anlatılan cehennem büyük olaylardan biridir."
   '74:33': *s74
   '74:34': *s74
   '74:35': *s74
-  '77:1': &s77 "Birbiri ardından gönderilenlere ve görevlerine koştukça koşanlara, Allah'ın buyruklarını yaydıkça yayanlara ve hak ile batılın arasını ayırdıkça ayıranlara, kötülüğü önlemek veya uyarmak için vahiy getiren meleklere and olsun ki, size söz verilen kıyamet şüphesiz kopacaktır."
-  '77:2': *s77
-  '77:3': *s77
-  '77:4': *s77
-  '77:5': *s77
-  '77:6': *s77
-  '77:7': *s77
-  '79:1': "Canları boğarcasına şiddetle çekip alanlara and olsun,"
-  '79:2': "Canları kolaylıkla alanlara and olsun,"
-  '79:3': "Yüzüp yüzüp gidenlere and olsun,"
-  '79:4': &s79 "Yarıştıkça yarışan ve işleri yöneten meleklere and olsun"
-  '79:5': *s79
   '81:15': &s81 "Gündüz sinip geceleri gözüken gezegenlere and olsun;"
   '81:16': *s81
   '81:17': "Kararmaya başlayan geceye and olsun;"
@@ -138,3 +120,5 @@ ayetler:
   '103:1': "İkindi vaktine (Asra; çağa) and olsun ki,"
   '103:2': "İnsan hiç şüphesiz hüsran içindedir."
   '103:3': "Ancak inanıp yararlı iş işleyenler, birbirlerine gerçeği tavsiye edenler ve sabırlı olmayı tavsiye edenler bunun dışındadır."
+  '1:1': "Rahman ve Rahim olan Allah'ın adıyla:"
+  '30:22': "Gökleri ve yeri yaratması, dillerinizin ve renklerinizin değişik olması, O'nun varlığının belgelerindendir. Doğrusu bunlarda, bilenler için dersler vardır."

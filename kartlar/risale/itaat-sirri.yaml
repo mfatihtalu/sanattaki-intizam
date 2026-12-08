@@ -68,6 +68,10 @@ hakikat:
   dayanak: kaynak_metin
   metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-06/c012
 
+# Maddi olgular (K-049): olgu sözlüğündeki kimlikler (olgular/olgular.yaml); olgu, hakikat ile yasa arasında köprüdür.
+olgular:
+  - {olgu: suyun-donarken-genlesmesi, metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-06/c013, ozellik: "Latîf su donma emrini alınca demiri parçalar; Hakk'ın tekvînî emirlerine itaatin kuvveti.", rol: dayanak, esma: [{isimler: [hak], ifade: "Cenâb-ı Hakk’ın evâmir-i tekvîniyesinin", metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-06/c008}]}
+
 kaynaklar: [nursi_kulliyat, erisale]
 
 durum: taslak
@@ -78,4 +82,3 @@ dogrulama_notlari:
   - >-
     Sırrın adı eserlere göre değişiyor: Yirmidokuzuncu Söz, Nokta ve Yirminci Mektup "itâat",
     Onuncu Söz Hâtimesi ve Yirmi Dokuzuncu Lem'a "imtisal" diyor (K-015).
-  - Sayfa numarası basılı bir baskıyla eşleştirilecek (yer.sayfa boş).

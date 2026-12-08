@@ -15,7 +15,7 @@ Derlenenler (şema: araclar/vt_sema.sql):
     iskeleti üzerinde tam metin arama, varsa kelime/kök tablosu (Quranic Arabic Corpus).
   * Çapraz denetim: quran.ai önbelleğindeki her ayet, Tanzil metniyle harf iskeletinde
     karşılaştırılır (iki bağımsız kaynak).
-  * Bilgi çizgesi: kartlar ve kavramlar (düğüm), bağlantılar (kenar), kavram ve ayet bağları.
+  * Bilgi çizgesi: kartlar, kavramlar ve olgular (düğüm), bağlantılar (kenar), kavram, olgu ve ayet bağları.
   * Keşif katmanı: yöntemlerin önerdiği bağlantı adayları ve inceleme durumları.
 """
 from __future__ import annotations
@@ -227,6 +227,46 @@ def cizgeyi_yukle(db: sqlite3.Connection, rapor, c: cizge_mod.Cizge) -> None:
             kv.get("durum"), None, ortak.goreli(rapor.kavram_dosyasi[kid]), _json(kv)))
         db.execute("INSERT INTO dugum_ara VALUES (?,?,?)",
                    (f"kavram.{kid}", "kavram", " ".join(filter(None, [kv["ad"].get("tr"), kv.get("tanim")]))))
+    for oid, o in c.olgular.items():
+        db.execute("INSERT INTO dugum VALUES (?,?,?,?,?,?,?,?,?,?)", (
+            f"olgu.{oid}", "olgu", o["ad"].get("tr"), o["ad"].get("en"), o.get("tanim"), None,
+            o.get("durum"), None, ortak.goreli(rapor.olgu_dosyasi[oid]), _json(o)))
+        db.execute("INSERT INTO dugum_ara VALUES (?,?,?)",
+                   (f"olgu.{oid}", "olgu", " ".join(filter(None, [o["ad"].get("tr"), o.get("tanim")]))))
+    for eid, x in c.esmalar.items():   # Esmâ: temel katman (K-053)
+        db.execute("INSERT INTO dugum VALUES (?,?,?,?,?,?,?,?,?,?)", (
+            f"esma.{eid}", "esma", x["ad"].get("tr"), x["ad"].get("en"), None, None,
+            x.get("durum"), None, ortak.goreli(rapor.esma_dosyasi[eid]), _json(x)))
+        db.execute("INSERT INTO dugum_ara VALUES (?,?,?)",
+                   (f"esma.{eid}", "esma", " ".join(filter(None, [x["ad"].get("tr"), x["ad"].get("en")]))))
+        db.executemany("INSERT INTO esma_fen VALUES (?,?,?,?)",
+                       [(f"esma.{eid}", f["ad"], f["ifade"], f["metin_id"]) for f in x.get("fen") or []])
+        if x.get("cevsen"):   # Cevşen'deki yeri (K-054)
+            y = x["cevsen"]
+            db.execute("INSERT INTO esma_cevsen VALUES (?,?,?,?,?)", (f"esma.{eid}", None, y["bab"], y["metin_id"], y["ifade"]))
+
+    def esma_yaz(olgu: str, kart: str | None, vech: str | None, yer: str | None, atif: dict) -> None:
+        for e in atif.get("esma") or []:
+            kaynak = e.get("metin_id") or ", ".join(e.get("arapca") or [])
+            db.executemany("INSERT INTO esma_atif VALUES (?,?,?,?,?,?,?)",
+                           [(f"esma.{i}", f"olgu.{olgu}", kart, vech, yer, e.get("ifade") or e.get("meal"), kaynak)
+                            for i in e["isimler"] if i in c.esmalar])
+
+    for kid, liste in c.kart_olgu.items():
+        db.executemany("INSERT INTO dugum_olgu VALUES (?,?,?,?,?,?,?)",
+                       [(kid, f"olgu.{o}", vc, x.get("metin_id"), x.get("ozellik"), x.get("rol"), x.get("esma_notu"))
+                        for o, vc, x in liste])
+        for o, vc, x in liste:
+            esma_yaz(o, kid, vc, x.get("metin_id"), x)
+    for oid, o in c.olgular.items():   # kart açılmayan Risale yerleri (K-051)
+        db.executemany("INSERT INTO olgu_yer VALUES (?,?,?,?,?)",
+                       [(f"olgu.{oid}", y["bolum"], y["metin_id"], y["ozellik"], y.get("esma_notu"))
+                        for y in o.get("yerler") or []])
+        for y in o.get("yerler") or []:
+            esma_yaz(oid, None, None, y["metin_id"], y)
+        db.executemany("INSERT INTO esma_cevsen VALUES (?,?,?,?,?)",   # Cevşen'in olguyu andığı ifade (K-054)
+                       [(f"esma.{i}", f"olgu.{oid}", cv["bab"], cv["metin_id"], cv["ifade"])
+                        for cv in o.get("cevsen") or [] for i in cv["isimler"] if i in c.esmalar])
     for kid, kv in c.kavramlar.items():
         db.executemany("INSERT INTO kavram_ust VALUES (?,?)",
                        [(f"kavram.{kid}", f"kavram.{u}") for u in kv.get("ust") or []])
@@ -237,7 +277,7 @@ def cizgeyi_yukle(db: sqlite3.Connection, rapor, c: cizge_mod.Cizge) -> None:
         db.executemany("INSERT OR IGNORE INTO dugum_ayet VALUES (?,?,?,?)", [(kid, *x) for x in liste])
     for kid, refs in c.kart_hadis.items():
         db.executemany("INSERT OR IGNORE INTO dugum_hadis VALUES (?,?,?,?)",
-                       [(kid, *r.split(":", 1), "rivayet") for r in refs])
+                       [(kid, *r.split(":", 1), "kart") for r in refs])
     for ad, t in c.turler.items():
         db.execute("INSERT INTO baglanti_turu VALUES (?,?,?,?,?,?)", (
             ad, " ".join(str(t.get("aciklama", "")).split()), _json(t.get("kaynak_turleri", [])),
@@ -310,7 +350,9 @@ def _derle(db: sqlite3.Connection, gecici: Path, rapor, args) -> int:
     c = cizge_mod.cizge_kur(rapor)
     cizgeyi_yukle(db, rapor, c)
     print(f"  ✓ {len(c.kartlar)} kart, {len(c.kavramlar)} kavram, {len(c.baglantilar)} bağlantı, "
-          f"{sum(len(v) for v in c.kart_kavram.values())} kavram bağı")
+          f"{sum(len(v) for v in c.kart_kavram.values())} kavram bağı, {len(c.olgular)} olgu, "
+          f"{sum(len(v) for v in c.kart_olgu.values())} olgu atfı, "
+          f"{sum(len(o.get('yerler') or []) for o in c.olgular.values())} olgu yeri, {len(c.esmalar)} isim")
 
     print("Keşif katmanı")
     adaylar = kesif.adaylari_uret(c)

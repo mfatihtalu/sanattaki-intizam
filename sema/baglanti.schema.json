@@ -6,8 +6,8 @@
   "items": {
     "type": "object",
     "properties": {
-      "kaynak": { "type": "string", "pattern": "^(yasa|ayet|mucize|risale)\\." },
-      "hedef": { "type": "string", "pattern": "^(yasa|ayet|mucize|risale)\\." },
+      "kaynak": { "type": "string", "pattern": "^(yasa|ayet|hadis|risale)\\." },
+      "hedef": { "type": "string", "pattern": "^(yasa|ayet|hadis|risale)\\." },
       "tur": { "type": "string" },
       "kuran": {
         "enum": ["kaynak_metin", "klasik_tefsir", "ekip_yorumu"],

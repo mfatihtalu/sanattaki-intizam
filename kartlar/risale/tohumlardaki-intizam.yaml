@@ -119,6 +119,10 @@ hakikat:
 # nizâm, ilim ve canlıların tohumları metinde açıkça geçer.
 kavramlar: [nizam, bilgi, canlilar]
 
+# Maddi olgular (K-049): olgu sözlüğündeki kimlikler (olgular/olgular.yaml); olgu, hakikat ile yasa arasında köprüdür.
+olgular:
+  - {olgu: tohumun-agaci-tasimasi, metin_id: sualar/15/makam-02/dort-kudsi-kelime-i-miraciye/ikinci-kudsi-kelime-i-miraciye/c003, ozellik: "Tohum ve çekirdekler bütün canlıların mukadderat ve programlarının kutucuklarıdır; Allâmü'l-Guyûb Hâlık'ın ilmini gösterir.", rol: dayanak, esma: [{isimler: [alim, halik], ifade: "Allâmü'l-Guyûb Hàlık’ını", metin_id: sualar/15/makam-02/dort-kudsi-kelime-i-miraciye/ikinci-kudsi-kelime-i-miraciye/c003}]}
+
 kaynaklar: [nursi_kulliyat, erisale]
 
 durum: taslak
@@ -130,4 +134,3 @@ dogrulama_notlari:
     Metin "on beş dil" diyor ama veçheleri numaralamıyor; 'vecheler' alanındaki on beşe bölüş ekip
     okumasıdır. Hangi ifadelerin birer veçhe sayıldığı (ör. "temyiz ve terbiye ve fârika alâmetleri" ile
     "kesret ve sür'at ve vüs'at" birer mi, üçer mi) metinle birlikte teyit edilecek.
-  - Sayfa numarası basılı bir baskıyla eşleştirilecek (yer.sayfa boş).

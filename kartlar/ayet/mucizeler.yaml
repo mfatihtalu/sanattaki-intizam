@@ -1,0 +1,58 @@
+id: ayet.mucizeler
+tur: ayet
+
+# Derleme kartı (K-047): Kur'an'ın andığı peygamber mucizeleri bir başlıkta; her veçhe kendi ayetleri
+# ve Risale tefsir notuyla. Risale bu ayetleri Yirminci Söz'ün İkinci Makamı'nda açıklar.
+ad:
+  tr: Mucizeler
+  en: Miracles
+
+oz:
+  tr: >-
+    Kur'an'ın andığı peygamber mucizeleri; her biri ayetiyle ve Risale'nin açıkladığı yeriyle.
+  en: >-
+    The prophets' miracles mentioned in the Qur'an, each with its verse and the place where the Risale explains it.
+
+# Arapça metin ve meal karta yazılmaz; kaynaklar/kuran-metni.yaml ve meal-diyanet.yaml önbelleklerinden gelir.
+meal:
+  kaynak: tr-diyanet
+
+konu: [peygamberler]
+
+vecheler:
+  - id: suleyman-ruzgar
+    ad: Hz. Süleyman'ın rüzgârla yolculuğu
+    oz:
+      tr: >-
+        Rüzgâr Hz. Süleyman'ın buyruğuna verildi; sabah gidişi bir aylık, akşam dönüşü bir aylık yol tuttu.
+      en: >-
+        The wind was made subject to Solomon; its morning course was a month's journey and its evening course a month's.
+    ayet_yerleri:
+      - sure: {numara: 34, ad: Sebe}
+        ayetler: {baslangic: 12, bitis: 12}
+        vurgu:
+          - meal: "Gündüz estiğinde bir aylık mesafeye gidip, akşam da bir aylık mesafeden gelen rüzgarı Süleyman'ın buyruğu altına verdik"
+            arapca: ['34:12:1-6']
+    tefsir_notlari:
+      - kaynak: Risale-i Nur (e-Risale)
+        not: >-
+          Yirminci Söz, İkinci Makam: Ayet Hz. Süleyman'ın bir günde havada iki aylık yol aldığını bildirir; bununla
+          beşere havada böyle bir mesafeyi kat etme yolunun açık olduğuna işaret eder ve âdet kanunlarından istifade
+          ederek o mertebeye yetişmeye teşvik eder.
+        metin_id: sozler/20/makam-02/mukaddime/c016..c022
+    # Maddi olgular (K-049): olgu sözlüğündeki kimlikler; olgu, hakikat ile yasa arasında köprüdür.
+    olgular:
+      - {olgu: ruzgar, arapca: ['34:12:2'], ozellik: "Rüzgâr Süleyman'ın buyruğuna verildi, sabah bir aylık, akşam bir aylık yol gider; Risale'de Hak, nefsini terk eden kulunu havaya bindirdiğini söyler.", rol: dayanak, esma: [{isimler: [hak], ifade: "Cenâb‑ı Hak", metin_id: sozler/20/makam-02/mukaddime/c020}]}
+      - {olgu: havada-yolculuk, arapca: ['34:12:3-6'], metin_id: sozler/20/makam-02/mukaddime/c016..c017, ozellik: "Bir günde havada iki aylık mesafe alınır; Risale beşere bu yolun açık olduğunu söyler.", rol: dayanak, esma: [{isimler: [hak], ifade: "Cenâb‑ı Hak", metin_id: sozler/20/makam-02/mukaddime/c020}]}
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-08'
+
+dogrulama_notlari:
+  - >-
+    Enbiyâ 81 aynı olayı anar; Risale'de geçmediği için alınmadı (ayet kartı ölçütü, K-045).
+  - >-
+    Yirminci Söz'ün İkinci Makamı'ndaki öteki mucizeler, tarama o Söz'e gelince bu karta veçhe olarak eklenecek.

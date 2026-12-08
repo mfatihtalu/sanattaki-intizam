@@ -91,8 +91,8 @@ def ortak_kavram(c: Cizge) -> list[Aday]:
 # --- Yöntem 2: ortak ayet ---------------------------------------------------
 
 def ortak_ayet(c: Cizge) -> list[Aday]:
-    """Aynı ayetleri anan kartlar (ör. mucize kartının Kur'an atfı ile o ayetin kartı).
-    Skor: ortak ayet sayısı / küçük kartın ayet sayısı. Ayet → mucize çiftinde 'anlatir' önerilir;
+    """Aynı ayetleri anan kartlar (ör. hadis ya da Risale kartının Kur'an atfı ile o ayetin kartı).
+    Skor: ortak ayet sayısı / küçük kartın ayet sayısı. Ayet → hadis çiftinde 'anlatir' önerilir;
     dayanağı (metin mi, tefsir mi) inceleyen belirler."""
     ayetler = {k: {(s, a) for s, a, _ in v} for k, v in c.kart_ayet.items()}
     sonuc = []
@@ -101,7 +101,7 @@ def ortak_ayet(c: Cizge) -> list[Aday]:
         if not ortak:
             continue
         turler = {c.kartlar[x].tur, c.kartlar[y].tur}
-        tur = "anlatir" if turler == {"ayet", "mucize"} else None
+        tur = "anlatir" if turler == {"ayet", "hadis"} else None
         skor = len(ortak) / min(len(ayetler[x]), len(ayetler[y]))
         aday = _cift(c, "ortak_ayet", x, y, skor, {"ortak_ayetler": [f"{s}:{a}" for s, a in sorted(ortak)]}, tur)
         if aday:

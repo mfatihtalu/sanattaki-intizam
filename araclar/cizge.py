@@ -21,9 +21,12 @@ class Cizge:
     baglantilar: list[Baglanti]
     turler: dict[str, dict]                       # bağlantı türleri (sema/baglanti_turleri.yaml)
     kararlar: dict[str, dict]                     # aday kimliği -> inceleme kararı
+    olgular: dict[str, dict] = field(default_factory=dict)   # olgu sözlüğü (olgular/*.yaml, K-049)
+    esmalar: dict[str, dict] = field(default_factory=dict)   # Esmâ sözlüğü (esmalar/*.yaml, K-053)
     kart_kavram: dict[str, dict[str, set[str]]] = field(default_factory=dict)
     kart_ayet: dict[str, list[tuple[int, int, str]]] = field(default_factory=dict)
     kart_hadis: dict[str, list[str]] = field(default_factory=dict)   # kart id -> sunnah.com kimlikleri
+    kart_olgu: dict[str, list[tuple[str, str | None, dict]]] = field(default_factory=dict)  # (olgu, veçhe, atıf: metin_id, özellik, rol, esma; K-051, K-053)
 
     def olasi_turler(self, a: str, b: str) -> list[dict]:
         """İki kart arasında kurulabilecek bağlantı türleri (yönüyle)."""
@@ -82,7 +85,7 @@ def cizge_kur(rapor) -> Cizge:
     kartlar = {k.id: k for k in rapor.kartlar if isinstance(k.id, str)}
     turler = (ortak.yaml_oku(ortak.BAGLANTI_TURLERI) or {}).get("turler") or {}
     cizge = Cizge(
-        kartlar=kartlar, kavramlar=dict(rapor.kavramlar),
+        kartlar=kartlar, kavramlar=dict(rapor.kavramlar), olgular=dict(rapor.olgular), esmalar=dict(rapor.esmalar),
         baglantilar=[b for b in rapor.baglantilar
                      if b.veri.get("kaynak") in kartlar and b.veri.get("hedef") in kartlar],
         turler=turler, kararlar={k["aday"]: k for k in rapor.aday_kararlari},
@@ -110,14 +113,19 @@ def cizge_kur(rapor) -> Cizge:
     # Kart → ayet
     for kid, kart in kartlar.items():
         v, liste = kart.veri, []
-        if kart.tur == "ayet":
-            s, ay = (v.get("sure") or {}).get("numara"), v.get("ayetler") or {}
-            if isinstance(s, int) and isinstance(ay.get("baslangic"), int) and isinstance(ay.get("bitis"), int):
-                liste += [(s, a, "kart") for a in range(ay["baslangic"], ay["bitis"] + 1)]
+        if kart.tur == "ayet":   # derleme kartında veçhelerin ayetleri (K-047)
+            liste += [(s, a, "kart") for p in ortak.ayet_parcalari(v) for s, a in ortak.parca_ayetleri(p)]
         for atif in v.get("kuran_atiflari") or []:
             liste += [(atif["sure"], a, "atif") for a in _ayet_parcasi(atif.get("ayet", ""))]
         if liste:
             cizge.kart_ayet[kid] = liste
+
+    # Kart → olgu (K-049): kartın ve veçhelerinin olgu atıfları
+    for kid, kart in kartlar.items():
+        liste = [(x["olgu"], vc.get("id") if vc else None, x)
+                 for x, vc in ortak.kart_olgu_atiflari(kart.veri) if x.get("olgu") in cizge.olgular]
+        if liste:
+            cizge.kart_olgu[kid] = liste
 
     # Kart → hadis (sunnah.com kimlikleri, K-024)
     for kid, kart in kartlar.items():
@@ -133,11 +141,12 @@ def cizge_kur(rapor) -> Cizge:
 # kartın kendi içeriğine dayanmalı; ekibin yorumunu geri yansıtmamalı.
 _METIN_ALANLARI = {
     "yasa": ("ad", "oz", "calisma_prensibi", "gecerlilik", "kullanim"),
-    "ayet": ("ad", "oz", "meal", "vurgu", "anahtar_kelimeler"),
-    "mucize": ("ad", "oz", "ufuk"),
+    "ayet": ("ad", "oz", "meal", "vurgu", "anahtar_kelimeler", "vecheler"),
+    "hadis": ("ad", "oz", "vecheler"),
     "risale": ("ad", "oz", "orijinal_ifade", "temsil", "hakikat"),
 }
-_ATLANAN_ANAHTARLAR = {"en", "kaynak", "dayanak", "metin_id", "kelime", "baski"}
+# Veçhelerde (K-047) kimlik, Risale'deki yerler ve tefsir notları da alınmaz.
+_ATLANAN_ANAHTARLAR = {"en", "kaynak", "dayanak", "metin_id", "kelime", "baski", "id", "yerler", "tefsir_notlari"}
 
 
 def _metinler(deger, anahtar: str | None = None):

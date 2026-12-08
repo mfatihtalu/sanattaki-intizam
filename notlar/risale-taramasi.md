@@ -1,0 +1,49 @@
+# Risale taraması (K-045)
+
+Manevi kanadın omurgası: Risale-i Nur Külliyatı Sözler'in Birinci Söz'ünden başlayarak sırayla okunur;
+hakikatler, sırlar, düsturlar ve kanunlar özlü kartlarda toplanır, Risale'nin açıkladığı ayet ve hadisler
+de kart olur. Bilim kanadı aynı toplamayı yasalar için yapar; iki düğüm bulutu Faz 2'de birleşir (K-040).
+
+## Yöntem
+
+1. **Yol haritası:** önce Sözler Fihristi'nde bölümün özeti okunur (`sozler/fihrist/soz-NN`); alıntı
+   oradan değil, metnin kendisinden yapılır.
+2. **Okuma:** bölüm eklentiyle baştan sona okunur (`read_section`); metin başka bir yere gönderiyorsa
+   orası da okunur. Karta girecek her alıntı `cite` ile denetlenir.
+3. **Kart ölçütü maddi dayanaktır (K-048, K-051):** yalnız fiziksel olgu, müşahhas örnek ya da maddi temsile dayanan
+   hakikat, ayet ve hadis kart olur; maddi dayanağı olmayan manevi bilgi kart yapılmaz, yalnız aşağıdaki kayda yazılır.
+   Risale kartı için olgu **dayanak** olmalı: hakikat olgunun işleyişine dayanır. Olgu yalnız **örnek** ya da benzetme
+   olarak geçiyorsa kart açılmaz; yer olgu sözlüğünde olgunun `yerler` listesine yazılır (bölüm, cümle kimliği, özellik).
+4. **Kart birimi hakikattir:** bölümün dayandığı ortak hakikat tek kartta toplanır, sırları veçhe olur.
+   Hakikat mevcut bir kartta varsa yeni kart açılmaz; yer o kartın `yerler` alanına eklenir.
+5. **Ayet:** maddi dayanağı olan ve Risale'nin açıkladığı ya da bir hakikate dayanak yaptığı ayet kart olur, tefsir notu
+   o yerdir (K-044). Geçerken anılan ayetler yalnız Risale kartının `kuran_atiflari` alanında kalır.
+6. **Hadis:** maddi dayanağı olan ve Risale'nin açıkladığı hadis kart olur (K-046, K-048); metin yazılmaz, kaynak e-Risale dipnotudur.
+7. **Olgular (K-049, K-051):** metnin vurguladığı maddi olgular olgu sözlüğüne (`olgular/olgular.yaml`) bir kez
+   yazılır, kart `olgular` alanıyla cümle kimliğini vererek atıf yapar. Her atıfta ve her kartsız yerde metnin olguda
+   vurguladığı **özellik** yazılır (`ozellik`); kartta ayrıca `rol` (dayanak | ornek). Faz 2'de olgudan yasaya bağ bu
+   özellik üzerinden kurulur. Olgular sayfasında toplanır ve bilim kanadının yasa sırasını besler.
+   **Esmâ (K-053):** her olgu bir isme dayanır. Olguyu yazmadan önce bağlamda (cümle → paragraf → bölüm) metnin
+   andığı ismi bul; atfa ve kartsız yere `esma` (isimler, birebir ifade, cümle kimliği; `cite` ile doğrula) yaz,
+   özelliği o ismin işi olarak oku. Metin bir isim anmıyorsa `esma_notu: isim bağlamda anılmıyor`.
+   Yeni olguda ya da yeni isimde Cevşenü'l-Kebîr'e de bak (K-054, K-055): olgu ya da olguda görünen iş orada anılıyorsa ifadeyi ve
+   çağırdığı ismi olgunun `cevsen` listesine, yeni ismin Cevşen yerini sözlüğe yaz.
+8. **Kayıt:** her bölüm aşağıdaki tabloya işlenir.
+
+## Kayıt
+
+| Bölüm | Hakikat kartı | Ayet kartı | Hadis kartı | Yer eklenen kart | Kartsız olgu yeri (K-051) | Yalnız atıfta kalan ayetler |
+|---|---|---|---|---|---|---|
+| Birinci Söz (ve Ondördüncü Lem'a'nın İkinci Makamı) | `risale.besmele-sirlari` (onaylı) | Fâtiha 1 (onaylı), Rûm 22 | — (Rahmân sûreti hadisi: maddi dayanak yok, K-048) | `risale.dort-yuz-bin-taife` (Üçüncü Sır) | — | Bakara 60, Enbiyâ 69, Neml 29-30, Nahl 60, Şûrâ 11, Rûm 27 |
+| İkinci Söz | — (imânın saâdeti; maddi dayanak yok, K-048) | — | — | — | — | Bakara 3 |
+| Üçüncü Söz | — (ibâdetin saâdeti; maddi dayanak yok, K-048) | — | — | — | — | Bakara 21 |
+| Dördüncü Söz | — (namaz; maddi dayanak yok, K-048) | — | — ("Namaz dinin direğidir"; K-048) | — | — | Nisâ 103 (Fihrist) |
+| Beşinci Söz | `risale.iki-vazife` | — | — | — | — | Nahl 128 |
+| Altıncı Söz | — (emânetin satışı; olgular yalnız örnek, K-051) | — (Tevbe 111: maddi dayanak yok, K-048) | — | — | değişip geçme, tohumun çürüyüp filizlenmesi, görme, tat alma | Tevbe 111 |
+| Yedinci Söz | — (iki tılsım, iki ilâç; olgular yalnız örnek, K-051) | — | — | — | değişip geçme, görüntünün yenilenmesi, baharda canlanma, açlık ve iştah | Bakara 117, Bakara 156; Âl-i İmrân 114, Lokmân 33 (Fihrist) |
+
+Not (K-051): "zevâl tazelenmedir" hakikati (Yedinci Söz'de aynaların ve sinema perdelerinin tazelenmesiyle) Risale'de
+tekrar ediyor; metin onu bir olgunun işleyişine dayandırdığı yere gelince kart açılır, bu yer de o karta eklenir.
+
+
+Sıradaki: Sekizinci Söz.

@@ -49,12 +49,13 @@ anahtar_kelimeler:
 konu: [nazar, su, bitki]
 
 tefsir_notlari:
-  - kaynak: Taberî, Câmiu'l-beyân
+  - kaynak: Risale-i Nur (e-Risale)
     not: null
-  - kaynak: Fahreddin er-Râzî, Mefâtîhu'l-gayb
-    not: null
-  - kaynak: Elmalılı Hamdi Yazır, Hak Dini Kur'an Dili
-    not: null
+    metin_id: null
+
+# Maddi olgular (K-049): olgu sözlüğündeki kimlikler (olgular/olgular.yaml); olgu, hakikat ile yasa arasında köprüdür.
+olgular:
+  - {olgu: su-ile-canlanma, arapca: ['32:27:5', '32:27:7-8', '32:27:11'], ozellik: "Kuru yerlere gönderilen suyla ekinlerin çıkması.", rol: dayanak, esma_notu: isim bağlamda anılmıyor}
 
 kaynaklar: [quran_ai, diyanet_meali]
 
@@ -63,4 +64,4 @@ sorumlu: danisman
 son_guncelleme: '2026-12-07'
 
 dogrulama_notlari:
-  - Tefsir notları doldurulacak (en az iki tefsir).
+  - Risale tefsir notu doldurulacak; Risale ayete değinmiyorsa not bunu söyler (K-044).
