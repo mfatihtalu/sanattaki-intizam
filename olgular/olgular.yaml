@@ -14,7 +14,8 @@
 #
 # 'cevsen' (K-054, K-055): Cevşenü'l-Kebîr olguyu ya da olguda görünen işi anıyorsa o ifade (eklentiden birebir,
 # risaleoku.com), babı, cümle kimliği ve ifadenin çağırdığı isim (esmalar/esmalar.yaml). İfade fiil kalıbındaysa
-# ("yâ men ceale…") isim o fiilin ism-i fâilidir (Câil); eşleme ekip okumasıdır. Kelimeye değil işe bakılır
+# ("yâ men yukallibu…") isim manayı taşıyan fiilin ism-i fâilidir (Mukallib); "ceale" (kılmak) gibi genel fiilden isim
+# türetilmez, isim ifadenin manasını taşıyan kelimeden okunur (K-058). Eşleme ekip okumasıdır. Kelimeye değil işe bakılır
 # (canlanma → ihyâ → Muhyî, Hayy); Cevşen ne olguyu ne işini anıyorsa yazılmaz.
 #
 # Kimlik: küçük harf, rakam ve '-'. Adlar ve eşlemeler ekip okumasıdır; durum taslak.
@@ -29,7 +30,7 @@ olgular:
     alan: [yer_uzay, optik_dalgalar]
     durum: taslak
     cevsen:
-      - {isimler: [cail], bab: 67, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c154, ifade: "يَا مَنْ جَعَلَ الشَّمْسَ سِرَاجًا"}
+      - {isimler: [munevvir], bab: 67, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c154, ifade: "يَا مَنْ جَعَلَ الشَّمْسَ سِرَاجًا"}
       - {isimler: [halik], bab: 78, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c179, ifade: "يَا خَالِقَ الشَّمْسِ وَ الْقَمَرِ الْمُن۪يرِ"}
 
   - id: ay
@@ -38,7 +39,7 @@ olgular:
     alan: [yer_uzay]
     durum: taslak
     cevsen:
-      - {isimler: [cail], bab: 67, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c154, ifade: "يَا مَنْ جَعَلَ الْقَمَرَ نُورًا"}
+      - {isimler: [munevvir], bab: 67, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c154, ifade: "يَا مَنْ جَعَلَ الْقَمَرَ نُورًا"}
       - {isimler: [halik], bab: 78, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c179, ifade: "يَا خَالِقَ الشَّمْسِ وَ الْقَمَرِ الْمُن۪يرِ"}
 
   - id: yildizlar
@@ -46,8 +47,6 @@ olgular:
     tanim: Yıldızların gökte belirli yerlerde ve kümelerde görünüp doğması ve batması.
     alan: [yer_uzay]
     durum: taslak
-    cevsen:
-      - {isimler: [cail], bab: 83, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c190, ifade: "يَا مَنْ جَعَلَ فِى السَّمَٓاءِ بُرُوجًا"}
 
   - id: gezegenler
     ad: {tr: "Gezegenlerin görünür hareketi", en: "The apparent motion of the planets"}
@@ -101,8 +100,6 @@ olgular:
     tanim: Yerkürenin büyük bir hızla yörüngesinde gezdiği hâlde üzerindeki eşyanın dağılmaması.
     alan: [yer_uzay, mekanik]
     durum: taslak
-    cevsen:
-      - {isimler: [cail], bab: 83, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c190, ifade: "يَا مَنْ جَعَلَ الْاَرْضَ قَرَارًا"}
 
   # --- Yer, su ve hava ---------------------------------------------------------
 
@@ -111,16 +108,12 @@ olgular:
     tanim: Yeryüzünün yayılıp döşenmiş, üzerinde yaşanabilir bir yüzey olması.
     alan: [yer_uzay]
     durum: taslak
-    cevsen:
-      - {isimler: [cail], bab: 67, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c154, ifade: "يَا مَنْ جَعَلَ الْاَرْضَ مِهَادًا"}
 
   - id: daglar
     ad: {tr: "Dağlar", en: "Mountains"}
     tanim: Dağların yeryüzünde yüksek ve sabit kütleler olarak durması.
     alan: [yer_uzay]
     durum: taslak
-    cevsen:
-      - {isimler: [cail], bab: 67, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c154, ifade: "يَا مَنْ جَعَلَ الْجِبَالَ اَوْتَادًا"}
 
   - id: sarsinti
     ad: {tr: "Yerin ve dağların sarsılması", en: "Shaking of the ground and mountains"}
@@ -272,7 +265,7 @@ olgular:
     alan: [mekanik]
     durum: taslak
     cevsen:
-      - {isimler: [cail], bab: 83, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c190, ifade: "يَا مَنْ جَعَلَ لِكُلِّ شَىْءٍ قَدْرًا"}
+      - {isimler: [mukaddir], bab: 83, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c190, ifade: "يَا مَنْ جَعَلَ لِكُلِّ شَىْءٍ قَدْرًا"}
 
   - id: kucuk-kuvvetle-gemi
     ad: {tr: "Küçük kuvvetle büyük gemiyi çevirmek", en: "Turning a great ship with a small force"}
@@ -415,16 +408,12 @@ olgular:
     tanim: Canlıların erkek ve dişi olarak iki cins hâlinde yaratılması.
     alan: [biyoloji]
     durum: taslak
-    cevsen:
-      - {isimler: [cail], bab: 67, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c155, ifade: "يَا مَنْ جَعَلَ الْاَشْيَٓاءَ اَزْوَاجًا"}
 
   - id: dogum-ve-nesil
     ad: {tr: "Doğum ve nesil", en: "Birth and lineage"}
     tanim: Canlıların doğurup doğurulmasıyla neslin sürmesi.
     alan: [biyoloji]
     durum: taslak
-    cevsen:
-      - {isimler: [cail], bab: 83, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c190, ifade: "يَا مَنْ جَعَلَ مِنَ الْمَٓاءِ بَشَرًا"}
 
   - id: insanin-sekillenmesi
     ad: {tr: "İnsanın şekillenmesi", en: "The shaping of man"}

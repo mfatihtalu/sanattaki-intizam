@@ -174,11 +174,6 @@ esmalar:
     cevsen: {bab: 9, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c021, ifade: "يَا رَافِعُ"}
     durum: taslak
 
-  - id: cail
-    ad: {tr: "Câil", en: "al-Jāʿil (the Maker)"}
-    cevsen: {bab: 80, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c183, ifade: "يَا جَاعِلُ"}
-    not: "Cevşen'in 'yâ men ceale' kalıbıyla andığı fiil: yeri döşek, dağları kazık, Güneş'i kandil kılan (67. bab)."
-    durum: taslak
 
   - id: mukallib
     ad: {tr: "Mukallib", en: "al-Muqallib (the Turner)"}
