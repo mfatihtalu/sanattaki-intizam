@@ -22,11 +22,11 @@ vecheler:
       en: It left its place and came, joined to form a screen, and split to make way.
     yerler:
       - {bolum: Birinci Misâl, metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-01/c001..c007, sunnah: [ibnmajah:4028]}
-      - {bolum: İkinci Misâl, metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-02/c001..c021, sunnah: [mishkat:5925]}
+      - {bolum: İkinci Misâl, metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-02/c001..c021}
       - {bolum: Üçüncü Misâl, metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-03/c001..c015}
       - {bolum: Dördüncü Misâl, metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-04/c001..c010, sunnah: [ibnmajah:339]}
       - {bolum: Beşinci Misâl, metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-05/c001..c005}
-      - {bolum: Altıncı Misâl, metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-06/c001..c003, sunnah: [mishkat:5922]}
+      - {bolum: Altıncı Misâl, metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-06/c001..c003}
       - {bolum: Yedinci Misâl, metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-07/c001..c005, sunnah: [bukhari:3859]}
       - {bolum: Sekizinci Misâl, metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-08/c001..c011, sunnah: [tirmidhi:3628]}
     olgular: [{olgu: agaclarin-hareketi, ozellik: "Ağaç kökleriyle yerinde durur; burada yerinden çıkıp geldi, Hak'tan izin isteyip selâm verdi, ikiye ayrılıp yol verdi.", rol: dayanak, esma: [{isimler: [hak], ifade: "Cenâb‑ı Hak’tan istedi", metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-06/c003}, {isimler: [celil], ifade: "Zât-ı Zülcelâl’e kasem ederim", metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-04/c009}]}]
@@ -36,8 +36,8 @@ vecheler:
       tr: Şehâdet etti, selâm verdi, cinlerin gelişini haber verdi.
       en: It bore witness, gave greeting, and announced the coming of the jinn.
     yerler:
-      - {bolum: İkinci Misâl, metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-02/c001..c021, sunnah: [mishkat:5925]}
-      - {bolum: Altıncı Misâl, metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-06/c001..c003, sunnah: [mishkat:5922]}
+      - {bolum: İkinci Misâl, metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-02/c001..c021}
+      - {bolum: Altıncı Misâl, metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-06/c001..c003}
       - {bolum: Yedinci Misâl, metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-07/c001..c005, sunnah: [bukhari:3859]}
     olgular: [{olgu: ses, ozellik: "Ağaçtan konuşma sesi çıkmaz; burada şehâdet etti, selâm verdi.", rol: dayanak, esma: [{isimler: [hak], ifade: "Cenâb‑ı Hak’tan istedi", metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-06/c003}]}]
 
@@ -67,9 +67,9 @@ dogrulama_notlari:
     sunnah.com kimlikleri (K-062) sunnah.com sayfalarında ravi ve hâdise misâlle karşılaştırılarak
     yazıldı; metin ve dereceler API anahtarı gelince hadis_al.py ile alınacak.
   - >-
-    İkinci Misâl: İbn Ömer'in rivayeti sunnah.com'da Mişkât'ta bulundu (mishkat:5925); Büreyde'nin
-    rivayeti bulunamadı. Altıncı Misâl: Ya'lâ'nın rivayeti de Mişkât'ta bulundu (mishkat:5922); orada
-    ağaç gelip gölge yapar ve Rabbinden selâm vermeye izin ister.
+    İkinci Misâl (İbn Ömer, Büreyde) ve Altıncı Misâl (Ya'lâ) için kimlik yazılmadı: İbn Ömer'in ve
+    Ya'lâ'nın rivayetleri sunnah.com'da yalnız Mişkâtü'l-Mesâbîh'te bulundu; sonraki bir derleme olduğu
+    için danışmanın kararıyla çıkarıldı (2026-12-09).
   - >-
     Dördüncü Misâl: Üsâme'nin rivayeti bulunamadı; metnin aynı hâdiseyi haber verdiğini söylediği Ya'lâ
     İbn Mürre'nin rivayeti yazıldı (ibnmajah:339, iki küçük hurma ağacının birleşmesi).
