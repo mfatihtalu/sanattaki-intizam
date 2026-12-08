@@ -277,4 +277,9 @@ K-054'te Cevşen ifadesi yalnız olgunun kelimesi Cevşen'de geçiyorsa yazılm�
 Gerekçe: Danışmanın düzeltmesi: kuru toprağın suyla canlanması Muhyî ve Hayy isimlerine dayanır; eşleme kelimeye değil olgudaki işe bakmalı.
 Kim: danışman
 
+**K-056 · 2026-12-08 · İsmi kalmamış dört olgunun ismi**
+Hiçbir katmanda ismi yazılmamış dört olgunun ismini danışman okudu: devenin yaratılması → Hâlık; süt → Rezzâk; gemilerin yüzmesi → Kadîr (her şeye gücü yeten); tatlı ve tuzlu su → Hâlık. Her biri olgu sözlüğünde, Cevşen'in o ismi "her şey" üzerinden andığı ifadeyle yazıldı: "yâ men hüve hâlıku külli şey'" (16. bab), "yâ râzıka külli merzûk" (10. bab), "yâ men hüve alâ külli şey'in kadîr" (78. bab); satırın yanında "isim danışmanın okuması" notu var. Artık 57 olgunun hepsi en az bir isme dayanıyor.
+Gerekçe: Danışmanın okuması; her olgu bir isme dayanır (K-053).
+Kim: danışman
+
 <!-- Yeni kayıtları buraya ekleyin -->

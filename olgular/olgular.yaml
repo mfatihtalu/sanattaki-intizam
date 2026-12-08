@@ -172,6 +172,8 @@ olgular:
     tanim: Suların içindeki maddelere göre tatlı ya da acı olması.
     alan: [kimya]
     durum: taslak
+    cevsen:   # isim danışmanın okuması (K-056)
+      - {isimler: [halik], bab: 16, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c037, ifade: "يَا مَنْ هُوَ خَالِقُ كُلِّ شَىْءٍ"}
 
   - id: su-ile-canlanma
     ad: {tr: "Kuru toprağın suyla canlanması", en: "Dry land revived by water"}
@@ -283,6 +285,8 @@ olgular:
     tanim: Gemilerin su üzerinde yüzüp kolayca süzülmesi.
     alan: [mekanik]
     durum: taslak
+    cevsen:   # isim danışmanın okuması (K-056)
+      - {isimler: [kadir], bab: 78, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c179, ifade: "يَا مَنْ هُوَ عَلٰى كُلِّ شَىْءٍ قَد۪يرٌ"}
 
   - id: havada-yolculuk
     ad: {tr: "Havada uzun yol almak", en: "Travelling far through the air"}
@@ -395,12 +399,16 @@ olgular:
     tanim: Dişi hayvanların yavrularını beslemek için süt vermesi.
     alan: [biyoloji]
     durum: taslak
+    cevsen:   # isim danışmanın okuması (K-056)
+      - {isimler: [rezzak], bab: 10, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c023, ifade: "يَا رَازِقَ كُلِّ مَرْزُوقٍ"}
 
   - id: deve
     ad: {tr: "Devenin yaratılışı", en: "The creation of the camel"}
     tanim: Devenin kendine özgü beden yapısıyla yaratılması.
     alan: [biyoloji]
     durum: taslak
+    cevsen:   # isim danışmanın okuması (K-056)
+      - {isimler: [halik], bab: 16, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c037, ifade: "يَا مَنْ هُوَ خَالِقُ كُلِّ شَىْءٍ"}
 
   - id: erkek-ve-disi
     ad: {tr: "Erkek ve dişi", en: "Male and female"}
