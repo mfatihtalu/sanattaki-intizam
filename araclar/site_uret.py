@@ -612,8 +612,8 @@ def ana_sayfa(veri: Veri) -> str:
     if tanzil:   # Tanzil yalnız tam derlemede (GitHub) vardır; yerel derlemede sıfır göstermek yanıltır
         sayilar.append((tanzil, "ayet (Kur'an tam metni)", "veritabani.html"))
     sayi_html = "".join(f'<a class="sayi" href="{e(h)}"><b>{n:,}</b><span>{e(a)}</span></a>' for n, a, h in sayilar)
-    govde = f"""<p class="cerceve-giris">Kâinat ve Kur'an, aynı Zât'ın iki eseri. Biri kudretinin, diğeri kelâmının eseri.
-Biri diğerini tefsir eder.</p>
+    govde = f"""<p class="cerceve-giris">Kâinat ve Kur'an, aynı Zât'ın birbirini tefsir eden iki eseri. Biri kudret mucizesi,
+diğeri kelâmi tercümesi.</p>
 <div class="cerceve">
 <div class="c-ayet"><b>Ayet</b><br>Kelâm; kâinata bakmaya davet eder · ölçüt: tefsir usulü</div>
 <div class="c-mucize"><b>Mucize</b><br>Hârik-ı âdet; her biri bir teknoloji ufku · esas: Kur'an, 19. Mektup, 20. Söz</div>
