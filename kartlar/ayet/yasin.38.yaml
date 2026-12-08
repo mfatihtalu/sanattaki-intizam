@@ -50,13 +50,14 @@ anahtar_kelimeler:
 konu: [gök ve gök cisimleri, nizam]
 
 tefsir_notlari:
-  - kaynak: Taberî, Câmiu'l-beyân
+  - kaynak: Risale-i Nur (e-Risale)
     not: null
-  - kaynak: Fahreddin er-Râzî, Mefâtîhu'l-gayb
+  - kaynak: Fahreddin er-Râzî, Mefâtîhu'l-gayb (ar-alrazi)
     not: null
 
 # Risale-i Nur bu ayeti câzibe kanunuyla açıklar (Yirmibeşinci Söz, Otuzüçüncü Söz Yirmibirinci
-# Pencere): bağlantı baglantilar/kopruler.yaml içinde (tefsir_eder).
+# Pencere): tefsir notuna ve bağlantı aşamasında (K-040)
+# tefsir_eder bağlantısına girecek.
 
 kaynaklar: [quran_ai, diyanet_meali]
 

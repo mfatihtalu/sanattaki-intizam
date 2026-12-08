@@ -131,14 +131,14 @@ quran.ai `fetch_tafsir` ile doldurulabilir; önce hangi eserlerin esas alınaca�
 
 ## Karar bekleyenler
 
-1. **Tefsir eserleri:** ayet kartlarındaki "en az iki tefsir" için hangi eserler esas alınsın
+1. ✓ **Tefsir eserleri** (K-042: Risale-i Nur ve Râzî): ayet kartlarındaki "en az iki tefsir" için hangi eserler esas alınsın
    (quran.ai'da bulunanlar arasından; ör. Taberî, Râzî, İbn Kesîr)? Karar verilince Claude oturumu
    28 kartı doldurabilir.
-2. **Yeni bağlantı türü `kapsar`** (risale → risale, yalnız `kaynak_metin`): çatı kartı ve sırlar için.
+2. **Yeni bağlantı türü `kapsar`** (Faz 2'ye ertelendi, K-040) (risale → risale, yalnız `kaynak_metin`): çatı kartı ve sırlar için.
 3. **İkinci göz kuralı:** içerik birleştirme isteklerinde diğer üyenin onayı şart olsun mu?
    `CODEOWNERS` eklensin mi?
-4. **Risale'de yer bilgisi:** e-Risale cümle kimliği (`metin_id`) esas yer bilgisi sayılsın, basılı
+4. ✓ **Risale'de yer bilgisi** (K-043: cümle kimliği yeter): e-Risale cümle kimliği (`metin_id`) esas yer bilgisi sayılsın, basılı
    sayfa isteğe bağlı olsun mu? Kabul edilirse 17 doğrulama notu kapanır.
 5. **İş takibi:** tekrar eden doğrulama işleri GitHub Issues'a taşınsın mı?
 6. **Manevi kart sayfaları:** Maddi'deki gibi kart başına sayfa yapılsın mı?
-7. **Hakemler:** bilim ve ilahiyat/Risale hakemleri kimler olacak?
+7. ✓ **Hakemler** (K-041: bilimde öğrenci; ilahiyat, Risale ve bilimde danışman): bilim ve ilahiyat/Risale hakemleri kimler olacak?

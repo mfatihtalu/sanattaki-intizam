@@ -10,6 +10,8 @@ Risale kartıyla birlikte eklendi: `baglantilar/kopruler.yaml`. A8'in Risale kar
 `risale.dort-yuz-bin-taife` oldu. C (yeni yasa kartları) ve D (yasa–yasa, öğrencinin gözden
 geçirmesi) bekliyor.
 
+**Güncelleme (K-040, 2026-12-08):** Bütün bağlantılar Faz 2'ye kadar kaldırıldı; önce Maddi ve Manevi kartlar tamamlanacak. A ve B'nin eklenmiş hâli `37de226` commit'indeki `baglantilar/kopruler.yaml` dosyasında duruyor; Faz 2'de oradan geri alınabilir. Kartlar (üç ayet, beş Risale) yerinde kaldı.
+
 - **Metnin kendisinin kurduğu** (`kaynak_metin`): Risale metni ilişkiyi açıkça söylüyor; okundu.
 - **Ekip yorumu** (`ekip_yorumu`): ilişkiyi biz öneriyoruz; gerekçesi yazılı.
 - Dışlanan türler (`ispatlar`, `onceden_haber_verir`, K-003) önerilmedi; ayet → yasa bağlarının hepsi

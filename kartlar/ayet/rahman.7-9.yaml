@@ -54,13 +54,14 @@ anahtar_kelimeler:
 konu: [gök, nizam]
 
 tefsir_notlari:
-  - kaynak: Taberî, Câmiu'l-beyân
+  - kaynak: Risale-i Nur (e-Risale)
     not: null
-  - kaynak: Fahreddin er-Râzî, Mefâtîhu'l-gayb
+  - kaynak: Fahreddin er-Râzî, Mefâtîhu'l-gayb (ar-alrazi)
     not: null
 
 # Risale-i Nur ayetteki dört mîzanı kâinattaki muvâzenenin dört mertebesine işaret sayar
-# (Otuzuncu Lem'a, İkinci Nükte): bağlantı baglantilar/kopruler.yaml içinde (tefsir_eder).
+# (Otuzuncu Lem'a, İkinci Nükte): tefsir notuna ve bağlantı aşamasında (K-040)
+# tefsir_eder bağlantısına girecek.
 
 kaynaklar: [quran_ai, diyanet_meali]
 

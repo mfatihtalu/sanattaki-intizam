@@ -35,10 +35,10 @@ anahtar_kelimeler:
 
 konu: []
 
-tefsir_notlari:     # en az iki tefsir
-  - kaynak: ''
+tefsir_notlari:     # en az iki tefsir: önce Risale-i Nur (find_ayah), ikinci Râzî (fetch_tafsir, ar-alrazi); K-042
+  - kaynak: Risale-i Nur (e-Risale)
     not: null
-  - kaynak: ''
+  - kaynak: Fahreddin er-Râzî, Mefâtîhu'l-gayb (ar-alrazi)
     not: null
 
 risale_yorumu:

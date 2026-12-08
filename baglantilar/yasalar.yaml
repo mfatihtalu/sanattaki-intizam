@@ -3,51 +3,7 @@
 # Her bağlantı: kimin kurduğu (kuran), dayanağı, güven düzeyi ve hakem onayları.
 # Yasa-yasa bağlantıları 'bilim' alanından bir hakem onayıyla onaylı sayılır.
 # Yasa ile yasa dışı kartlar arasındaki bağlantılar pilot-mr.yaml dosyasındadır.
-
-- kaynak: yasa.larmor
-  hedef: yasa.bloch-denklemleri
-  tur: turetilir
-  kuran: ekip_yorumu
-  dayanak: levitt2008
-  guven: yuksek
-  onaylar: []
-  not: >-
-    Bloch denklemlerinde relaksasyon terimleri atıldığında (T1, T2 → ∞) dM/dt = γ M × B kalır;
-    sabit B₀ alanında bunun çözümü ω₀ = γB₀ frekanslı presesyondur. Tarihsel sıra tersinedir
-    (Larmor 1897, Bloch 1946); bağlantı mantıksal türetmeyi gösterir.
-
-- kaynak: yasa.manyetik-rezonans
-  hedef: yasa.bloch-denklemleri
-  tur: turetilir
-  kuran: ekip_yorumu
-  dayanak: levitt2008
-  guven: yuksek
-  onaylar: []
-  not: >-
-    RF frekansı ω ile dönen çerçevede, relaksasyonsuz Bloch denklemlerinde mıknatıslanma
-    B_eff = (B₀ − ω/γ) ẑ′ + B₁ x̂′ etkin alanı etrafında döner; çevirmenin ω₁ = γB₁ ve
-    Δω = ω − ω₀'a bağlılığı buradan çıkar. Rabi formülü iki düzeyli kuantum sistemden de
-    bağımsız olarak türetilir; spin-1/2 için iki sonuç özdeştir.
-
-- kaynak: yasa.kepler-yasalari
-  hedef: yasa.evrensel-kutle-cekimi
-  tur: turetilir
-  kuran: ekip_yorumu
-  dayanak: newton1687
-  guven: yuksek
-  onaylar: []
-  not: >-
-    Newton, Principia'da ters kare çekimle hareket yasalarından eliptik yörüngeyi, eşit alanlar
-    yasasını (merkezcil kuvvette açısal momentumun korunumu) ve T² ∝ a³ bağıntısını türetti.
-    Tarihsel sıra tersinedir (Kepler 1609/1619, Newton 1687); bağlantı mantıksal türetmeyi gösterir.
-
-- kaynak: yasa.coulomb-yasasi
-  hedef: yasa.maxwell-denklemleri
-  tur: turetilir
-  kuran: ekip_yorumu
-  dayanak: jackson1999
-  guven: yuksek
-  onaylar: []
-  not: >-
-    Durgun bir nokta yük için Gauss yasası (∇·E = ρ/ε₀) küresel simetriyle uygulanınca
-    E = q/(4πε₀r²) ve buradan Coulomb kuvveti çıkar.
+#
+# Bağlantı aşaması henüz açılmadı (K-040): Maddi ve Manevi kartların inşası tamamlanınca
+# bağlantılar kurulacak. Bu dosyadaki önceki bağlantılar 37de226 commit'inde duruyor;
+# öneriler notlar/baglanti-onerileri.md içinde.

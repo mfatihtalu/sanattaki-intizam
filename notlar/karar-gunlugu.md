@@ -193,8 +193,28 @@ Gerekçe: Danışmanın isteği: ağaçla ilgili hadisler tek kartta toplansın,
 Kim: danışman
 
 **K-039 · 2026-12-08 · Mu'cizât-ı Ahmediye'nin tamamı tema kartlarına aktarıldı**
-Ağaç kartında "yerinden çıkıp gelmesi", "birleşip perde ve duvar olması" ve "yol vermesi" tek veçhede ("Emre uyup hareket etmesi") birleşti; Onuncu İşâret'in kuru direği (hanîn-i cizi') metnin kendisi onu ağaç mucizesine bağladığı için ("o da ağaçtır; cinsi birdir") aynı karta üçüncü veçhe oldu. Mucize anlatan öteki İşâretler on yeni kartta: bereket (Yedinci Nükteli), su (Sekizinci), taş ve dağ (Onbirinci ve Onikinci), şifa (Onüçüncü), duâ (Ondördüncü), hayvanlar; ölüler, cinler ve melekler; korunma (Onbeşinci'nin üç şûbesi), gaybî haberler (Dördüncü–Altıncı Nükteli), irhâsât (Onaltıncı). Kart dışı kalanlar: Birinci–Üçüncü Nükteli (giriş ve mucizelerin türleri), Dördüncü Nükteli'nin esasları (gaybî haberlerin usulü), Yedinci'nin "Nükte-i Mühimme"si, Onyedinci (Zât'ın kendisi; ufku belirsiz, ekip karar verecek), Onsekizinci (Kur'an; Yirmibeşinci Söz'e havale ediyor), Ondokuzuncu Nükteli (risaletin hülâsa delili). Öz, veçhe özü ve ufuk açıklaması tek kısa cümle; yerler sitede ve slaytta kısaltılır ("Misâl 1–3, 5"). Ölüler/cinler/melekler ile irhâsât kartlarının ufku zayıf, doğrulama notu düşüldü.
+Ağaç kartında "yerinden çıkıp gelmesi", "birleşip perde ve duvar olması" ve "yol vermesi" tek veçhede ("Emre uyup hareket etmesi") birleşti; Onuncu İşâret'in kuru direği (hanîn-i cizi') metnin kendisi onu ağaç mucizesine bağladığı için ("o da ağaçtır; cinsi birdir") aynı karta üçüncü veçhe oldu. Mucize anlatan öteki İşâretler on yeni kartta: bereket (Yedinci Nükteli), su (Sekizinci), taş ve dağ (Onbirinci ve Onikinci), şifa (Onüçüncü), duâ (Ondördüncü), hayvanlar; ölüler, cinler ve melekler; korunma (Onbeşinci'nin üç şûbesi), gaybî haberler (Dördüncü–Altıncı Nükteli), irhâsât (Onaltıncı). Kart dışı kalanlar: Birinci–Üçüncü Nükteli (giriş ve mucizelerin türleri), Dördüncü Nükteli'nin esasları (gaybî haberlerin usulü), Yedinci'nin "Nükte-i Mühimme"si, Onyedinci (Zât'ın kendisi; danışman kararıyla kart yapılmadı), Onsekizinci (Kur'an; Yirmibeşinci Söz'e havale ediyor), Ondokuzuncu Nükteli (risaletin hülâsa delili). Öz, veçhe özü ve ufuk açıklaması tek kısa cümle; yerler sitede ve slaytta kısaltılır ("Misâl 1–3, 5"). Ölüler/cinler/melekler ile irhâsât kartlarının ufku zayıf, doğrulama notu düşüldü.
 Gerekçe: Danışmanın isteği: üç veçheyi birleştir, izahı uzatma, çok özlü yap; Mu'cizât-ı Ahmediye'deki diğer mucizeleri de bu minvalde kartlara dönüştür.
+Kim: danışman
+
+**K-040 · 2026-12-08 · Önce kartlar, sonra bağlantılar; bütün bağlantılar kaldırıldı**
+Çalışma iki faza ayrıldı: Faz 1'de Maddi ve Manevi kartların inşası tamamlanır, Faz 2'de düğümler arasındaki bağlantılar kurulur. O güne kadar kurulmuş 23 bağlantı (yasalar.yaml'da 2 `turetilir`, pilot-mr.yaml'da 3, kopruler.yaml'da 16) silindi; dosyalar başlık yorumlarıyla boş duruyor, eski içerik `37de226` commit'inde. Doğrulayıcı yalnız yorumdan oluşan bağlantı dosyasını boş liste sayıyor; Durum sayfası bağlantı yokken aşamanın açılmadığını söylüyor. Bağlantı önerileri (`notlar/baglanti-onerileri.md`, A–D) ve keşif adayları Faz 2 için bekliyor; `kapsar` türü kararı da Faz 2'ye kaldı. Bağlantı için açılan kartlar (üç ayet, beş Risale) yerinde.
+Gerekçe: Danışmanın kararı: Maddi ve Manevi kartlar henüz yeterli düzeyde inşa olmadı; ilişkiler kısmına kartlar tamamlanınca geçilecek.
+Kim: danışman
+
+**K-041 · 2026-12-08 · Hakemler**
+Bilim alanının hakemi öğrenci; ilahiyat, Risale ve bilim alanlarının hakemi danışman. Kart onayları ve Faz 2'deki bağlantı onayları (K-006) bunlardan gelir.
+Gerekçe: Sistem incelemesinin (K-037) yedinci karar bekleyen konusu.
+Kim: danışman
+
+**K-042 · 2026-12-08 · Tefsir eserleri: Risale-i Nur ve Râzî**
+Ayet kartındaki "en az iki tefsir" için temel tefsir Risale-i Nur'dur (eklentide `find_ayah`, bağlamında okuma, `cite`; Risale ayete değinmiyorsa not bunu söyler), ikincisi Fahreddin er-Râzî, Mefâtîhu'l-gayb (quran.ai `ar-alrazi`). 31 ayet kartındaki boş tefsir yer tutucuları (Taberî, Râzî, Elmalılı) bu ikisiyle değişti; şablon da öyle. Risale notunda cümle kimliğini taşıyacak alan notlar yazılmaya başlarken konuşulacak (şema).
+Gerekçe: Danışmanın kararı; projenin çerçevesi (K-008) Risale-i Nur'u Kur'an'ın kâinatla ilişkisini açan tefsir olarak alıyor.
+Kim: danışman
+
+**K-043 · 2026-12-08 · Risale'de yer bilgisi: e-Risale cümle kimliği yeter**
+Risale ve mucize kartlarında yer bilgisi e-Risale cümle kimliğidir (`metin_id`); basılı sayfa ve baskı istenmez. Doğrulayıcı onay için baskı yerine cümle kimliği arıyor; kartlardaki "sayfa numarası basılı bir baskıyla eşleştirilecek" notları (25 kart) kapandı. `sayfa` alanı isteğe bağlı kaldı.
+Gerekçe: Sistem incelemesinin (K-037) dördüncü karar bekleyen konusu; cümle kimliği değişmez ve yeniden doğrulanabilir (K-016).
 Kim: danışman
 
 <!-- Yeni kayıtları buraya ekleyin -->

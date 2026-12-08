@@ -48,13 +48,14 @@ anahtar_kelimeler:
 konu: [insan ve nefs, ahiret]
 
 tefsir_notlari:
-  - kaynak: Taberî, Câmiu'l-beyân
+  - kaynak: Risale-i Nur (e-Risale)
     not: null
-  - kaynak: Fahreddin er-Râzî, Mefâtîhu'l-gayb
+  - kaynak: Fahreddin er-Râzî, Mefâtîhu'l-gayb (ar-alrazi)
     not: null
 
-# Risale-i Nur kudret sırlarını bu ayetin açıklaması olarak sunar: bağlantılar
-# baglantilar/kopruler.yaml içinde (tefsir_eder; Yirmidokuzuncu Söz Üçüncü Esâs, Onuncu Söz Hâtimesi).
+# Risale-i Nur kudret sırlarını bu ayetin açıklaması olarak sunar: tefsir notuna ve
+# bağlantı aşamasında (K-040) tefsir_eder bağlantısına girecek (Yirmidokuzuncu Söz Üçüncü Esâs,
+# Onuncu Söz Hâtimesi).
 
 kaynaklar: [quran_ai, diyanet_meali]
 

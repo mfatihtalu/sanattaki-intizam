@@ -685,6 +685,14 @@ def durum(veri: Veri) -> str:
         f'<tr><td>{bag(k["kaynak"])} → {bag(k["hedef"])}</td><td>{e(k["tur"])}</td>'
         f'<td>{e(KURAN_ADI.get(k["kuran"], k["kuran"]))}</td><td>{e(k["guven"] or "-")}</td>'
         f'<td>{e(_gereken_hakem(veri, k))}</td><td class="n">{k["onay_sayisi"]}</td></tr>' for k in bekleyen_bag)
+    if veri.kenar:
+        bag_bolumu = ('<p class="soluk">Yasa ile yasa dışı bir kart arasındaki bağlantı, biri bilimden biri ilahiyat ya da '
+                      'Risale alanından iki hakem onayı olmadan onaylı sayılmaz (K-006).</p>'
+                      '<table class="durum-tablo"><tr><th>Bağlantı</th><th>Tür</th><th>Kuran</th><th>Güven</th>'
+                      f'<th>Gereken hakem</th><th>Onay</th></tr>{bag_html}</table>')
+    else:
+        bag_bolumu = ('<p class="soluk">Bağlantı aşaması henüz açılmadı (K-040): önce Maddi ve Manevi kartların inşası '
+                      'tamamlanacak, sonra düğümler arasındaki bağlantılar kurulacak.</p>')
     kavramsiz = [d for d in kartlar if d["id"] not in kavramli]
     eksik = [f'<details class="liste"><summary>Canlı görseli olmayan yasa: {len(gorselsiz)}</summary><ul>'
              + "".join(f'<li>{bag(d["id"])}</li>' for d in gorselsiz) + "</ul></details>",
@@ -701,10 +709,7 @@ ayrıntı: <a href="{DOSYA_URL}notlar/sistem-incelemesi.md">sistem incelemesi</a
 <table class="durum-tablo"><tr><th>İş</th><th>Kart</th><th></th></tr>{is_html}</table>
 <h2>Kart başına kalan notlar</h2>{"".join(kart_notlari) or '<p class="soluk">Yok.</p>'}
 <h2>Hakem bekleyen bağlantılar</h2>
-<p class="soluk">Yasa ile yasa dışı bir kart arasındaki bağlantı, biri bilimden biri ilahiyat ya da Risale alanından
-iki hakem onayı olmadan onaylı sayılmaz (K-006).</p>
-<table class="durum-tablo"><tr><th>Bağlantı</th><th>Tür</th><th>Kuran</th><th>Güven</th><th>Gereken hakem</th><th>Onay</th></tr>
-{bag_html}</table>
+{bag_bolumu}
 <h2>Eksikler</h2>{"".join(eksik)}
 <p><a href="adaylar.html">Keşif adayları</a>: {bekleyen_aday} aday karar bekliyor.</p>"""
     return sayfa(veri, "durum.html", "Durum", govde)

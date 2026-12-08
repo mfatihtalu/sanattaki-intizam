@@ -281,8 +281,6 @@ def kartlari_denetle(rapor: Rapor, registry, bib: set[str] | None, kuran) -> dic
         elif kart.tur == "risale":
             if onayli and not v.get("orijinal_ifade"):
                 rapor.hata(f"{konum}: 'onayli' Risale kartında orijinal ifade boş olamaz")
-            if onayli and not (v.get("yer") or {}).get("baski"):
-                rapor.hata(f"{konum}: 'onayli' Risale kartında baskı bilgisi zorunlu")
             for alan in ("temsil", "hakikat"):
                 if onayli and (v.get(alan) or {}).get("dayanak") == "ekip_ozeti":
                     rapor.uyari(f"{konum}: '{alan}' hâlâ ekip özetine dayanıyor; mümkünse metne bağlayın")
@@ -307,7 +305,8 @@ def kartlari_denetle(rapor: Rapor, registry, bib: set[str] | None, kuran) -> dic
                     continue
                 onceki = yer_
             # Cümle kimlikleri (K-016)
-            if onayli and v.get("orijinal_ifade") and not (v.get("yer") or {}).get("metin_id"):
+            # Yer bilgisi e-Risale cümle kimliğidir; sayfa ve baskı istenmez (K-043)
+            if onayli and not (v.get("yer") or {}).get("metin_id"):
                 rapor.hata(f"{konum}: 'onayli' Risale kartında orijinal ifadenin cümle kimliği (yer.metin_id) zorunlu")
             for alan in ("temsil", "hakikat"):
                 bolum = v.get(alan) or {}
@@ -321,8 +320,9 @@ def kartlari_denetle(rapor: Rapor, registry, bib: set[str] | None, kuran) -> dic
             if not (v.get("kuran_atiflari") or esas_risale):
                 rapor.hata(f"{konum}: mucize kartı esas kaynaklardan en az birine dayanmalı: "
                            "'kuran_atiflari' veya 'risale_yeri' (19. Mektup / 20. Söz, İkinci Makam)")
-            if onayli and ry and not (ry.get("bolum") and ry.get("baski")):
-                rapor.hata(f"{konum}: 'onayli' mucize kartında Risale'deki bölüm ve baskı bilgisi zorunlu")
+            # Risale'de yer bilgisi: bölüm ve e-Risale cümle kimliği yeter (K-043)
+            if onayli and ry and not (ry.get("bolum") and ry.get("metin_id")):
+                rapor.hata(f"{konum}: 'onayli' mucize kartında Risale'deki bölüm ve cümle kimliği (metin_id) zorunlu")
 
             rivayetler = v.get("rivayetler") or []
             # sunnah.com kimlikleri (K-024)
@@ -393,6 +393,8 @@ def baglantilari_denetle(rapor: Rapor, registry, kimlikler: dict[str, Kart]) -> 
 
     gorulen: dict[tuple, str] = {}
     for yol, icerik in dosyalar:
+        if icerik is None:   # yalnız yorum satırı: boş liste (K-040)
+            continue
         sema_hatalari = list(dogrulayici.iter_errors(icerik))
         for h in sema_hatalari:
             rapor.hata(f"{goreli(yol)} {_sema_hatasi_metni(h, liste=True)}")
