@@ -101,11 +101,11 @@ class DogrulaTesti(unittest.TestCase):
     def test_hadis_karti_ve_risale_tefsiri(self):
         # K-046: hadis kartı şemaya uyar (sunnah kimliği biçimi); K-044: incelemeden önce Risale tefsir notu
         def bozuk_hadis(k):
-            yol = k / "kartlar/hadis/rahman-suretinde-insan.yaml"
-            yol.write_text(yol.read_text(encoding="utf-8").replace("sunnah: null", "sunnah: 'buhari 12'"), encoding="utf-8")
+            yol = k / "kartlar/hadis/su.yaml"
+            yol.write_text(yol.read_text(encoding="utf-8") + "sunnah: 'buhari 12'\n", encoding="utf-8")
         with gecici_depo(bozuk_hadis):
             hatalar = dogrula.dogrula().hatalar
-        self.assertTrue(any("rahman-suretinde-insan" in h for h in hatalar), hatalar)
+        self.assertTrue(any("su.yaml" in h and "sunnah" in h for h in hatalar), hatalar)
         def tefsirsiz(k):
             yol = k / "kartlar/ayet/mulk.3-4.yaml"
             yol.write_text(yol.read_text(encoding="utf-8").replace("durum: taslak", "durum: incelemede"), encoding="utf-8")

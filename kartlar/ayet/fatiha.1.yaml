@@ -52,10 +52,6 @@ tefsir_notlari:
 
 kaynaklar: [quran_ai, diyanet_meali, erisale]
 
-durum: taslak
+durum: onayli   # danışman (hakem: ilahiyat, Risale) inceledi ve onayladı, 2026-12-08
 sorumlu: danisman
 son_guncelleme: '2026-12-08'
-
-dogrulama_notlari:
-  - >-
-    Vurgu Risale'nin okuyuşuna göre üç parçadır: Allah'ın adıyla (Ulûhiyet), Rahman (Rahmâniyet), Rahim (Rahîmiyet).

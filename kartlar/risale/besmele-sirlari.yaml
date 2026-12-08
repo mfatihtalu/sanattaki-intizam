@@ -61,7 +61,7 @@ yerler:
   - {bolum: "Birinci Söz › Ondördüncü Lem'a'nın İkinci Makamı", metin_id: sozler/1/makam-02/c001..c010}
   - {bolum: "Lem'alar › Ondördüncü Lem'a › İkinci Makam", metin_id: lemalar/14/makam-02/c001..c010}
 
-# Metnin bu hakikati anlatırken andığı ayetler (ayet kartı yalnız açıkladıkları için: 1:1, 1:5, 30:22)
+# Metnin bu hakikati anlatırken andığı ayetler (ayet kartı maddi dayanağı olanlar için: 1:1, 30:22; K-048)
 kuran_atiflari:
   - {sure: 1, ayet: '1', metin_id: sozler/1/c001}
   - {sure: 2, ayet: '60', metin_id: sozler/1/c058}

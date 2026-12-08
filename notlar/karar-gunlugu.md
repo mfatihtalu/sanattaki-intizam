@@ -237,4 +237,9 @@ Mucize kart türü kaldırıldı (şema, şablon, doğrulayıcı, site, slaytlar
 Gerekçe: Danışmanın kararı: 19. Mektup'taki rivayetlerin tamamı hadis olduğu için Hadis başlığında toplanmalı; Kur'an'da anılan mucizeler ayet olarak Ayetler altında bir kartta durmalı.
 Kim: danışman
 
+**K-048 · 2026-12-08 · Kart ölçütü: maddi dayanak**
+Manevi kanatta yalnız maddi dayanağı olan bilgi kart olur: ayet, hadis ve Risale metinlerinin vurguladığı fiziksel olgular, müşahhas örnekler ve maddi temsillerin dayandığı hakikatler. Maddi bir dayanağı olmayan manevi ayet, hadis ya da Risale bilgisi kart yapılmaz; taramada geçtiği yer yalnız tarama kaydına yazılır. Buna göre silinenler: ayet kartları Fâtiha 5, Bakara 3, Bakara 21, Nahl 128; Risale kartları `imandaki-saadet`, `ibadetin-saadeti`, `namaz-bileti`; hadis kartları `rahman-suretinde-insan`, `namaz-dinin-diregi` (silinen ayetlerin önbellekteki Arapça metni ve meali de çıkarıldı). Kalan: `risale.iki-vazife` (canlıların beslenmesi ve rızık olguları). Manevi'deki "Diğer" ayet grubunun adı "RisoNur" oldu: Risale'de tefsir edilen ayetler. Fâtiha 1 (Besmele) ayet kartı onaylandı.
+Gerekçe: Danışmanın kararı: amaç, ayet, hadis ve Risalelerde vurgu yapılan fiziksel olguları, müşahhas örnekleri ve maddi temsillerin dayandığı hakikatleri düğümlerde toplamak.
+Kim: danışman
+
 <!-- Yeni kayıtları buraya ekleyin -->

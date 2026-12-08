@@ -27,13 +27,13 @@ def _ekle(yol: Path, metin: str) -> None:
     yol.write_text(yol.read_text(encoding="utf-8") + metin, encoding="utf-8")
 
 
-HADIS_KARTI = "kartlar/hadis/rahman-suretinde-insan.yaml"
+HADIS_KARTI = "kartlar/hadis/su.yaml"
 
 
 def _sunnah(ref: str):
     def degistir(k: Path) -> None:
         yol = k / HADIS_KARTI
-        yol.write_text(yol.read_text(encoding="utf-8").replace("sunnah: null", f"sunnah: '{ref}'"), encoding="utf-8")
+        yol.write_text(yol.read_text(encoding="utf-8") + f"sunnah: '{ref}'\n", encoding="utf-8")
     return degistir
 
 
@@ -81,7 +81,7 @@ class SunnahTesti(unittest.TestCase):
         with gecici_depo(_sunnah("bukhari:1")):
             r = dogrula.dogrula()
             self.assertEqual(r.hatalar, [])
-            self.assertEqual(r.hadis_eksik, [("bukhari:1", "hadis.rahman-suretinde-insan")])
+            self.assertEqual(r.hadis_eksik, [("bukhari:1", "hadis.su")])
             with mock.patch.dict(os.environ, {"SUNNAH_API_KEY": "x"}), mock.patch.object(korpus, "sunnah_api", sahte), \
                     mock.patch.object(sys, "argv", ["hadis_al.py"]), redirect_stdout(io.StringIO()):
                 self.assertEqual(hadis_al.main(), 0)

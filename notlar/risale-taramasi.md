@@ -10,25 +10,26 @@ de kart olur. Bilim kanadı aynı toplamayı yasalar için yapar; iki düğüm b
    oradan değil, metnin kendisinden yapılır.
 2. **Okuma:** bölüm eklentiyle baştan sona okunur (`read_section`); metin başka bir yere gönderiyorsa
    orası da okunur. Karta girecek her alıntı `cite` ile denetlenir.
-3. **Kart birimi hakikattir:** bölümün dayandığı ortak hakikat tek kartta toplanır, sırları veçhe olur.
+3. **Kart ölçütü maddi dayanaktır (K-048):** yalnız fiziksel olgu, müşahhas örnek ya da maddi temsile dayanan
+   hakikat, ayet ve hadis kart olur; maddi dayanağı olmayan manevi bilgi kart yapılmaz, yalnız aşağıdaki kayda yazılır.
+4. **Kart birimi hakikattir:** bölümün dayandığı ortak hakikat tek kartta toplanır, sırları veçhe olur.
    Hakikat mevcut bir kartta varsa yeni kart açılmaz; yer o kartın `yerler` alanına eklenir.
-4. **Ayet:** Risale ayeti açıklıyor ya da bir hakikate dayanak yapıyorsa ayet kartı açılır, tefsir notu
+5. **Ayet:** maddi dayanağı olan ve Risale'nin açıkladığı ya da bir hakikate dayanak yaptığı ayet kart olur, tefsir notu
    o yerdir (K-044). Geçerken anılan ayetler yalnız Risale kartının `kuran_atiflari` alanında kalır.
-5. **Hadis:** Risale'nin açıkladığı hadis kart olur (K-046); metin yazılmaz, kaynak e-Risale dipnotudur.
-6. **Fiziksel olgular:** metinde temsil ya da örnek olarak geçenler Risale kartının `olgular` alanına
+6. **Hadis:** maddi dayanağı olan ve Risale'nin açıkladığı hadis kart olur (K-046, K-048); metin yazılmaz, kaynak e-Risale dipnotudur.
+7. **Fiziksel olgular:** metinde temsil ya da örnek olarak geçenler Risale kartının `olgular` alanına
    yazılır; Durum sayfasında toplanır ve bilim kanadının yasa sırasını besler.
-7. **Kayıt:** her bölüm aşağıdaki tabloya işlenir.
+8. **Kayıt:** her bölüm aşağıdaki tabloya işlenir.
 
 ## Kayıt
 
 | Bölüm | Hakikat kartı | Ayet kartı | Hadis kartı | Yer eklenen kart | Yalnız atıfta kalan ayetler |
 |---|---|---|---|---|---|
-| Birinci Söz (ve Ondördüncü Lem'a'nın İkinci Makamı) | `risale.besmele-sirlari` | Fâtiha 1, Fâtiha 5, Rûm 22 | `hadis.rahman-suretinde-insan` | `risale.dort-yuz-bin-taife` (Üçüncü Sır) | Bakara 60, Enbiyâ 69, Neml 29-30, Nahl 60, Şûrâ 11, Rûm 27 |
-| İkinci Söz | `risale.imandaki-saadet` | Bakara 3 | — | — | — |
-| Üçüncü Söz | `risale.ibadetin-saadeti` | Bakara 21 | — | — | — |
-| Dördüncü Söz | `risale.namaz-bileti` | — (Nisâ 103 Fihrist'te; kartı Yirmibirinci Söz'de açılacak) | `hadis.namaz-dinin-diregi` | — | Nisâ 103 (Fihrist) |
-| Beşinci Söz | `risale.iki-vazife` | Nahl 128 | — | — | — |
+| Birinci Söz (ve Ondördüncü Lem'a'nın İkinci Makamı) | `risale.besmele-sirlari` (onaylı) | Fâtiha 1 (onaylı), Rûm 22 | — (Rahmân sûreti hadisi: maddi dayanak yok, K-048) | `risale.dort-yuz-bin-taife` (Üçüncü Sır) | Bakara 60, Enbiyâ 69, Neml 29-30, Nahl 60, Şûrâ 11, Rûm 27 |
+| İkinci Söz | — (imânın saâdeti; maddi dayanak yok, K-048) | — | — | — | Bakara 3 |
+| Üçüncü Söz | — (ibâdetin saâdeti; maddi dayanak yok, K-048) | — | — | — | Bakara 21 |
+| Dördüncü Söz | — (namaz; maddi dayanak yok, K-048) | — | — ("Namaz dinin direğidir"; K-048) | — | Nisâ 103 (Fihrist) |
+| Beşinci Söz | `risale.iki-vazife` | — | — | — | Nahl 128 |
 
-Not: Bakara 3 ve 21'i İşârâtü'l-İ'câz ayrıca tefsir eder; tarama oraya gelince bu ayet kartlarına not eklenir.
 
 Sıradaki: Altıncı Söz.

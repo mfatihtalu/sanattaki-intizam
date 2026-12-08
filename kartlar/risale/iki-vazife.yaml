@@ -50,7 +50,7 @@ yer:
 
 yerler: []
 
-# Metnin bu hakikati anlatırken andığı ayetler (Nahl 128'in kartı var: ayet.nahl.128)
+# Metnin bu hakikati anlatırken andığı ayetler
 kuran_atiflari:
   - {sure: 16, ayet: '128', metin_id: sozler/5/c002}
 

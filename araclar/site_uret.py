@@ -279,7 +279,7 @@ def ayet_grubu(v: dict) -> str:
                   ("akıl", "Hiç akletmezler mi?"), ("nazar", "Hiç bakmazlar mı?")):
         if g in konu:
             return ad
-    return "Diğer"
+    return "RisoNur"   # Risale-i Nur'un tefsir ettiği ayetler
 
 
 # --- Katalog -----------------------------------------------------------------------
@@ -432,7 +432,7 @@ def katalog(veri: Veri) -> str:
             for d in kartlar:
                 gruplar["derleme" if ortak.derleme_mi(d["v"]) else ayet_grubu(d["v"])].append(d)
             ic = ""
-            for g in ("Hiç bakmazlar mı?", "Hiç düşünmezler mi?", "Hiç akletmezler mi?", "Üzerine yemin edilenler", "derleme", "Diğer"):
+            for g in ("Hiç bakmazlar mı?", "Hiç düşünmezler mi?", "Hiç akletmezler mi?", "Üzerine yemin edilenler", "derleme", "RisoNur"):
                 if g == "derleme":   # derleme kartı (K-047, ör. Mucizeler): adı başlık olur
                     ic += "".join(kart_html(veri, d) for d in sorted(gruplar[g], key=lambda d: d["ad_tr"] or ""))
                 elif gruplar.get(g):
