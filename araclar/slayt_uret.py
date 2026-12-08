@@ -317,6 +317,11 @@ def slayt_mucize(kart: Kart, ctx) -> list[str]:
     v = kart.veri
     s = [f"## {md(kart.ad)} {{.kart .kart-mucize}}", "", *_rozet(kart)]
     s += ["::: {.oz}", md(v["oz"]["tr"]), ":::", ""]
+    # Veçheler (K-038): çeşidin adı ve Risale'deki yerleri slaytta, özü ve ufku konuşmacı notunda
+    vecheler = v.get("vecheler") or []
+    if vecheler:
+        s += [f"{n}. **{md(x['ad'])}** ({md(', '.join(y['bolum'] for y in x['yerler']))})"
+              for n, x in enumerate(vecheler, 1)] + [""]
 
     ufuk = v["ufuk"]
     s += ["::: {.bant .ufuk}",
@@ -337,6 +342,8 @@ def slayt_mucize(kart: Kart, ctx) -> list[str]:
     if ry.get("baski"):
         s += ["::: {.kunye}", md(f"Baskı: {ry['baski']}" + (f" · s. {ry['sayfa']}" if ry.get("sayfa") else "")), ":::", ""]
     s += _notlar([
+        ("Veçheler", [f"{x['ad']}: {' '.join(x['oz']['tr'].split())}"
+                      + (f" Ufuk: {x['ufuk']['alan']}." if x.get("ufuk") else "") for x in vecheler] or None),
         ("Kaynaklar", ", ".join(v.get("kaynaklar", []))),
         ("Açık doğrulama notları", v.get("dogrulama_notlari")),
     ])

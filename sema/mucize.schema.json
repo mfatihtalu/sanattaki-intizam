@@ -188,6 +188,82 @@
       ],
       "additionalProperties": false
     },
+    "vecheler": {
+      "type": "array",
+      "description": "Aynı temadaki mucizeler tek kartta toplandığında (ör. 19. Mektup'un bir İşâret'i) mucizenin veçheleri: her biri bir çeşit (ör. ağacın yerinden çıkıp gelmesi, konuşması), Risale'deki yerleri ve isteğe bağlı kendi teknoloji ufkuyla (K-038).",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9-]+$",
+            "description": "Kart içinde tekil kısa kimlik."
+          },
+          "ad": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Kısa ad, ör. 'Yerinden çıkıp gelmesi'."
+          },
+          "oz": {
+            "$ref": "ortak.schema.json#/$defs/iki_dil"
+          },
+          "yerler": {
+            "type": "array",
+            "minItems": 1,
+            "description": "Veçhenin Risale'de anlatıldığı yerler (ör. Birinci Misâl) ve cümle kimlikleri.",
+            "items": {
+              "type": "object",
+              "properties": {
+                "bolum": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "metin_id": {
+                  "$ref": "ortak.schema.json#/$defs/metin_id"
+                }
+              },
+              "required": [
+                "bolum"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "ufuk": {
+            "type": "object",
+            "description": "Bu veçhenin işaret ettiği teknoloji ufku (isteğe bağlı; yoksa kartın ufku geçerli).",
+            "properties": {
+              "alan": {
+                "type": "string",
+                "minLength": 1
+              },
+              "aciklama": {
+                "type": "string",
+                "minLength": 1
+              },
+              "dayanak": {
+                "enum": [
+                  "kaynak_metin",
+                  "ekip_yorumu"
+                ]
+              }
+            },
+            "required": [
+              "alan",
+              "aciklama",
+              "dayanak"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "id",
+          "ad",
+          "oz",
+          "yerler"
+        ],
+        "additionalProperties": false
+      }
+    },
     "kaynaklar": {
       "$ref": "ortak.schema.json#/$defs/kaynak_listesi"
     },
