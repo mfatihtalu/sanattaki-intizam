@@ -297,4 +297,9 @@ K-058 ile ismi kalmayan dört olgunun Cevşen ifadesindeki ismi danışman okudu
 Gerekçe: Danışmanın okuması (K-058'in istediği karar).
 Kim: danışman
 
+**K-060 · 2026-12-08 · İsim sözlüğü onaylı**
+Danışman (ilahiyat ve Risale hakemi, K-041) isim sözlüğündeki 45 ismin tamamını onayladı: adları, İngilizce karşılıkları, Cevşen'deki yerleri ve notları (`esmalar/esmalar.yaml`, `durum: onayli`). Olgu atıflarının ve olgu sözlüğünün durumu ayrıdır; onlar taslak kalır.
+Gerekçe: Danışmanın onayı.
+Kim: danışman
+
 <!-- Yeni kayıtları buraya ekleyin -->
