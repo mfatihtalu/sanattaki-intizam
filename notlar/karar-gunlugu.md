@@ -252,4 +252,9 @@ K-048 ve K-049'a göre olgu atfı olmayan kartlar silindi: ayet Kalem 1-2, Lokm�
 Gerekçe: Danışmanın kararı: maddi dayanağı olmayan kart tutulmaz; İtaat sırrı önemli.
 Kim: danışman
 
+**K-051 · 2026-12-08 · Kart az, olgu zengin: özellik, rol ve kartsız olgu yerleri**
+Faz 2'de olgudan yasaya bağ, olgunun adıyla değil, metnin olguda vurguladığı özellikle kurulur. Bu yüzden: (1) her olgu atfına isteğe bağlı `ozellik` (metnin olguda vurguladığı özellik, kısa, ekip sözüyle) ve `rol` alanı eklendi; `rol: dayanak` hakikatin olgunun işleyişine dayandığını (ör. donan suyun demiri parçalaması, Güneş'in her damlada görünmesi), `rol: ornek` olgunun benzetme ya da örnek olarak geçtiğini söyler. (2) Risale kartı yalnız dayanak olgusu olan hakikate açılır; bütün olguları örnek olan Risale kartı doğrulayıcıda uyarıdır. (3) Olgunun yalnız örnek olarak geçtiği Risale yeri kart yerine olgu sözlüğünde olgunun `yerler` listesine yazılır (bölüm, cümle kimliği, özellik); böylece olgu düğümü Külliyat'ta geçtiği yerleri toplar, kart sayısı şişmez. Şema: `ortak.schema.json` (`olgu_ozelligi`, `olgu_rolu`), `olgu.schema.json` (`yerler`); veritabanında `dugum_olgu`'ya `ozellik` ve `rol` sütunları, yeni `olgu_yer` tablosu; Olgular sayfası her yerin özelliğini ve rolünü, Durum sayfası özelliği ve rolü yazılmamış atıf sayısını gösterir. Buna göre Altıncı Söz'ün `risale.emanetin-satisi` kartı kaldırıldı (göz, tat alma, tohum ve dünyanın değişmesi örnek düzeyinde), dört yeri olgu sözlüğüne taşındı; Yedinci Söz kart açmadan dört olgu yeriyle işlendi (yeni olgular: `goruntunun-yenilenmesi`, `istah`). Mevcut kartların atıflarına özellik ve rol henüz yazılmadı.
+Gerekçe: Danışmanın kararı: manevi tarafta birikenlerin ileride maddi yasalarla münasebetleri aranacak; bağın taşıyıcısı olgunun vurgulanan özelliğidir.
+Kim: danışman
+
 <!-- Yeni kayıtları buraya ekleyin -->

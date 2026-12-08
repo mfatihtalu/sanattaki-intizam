@@ -25,7 +25,7 @@ class Cizge:
     kart_kavram: dict[str, dict[str, set[str]]] = field(default_factory=dict)
     kart_ayet: dict[str, list[tuple[int, int, str]]] = field(default_factory=dict)
     kart_hadis: dict[str, list[str]] = field(default_factory=dict)   # kart id -> sunnah.com kimlikleri
-    kart_olgu: dict[str, list[tuple[str, str | None, str | None]]] = field(default_factory=dict)  # (olgu, veçhe, metin_id)
+    kart_olgu: dict[str, list[tuple[str, str | None, str | None, str | None, str | None]]] = field(default_factory=dict)  # (olgu, veçhe, metin_id, özellik, rol; K-051)
 
     def olasi_turler(self, a: str, b: str) -> list[dict]:
         """İki kart arasında kurulabilecek bağlantı türleri (yönüyle)."""
@@ -121,7 +121,7 @@ def cizge_kur(rapor) -> Cizge:
 
     # Kart → olgu (K-049): kartın ve veçhelerinin olgu atıfları
     for kid, kart in kartlar.items():
-        liste = [(x["olgu"], vc.get("id") if vc else None, x.get("metin_id"))
+        liste = [(x["olgu"], vc.get("id") if vc else None, x.get("metin_id"), x.get("ozellik"), x.get("rol"))
                  for x, vc in ortak.kart_olgu_atiflari(kart.veri) if x.get("olgu") in cizge.olgular]
         if liste:
             cizge.kart_olgu[kid] = liste

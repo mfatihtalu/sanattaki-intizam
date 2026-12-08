@@ -8,6 +8,10 @@
 # bilimsel açıklaması yasa kartındadır. Hadislerdeki hârika hâdiselerde olgu, hâdisenin aştığı
 # olağan işleyiştir (ör. su kaynaktan akar). 'alan' bilim kanadının alanlarıdır.
 #
+# 'yerler' (K-051): olgunun kart açılmayan Risale yerleri. Metin olguyu yalnız örnek olarak anıyorsa
+# (hakikat olgunun işleyişine dayanmıyorsa) kart açılmaz; yer burada bölüm adı, cümle kimliği ve metnin
+# olguda vurguladığı özellikle yazılır. Faz 2'de olgudan yasaya bağ bu özellik üzerinden kurulur.
+#
 # Kimlik: küçük harf, rakam ve '-'. Adlar ve eşlemeler ekip okumasıdır; durum taslak.
 
 olgular:
@@ -141,6 +145,8 @@ olgular:
     tanim: Baharda yeryüzündeki bitki ve canlıların topluca yeniden canlanması.
     alan: [biyoloji]
     durum: taslak
+    yerler:
+      - {bolum: "Sözler › Yedinci Söz", metin_id: sozler/7/c088, ozellik: "Yeryüzü bir nimet sofrasıdır; bahar bu sofraya serpilmiş bir çiçek destesidir."}
 
   # --- Madde, ışık ve hareket --------------------------------------------------
 
@@ -155,6 +161,14 @@ olgular:
     tanim: Merkezdeki bir ışığın çevresindeki her aynada eksiksiz ve aynı oranda yansıması.
     alan: [optik_dalgalar]
     durum: taslak
+
+  - id: goruntunun-yenilenmesi
+    ad: {tr: "Görüntünün yenilenmesi", en: "The renewal of images"}
+    tanim: Aynalardaki ya da perdedeki görüntünün art arda değişerek her an yeni bir manzara oluşturması.
+    alan: [optik_dalgalar, bilgi_sinyal]
+    durum: taslak
+    yerler:
+      - {bolum: "Sözler › Yedinci Söz", metin_id: sozler/7/c073, ozellik: "Güneş'in renklerini gösteren aynalar ve sinema perdeleri değiştikçe manzara tazelenir ve güzelleşir."}
 
   - id: isigin-renkleri
     ad: {tr: "Işığın yedi rengi", en: "The seven colours of light"}
@@ -221,6 +235,9 @@ olgular:
     tanim: Yeryüzündeki şeylerin yerinde durmayıp değişmesi, bozulması ve sonunda elden çıkıp yok olması.
     alan: [termodinamik, biyoloji]
     durum: taslak
+    yerler:
+      - {bolum: "Sözler › Altıncı Söz", metin_id: sozler/6/c050, ozellik: "Dünya yüzü durmadan döner ve bozulur; eldeki her şey fânî olup kaybolur."}
+      - {bolum: "Sözler › Yedinci Söz", metin_id: sozler/7/c065, ozellik: "Gece ile gündüzün dönüşüyle zaman geçer; her sevilen ayrılıp kaybolur."}
 
   # --- Canlılar ----------------------------------------------------------------
 
@@ -235,6 +252,8 @@ olgular:
     tanim: Toprağa giren tohum ve çekirdeğin görünüşte çürüyüp filizlenerek çiçek ve başak vermesi.
     alan: [biyoloji]
     durum: taslak
+    yerler:
+      - {bolum: "Sözler › Altıncı Söz › Birinci Kâr", metin_id: sozler/6/kar-01/c004..c005, ozellik: "Tohum ve çekirdek görünüşte yok olup çürür, sonra çiçek açıp başak verir."}
 
   - id: koklerin-tasi-delmesi
     ad: {tr: "Yumuşak köklerin taşı delmesi", en: "Soft roots piercing stone"}
@@ -343,9 +362,21 @@ olgular:
     tanim: Cisimlerin, ışığın göze ulaşmasıyla görülmesi.
     alan: [optik_dalgalar, biyoloji]
     durum: taslak
+    yerler:
+      - {bolum: "Sözler › Altıncı Söz › Üçüncü Kâr", metin_id: sozler/6/kar-03/c007, ozellik: "Göz, rûhun âlemi seyrettiği bir penceredir."}
 
   - id: tat-alma
     ad: {tr: "Tat alma", en: "Taste"}
     tanim: Dildeki tat alma duyusunun yiyecekleri tadıp birbirinden ayırt etmesi.
     alan: [biyoloji, kimya]
     durum: taslak
+    yerler:
+      - {bolum: "Sözler › Altıncı Söz › Üçüncü Kâr", metin_id: sozler/6/kar-03/c010..c011, ozellik: "Dildeki tat alma, yiyecekleri mideden önce yoklayıp ayırt eden bir denetçidir."}
+
+  - id: istah
+    ad: {tr: "Açlık ve iştah", en: "Hunger and appetite"}
+    tanim: Bedenin besine ihtiyacının iştah olarak duyulması ve yemeğin iştahla lezzet vermesi.
+    alan: [biyoloji]
+    durum: taslak
+    yerler:
+      - {bolum: "Sözler › Yedinci Söz", metin_id: sozler/7/c089..c090, ozellik: "İhtiyaç iştaha dönüşür; iştah nimeti lezzetli kılar."}

@@ -121,6 +121,48 @@ class DogrulaTesti(unittest.TestCase):
             self.assertEqual(r.hatalar, [])
             self.assertTrue(any("deneme-olgu" in u for u in r.uyarilar), r.uyarilar)
 
+    def test_olgu_yerleri_ve_rol(self):
+        # K-051: kartsız Risale yeri olguyu "kullanılmış" yapar; yer bölüm, cümle kimliği ve özellik ister;
+        # aynı yer iki kez yazılmaz; bütün olguları örnek olan Risale kartı uyarı alır
+        yer = ('    yerler:\n      - {bolum: "Sözler › Deneme", metin_id: sozler/7/c073, ozellik: "Görüntü yenilenir."}\n')
+        def yerli(k):
+            p = k / "olgular/olgular.yaml"
+            p.write_text(p.read_text(encoding="utf-8") + "\n  - id: deneme-olgu\n    ad: {tr: Deneme, en: Test}\n"
+                         "    tanim: Deneme.\n    alan: [mekanik]\n    durum: taslak\n" + yer, encoding="utf-8")
+        def ozelliksiz(k):
+            p = k / "olgular/olgular.yaml"
+            p.write_text(p.read_text(encoding="utf-8") + "\n  - id: deneme-olgu\n    ad: {tr: Deneme, en: Test}\n"
+                         "    tanim: Deneme.\n    alan: [mekanik]\n    durum: taslak\n"
+                         "    yerler:\n      - {bolum: Deneme, metin_id: sozler/7/c073}\n", encoding="utf-8")
+        def iki_kez(k):
+            p = k / "olgular/olgular.yaml"
+            p.write_text(p.read_text(encoding="utf-8") + "\n  - id: deneme-olgu\n    ad: {tr: Deneme, en: Test}\n"
+                         "    tanim: Deneme.\n    alan: [mekanik]\n    durum: taslak\n" + yer
+                         + yer.split("\n", 1)[1], encoding="utf-8")
+        def yalniz_ornek(k):
+            p = k / "kartlar/risale/iki-vazife.yaml"
+            p.write_text(p.read_text(encoding="utf-8").replace("metin_id: sozler/5/c046..c048}",
+                         "metin_id: sozler/5/c046..c048, ozellik: Zayıf olan iyi beslenir., rol: ornek}")
+                         .replace("metin_id: sozler/5/c049}", "metin_id: sozler/5/c049, rol: ornek}"), encoding="utf-8")
+        def yanlis_rol(k):
+            p = k / "kartlar/risale/iki-vazife.yaml"
+            p.write_text(p.read_text(encoding="utf-8").replace("metin_id: sozler/5/c049}",
+                         "metin_id: sozler/5/c049, rol: benzetme}"), encoding="utf-8")
+        with gecici_depo(yerli):
+            r = dogrula.dogrula()
+            self.assertEqual(r.hatalar, [])
+            self.assertFalse(any("deneme-olgu" in u for u in r.uyarilar), r.uyarilar)
+        with gecici_depo(ozelliksiz):
+            self.assertTrue(any("ozellik" in h for h in dogrula.dogrula().hatalar))
+        with gecici_depo(iki_kez):
+            self.assertTrue(any("iki kez" in u for u in dogrula.dogrula().uyarilar))
+        with gecici_depo(yalniz_ornek):
+            r = dogrula.dogrula()
+            self.assertEqual(r.hatalar, [])
+            self.assertTrue(any("iki-vazife" in u and "K-051" in u for u in r.uyarilar), r.uyarilar)
+        with gecici_depo(yanlis_rol):
+            self.assertTrue(any("benzetme" in h for h in dogrula.dogrula().hatalar))
+
     def test_hadis_karti_ve_risale_tefsiri(self):
         # K-046: hadis kartı şemaya uyar (sunnah kimliği biçimi); K-044: incelemeden önce Risale tefsir notu
         def bozuk_hadis(k):
@@ -249,6 +291,10 @@ class VeritabaniTesti(unittest.TestCase):
             self.assertEqual(q("SELECT COUNT(*) FROM dugum WHERE tur = 'olgu'"), [(len(r.olgular),)])
             atif = sum(len(ortak.kart_olgu_atiflari(k.veri)) for k in r.kartlar)
             self.assertEqual(q("SELECT COUNT(*) FROM dugum_olgu"), [(atif,)])
+            # Kartsız Risale yerleri (K-051): olgu_yer'de, her biri bir olgu düğümüne bağlı
+            yer = sum(len(o.get("yerler") or []) for o in r.olgular.values())
+            self.assertTrue(yer)
+            self.assertEqual(q("SELECT COUNT(*) FROM olgu_yer"), [(yer,)])
             self.assertEqual(q("SELECT COUNT(*) FROM kenar"), [(len(dogrula.dogrula().baglantilar),)])
             self.assertEqual(q("SELECT ad FROM korpus ORDER BY ad"), [
                 ("quran-ai-diyanet",), ("quran-ai-onbellek",), ("sunnah-com-secki",), ("tanzil-tr-diyanet",),

@@ -172,6 +172,21 @@ def olgulari_denetle(rapor: Rapor, registry) -> None:
             rapor.olgu_dosyasi[o["id"]] = yol
 
 
+def olgu_yerlerini_denetle(rapor: Rapor) -> None:
+    """Olgu sözlüğündeki kart açılmayan yerler (K-051): aynı yer iki kez yazılmaz; bir kartta zaten
+    o olgu için anılan cümle kimliği sözlükte tekrar edilmez."""
+    kartta = {(x.get("olgu"), x.get("metin_id")) for k in rapor.kartlar
+              for x, _ in ortak.kart_olgu_atiflari(k.veri) if x.get("metin_id")}
+    for oid, o in rapor.olgular.items():
+        konum, gorulen = goreli(rapor.olgu_dosyasi[oid]), set()
+        for y in o.get("yerler") or []:
+            if y["metin_id"] in gorulen:
+                rapor.uyari(f"{konum}: olgu '{oid}': {y['metin_id']} yerlerde iki kez geçiyor")
+            gorulen.add(y["metin_id"])
+            if (oid, y["metin_id"]) in kartta:
+                rapor.uyari(f"{konum}: olgu '{oid}': {y['metin_id']} bir kartın olgularında zaten var; sözlükte tekrar etmeyin")
+
+
 # --- Kart denetimleri ------------------------------------------------------
 
 def _sunnah_koleksiyonlari() -> set[str]:
@@ -294,6 +309,12 @@ def kartlari_denetle(rapor: Rapor, registry, bib: set[str] | None, kuran) -> dic
                         rapor.hata(f"{konum}: olgu '{x['olgu']}': {ref} kartın ayetlerinde değil")
                 if not x.get("arapca") and not x.get("metin_id"):
                     rapor.uyari(f"{konum}: olgu '{x['olgu']}' için ayetteki kelimeler (arapca) ya da Risale yeri (metin_id) yok")
+
+        # Risale kartı yalnız dayanak olgusu olan hakikate açılır (K-051)
+        roller = [x.get("rol") for x, _ in ortak.kart_olgu_atiflari(v)]
+        if kart.tur == "risale" and roller and all(r == "ornek" for r in roller):
+            rapor.uyari(f"{konum}: bütün olgular örnek (rol: ornek); hakikat bir olgunun işleyişine dayanmıyorsa "
+                        "kart yerine olgu sözlüğünde 'yerler' kullanın (K-051)")
 
         # 3b) Kavramlar (K-023)
         for kavram in v.get("kavramlar") or []:
@@ -591,10 +612,12 @@ def dogrula() -> Rapor:
     kavramlari_denetle(rapor, registry)
     olgulari_denetle(rapor, registry)
     kimlikler = kartlari_denetle(rapor, registry, bib, kuran)
+    olgu_yerlerini_denetle(rapor)
     kullanilan = {x.get("olgu") for k in rapor.kartlar for x, _ in ortak.kart_olgu_atiflari(k.veri)}
+    kullanilan |= {oid for oid, o in rapor.olgular.items() if o.get("yerler")}
     for oid in rapor.olgular:
         if oid not in kullanilan:
-            rapor.uyari(f"{goreli(rapor.olgu_dosyasi[oid])}: olgu '{oid}' hiçbir kartta anılmıyor")
+            rapor.uyari(f"{goreli(rapor.olgu_dosyasi[oid])}: olgu '{oid}' ne bir kartta ne bir yerde anılıyor")
     baglantilari_denetle(rapor, registry, kimlikler)
     aday_kararlarini_denetle(rapor, registry, kimlikler)
     canli_gorselleri_denetle(rapor, kimlikler)

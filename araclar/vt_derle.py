@@ -234,7 +234,11 @@ def cizgeyi_yukle(db: sqlite3.Connection, rapor, c: cizge_mod.Cizge) -> None:
         db.execute("INSERT INTO dugum_ara VALUES (?,?,?)",
                    (f"olgu.{oid}", "olgu", " ".join(filter(None, [o["ad"].get("tr"), o.get("tanim")]))))
     for kid, liste in c.kart_olgu.items():
-        db.executemany("INSERT INTO dugum_olgu VALUES (?,?,?,?)", [(kid, f"olgu.{o}", vc, m) for o, vc, m in liste])
+        db.executemany("INSERT INTO dugum_olgu VALUES (?,?,?,?,?,?)",
+                       [(kid, f"olgu.{o}", vc, m, oz, rol) for o, vc, m, oz, rol in liste])
+    for oid, o in c.olgular.items():   # kart açılmayan Risale yerleri (K-051)
+        db.executemany("INSERT INTO olgu_yer VALUES (?,?,?,?)",
+                       [(f"olgu.{oid}", y["bolum"], y["metin_id"], y["ozellik"]) for y in o.get("yerler") or []])
     for kid, kv in c.kavramlar.items():
         db.executemany("INSERT INTO kavram_ust VALUES (?,?)",
                        [(f"kavram.{kid}", f"kavram.{u}") for u in kv.get("ust") or []])
@@ -319,7 +323,8 @@ def _derle(db: sqlite3.Connection, gecici: Path, rapor, args) -> int:
     cizgeyi_yukle(db, rapor, c)
     print(f"  ✓ {len(c.kartlar)} kart, {len(c.kavramlar)} kavram, {len(c.baglantilar)} bağlantı, "
           f"{sum(len(v) for v in c.kart_kavram.values())} kavram bağı, {len(c.olgular)} olgu, "
-          f"{sum(len(v) for v in c.kart_olgu.values())} olgu atfı")
+          f"{sum(len(v) for v in c.kart_olgu.values())} olgu atfı, "
+          f"{sum(len(o.get('yerler') or []) for o in c.olgular.values())} olgu yeri")
 
     print("Keşif katmanı")
     adaylar = kesif.adaylari_uret(c)

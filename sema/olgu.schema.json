@@ -29,6 +29,38 @@
           },
           "not": {
             "type": "string"
+          },
+          "yerler": {
+            "type": "array",
+            "description": "Olgunun, kart açılmayan Risale yerleri (K-051): metin olguyu yalnız örnek olarak anıyor. Bölüm adı, cümle kimliği ve metnin olguda vurguladığı özellik. Olgunun kartlardaki yerleri kartların 'olgular' alanındadır.",
+            "items": {
+              "type": "object",
+              "properties": {
+                "bolum": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "metin_id": {
+                  "allOf": [
+                    {
+                      "$ref": "ortak.schema.json#/$defs/metin_id"
+                    },
+                    {
+                      "type": "string"
+                    }
+                  ]
+                },
+                "ozellik": {
+                  "$ref": "ortak.schema.json#/$defs/olgu_ozelligi"
+                }
+              },
+              "required": [
+                "bolum",
+                "metin_id",
+                "ozellik"
+              ],
+              "additionalProperties": false
+            }
           }
         },
         "required": [

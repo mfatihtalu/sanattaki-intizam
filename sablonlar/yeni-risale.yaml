@@ -36,8 +36,11 @@ temsil:                 # fiziksel örnek; yoksa bu bloğu silin
   dayanak: kaynak_metin # kaynak_metin veya ekip_ozeti
   metin_id: null
 
-olgular: []            # metnin vurguladığı maddi olgular (K-049): olgular/olgular.yaml'daki kimlik ve cümle kimliği
-                       #   - {olgu: koklerin-tasi-delmesi, metin_id: ...}   (sözlükte yoksa önce oraya ekle)
+olgular: []            # metnin vurguladığı maddi olgular (K-049): olgular/olgular.yaml'daki kimlik ve cümle kimliği;
+                       # özellik: metnin olguda vurguladığı özellik; rol: dayanak | ornek (K-051)
+                       #   - {olgu: koklerin-tasi-delmesi, metin_id: ..., ozellik: '...', rol: dayanak}
+                       # Kart yalnız dayanak olgusu olan hakikate açılır; olgu yalnız örnekse kart açma,
+                       # yeri olgu sözlüğünde 'yerler'e yaz (sözlükte yoksa önce oraya ekle).
 
 hakikat:
   aciklama: ''

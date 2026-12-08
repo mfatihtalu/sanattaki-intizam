@@ -21,7 +21,8 @@ yerler: []              # hadisin anıldığı öteki yerler: - {bolum: '...', m
 risale_kaynagi: null    # e-Risale dipnotundaki kaynak (eklentinin 'source' alanı), olduğu gibi
 sunnah: null            # sunnah.com kimliği (ör. bukhari:6227); bilinmiyorsa null, doğrulama notu düş
 
-olgular: []             # hadisin vurguladığı maddi olgular (K-049): - {olgu: bulut-ve-yagmur, metin_id: ...}
+olgular: []             # hadisin vurguladığı maddi olgular (K-049): - {olgu: bulut-ve-yagmur, metin_id: ..., ozellik: '...', rol: dayanak}
+                        # (ozellik: Risale'nin olguda vurguladığı özellik; rol: dayanak | ornek, K-051)
                         # (tema kartında veçheye de yazılabilir: olgular: [{olgu: ses}])
 
 kavramlar: []

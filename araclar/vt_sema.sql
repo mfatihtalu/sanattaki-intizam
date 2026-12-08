@@ -157,14 +157,26 @@ CREATE TABLE dugum_kavram (
     PRIMARY KEY (dugum, kavram, nereden)
 );
 
--- Kartın vurguladığı maddi olgular (K-049): olgu düğümü 'olgu.<kimlik>'; veçhe ve cümle kimliği varsa
+-- Kartın vurguladığı maddi olgular (K-049): olgu düğümü 'olgu.<kimlik>'; veçhe ve cümle kimliği varsa;
+-- metnin olguda vurguladığı özellik ve olgunun hakikatteki rolü: dayanak | ornek (K-051)
 CREATE TABLE dugum_olgu (
     dugum    TEXT NOT NULL REFERENCES dugum(id),
     olgu     TEXT NOT NULL REFERENCES dugum(id),
     vech     TEXT,
-    metin_id TEXT
+    metin_id TEXT,
+    ozellik  TEXT,
+    rol      TEXT
 );
 CREATE INDEX dugum_olgu_olgu ON dugum_olgu(olgu);
+
+-- Olgunun kart açılmayan Risale yerleri (K-051): metin olguyu yalnız örnek olarak anıyor (olgu sözlüğünde 'yerler')
+CREATE TABLE olgu_yer (
+    olgu     TEXT NOT NULL REFERENCES dugum(id),
+    bolum    TEXT NOT NULL,
+    metin_id TEXT NOT NULL,
+    ozellik  TEXT NOT NULL
+);
+CREATE INDEX olgu_yer_olgu ON olgu_yer(olgu);
 
 -- Kartın andığı hadisler (sunnah.com kimliği; hadis kartının 'sunnah' alanı, rol 'kart')
 CREATE TABLE dugum_hadis (

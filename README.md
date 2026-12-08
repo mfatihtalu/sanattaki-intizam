@@ -114,7 +114,7 @@ Ayrıntı: **[notlar/mimari.md](notlar/mimari.md)** (K-021, K-022, K-023).
 
 **Olgular (K-049)**
 
-- Kur'an, hadis ve Risale'deki maddi olgular, dayandıkları manevi hakikatlerle bilimsel yasalar arasında köprüdür. Olgu `olgular/olgular.yaml`'da bir kez tanımlanır; kart `olgular` alanıyla atıf yapar (ayette kelimeler, Risale ve hadiste cümle kimliği). Sitede Olgular sayfası; Faz 2'de olgudan yasaya bağ kurulur.
+- Kur'an, hadis ve Risale'deki maddi olgular, dayandıkları manevi hakikatlerle bilimsel yasalar arasında köprüdür. Olgu `olgular/olgular.yaml`'da bir kez tanımlanır; kart `olgular` alanıyla atıf yapar (ayette kelimeler, Risale ve hadiste cümle kimliği). Sitede Olgular sayfası; Faz 2'de olgudan yasaya bağ kurulur. Her atıfta metnin olguda vurguladığı özellik (`ozellik`) ve rolü (`rol`: dayanak | ornek) yazılır; Risale kartı yalnız dayanak olgusu olan hakikate açılır, olgunun yalnız örnek geçtiği yer sözlükte olgunun `yerler`ine yazılır (K-051).
 
 **Kavramlar**
 

@@ -86,7 +86,8 @@ Her şeyin değişmeyen bir kimliği vardır; bağlantılar ve kararlar bu kimli
 | `capraz_denetim` | Aynı ayetin iki kaynakta karşılaştırması: Kur'an metni (quran.ai ↔ Tanzil, harf iskeleti) ve Diyanet meali (quran.ai ↔ Tanzil) |
 | `dugum`, `dugum_ara` | Kartlar, kavramlar ve olgular (tamamı JSON olarak) ve içeriklerinde tam metin arama |
 | `dugum_kavram` | Kartın kavram bağı ve nereden geldiği (`kart` veya `eslesme:yasa.kalip` gibi) |
-| `dugum_olgu` | Kartın vurguladığı maddi olgular (K-049): kart, `olgu.<kimlik>` düğümü, veçhe, cümle kimliği |
+| `dugum_olgu` | Kartın vurguladığı maddi olgular (K-049): kart, `olgu.<kimlik>` düğümü, veçhe, cümle kimliği, metnin vurguladığı özellik ve rol (dayanak, ornek; K-051) |
+| `olgu_yer` | Olgunun kart açılmayan Risale yerleri (K-051): `olgu.<kimlik>`, bölüm, cümle kimliği, özellik |
 | `dugum_ayet` | Kartın andığı ayetler (ayet kartının kapsadığı, Risale ve hadis kartlarının atıfları) |
 | `kenar`, `baglanti_turu` | İncelenmiş bağlantılar ve türleri |
 | `aday`, `yontem_basarisi` | Keşif adayları ve yöntem başına isabet |
