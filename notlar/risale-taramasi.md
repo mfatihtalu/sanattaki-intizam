@@ -31,6 +31,7 @@ de kart olur. Bilim kanadı aynı toplamayı yasalar için yapar; iki düğüm b
 | Üçüncü Söz | — (ibâdetin saâdeti; maddi dayanak yok, K-048) | — | — | — | Bakara 21 |
 | Dördüncü Söz | — (namaz; maddi dayanak yok, K-048) | — | — ("Namaz dinin direğidir"; K-048) | — | Nisâ 103 (Fihrist) |
 | Beşinci Söz | `risale.iki-vazife` | — | — | — | Nahl 128 |
+| Altıncı Söz | `risale.emanetin-satisi` (olgular: değişip geçme, tohumun çürüyüp filizlenmesi, görme, tat alma) | — (Tevbe 111: maddi dayanak yok, K-048) | — | — | Tevbe 111 |
 
 
-Sıradaki: Altıncı Söz.
+Sıradaki: Yedinci Söz.

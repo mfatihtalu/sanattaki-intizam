@@ -216,11 +216,23 @@ olgular:
     alan: [mekanik, muhendislik]
     durum: taslak
 
+  - id: degisip-gecme
+    ad: {tr: "Her şeyin değişip geçmesi", en: "All things changing and passing away"}
+    tanim: Yeryüzündeki şeylerin yerinde durmayıp değişmesi, bozulması ve sonunda elden çıkıp yok olması.
+    alan: [termodinamik, biyoloji]
+    durum: taslak
+
   # --- Canlılar ----------------------------------------------------------------
 
   - id: tohumun-agaci-tasimasi
     ad: {tr: "Tohumun ağacı taşıması", en: "The seed bearing the tree"}
     tanim: Küçücük bir tohum ya da çekirdeğin, koca bir ağacın ve canlının programını taşıması.
+    alan: [biyoloji]
+    durum: taslak
+
+  - id: tohumun-curuyup-filizlenmesi
+    ad: {tr: "Tohumun çürüyüp filizlenmesi", en: "The seed decaying and sprouting"}
+    tanim: Toprağa giren tohum ve çekirdeğin görünüşte çürüyüp filizlenerek çiçek ve başak vermesi.
     alan: [biyoloji]
     durum: taslak
 
@@ -330,4 +342,10 @@ olgular:
     ad: {tr: "Görme", en: "Sight"}
     tanim: Cisimlerin, ışığın göze ulaşmasıyla görülmesi.
     alan: [optik_dalgalar, biyoloji]
+    durum: taslak
+
+  - id: tat-alma
+    ad: {tr: "Tat alma", en: "Taste"}
+    tanim: Dildeki tat alma duyusunun yiyecekleri tadıp birbirinden ayırt etmesi.
+    alan: [biyoloji, kimya]
     durum: taslak
