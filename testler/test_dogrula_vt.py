@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import os
+import re
 import sqlite3
 import subprocess
 import sys
@@ -107,7 +108,7 @@ class DogrulaTesti(unittest.TestCase):
             p.write_text(p.read_text(encoding="utf-8").replace("{olgu: gok,", "{olgu: boyle-olgu-yok,"), encoding="utf-8")
         def disarida(k):
             p = k / "kartlar/ayet/kaf.6.yaml"
-            p.write_text(p.read_text(encoding="utf-8").replace("'50:6:4-5']}", "'50:7:1']}"), encoding="utf-8")
+            p.write_text(p.read_text(encoding="utf-8").replace("'50:6:4-5']", "'50:7:1']"), encoding="utf-8")
         def kullanilmayan(k):
             p = k / "olgular/olgular.yaml"
             p.write_text(p.read_text(encoding="utf-8") + "\n  - id: deneme-olgu\n    ad: {tr: Deneme, en: Test}\n"
@@ -139,15 +140,12 @@ class DogrulaTesti(unittest.TestCase):
             p.write_text(p.read_text(encoding="utf-8") + "\n  - id: deneme-olgu\n    ad: {tr: Deneme, en: Test}\n"
                          "    tanim: Deneme.\n    alan: [mekanik]\n    durum: taslak\n" + yer
                          + yer.split("\n", 1)[1], encoding="utf-8")
-        def yalniz_ornek(k):
+        def rol_yaz(k, rol):   # iki-vazife'nin bütün olgu atıflarına rol (varsa eskisinin yerine)
             p = k / "kartlar/risale/iki-vazife.yaml"
-            p.write_text(p.read_text(encoding="utf-8").replace("metin_id: sozler/5/c046..c048}",
-                         "metin_id: sozler/5/c046..c048, ozellik: Zayıf olan iyi beslenir., rol: ornek}")
-                         .replace("metin_id: sozler/5/c049}", "metin_id: sozler/5/c049, rol: ornek}"), encoding="utf-8")
-        def yanlis_rol(k):
-            p = k / "kartlar/risale/iki-vazife.yaml"
-            p.write_text(p.read_text(encoding="utf-8").replace("metin_id: sozler/5/c049}",
-                         "metin_id: sozler/5/c049, rol: benzetme}"), encoding="utf-8")
+            t = re.sub(r", rol: [a-z]+\}", "}", p.read_text(encoding="utf-8"))
+            p.write_text(re.sub(r"(\{olgu: zayif-canlilarin-beslenmesi[^}]*)\}", rf"\1, rol: {rol}}}", t), encoding="utf-8")
+        yalniz_ornek = lambda k: rol_yaz(k, "ornek")   # noqa: E731
+        yanlis_rol = lambda k: rol_yaz(k, "benzetme")  # noqa: E731
         with gecici_depo(yerli):
             r = dogrula.dogrula()
             self.assertEqual(r.hatalar, [])

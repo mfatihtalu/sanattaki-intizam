@@ -673,8 +673,6 @@ SELECT * FROM yontem_basarisi;</pre>"""
 
 def ana_sayfa(veri: Veri) -> str:
     say = Counter(d["tur"] for d in veri.dugum.values())
-    bekleyen = sum(1 for a in veri.aday if a["durum"] == "bekliyor")
-    tanzil = next((k["satir_sayisi"] for k in veri.korpus if k["ad"] == "tanzil-uthmani"), 0)
     # Her sayı, gösterdiği şeyin sayfasına gider; Manevi'deki türler adresteki #tür ile süzülür
     def kutular(liste):
         return "".join(f'<a class="sayi" href="{e(h)}"><b>{n:,}</b><span>{e(a)}</span></a>' for n, a, h in liste)
@@ -683,11 +681,8 @@ def ana_sayfa(veri: Veri) -> str:
                       (say["risale"], "RisoNur", "manevi.html#risale")])
     kopru = kutular([(say["olgu"], "Olgular", "olgular.html")])
     maddi = kutular([(say["yasa"], "Bilimsel", "maddi/index.html")])
-    # Çizge ve keşif ayrı
-    cizge = [(say["kavram"], "Kavramlar", "harita.html"), (len(veri.kenar), "Bağlantılar", "harita.html"),
-             (bekleyen, "Keşif adayı", "adaylar.html")]
-    if tanzil:   # Tanzil yalnız tam derlemede (GitHub) vardır; yerel derlemede sıfır göstermek yanıltır
-        cizge.append((tanzil, "ayet (Kur'an tam metni)", "veritabani.html"))
+    # "Çizge ve keşif" kutuları (kavramlar, bağlantılar, keşif adayları) Faz 1 boyunca ana sayfada yok (K-052);
+    # sayfaları duruyor: İlişki haritası, Durum ve Veritabanı'ndan ulaşılır
     govde = f"""<p class="cerceve-giris">Kâinat ve Kur'an, aynı Zât'ın birbirini tefsir eden iki eseri. Biri kudretin eseri,
 diğeri kelâmın.</p>
 <div class="kopru">
@@ -696,8 +691,7 @@ diğeri kelâmın.</p>
 <section class="kanat k-kopru"><h2>Köprü</h2><div class="sayilar">{kopru}</div></section>
 <div class="ok" aria-hidden="true">⟷</div>
 <section class="kanat k-maddi"><h2>Maddi</h2><div class="sayilar">{maddi}</div></section>
-</div>
-<section class="cizge-sayilar"><h2>Çizge ve keşif</h2><div class="sayilar">{kutular(cizge)}</div></section>"""
+</div>"""
     return sayfa(veri, "index.html", "Ana sayfa", govde)
 
 

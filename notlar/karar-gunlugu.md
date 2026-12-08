@@ -257,4 +257,9 @@ Faz 2'de olgudan yasaya bağ, olgunun adıyla değil, metnin olguda vurguladığ
 Gerekçe: Danışmanın kararı: manevi tarafta birikenlerin ileride maddi yasalarla münasebetleri aranacak; bağın taşıyıcısı olgunun vurgulanan özelliğidir.
 Kim: danışman
 
+**K-052 · 2026-12-08 · Ana sayfada Çizge ve keşif kaldırıldı**
+Ana sayfadaki "Çizge ve keşif" kutuları (Kavramlar, Bağlantılar, Keşif adayı ve Tanzil sayısı) Faz 1 boyunca kaldırıldı; İlişki haritası, Durum ve Veritabanı sayfaları duruyor, kavram sözlüğü ve keşif araçları değişmedi.
+Gerekçe: Danışmanın kararı: şu anda manevi kısmın inşasına odaklanılıyor; bağlantı ve keşif Faz 2'nin işi.
+Kim: danışman
+
 <!-- Yeni kayıtları buraya ekleyin -->
