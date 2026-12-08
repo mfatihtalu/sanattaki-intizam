@@ -50,7 +50,7 @@ Tekrar eden doğrulama notları (sayılar kart başına):
 `kavramlar/ayet-konulari.yaml` ayetleri ve Risale'yi topluyor; ortak kimlik yok. Öneri: üçüncü bir
 sözlük, *köprü kavramlar* (ör. denge/mîzân, ölçü/kader, ışık/nur, yansıma/şeffafiyet, itaat/kanun):
 her birine iki taraftan kart bağlanır. Bağlamak ekip yorumudur; gerekçesi birleştirme isteğine yazılır.
-Bağlantı incelemesinde (adım 2) ilk köprüler önerilecek.
+Bağlantı incelemesinde (adım 2) ilk köprüler önerildi: `notlar/baglanti-onerileri.md`.
 
 **A2. Keşif katmanı gürültü üretiyordu.** `ortak_kavram` yöntemi, yalnız metin ya da tefsirle
 kurulabilen türleri de öneriyordu: ör. "canlılar" kavramı yüzünden Leyl 1-4 ve Âdiyât 1-6 ile sekiz

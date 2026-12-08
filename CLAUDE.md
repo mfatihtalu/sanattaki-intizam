@@ -189,7 +189,7 @@ Pilotu tamamlamak için:
 
 - **Veri:** sunnah.com API anahtarı (kullanıcı ister), ayrı `hadis` kart türü (şema kararı), QAC dosyasının sunucuya konması, anlamsal keşif yöntemi (sunucuda), slaytların veritabanından okuması.
 
-**Sistem incelemesi (2026-12-08, K-037):** bulgular, öneriler ve karar bekleyen yedi konu `notlar/sistem-incelemesi.md` içinde (tefsir eserleri, `kapsar` türü, ikinci göz kuralı, Risale'de yer bilgisi, iş takibi, Manevi kart sayfaları, hakemler). Başlıca açık: Maddi ile Manevi arasında köprü kavram yok.
+**Sistem incelemesi (2026-12-08, K-037):** bulgular, öneriler ve karar bekleyen yedi konu `notlar/sistem-incelemesi.md` içinde (tefsir eserleri, `kapsar` türü, ikinci göz kuralı, Risale'de yer bilgisi, iş takibi, Manevi kart sayfaları, hakemler). Başlıca açık: Maddi ile Manevi arasında köprü kavram yok; bağlantı önerileri `notlar/baglanti-onerileri.md` içinde (kabul edilenler için yeni ayet, Risale ve yasa kartları gerekiyor).
 
 Sonraki fazlar: sistematik derleme (dört alan paralel), bağlantıların iki hakemle doğrulanması ve hakemler arası uyumun ölçülmesi (Cohen's kappa), üç katmanlı slaytlar (bilim / temsil / mana), web atlası, yayınlar.
 
@@ -200,3 +200,5 @@ Sonraki fazlar: sistematik derleme (dört alan paralel), bağlantıların iki ha
 - `notlar/karar-gunlugu.md`: bütün kararlar ve gerekçeleri
 - `notlar/ayet-derlemesi.md`: ayet taramasının yöntemi, sayıları, alma/dışlama kuralı
 - `notlar/mimari.md`: veri mimarisi, veritabanı tabloları, korpuslar ve lisanslar, keşif döngüsü, açık sorular
+- `notlar/sistem-incelemesi.md`: sistem incelemesi, öneriler, karar bekleyenler (K-037)
+- `notlar/baglanti-onerileri.md`: dört alan arası bağlantı önerileri (Risale'nin kendi kurduğu köprüler: Lokmân 28, câzibe kanunu, Kâf 6, Tekvîr 15-16, Rahmân 7-9); henüz eklenmedi, ekip kararı bekliyor
