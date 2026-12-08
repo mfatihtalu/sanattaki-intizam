@@ -859,8 +859,7 @@ def esma_sayfasi(veri: Veri) -> str:
             + (f'<p><b>Cevşen\'de olguyla birlikte:</b> {len(cv_satir)}</p><ul class="kaynak">{"".join(cv_satir)}</ul>' if cv_satir else "")
             + (f'<p><b>Metinlerde bağlamda anıldığı olgular:</b> {len(olgular)}</p><ul class="kaynak">{"".join(satir)}</ul>' if satir else "")
             + ("" if satir or cv_satir else '<p class="soluk">Henüz bir olguda anılmadı.</p>') + "</article>")
-    govde = f"""<h1>Esmâ</h1>
-<p class="alt">“Herbir şeyin hakikati, bir isme veyâhut çok esmâya istinâd eder.” (Sözler, Otuzikinci Söz,
+    govde = f"""<p class="alt">“Herbir şeyin hakikati, bir isme veyâhut çok esmâya istinâd eder.” (Sözler, Otuzikinci Söz,
 Üçüncü Mevkıf; e-Risale).</p>
 <div class="suzgec"><input id="ara" type="search" placeholder="Ara: isim, olgu…"></div>
 {"".join(kartlar)}"""
