@@ -272,4 +272,9 @@ Kim: danışman
 Gerekçe: Danışmanın sözü: Esmâ'ül-Hüsnâ en iyi Cevşenü'l-Kebîr'den öğrenilir.
 Kim: danışman
 
+**K-055 · 2026-12-08 · Cevşen eşlemesinin ölçütü: olguda görünen iş**
+K-054'te Cevşen ifadesi yalnız olgunun kelimesi Cevşen'de geçiyorsa yazılmıştı; bu ölçüt dardı: bahardaki canlanma Muhyî'ye bağlanmış, kuru toprağın suyla canlanması bağlanmamıştı. Ölçüt: Cevşen olguyu **ya da olguda görünen işi (fiili)** anıyorsa o ifade ve çağırdığı isim yazılır (canlanma → ihyâ → Muhyî, Hayy). Bu ölçütle yedi olguya dokuz ifade eklendi: kuru toprağın suyla canlanması (90. babda yan yana: yağmuru yalnız O indirir, ölüyü yalnız O diriltir → Münzil, Muhyî; 69. bab: ölüleri dirilten Hayy), donarken genleşen su (her şey kudretine teslim → Kadîr), Yerküre'nin hareketi (yeri karargâh kılan → Câil), hayvan davranışı (takdir edip yol gösteren → Mukaddir, Hâdî), annelerin şefkati (şefkatlisi olmayanın Şefîk'i), güneşin aksi ve aynalarda aks (nuru nurlandıran → Münevvir). İki yeni isim: Hâdî, Şefîk (sözlükte 45 isim). Hiçbir katmanda ismi yazılmamış 4 olgu kaldı (tatlı ve acı su, gemilerin yüzmesi, süt, deve). Danışman K-054'ün gözden geçirilecek okumalarını uygun buldu: fiil kalıbında ism-i fâil (Câil, Mürsil, Müsahhir), Hak → "yâ Ehakk", Adl → "Âdil", ses → Hamîd, terazi ve denge → "her şeye bir kadr kılan", renk olguları → Mülevvin, Cevşen metninin kaynağı risaleoku.com.
+Gerekçe: Danışmanın düzeltmesi: kuru toprağın suyla canlanması Muhyî ve Hayy isimlerine dayanır; eşleme kelimeye değil olgudaki işe bakmalı.
+Kim: danışman
+
 <!-- Yeni kayıtları buraya ekleyin -->

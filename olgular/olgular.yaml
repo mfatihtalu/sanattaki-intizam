@@ -12,9 +12,10 @@
 # (hakikat olgunun işleyişine dayanmıyorsa) kart açılmaz; yer burada bölüm adı, cümle kimliği ve metnin
 # olguda vurguladığı özellikle yazılır. Faz 2'de olgudan yasaya bağ bu özellik üzerinden kurulur.
 #
-# 'cevsen' (K-054): Cevşenü'l-Kebîr olguyu ya da öznesini kendi kelimesiyle anıyorsa o ifade (eklentiden birebir,
+# 'cevsen' (K-054, K-055): Cevşenü'l-Kebîr olguyu ya da olguda görünen işi anıyorsa o ifade (eklentiden birebir,
 # risaleoku.com), babı, cümle kimliği ve ifadenin çağırdığı isim (esmalar/esmalar.yaml). İfade fiil kalıbındaysa
-# ("yâ men ceale…") isim o fiilin ism-i fâilidir (Câil); eşleme ekip okumasıdır. Kelime geçmiyorsa yazılmaz.
+# ("yâ men ceale…") isim o fiilin ism-i fâilidir (Câil); eşleme ekip okumasıdır. Kelimeye değil işe bakılır
+# (canlanma → ihyâ → Muhyî, Hayy); Cevşen ne olguyu ne işini anıyorsa yazılmaz.
 #
 # Kimlik: küçük harf, rakam ve '-'. Adlar ve eşlemeler ekip okumasıdır; durum taslak.
 
@@ -100,6 +101,8 @@ olgular:
     tanim: Yerkürenin büyük bir hızla yörüngesinde gezdiği hâlde üzerindeki eşyanın dağılmaması.
     alan: [yer_uzay, mekanik]
     durum: taslak
+    cevsen:
+      - {isimler: [cail], bab: 83, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c190, ifade: "يَا مَنْ جَعَلَ الْاَرْضَ قَرَارًا"}
 
   # --- Yer, su ve hava ---------------------------------------------------------
 
@@ -153,6 +156,8 @@ olgular:
     tanim: Kapalı demir bir kaptaki suyun donarken genişleyip kabı parçalaması.
     alan: [termodinamik, mekanik]
     durum: taslak
+    cevsen:
+      - {isimler: [kadir], bab: 6, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c013, ifade: "يَا مَنِ اسْتَسْلَمَ كُلُّ شَىْءٍ لِقُدْرَتِه۪"}
 
   - id: pinar
     ad: {tr: "Suyun kaynaktan akması", en: "Water flowing from a spring"}
@@ -173,6 +178,10 @@ olgular:
     tanim: Kuru toprağa ulaşan suyun ekin ve bitki bitirmesi.
     alan: [biyoloji, yer_uzay]
     durum: taslak
+    cevsen:
+      - {isimler: [munzil], bab: 90, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c206, ifade: "يَا مَنْ لَا يُنَزِّلُ الْغَيْثَ اِلَّا هُوَ"}
+      - {isimler: [muhyi], bab: 90, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c207, ifade: "يَا مَنْ لَا يُحْيِى الْمَوْتٰى اِلَّا هُوَ"}
+      - {isimler: [hay, muhyi], bab: 69, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c159, ifade: "يَا حَىُّ الَّذ۪ى يُحْيِى الْمَوْتٰى"}
 
   - id: baharda-canlanma
     ad: {tr: "Baharda canlanma", en: "The revival of spring"}
@@ -191,12 +200,16 @@ olgular:
     tanim: Güneşin görüntüsünün su damlasından denize kadar her parlak ve şeffaf yüzeyde yansıması.
     alan: [optik_dalgalar]
     durum: taslak
+    cevsen:
+      - {isimler: [munevvir], bab: 47, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c108, ifade: "يَا مُنَوِّرَ النُّورِ"}
 
   - id: aynalarda-aks
     ad: {tr: "Aynalarda yansıma", en: "Reflection in mirrors"}
     tanim: Merkezdeki bir ışığın çevresindeki her aynada eksiksiz ve aynı oranda yansıması.
     alan: [optik_dalgalar]
     durum: taslak
+    cevsen:
+      - {isimler: [munevvir], bab: 47, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c108, ifade: "يَا مُنَوِّرَ النُّورِ"}
 
   - id: goruntunun-yenilenmesi
     ad: {tr: "Görüntünün yenilenmesi", en: "The renewal of images"}
@@ -366,12 +379,16 @@ olgular:
     tanim: Hayvan annelerinin yavrularını kendilerini feda edercesine koruması.
     alan: [biyoloji]
     durum: taslak
+    cevsen:
+      - {isimler: [sefik], bab: 58, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c133, ifade: "يَا شَف۪يقَ مَنْ لَا شَف۪يقَ لَهُ"}
 
   - id: hayvan-davranisi
     ad: {tr: "Hayvanların davranışı", en: "Animal behaviour"}
     tanim: Hayvanların yuva kurma, ağ örme, yol bulma ve sesle anlaşma gibi davranışları.
     alan: [biyoloji]
     durum: taslak
+    cevsen:
+      - {isimler: [mukaddir, hadi], bab: 40, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c091, ifade: "يَا مَنْ هُوَ قَدَّرَ فَهَدٰى"}
 
   - id: sut
     ad: {tr: "Hayvanların süt vermesi", en: "Animals giving milk"}

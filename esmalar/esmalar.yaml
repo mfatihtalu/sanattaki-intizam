@@ -252,3 +252,14 @@ esmalar:
     ad: {tr: "Muhyî", en: "al-Muḥyī (the Giver of life)"}
     cevsen: {bab: 88, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c202, ifade: "يَا مُحْي۪ى"}
     durum: taslak
+
+  - id: hadi
+    ad: {tr: "Hâdî", en: "al-Hādī (the Guide)"}
+    cevsen: {bab: 33, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c074, ifade: "يَا هَاد۪ى"}
+    not: "Takdir edip yol gösteren: 'yâ men hüve kaddera fe-hedâ' (40. bab)."
+    durum: taslak
+
+  - id: sefik
+    ad: {tr: "Şefîk", en: "ash-Shafīq (the Compassionate)"}
+    cevsen: {bab: 58, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c133, ifade: "يَا شَف۪يقَ مَنْ لَا شَف۪يقَ لَهُ"}
+    durum: taslak

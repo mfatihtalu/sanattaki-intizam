@@ -792,8 +792,8 @@ def olgular_sayfasi(veri: Veri) -> str:
 <p class="alt">Kur'an, hadis ve Risale-i Nur'un vurguladığı maddi olgular. Her olgu bir köprüdür: bir yanında onu anan
 ayet, hadis ve Risale kartları (dayandığı manevi hakikat), öbür yanında açıklayan bilimsel yasa (K-049).
 Hadislerdeki hârika hâdiselerde olgu, hâdisenin aştığı olağan işleyiştir. Her yerin yanında metnin olguda vurguladığı
-özellik ve olgunun dayandığı isim yazar (<a href="esma.html">Esmâ</a>, K-053); Cevşenü'l-Kebîr olguyu kendi kelimesiyle
-anıyorsa o ifade ve çağırdığı isim en üstte durur (K-054); yasa bu özelliği açıklar. <i>Dayanak</i>: hakikat olgunun işleyişine dayanıyor; <i>örnek</i>: olgu benzetme
+özellik ve olgunun dayandığı isim yazar (<a href="esma.html">Esmâ</a>, K-053); Cevşenü'l-Kebîr olguyu ya da olguda
+görünen işi anıyorsa o ifade ve çağırdığı isim en üstte durur (K-054, K-055); yasa bu özelliği açıklar. <i>Dayanak</i>: hakikat olgunun işleyişine dayanıyor; <i>örnek</i>: olgu benzetme
 olarak geçiyor; kartı olmayan Risale yerleri örnektir (K-051).</p>
 <div class="suzgec"><input id="ara" type="search" placeholder="Ara: olgu, tanım, alan, özellik…"></div>
 {"".join(bolumler)}"""
@@ -866,8 +866,8 @@ anmıyorsa “isim bağlamda anılmıyor” notu düşülür, isim tahminle yaz�
 dayandığını da söyler; o bağ, Faz 2'de olgudan yasaya giden yolun metindeki dayanağıdır (K-053).</p>
 <p class="alt">İsimler Cevşenü'l-Kebîr'den öğrenilir: Risale, bu münâcâtta binbir isimle Hâlık'ın emsalsiz bir tarzda
 tavsif ve tarif edildiğini söyler (Şuâlar, Onbeşinci Şuâ). Her ismin Cevşen'deki yeri ve Cevşen'in bir olguyu kendi
-kelimesiyle andığı ifadeler (ör. “Ey taneyi yaran”) yazılır; ifade fiil kalıbındaysa isim o fiilin ism-i fâilidir,
-eşleme ekip okumasıdır (K-054; Arapça metin eklentiden birebir, risaleoku.com).</p>
+kelimesiyle ya da olguda görünen işi andığı ifadeler (ör. “Ey taneyi yaran”; canlanmada ihyâ) yazılır; ifade fiil
+kalıbındaysa isim o fiilin ism-i fâilidir, eşleme ekip okumasıdır (K-054, K-055; Arapça metin eklentiden birebir, risaleoku.com).</p>
 <div class="suzgec"><input id="ara" type="search" placeholder="Ara: isim, olgu…"></div>
 {"".join(kartlar)}"""
     betik = """<script>

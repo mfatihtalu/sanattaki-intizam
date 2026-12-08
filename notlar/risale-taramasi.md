@@ -26,7 +26,7 @@ de kart olur. Bilim kanadı aynı toplamayı yasalar için yapar; iki düğüm b
    **Esmâ (K-053):** her olgu bir isme dayanır. Olguyu yazmadan önce bağlamda (cümle → paragraf → bölüm) metnin
    andığı ismi bul; atfa ve kartsız yere `esma` (isimler, birebir ifade, cümle kimliği; `cite` ile doğrula) yaz,
    özelliği o ismin işi olarak oku. Metin bir isim anmıyorsa `esma_notu: isim bağlamda anılmıyor`.
-   Yeni olguda ya da yeni isimde Cevşenü'l-Kebîr'e de bak (K-054): olgunun kendi kelimesi orada geçiyorsa ifadeyi ve
+   Yeni olguda ya da yeni isimde Cevşenü'l-Kebîr'e de bak (K-054, K-055): olgu ya da olguda görünen iş orada anılıyorsa ifadeyi ve
    çağırdığı ismi olgunun `cevsen` listesine, yeni ismin Cevşen yerini sözlüğe yaz.
 8. **Kayıt:** her bölüm aşağıdaki tabloya işlenir.
 
