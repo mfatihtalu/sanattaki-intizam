@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Esmâ sözlüğü",
+  "description": "esmalar/*.yaml dosyaları (K-053). Esmâ temel katmandır: her olgu bir ya da birkaç isme dayanır (Sözler, Otuzikinci Söz, Üçüncü Mevkıf, Birinci Mebhas). Olgu atıfları 'esma' alanıyla buradaki kimliklere atıf yapar. 'fen': Risale'nin bu isme dayandırdığı fen, metnin kendi sözüyle ve cümle kimliğiyle.",
+  "type": "object",
+  "properties": {
+    "esmalar": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "ad": {
+            "$ref": "ortak.schema.json#/$defs/iki_dil"
+          },
+          "fen": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "ad": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "ifade": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "metin_id": {
+                  "allOf": [
+                    {
+                      "$ref": "ortak.schema.json#/$defs/metin_id"
+                    },
+                    {
+                      "type": "string"
+                    }
+                  ]
+                }
+              },
+              "required": [
+                "ad",
+                "ifade",
+                "metin_id"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "durum": {
+            "$ref": "ortak.schema.json#/$defs/durum"
+          },
+          "not": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "ad",
+          "durum"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "esmalar"
+  ],
+  "additionalProperties": false
+}

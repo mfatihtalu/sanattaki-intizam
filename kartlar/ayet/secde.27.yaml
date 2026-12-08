@@ -55,7 +55,7 @@ tefsir_notlari:
 
 # Maddi olgular (K-049): olgu sözlüğündeki kimlikler (olgular/olgular.yaml); olgu, hakikat ile yasa arasında köprüdür.
 olgular:
-  - {olgu: su-ile-canlanma, arapca: ['32:27:5', '32:27:7-8', '32:27:11']}
+  - {olgu: su-ile-canlanma, arapca: ['32:27:5', '32:27:7-8', '32:27:11'], ozellik: "Kuru yerlere gönderilen suyla ekinlerin çıkması.", rol: dayanak, esma_notu: isim bağlamda anılmıyor}
 
 kaynaklar: [quran_ai, diyanet_meali]
 

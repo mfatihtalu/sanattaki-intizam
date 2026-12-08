@@ -24,7 +24,7 @@ vecheler:
       - {bolum: 'Birinci Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-08/misal-01/c001..c009}
       - {bolum: 'İkinci Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-08/misal-02/c001..c011}
       - {bolum: 'Üçüncü Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-08/misal-03/c001..c024}
-    olgular: [{olgu: pinar}]
+    olgular: [{olgu: pinar, ozellik: "Su kaynaktan akar; burada et ve kemikten, parmaklarından çeşme gibi aktı.", rol: dayanak, esma: [{isimler: [hak], ifade: "Cenâb-ı Hak", metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-10/c042..c043}]}]
   - id: az-suyun-cogalmasi
     ad: 'Az suyun çoğalması'
     oz:
@@ -35,7 +35,7 @@ vecheler:
       - {bolum: 'Beşinci Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-08/misal-05/c001..c008}
       - {bolum: 'Altıncı Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-08/misal-06/c001..c010}
       - {bolum: 'Yedinci Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-08/misal-07/c001..c013}
-    olgular: [{olgu: maddenin-miktari}]
+    olgular: [{olgu: maddenin-miktari, ozellik: "Su dışarıdan eklenmedikçe çoğalmaz; burada çeşme, kuyu ve kırba bir orduya yetti.", rol: dayanak, esma: [{isimler: [hak], ifade: "Cenâb‑ı Hak, bize hazinesinden su içirdi", metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-08/misal-07/c013}]}]
   - id: yagmur-ve-pinar
     ad: 'Yağmur ve pınar'
     oz:
@@ -44,7 +44,7 @@ vecheler:
     yerler:
       - {bolum: 'Sekizinci Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-08/misal-08/c001..c006}
       - {bolum: 'Dokuzuncu Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-08/misal-09/c001..c016}
-    olgular: [{olgu: bulut-ve-yagmur}, {olgu: pinar}]
+    olgular: [{olgu: bulut-ve-yagmur, ozellik: "Yağmur bulut toplanınca yağar; burada el kaldırınca bulut toplanıp ordunun ihtiyacı kadar yağdı.", rol: dayanak, esma: [{isimler: [allah, rabb, rahman], ifade: "bir ikram-ı İlâhî, bir ihsân-ı Rabbânî, bir ziyâfet-i Rahmâniye", metin_id: mektubat/19/mucizat-i-ahmediye-asm/yedinci-nukteli-isaret/bir-nukte-i-muhimme/c018}]}, {olgu: pinar, ozellik: "Su kaynaktan çıkar; burada ayağını vurduğu yerden su çıktı.", rol: dayanak, esma: [{isimler: [allah, rabb, rahman], ifade: "bir ikram-ı İlâhî, bir ihsân-ı Rabbânî, bir ziyâfet-i Rahmâniye", metin_id: mektubat/19/mucizat-i-ahmediye-asm/yedinci-nukteli-isaret/bir-nukte-i-muhimme/c018}]}]
 
 kavramlar: [su]
 kaynaklar: [nursi_kulliyat, erisale]

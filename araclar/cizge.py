@@ -22,10 +22,11 @@ class Cizge:
     turler: dict[str, dict]                       # bağlantı türleri (sema/baglanti_turleri.yaml)
     kararlar: dict[str, dict]                     # aday kimliği -> inceleme kararı
     olgular: dict[str, dict] = field(default_factory=dict)   # olgu sözlüğü (olgular/*.yaml, K-049)
+    esmalar: dict[str, dict] = field(default_factory=dict)   # Esmâ sözlüğü (esmalar/*.yaml, K-053)
     kart_kavram: dict[str, dict[str, set[str]]] = field(default_factory=dict)
     kart_ayet: dict[str, list[tuple[int, int, str]]] = field(default_factory=dict)
     kart_hadis: dict[str, list[str]] = field(default_factory=dict)   # kart id -> sunnah.com kimlikleri
-    kart_olgu: dict[str, list[tuple[str, str | None, str | None, str | None, str | None]]] = field(default_factory=dict)  # (olgu, veçhe, metin_id, özellik, rol; K-051)
+    kart_olgu: dict[str, list[tuple[str, str | None, dict]]] = field(default_factory=dict)  # (olgu, veçhe, atıf: metin_id, özellik, rol, esma; K-051, K-053)
 
     def olasi_turler(self, a: str, b: str) -> list[dict]:
         """İki kart arasında kurulabilecek bağlantı türleri (yönüyle)."""
@@ -84,7 +85,7 @@ def cizge_kur(rapor) -> Cizge:
     kartlar = {k.id: k for k in rapor.kartlar if isinstance(k.id, str)}
     turler = (ortak.yaml_oku(ortak.BAGLANTI_TURLERI) or {}).get("turler") or {}
     cizge = Cizge(
-        kartlar=kartlar, kavramlar=dict(rapor.kavramlar), olgular=dict(rapor.olgular),
+        kartlar=kartlar, kavramlar=dict(rapor.kavramlar), olgular=dict(rapor.olgular), esmalar=dict(rapor.esmalar),
         baglantilar=[b for b in rapor.baglantilar
                      if b.veri.get("kaynak") in kartlar and b.veri.get("hedef") in kartlar],
         turler=turler, kararlar={k["aday"]: k for k in rapor.aday_kararlari},
@@ -121,7 +122,7 @@ def cizge_kur(rapor) -> Cizge:
 
     # Kart → olgu (K-049): kartın ve veçhelerinin olgu atıfları
     for kid, kart in kartlar.items():
-        liste = [(x["olgu"], vc.get("id") if vc else None, x.get("metin_id"), x.get("ozellik"), x.get("rol"))
+        liste = [(x["olgu"], vc.get("id") if vc else None, x)
                  for x, vc in ortak.kart_olgu_atiflari(kart.veri) if x.get("olgu") in cizge.olgular]
         if liste:
             cizge.kart_olgu[kid] = liste

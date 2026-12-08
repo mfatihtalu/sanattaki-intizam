@@ -22,7 +22,7 @@ vecheler:
       en: 'Rain fell before he lowered his raised hands.'
     yerler:
       - {bolum: 'Birinci Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-14/misal-01/c001..c013}
-    olgular: [{olgu: bulut-ve-yagmur}]
+    olgular: [{olgu: bulut-ve-yagmur, ozellik: "Yağmur bulutların toplanmasıyla yağar; burada duâyla hemen yağdı, duâyla kesildi.", rol: dayanak, esma: [{isimler: [rabb], ifade: "Yâ Rab!", metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-14/misal-01/c006}]}]
   - id: dua-ve-bedduanin-kabulu
     ad: 'Duâ ve bedduânın kabulü'
     oz:
@@ -43,7 +43,7 @@ vecheler:
       - {bolum: 'Yedinci Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-14/misal-07/c001..c017}
       - {bolum: 'Sekizinci Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-14/misal-08/c001..c023}
       - {bolum: 'Dokuzuncu Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-14/misal-09/c001..c031}
-    olgular: [{olgu: tatli-ve-tuzlu-su}, {olgu: sut}, {olgu: yaslanma}]
+    olgular: [{olgu: tatli-ve-tuzlu-su, ozellik: "Suyun tadı içindeki maddelere bağlıdır; burada kuyuların suyu tatlılaştı, misk gibi koktu.", rol: dayanak, esma_notu: isim bağlamda anılmıyor}, {olgu: sut, ozellik: "Kısır hayvan süt vermez; burada kısır keçiler süt verdi.", rol: dayanak, esma_notu: isim bağlamda anılmıyor}, {olgu: yaslanma, ozellik: "Yaşla saç ağarır; burada başı okşananın saçı ağarmadı.", rol: dayanak, esma_notu: isim bağlamda anılmıyor}]
 
 kavramlar: []
 kaynaklar: [nursi_kulliyat, erisale]

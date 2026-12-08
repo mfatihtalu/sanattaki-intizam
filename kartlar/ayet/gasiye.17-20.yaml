@@ -59,10 +59,10 @@ tefsir_notlari:
 
 # Maddi olgular (K-049): olgu sözlüğündeki kimlikler (olgular/olgular.yaml); olgu, hakikat ile yasa arasında köprüdür.
 olgular:
-  - {olgu: deve, arapca: ['88:17:4-6']}
-  - {olgu: gok, arapca: ['88:18:2-4']}
-  - {olgu: daglar, arapca: ['88:19:2-4']}
-  - {olgu: yer, arapca: ['88:20:2-4']}
+  - {olgu: deve, arapca: ['88:17:4-6'], ozellik: "Devenin nasıl yaratıldığına bakmaya çağrılır.", rol: dayanak, esma_notu: isim bağlamda anılmıyor}
+  - {olgu: gok, arapca: ['88:18:2-4'], ozellik: "Göğün nasıl yükseltildiğine bakmaya çağrılır.", rol: dayanak, esma_notu: isim bağlamda anılmıyor}
+  - {olgu: daglar, arapca: ['88:19:2-4'], ozellik: "Dağların nasıl dikildiğine bakmaya çağrılır.", rol: dayanak, esma_notu: isim bağlamda anılmıyor}
+  - {olgu: yer, arapca: ['88:20:2-4'], ozellik: "Yerin nasıl yayıldığına bakmaya çağrılır.", rol: dayanak, esma_notu: isim bağlamda anılmıyor}
 
 kaynaklar: [quran_ai, diyanet_meali]
 

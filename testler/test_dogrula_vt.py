@@ -2,7 +2,6 @@
 from __future__ import annotations
 
 import os
-import re
 import sqlite3
 import subprocess
 import sys
@@ -125,7 +124,8 @@ class DogrulaTesti(unittest.TestCase):
     def test_olgu_yerleri_ve_rol(self):
         # K-051: kartsız Risale yeri olguyu "kullanılmış" yapar; yer bölüm, cümle kimliği ve özellik ister;
         # aynı yer iki kez yazılmaz; bütün olguları örnek olan Risale kartı uyarı alır
-        yer = ('    yerler:\n      - {bolum: "Sözler › Deneme", metin_id: sozler/7/c073, ozellik: "Görüntü yenilenir."}\n')
+        yer = ('    yerler:\n      - {bolum: "Sözler › Deneme", metin_id: sozler/7/c073, ozellik: "Görüntü yenilenir.",'
+               ' esma_notu: isim bağlamda anılmıyor}\n')
         def yerli(k):
             p = k / "olgular/olgular.yaml"
             p.write_text(p.read_text(encoding="utf-8") + "\n  - id: deneme-olgu\n    ad: {tr: Deneme, en: Test}\n"
@@ -140,10 +140,11 @@ class DogrulaTesti(unittest.TestCase):
             p.write_text(p.read_text(encoding="utf-8") + "\n  - id: deneme-olgu\n    ad: {tr: Deneme, en: Test}\n"
                          "    tanim: Deneme.\n    alan: [mekanik]\n    durum: taslak\n" + yer
                          + yer.split("\n", 1)[1], encoding="utf-8")
-        def rol_yaz(k, rol):   # iki-vazife'nin bütün olgu atıflarına rol (varsa eskisinin yerine)
+        def rol_yaz(k, rol):   # iki-vazife'nin bütün olgu atıflarında rolü değiştir
             p = k / "kartlar/risale/iki-vazife.yaml"
-            t = re.sub(r", rol: [a-z]+\}", "}", p.read_text(encoding="utf-8"))
-            p.write_text(re.sub(r"(\{olgu: zayif-canlilarin-beslenmesi[^}]*)\}", rf"\1, rol: {rol}}}", t), encoding="utf-8")
+            t = p.read_text(encoding="utf-8")
+            assert t.count("{olgu: zayif-canlilarin-beslenmesi") == t.count("rol: dayanak") > 0
+            p.write_text(t.replace("rol: dayanak", f"rol: {rol}"), encoding="utf-8")
         yalniz_ornek = lambda k: rol_yaz(k, "ornek")   # noqa: E731
         yanlis_rol = lambda k: rol_yaz(k, "benzetme")  # noqa: E731
         with gecici_depo(yerli):
@@ -160,6 +161,29 @@ class DogrulaTesti(unittest.TestCase):
             self.assertTrue(any("iki-vazife" in u and "K-051" in u for u in r.uyarilar), r.uyarilar)
         with gecici_depo(yanlis_rol):
             self.assertTrue(any("benzetme" in h for h in dogrula.dogrula().hatalar))
+
+    def test_esma(self):
+        # K-053: her olgu atfı bağlamdaki ismi ya da "isim bağlamda anılmıyor" notunu taşır; isim sözlükte olmalı;
+        # ayette meal sözü kartın Diyanet mealinde geçmeli
+        def kart(k, eski, yeni):
+            p = k / "kartlar/ayet/yasin.38.yaml"
+            t = p.read_text(encoding="utf-8")
+            assert eski in t, eski
+            p.write_text(t.replace(eski, yeni), encoding="utf-8")
+        esmasiz = lambda k: kart(k, ", esma: [{isimler: [aziz, alim], meal: \"güçlü ve bilgin olan\", arapca: ['36:38:7-8']}]", "")  # noqa: E731
+        bilinmeyen = lambda k: kart(k, "isimler: [aziz, alim]", "isimler: [aziz, yokisim]")  # noqa: E731
+        yanlis_meal = lambda k: kart(k, '"güçlü ve bilgin olan"', '"mealde olmayan söz"')  # noqa: E731
+        ikisi = lambda k: kart(k, "arapca: ['36:38:7-8']}]", "arapca: ['36:38:7-8']}], esma_notu: isim bağlamda anılmıyor")  # noqa: E731
+        with gecici_depo(esmasiz):
+            r = dogrula.dogrula()
+            self.assertEqual(r.hatalar, [])
+            self.assertTrue(any("yasin.38" in u and "K-053" in u for u in r.uyarilar), r.uyarilar)
+        with gecici_depo(bilinmeyen):
+            self.assertTrue(any("yokisim" in h for h in dogrula.dogrula().hatalar))
+        with gecici_depo(yanlis_meal):
+            self.assertTrue(any("mealde olmayan söz" in h for h in dogrula.dogrula().hatalar))
+        with gecici_depo(ikisi):
+            self.assertTrue(any("yasin.38" in u and "esma_notu" in u for u in dogrula.dogrula().uyarilar))
 
     def test_hadis_karti_ve_risale_tefsiri(self):
         # K-046: hadis kartı şemaya uyar (sunnah kimliği biçimi); K-044: incelemeden önce Risale tefsir notu
@@ -283,7 +307,12 @@ class VeritabaniTesti(unittest.TestCase):
             self.assertEqual(q("SELECT COUNT(*) FROM ayet WHERE korpus = 'tanzil-uthmani'"), [(6236,)])
             self.assertEqual(q("SELECT COUNT(*) FROM ayet WHERE besmele_ofset > 0"), [(112,)])
             kart_sayisi = len(dogrula.dogrula().kartlar)
-            self.assertEqual(q("SELECT COUNT(*) FROM dugum WHERE tur NOT IN ('kavram', 'olgu')"), [(kart_sayisi,)])
+            self.assertEqual(q("SELECT COUNT(*) FROM dugum WHERE tur NOT IN ('kavram', 'olgu', 'esma')"), [(kart_sayisi,)])
+            # K-053: her isim bir düğüm; bağlamda yazılan her isim esma_atif'e bir satır
+            esma_sayisi = sum(len(v["esmalar"]) for _, v in ortak.esma_dosyalarini_yukle()[0])
+            self.assertEqual(q("SELECT COUNT(*) FROM dugum WHERE tur = 'esma'"), [(esma_sayisi,)])
+            self.assertGreater(q("SELECT COUNT(*) FROM esma_atif")[0][0], 0)
+            self.assertEqual(q("SELECT COUNT(*) FROM esma_atif WHERE esma NOT IN (SELECT id FROM dugum)"), [(0,)])
             # Olgular (K-049): sözlükteki her olgu bir düğüm; atıflar dugum_olgu'da
             r = dogrula.dogrula()
             self.assertEqual(q("SELECT COUNT(*) FROM dugum WHERE tur = 'olgu'"), [(len(r.olgular),)])

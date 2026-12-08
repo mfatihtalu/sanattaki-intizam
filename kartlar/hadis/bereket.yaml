@@ -34,7 +34,7 @@ vecheler:
       - {bolum: 'Onikinci Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/yedinci-nukteli-isaret/misal-12/c001..c007}
       - {bolum: 'Onbeşinci Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/yedinci-nukteli-isaret/misal-15/c001..c014}
       - {bolum: 'Onaltıncı Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/yedinci-nukteli-isaret/misal-16/c001..c019}
-    olgular: [{olgu: maddenin-miktari}]
+    olgular: [{olgu: maddenin-miktari, ozellik: "Yemek dışarıdan eklenmedikçe çoğalmaz; burada birkaç kişilik yemek yüzlerce, binlerce kişiyi doyurdu.", rol: dayanak, esma: [{isimler: [rahim, kerim], ifade: "Zât-ı Rahîm ve Kerîm’in", metin_id: mektubat/19/mucizat-i-ahmediye-asm/yedinci-nukteli-isaret/bir-nukte-i-muhimme/c013}, {isimler: [hak], ifade: "Cenâb-ı Hak", metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-10/c042}]}]
   - id: erzakin-tukenmemesi
     ad: 'Erzakın tükenmemesi'
     oz:
@@ -44,7 +44,7 @@ vecheler:
       - {bolum: 'Yedinci Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/yedinci-nukteli-isaret/misal-07/c001..c008}
       - {bolum: 'Onüçüncü Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/yedinci-nukteli-isaret/misal-13/c001..c013}
       - {bolum: 'Ondördüncü Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/yedinci-nukteli-isaret/misal-14/c001..c011}
-    olgular: [{olgu: maddenin-miktari}]
+    olgular: [{olgu: maddenin-miktari, ozellik: "Alınan erzak eksilir; burada arpa, hurma ve harman alındıkça eksilmedi.", rol: dayanak, esma: [{isimler: [rahim, kerim], ifade: "Zât-ı Rahîm ve Kerîm’in", metin_id: mektubat/19/mucizat-i-ahmediye-asm/yedinci-nukteli-isaret/bir-nukte-i-muhimme/c013}]}]
 
 kavramlar: []
 kaynaklar: [nursi_kulliyat, erisale]

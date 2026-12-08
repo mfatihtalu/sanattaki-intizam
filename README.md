@@ -116,6 +116,10 @@ Ayrıntı: **[notlar/mimari.md](notlar/mimari.md)** (K-021, K-022, K-023).
 
 - Kur'an, hadis ve Risale'deki maddi olgular, dayandıkları manevi hakikatlerle bilimsel yasalar arasında köprüdür. Olgu `olgular/olgular.yaml`'da bir kez tanımlanır; kart `olgular` alanıyla atıf yapar (ayette kelimeler, Risale ve hadiste cümle kimliği). Sitede Olgular sayfası; Faz 2'de olgudan yasaya bağ kurulur. Her atıfta metnin olguda vurguladığı özellik (`ozellik`) ve rolü (`rol`: dayanak | ornek) yazılır; Risale kartı yalnız dayanak olgusu olan hakikate açılır, olgunun yalnız örnek geçtiği yer sözlükte olgunun `yerler`ine yazılır (K-051).
 
+**Esmâ (K-053)**
+
+- Esmâ temel katmandır: her olgu bir isme dayanır. Her olgu atfına ve kartsız yere metnin o bağlamda andığı isim yazılır (`esma`: isimler, birebir ifade ve cümle kimliği; ayette Diyanet mealindeki söz ve Arapça kelimeler). Metin isim anmıyorsa `esma_notu: isim bağlamda anılmıyor`; isim tahmin edilmez. İsim sözlüğü `esmalar/esmalar.yaml`; Risale'nin bir fenni bir isme dayandırdığı yerler orada `fen` alanında. Sitede Esmâ sayfası.
+
 **Kavramlar**
 
 - Kartlar `kavramlar` alanıyla sözlükteki kavramlara bağlanır (`kavramlar/*.yaml`); sözlükte olmayan kimlik hata verir.

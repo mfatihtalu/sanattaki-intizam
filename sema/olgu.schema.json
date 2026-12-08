@@ -52,6 +52,16 @@
                 },
                 "ozellik": {
                   "$ref": "ortak.schema.json#/$defs/olgu_ozelligi"
+                },
+                "esma": {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "$ref": "ortak.schema.json#/$defs/esma_atfi"
+                  }
+                },
+                "esma_notu": {
+                  "$ref": "ortak.schema.json#/$defs/esma_notu"
                 }
               },
               "required": [

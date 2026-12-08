@@ -22,6 +22,7 @@ KAYNAKCA = KOK / "kaynaklar" / "kaynakca.bib"
 BAGLANTI_TURLERI = SEMA_DIZINI / "baglanti_turleri.yaml"
 KAVRAM_DIZINI = KOK / "kavramlar"
 OLGU_DIZINI = KOK / "olgular"         # olgu sözlüğü: manevi hakikat ile yasa arasında köprü (K-049)
+ESMA_DIZINI = KOK / "esmalar"         # Esmâ sözlüğü: olguların dayandığı isimler, temel katman (K-053)
 ADAY_KARARLARI = KOK / "adaylar" / "kararlar.yaml"
 CANLI_DIZINI = KOK / "gorseller" / "canli"   # yasa sayfalarının canlı görselleri (K-030)
 
@@ -140,6 +141,11 @@ def kavram_dosyalarini_yukle() -> tuple[list[tuple[Path, object]], list[str]]:
 def olgu_dosyalarini_yukle() -> tuple[list[tuple[Path, object]], list[str]]:
     """olgular/*.yaml dosyalarını (olgu sözlüğü, K-049) ham hâliyle döndürür."""
     return sozluk_dosyalarini_yukle(OLGU_DIZINI)
+
+
+def esma_dosyalarini_yukle() -> tuple[list[tuple[Path, object]], list[str]]:
+    """esmalar/*.yaml dosyalarını (Esmâ sözlüğü, K-053) ham hâliyle döndürür."""
+    return sozluk_dosyalarini_yukle(ESMA_DIZINI)
 
 
 def sozluk_dosyalarini_yukle(dizin: Path) -> tuple[list[tuple[Path, object]], list[str]]:

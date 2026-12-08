@@ -29,7 +29,7 @@ vecheler:
       - {bolum: Altıncı Misâl, metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-06/c001..c003}
       - {bolum: Yedinci Misâl, metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-07/c001..c005}
       - {bolum: Sekizinci Misâl, metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-08/c001..c011}
-    olgular: [{olgu: agaclarin-hareketi}]
+    olgular: [{olgu: agaclarin-hareketi, ozellik: "Ağaç kökleriyle yerinde durur; burada yerinden çıkıp geldi, Hak'tan izin isteyip selâm verdi, ikiye ayrılıp yol verdi.", rol: dayanak, esma: [{isimler: [hak], ifade: "Cenâb‑ı Hak’tan istedi", metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-06/c003}, {isimler: [celil], ifade: "Zât-ı Zülcelâl’e kasem ederim", metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-04/c009}]}]
   - id: konusmasi
     ad: Konuşması
     oz:
@@ -39,7 +39,7 @@ vecheler:
       - {bolum: İkinci Misâl, metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-02/c001..c021}
       - {bolum: Altıncı Misâl, metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-06/c001..c003}
       - {bolum: Yedinci Misâl, metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-07/c001..c005}
-    olgular: [{olgu: ses}]
+    olgular: [{olgu: ses, ozellik: "Ağaçtan konuşma sesi çıkmaz; burada şehâdet etti, selâm verdi.", rol: dayanak, esma: [{isimler: [hak], ifade: "Cenâb‑ı Hak’tan istedi", metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-06/c003}]}]
 
   - id: diregin-aglamasi
     ad: Kuru direğin ağlaması
@@ -48,7 +48,7 @@ vecheler:
       en: When he moved to the pulpit, the dry palm trunk he leaned on wept aloud until he touched it.
     yerler:
       - {bolum: Onuncu İşâret, metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-10/c001..c020}
-    olgular: [{olgu: ses}]
+    olgular: [{olgu: ses, ozellik: "Kuru direk ses çıkarmaz; burada zikr-i İlâhî'den ayrıldığı için inleyerek ağladı, eli değince sustu.", rol: dayanak, esma: [{isimler: [allah], ifade: "zikr‑i İlâhî’nin", metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-10/c021}]}]
 
 kavramlar: [canlilar]
 

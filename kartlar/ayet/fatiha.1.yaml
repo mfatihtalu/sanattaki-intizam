@@ -52,8 +52,8 @@ tefsir_notlari:
 
 # Maddi olgular (K-049): olgu sözlüğündeki kimlikler (olgular/olgular.yaml); olgu, hakikat ile yasa arasında köprüdür.
 olgular:
-  - {olgu: tohumun-agaci-tasimasi, metin_id: sozler/1/c049}
-  - {olgu: koklerin-tasi-delmesi, metin_id: sozler/1/c054..c056}
+  - {olgu: tohumun-agaci-tasimasi, metin_id: sozler/1/c049, ozellik: "Zerre gibi tohum ve çekirdekler koca ağaçları taşır; her şey Hakk'ın nâmına hareket eder.", rol: dayanak, esma: [{isimler: [hak], ifade: "Cenâb‑ı Hakk’ın nâmına", metin_id: sozler/1/c049}, {isimler: [allah, rahman, rahim], meal: "Rahman ve Rahim olan Allah'ın", arapca: ['1:1:2-4']}]}
+  - {olgu: koklerin-tasi-delmesi, metin_id: sozler/1/c054..c056, ozellik: "İpek gibi yumuşak kökler sert taşı deler; Allah ve Rahmân nâmına her şey ona musahhar olur.", rol: dayanak, esma: [{isimler: [allah, rahman], ifade: "Allah nâmına, Rahmân nâmına", metin_id: sozler/1/c055}, {isimler: [allah, rahman, rahim], meal: "Rahman ve Rahim olan Allah'ın", arapca: ['1:1:2-4']}]}
 
 kaynaklar: [quran_ai, diyanet_meali, erisale]
 

@@ -39,7 +39,7 @@ vecheler:
       en: 'On the night of his birth a light shone, idols fell, Chosroes'' palace cracked and the Magian fire went out.'
     yerler:
       - {bolum: 'Üçüncü Kısım', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-16/kisim-03/c001..c045}
-    olgular: [{olgu: yanma}]
+    olgular: [{olgu: yanma, ozellik: "Ateş yakıtı ve havası oldukça yanar; burada bin yıldır yanan Mecûsî ateşi doğum gecesi söndü.", rol: dayanak, esma: [{isimler: [allah], ifade: "İzn-i İlâhî ile", metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-16/kisim-03/c010}]}]
 
 kavramlar: [kitap-ve-yazi]
 kaynaklar: [nursi_kulliyat, erisale]

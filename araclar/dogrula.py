@@ -89,6 +89,8 @@ class Rapor:
     kavram_dosyasi: dict = field(default_factory=dict)  # kimlik -> dosya yolu
     olgular: dict = field(default_factory=dict)  # kimlik -> olgu (olgular/*.yaml, K-049)
     olgu_dosyasi: dict = field(default_factory=dict)  # kimlik -> dosya yolu
+    esmalar: dict = field(default_factory=dict)  # kimlik -> isim (esmalar/*.yaml, K-053)
+    esma_dosyasi: dict = field(default_factory=dict)  # kimlik -> dosya yolu
     aday_kararlari: list = field(default_factory=list)  # adaylar/kararlar.yaml kayıtları
     meal: dict | None = None  # (sure, ayet) -> Diyanet meali (kaynaklar/meal-diyanet.yaml, K-025)
     meal_eksik: list = field(default_factory=list)
@@ -172,6 +174,51 @@ def olgulari_denetle(rapor: Rapor, registry) -> None:
             rapor.olgu_dosyasi[o["id"]] = yol
 
 
+def esmalari_denetle(rapor: Rapor, registry) -> None:
+    """Esmâ sözlüğü (K-053): şema ve kimliklerin tekilliği."""
+    dogrulayici = Draft202012Validator(ortak.sema_oku("esma.schema.json"), registry=registry)
+    dosyalar, yukleme_hatalari = ortak.esma_dosyalarini_yukle()
+    for h in yukleme_hatalari:
+        rapor.hata(h)
+    for yol, icerik in dosyalar:
+        konum = goreli(yol)
+        hatalar = list(dogrulayici.iter_errors(icerik))
+        for h in hatalar:
+            rapor.hata(f"{konum}: {_sema_hatasi_metni(h)}")
+        if hatalar or not isinstance(icerik, dict):
+            continue
+        for x in icerik.get("esmalar") or []:
+            if x["id"] in rapor.esmalar:
+                rapor.hata(f"{konum}: isim '{x['id']}' zaten tanımlı ({goreli(rapor.esma_dosyasi[x['id']])})")
+                continue
+            rapor.esmalar[x["id"]] = x
+            rapor.esma_dosyasi[x["id"]] = yol
+
+
+def esma_atfini_denetle(rapor: Rapor, konum: str, olgu: str, x: dict, kapsam: set | None = None,
+                        meal_metni: str | None = None) -> None:
+    """Bir olgu atfının ya da kartsız yerin Esmâ'sı (K-053): isimler sözlükte; ya isim ya da
+    'isim bağlamda anılmıyor' notu; ayette Arapça kelimeler kartın ayetlerinde, meal sözü Diyanet mealinde."""
+    esma = x.get("esma") or []
+    if not esma and not x.get("esma_notu"):
+        rapor.uyari(f"{konum}: olgu '{olgu}' için Esmâ yok: bağlamdaki ismi 'esma'ya ya da "
+                    "'esma_notu: isim bağlamda anılmıyor' yazın (K-053)")
+    if esma and x.get("esma_notu"):
+        rapor.uyari(f"{konum}: olgu '{olgu}': hem 'esma' hem 'esma_notu' var")
+    for e in esma:
+        for isim in e.get("isimler") or []:
+            if isim not in rapor.esmalar:
+                rapor.hata(f"{konum}: olgu '{olgu}': isim '{isim}' Esmâ sözlüğünde yok (esmalar/*.yaml)")
+        for ref in e.get("arapca") or []:
+            coz = ortak.arapca_ref_coz(ref)
+            if kapsam is None:
+                rapor.hata(f"{konum}: olgu '{olgu}': Esmâ için Arapça kelime ({ref}) yalnız ayet kartında yazılır")
+            elif coz and (coz[0], coz[1]) not in kapsam:
+                rapor.hata(f"{konum}: olgu '{olgu}': Esmâ kelimesi {ref} kartın ayetlerinde değil")
+        if e.get("meal") and meal_metni is not None and e["meal"] not in meal_metni:
+            rapor.hata(f"{konum}: olgu '{olgu}': Esmâ sözü '{e['meal']}' Diyanet mealinde aynen geçmiyor")
+
+
 def olgu_yerlerini_denetle(rapor: Rapor) -> None:
     """Olgu sözlüğündeki kart açılmayan yerler (K-051): aynı yer iki kez yazılmaz; bir kartta zaten
     o olgu için anılan cümle kimliği sözlükte tekrar edilmez."""
@@ -185,6 +232,7 @@ def olgu_yerlerini_denetle(rapor: Rapor) -> None:
             gorulen.add(y["metin_id"])
             if (oid, y["metin_id"]) in kartta:
                 rapor.uyari(f"{konum}: olgu '{oid}': {y['metin_id']} bir kartın olgularında zaten var; sözlükte tekrar etmeyin")
+            esma_atfini_denetle(rapor, f"{konum} ({y['metin_id']})", oid, y)
 
 
 # --- Kart denetimleri ------------------------------------------------------
@@ -309,6 +357,10 @@ def kartlari_denetle(rapor: Rapor, registry, bib: set[str] | None, kuran) -> dic
                         rapor.hata(f"{konum}: olgu '{x['olgu']}': {ref} kartın ayetlerinde değil")
                 if not x.get("arapca") and not x.get("metin_id"):
                     rapor.uyari(f"{konum}: olgu '{x['olgu']}' için ayetteki kelimeler (arapca) ya da Risale yeri (metin_id) yok")
+                meal_kapsam = " ".join(filter(None, (rapor.meal.get(c) for c in sorted(kapsam)))) if rapor.meal else None
+                esma_atfini_denetle(rapor, konum, x["olgu"], x, kapsam, meal_kapsam)
+            else:
+                esma_atfini_denetle(rapor, konum, x["olgu"], x)
 
         # Risale kartı yalnız dayanak olgusu olan hakikate açılır (K-051)
         roller = [x.get("rol") for x, _ in ortak.kart_olgu_atiflari(v)]
@@ -611,6 +663,7 @@ def dogrula() -> Rapor:
             rapor.hata(f"{ad} önbelleği okunamadı: {h}")
     kavramlari_denetle(rapor, registry)
     olgulari_denetle(rapor, registry)
+    esmalari_denetle(rapor, registry)
     kimlikler = kartlari_denetle(rapor, registry, bib, kuran)
     olgu_yerlerini_denetle(rapor)
     kullanilan = {x.get("olgu") for k in rapor.kartlar for x, _ in ortak.kart_olgu_atiflari(k.veri)}
@@ -618,6 +671,13 @@ def dogrula() -> Rapor:
     for oid in rapor.olgular:
         if oid not in kullanilan:
             rapor.uyari(f"{goreli(rapor.olgu_dosyasi[oid])}: olgu '{oid}' ne bir kartta ne bir yerde anılıyor")
+    anilan_isim = {i for k in rapor.kartlar for x, _ in ortak.kart_olgu_atiflari(k.veri)
+                   for e in x.get("esma") or [] for i in e.get("isimler") or []}
+    anilan_isim |= {i for o in rapor.olgular.values() for y in o.get("yerler") or []
+                    for e in y.get("esma") or [] for i in e.get("isimler") or []}
+    for kid, x in rapor.esmalar.items():
+        if kid not in anilan_isim and not x.get("fen"):
+            rapor.uyari(f"{goreli(rapor.esma_dosyasi[kid])}: isim '{kid}' hiçbir olguda anılmıyor")
     baglantilari_denetle(rapor, registry, kimlikler)
     aday_kararlarini_denetle(rapor, registry, kimlikler)
     canli_gorselleri_denetle(rapor, kimlikler)
@@ -657,6 +717,9 @@ def raporu_yazdir(rapor: Rapor) -> None:
     print(f"Kavramlar    : {len(rapor.kavramlar)}  (kavramlar alanı dolu kart: {etiketli})")
     olgulu = sum(1 for k in rapor.kartlar if ortak.kart_olgu_atiflari(k.veri))
     print(f"Olgular      : {len(rapor.olgular)}  (olgu atfı olan kart: {olgulu})")
+    esmali = sum(1 for k in rapor.kartlar for x, _ in ortak.kart_olgu_atiflari(k.veri) if x.get("esma"))
+    notlu = sum(1 for k in rapor.kartlar for x, _ in ortak.kart_olgu_atiflari(k.veri) if x.get("esma_notu"))
+    print(f"Esmâ         : {len(rapor.esmalar)}  (ismi yazılı atıf: {esmali}, 'isim bağlamda anılmıyor': {notlu})")
     print(f"Aday kararı  : {len(rapor.aday_kararlari)}")
     print()
     if rapor.hatalar:

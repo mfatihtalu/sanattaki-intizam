@@ -23,7 +23,7 @@ vecheler:
     yerler:
       - {bolum: 'Birinci Hâdise', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-15/sube-03/hadise-01/c001..c007}
       - {bolum: 'Dördüncü Hâdise', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-15/sube-03/hadise-04/c001..c018}
-    olgular: [{olgu: gorme}]
+    olgular: [{olgu: gorme, ozellik: "Işığı göze ulaşan cisim görülür; burada hıfz-ı İlâhî'de olan, kuşatanların arasından görünmeden çıktı.", rol: dayanak, esma: [{isimler: [allah], ifade: "hıfz-ı İlâhîde", metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-15/sube-03/hadise-04/c017}]}]
   - id: kastin-bosa-cikmasi
     ad: 'Kastın boşa çıkması'
     oz:

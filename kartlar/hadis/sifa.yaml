@@ -24,7 +24,7 @@ vecheler:
       - {bolum: 'Birinci Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-13/misal-01/c001..c015}
       - {bolum: 'Dördüncü Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-13/misal-04/c001..c024}
       - {bolum: 'Beşinci Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-13/misal-05/c001..c002}
-    olgular: [{olgu: iyilesme}]
+    olgular: [{olgu: iyilesme, ozellik: "Beden yarasını zamanla ve kısmen onarır; burada çıkan göz, kopan el hemen yerine gelip iyileşti.", rol: dayanak, esma: [{isimler: [rahman], ifade: "eczâhâne‑i Rahmânîdir", metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-13/misal-04/c013}]}]
   - id: hastaliklarin-iyilesmesi
     ad: 'Hastalıkların iyileşmesi'
     oz:
@@ -36,7 +36,7 @@ vecheler:
       - {bolum: 'Altıncı Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-13/misal-06/c001..c004}
       - {bolum: 'Yedinci Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-13/misal-07/c001..c003}
       - {bolum: 'Sekizinci Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-13/misal-08/c001..c032}
-    olgular: [{olgu: iyilesme}]
+    olgular: [{olgu: iyilesme, ozellik: "Hastalık zamanla iyileşir; burada eli ve nefesiyle hemen şifa buldu.", rol: dayanak, esma: [{isimler: [rahman], ifade: "eczâhâne‑i Rahmânîdir", metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-13/misal-04/c013}]}]
 
 kavramlar: []
 kaynaklar: [nursi_kulliyat, erisale]

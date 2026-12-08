@@ -23,6 +23,9 @@ de kart olur. Bilim kanadı aynı toplamayı yasalar için yapar; iki düğüm b
    yazılır, kart `olgular` alanıyla cümle kimliğini vererek atıf yapar. Her atıfta ve her kartsız yerde metnin olguda
    vurguladığı **özellik** yazılır (`ozellik`); kartta ayrıca `rol` (dayanak | ornek). Faz 2'de olgudan yasaya bağ bu
    özellik üzerinden kurulur. Olgular sayfasında toplanır ve bilim kanadının yasa sırasını besler.
+   **Esmâ (K-053):** her olgu bir isme dayanır. Olguyu yazmadan önce bağlamda (cümle → paragraf → bölüm) metnin
+   andığı ismi bul; atfa ve kartsız yere `esma` (isimler, birebir ifade, cümle kimliği; `cite` ile doğrula) yaz,
+   özelliği o ismin işi olarak oku. Metin bir isim anmıyorsa `esma_notu: isim bağlamda anılmıyor`.
 8. **Kayıt:** her bölüm aşağıdaki tabloya işlenir.
 
 ## Kayıt

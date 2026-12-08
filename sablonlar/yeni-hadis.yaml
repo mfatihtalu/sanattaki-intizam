@@ -23,6 +23,8 @@ sunnah: null            # sunnah.com kimliği (ör. bukhari:6227); bilinmiyorsa 
 
 olgular: []             # hadisin vurguladığı maddi olgular (K-049): - {olgu: bulut-ve-yagmur, metin_id: ..., ozellik: '...', rol: dayanak}
                         # (ozellik: Risale'nin olguda vurguladığı özellik; rol: dayanak | ornek, K-051)
+                        # Esmâ (K-053): bağlamda anılan isim: esma: [{isimler: [rahman], ifade: '…', metin_id: ...}]
+                        #   ya da esma_notu: isim bağlamda anılmıyor
                         # (tema kartında veçheye de yazılabilir: olgular: [{olgu: ses}])
 
 kavramlar: []

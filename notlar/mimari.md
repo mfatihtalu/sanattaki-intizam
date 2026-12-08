@@ -84,10 +84,12 @@ Her şeyin değişmeyen bir kimliği vardır; bağlantılar ve kararlar bu kimli
 | `hadis`, `hadis_ara`, `dugum_hadis` | Hadisler (sunnah.com; metin, bab, dereceler) ve kartların andığı hadisler |
 | `kelime_parcasi` | Kelime, kök, lemma (Quranic Arabic Corpus; dosya konduysa) |
 | `capraz_denetim` | Aynı ayetin iki kaynakta karşılaştırması: Kur'an metni (quran.ai ↔ Tanzil, harf iskeleti) ve Diyanet meali (quran.ai ↔ Tanzil) |
-| `dugum`, `dugum_ara` | Kartlar, kavramlar ve olgular (tamamı JSON olarak) ve içeriklerinde tam metin arama |
+| `dugum`, `dugum_ara` | Kartlar, kavramlar, olgular ve isimler (tamamı JSON olarak) ve içeriklerinde tam metin arama |
 | `dugum_kavram` | Kartın kavram bağı ve nereden geldiği (`kart` veya `eslesme:yasa.kalip` gibi) |
 | `dugum_olgu` | Kartın vurguladığı maddi olgular (K-049): kart, `olgu.<kimlik>` düğümü, veçhe, cümle kimliği, metnin vurguladığı özellik ve rol (dayanak, ornek; K-051) |
-| `olgu_yer` | Olgunun kart açılmayan Risale yerleri (K-051): `olgu.<kimlik>`, bölüm, cümle kimliği, özellik |
+| `olgu_yer` | Olgunun kart açılmayan Risale yerleri (K-051): `olgu.<kimlik>`, bölüm, cümle kimliği, özellik, Esmâ notu |
+| `esma_atif` | Temel katman (K-053): `esma.<kimlik>`, olgu, kart ya da kartsız yer (`yer_metin_id`), veçhe, metindeki ifade, kaynak (Risale cümlesi ya da ayet kelimeleri) |
+| `esma_fen` | Risale'nin bir fenni bir isme dayandırdığı yerler (K-053): isim, fen, ifade, cümle kimliği |
 | `dugum_ayet` | Kartın andığı ayetler (ayet kartının kapsadığı, Risale ve hadis kartlarının atıfları) |
 | `kenar`, `baglanti_turu` | İncelenmiş bağlantılar ve türleri |
 | `aday`, `yontem_basarisi` | Keşif adayları ve yöntem başına isabet |

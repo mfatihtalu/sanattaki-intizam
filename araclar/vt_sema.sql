@@ -165,7 +165,8 @@ CREATE TABLE dugum_olgu (
     vech     TEXT,
     metin_id TEXT,
     ozellik  TEXT,
-    rol      TEXT
+    rol      TEXT,
+    esma_notu TEXT              -- 'isim bağlamda anılmıyor' (K-053)
 );
 CREATE INDEX dugum_olgu_olgu ON dugum_olgu(olgu);
 
@@ -174,9 +175,32 @@ CREATE TABLE olgu_yer (
     olgu     TEXT NOT NULL REFERENCES dugum(id),
     bolum    TEXT NOT NULL,
     metin_id TEXT NOT NULL,
-    ozellik  TEXT NOT NULL
+    ozellik  TEXT NOT NULL,
+    esma_notu TEXT
 );
 CREATE INDEX olgu_yer_olgu ON olgu_yer(olgu);
+
+-- Esmâ (K-053): olgunun dayandığı isim, bağlamda metnin andığı sözle. dugum boşsa kartsız Risale yeridir
+-- (olgu_yer); yer_metin_id olgunun geçtiği yer, kaynak ismin anıldığı cümle kimliği ya da ayet kelimeleri
+CREATE TABLE esma_atif (
+    esma         TEXT NOT NULL REFERENCES dugum(id),
+    olgu         TEXT NOT NULL REFERENCES dugum(id),
+    dugum        TEXT REFERENCES dugum(id),
+    vech         TEXT,
+    yer_metin_id TEXT,
+    ifade        TEXT NOT NULL,
+    kaynak       TEXT NOT NULL
+);
+CREATE INDEX esma_atif_esma ON esma_atif(esma);
+CREATE INDEX esma_atif_olgu ON esma_atif(olgu);
+
+-- Risale'nin bir isme dayandırdığı fen (K-053; Yirminci Söz'ün İkinci Makamı, Otuzikinci Söz)
+CREATE TABLE esma_fen (
+    esma     TEXT NOT NULL REFERENCES dugum(id),
+    fen      TEXT NOT NULL,
+    ifade    TEXT NOT NULL,
+    metin_id TEXT NOT NULL
+);
 
 -- Kartın andığı hadisler (sunnah.com kimliği; hadis kartının 'sunnah' alanı, rol 'kart')
 CREATE TABLE dugum_hadis (
@@ -265,5 +289,7 @@ UNION ALL
 SELECT dugum, kavram, 'kavram', 'kavram', nereden, NULL FROM dugum_kavram
 UNION ALL
 SELECT DISTINCT dugum, olgu, 'olgu', 'olgu', vech, metin_id FROM dugum_olgu
+UNION ALL
+SELECT DISTINCT esma, olgu, 'esma', 'esma', ifade, kaynak FROM esma_atif
 UNION ALL
 SELECT a, b, COALESCE(tur_onerisi, 'aday'), 'aday', yontem, CAST(skor AS TEXT) FROM aday WHERE durum = 'bekliyor';

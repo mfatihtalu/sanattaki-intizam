@@ -42,8 +42,8 @@ vecheler:
         metin_id: sozler/20/makam-02/mukaddime/c016..c022
     # Maddi olgular (K-049): olgu sözlüğündeki kimlikler; olgu, hakikat ile yasa arasında köprüdür.
     olgular:
-      - {olgu: ruzgar, arapca: ['34:12:2']}
-      - {olgu: havada-yolculuk, arapca: ['34:12:3-6'], metin_id: sozler/20/makam-02/mukaddime/c016..c017}
+      - {olgu: ruzgar, arapca: ['34:12:2'], ozellik: "Rüzgâr Süleyman'ın buyruğuna verildi, sabah bir aylık, akşam bir aylık yol gider; Risale'de Hak, nefsini terk eden kulunu havaya bindirdiğini söyler.", rol: dayanak, esma: [{isimler: [hak], ifade: "Cenâb‑ı Hak", metin_id: sozler/20/makam-02/mukaddime/c020}]}
+      - {olgu: havada-yolculuk, arapca: ['34:12:3-6'], metin_id: sozler/20/makam-02/mukaddime/c016..c017, ozellik: "Bir günde havada iki aylık mesafe alınır; Risale beşere bu yolun açık olduğunu söyler.", rol: dayanak, esma: [{isimler: [hak], ifade: "Cenâb‑ı Hak", metin_id: sozler/20/makam-02/mukaddime/c020}]}
 
 kaynaklar: [quran_ai, diyanet_meali, erisale]
 

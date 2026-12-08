@@ -68,7 +68,7 @@ kavramlar: []
 
 # Maddi olgular (K-049): olgu sözlüğündeki kimlikler (olgular/olgular.yaml); olgu, hakikat ile yasa arasında köprüdür.
 olgular:
-  - {olgu: canli-turleri, metin_id: sozler/33/pencere-03/c001}
+  - {olgu: canli-turleri, metin_id: sozler/33/pencere-03/c001, ozellik: "Dört yüz bin türün her biri ayrı rızık, sûret, silah ve elbiseyle, hiçbiri şaşırılmadan beslenir ve yönetilir: Vâhid-i Ehad'in sikkesi.", rol: dayanak, esma: [{isimler: [vahid, ehad], ifade: "Vâhid-i Ehad", metin_id: sozler/33/pencere-03/c001}]}
 
 kaynaklar: [nursi_kulliyat, erisale]
 

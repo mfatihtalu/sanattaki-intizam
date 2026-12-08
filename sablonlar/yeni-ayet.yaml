@@ -46,6 +46,9 @@ risale_yorumu:
 
 olgular: []     # ayetin vurguladığı maddi olgular (K-049): - {olgu: gunes, arapca: ['91:1:1'], ozellik: '...', rol: dayanak}
                 # (sözlük: olgular/olgular.yaml; ozellik: ayetin olguda dikkat çektiği özellik; rol: dayanak | ornek, K-051)
+                # Esmâ (K-053): ayetin andığı isim: esma: [{isimler: [rabb], meal: 'Rabbin', arapca: ['93:3:3']}]
+                #   (meal sözü Diyanet mealinde aynen); Risale tefsirinde anılıyorsa {isimler, ifade, metin_id};
+                #   anılmıyorsa esma_notu: isim bağlamda anılmıyor
 
 kavramlar: []   # isteğe bağlı: kavramlar/*.yaml kimlikleri (ör. rezonans, nizam); K-023
 

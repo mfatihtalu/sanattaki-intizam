@@ -63,8 +63,8 @@ temsil:
 
 # Maddi olgular (K-049): olgu sözlüğündeki kimlikler (olgular/olgular.yaml); olgu, hakikat ile yasa arasında köprüdür.
 olgular:
-  - {olgu: zayif-canlilarin-beslenmesi, metin_id: sozler/5/c046..c048}
-  - {olgu: zayif-canlilarin-beslenmesi, metin_id: sozler/5/c049}
+  - {olgu: zayif-canlilarin-beslenmesi, metin_id: sozler/5/c046..c048, ozellik: "En zayıf ve âciz canlılar (meyve kurtları, balıklar, yavrular) en iyi beslenir; rızık Rezzâk-ı Kerîm'in rahmet matbahından gelir.", rol: dayanak, esma: [{isimler: [rezzak, kerim], ifade: "Cenâb-ı Rezzâk-ı Kerîm", metin_id: sozler/5/c051}]}
+  - {olgu: zayif-canlilarin-beslenmesi, metin_id: sozler/5/c049, ozellik: "Balıklar ile tilkiler, yavrular ile canavarlar karşılaştırılınca rızkın güçle değil acizlikle geldiği görülür.", rol: dayanak, esma: [{isimler: [rezzak, kerim], ifade: "Cenâb-ı Rezzâk-ı Kerîm", metin_id: sozler/5/c051}]}
 
 hakikat:
   aciklama: >-

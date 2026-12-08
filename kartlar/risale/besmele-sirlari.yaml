@@ -82,12 +82,12 @@ temsil:
 
 # Maddi olgular (K-049): olgu sözlüğündeki kimlikler (olgular/olgular.yaml); olgu, hakikat ile yasa arasında köprüdür.
 olgular:
-  - {olgu: tohumun-agaci-tasimasi, metin_id: sozler/1/c049}
-  - {olgu: koklerin-tasi-delmesi, metin_id: sozler/1/c054..c056}
-  - {olgu: yapraklarin-yas-kalmasi, metin_id: sozler/1/c056..c059}
-  - {olgu: gunesin-aksi, metin_id: sozler/1/makam-02/sir-02/c002..c005}
-  - {olgu: isigin-renkleri, metin_id: sozler/1/makam-02/sir-02/c005}
-  - {olgu: annelerin-sefkati, metin_id: sozler/1/makam-02/sir-03/c026}
+  - {olgu: tohumun-agaci-tasimasi, metin_id: sozler/1/c049, ozellik: "Zerre gibi tohum ve çekirdekler başlarında koca ağaçları, dağ gibi yükleri taşır; her şey Hakk'ın nâmına hareket eder.", rol: dayanak, esma: [{isimler: [hak], ifade: "Cenâb‑ı Hakk’ın nâmına", metin_id: sozler/1/c049}]}
+  - {olgu: koklerin-tasi-delmesi, metin_id: sozler/1/c054..c056, ozellik: "İpek gibi yumuşak kök ve damarlar sert taş ve toprağı kolayca delip geçer; Allah ve Rahmân nâmına her şey ona musahhar olur.", rol: dayanak, esma: [{isimler: [allah, rahman], ifade: "Allah nâmına, Rahmân nâmına", metin_id: sozler/1/c055}]}
+  - {olgu: yapraklarin-yas-kalmasi, metin_id: sozler/1/c056..c059, ozellik: "Sigara kâğıdı gibi ince yeşil yapraklar aylarca şiddetli sıcağa karşı yaş kalır; sıcaklık da emir altındadır.", rol: dayanak, esma: [{isimler: [allah, rahman], ifade: "Allah nâmına, Rahmân nâmına", metin_id: sozler/1/c055}]}
+  - {olgu: gunesin-aksi, metin_id: sozler/1/makam-02/sir-02/c002..c005, ozellik: "Güneş ışığıyla her şeyi kuşatır, her parlak şey kabiliyetince onun aksini gösterir; Ehadiyet ve Samediyet her şeyde cilvelenir.", rol: dayanak, esma: [{isimler: [ehad, samed], ifade: "Ehadiyet ve Samediyet‑i İlâhiye", metin_id: sozler/1/makam-02/sir-02/c006}]}
+  - {olgu: isigin-renkleri, metin_id: sozler/1/makam-02/sir-02/c005, ozellik: "Güneş ışığındaki yedi renk karşısındaki her şeyi kuşatır; vâhidiyet cihetiyle her isim bütün mevcudatı kuşatır.", rol: dayanak, esma: [{isimler: [vahid], ifade: "vahdet ve vâhidiyet cihetiyle", metin_id: sozler/1/makam-02/sir-02/c006}]}
+  - {olgu: annelerin-sefkati, metin_id: sozler/1/makam-02/sir-03/c026, ozellik: "Bitki ve hayvan annelerinin tatlı ve fedakâr şefkati Rahmân-ı Zülcemâl'in şefkatini gösterir.", rol: dayanak, esma: [{isimler: [rahman, cemil], ifade: "Rahmân-ı Zülcemâl", metin_id: sozler/1/makam-02/sir-03/c026}]}
 
 hakikat:
   aciklama: >-
