@@ -98,6 +98,8 @@ ve fî, ve alâ, ve ilâ, ve hattâ, ve ledâ, ve hâzâ ve "ve'llezî", "ve'lle
 - "e-ve-lem / e-fe-lem" soruları `yapi: efela_daveti` altında toplandı ve kartta doğrulama notuyla
   işaretlendi.
 
+K-050 ile maddi olgusu olmayan yemin kartları silindi (Kalem 1-2, Mürselât 1-7, Nâziât 1-5, Sâffât 1-4); yukarıdaki sayılar taramanın aday sayılarıdır, kart sayıları Durum sayfasındadır.
+
 Bütün kartlar `taslak` durumunda:
 
 - Meal Diyanet İşleri Başkanlığı'nınkidir (`tr-diyanet`, K-025, K-027); vurgular Diyanet mealine göre ve Arapça karşılıklarıyla.

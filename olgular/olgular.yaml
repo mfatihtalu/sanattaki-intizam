@@ -112,6 +112,12 @@ olgular:
     alan: [yer_uzay, termodinamik]
     durum: taslak
 
+  - id: suyun-donarken-genlesmesi
+    ad: {tr: "Donan suyun demiri parçalaması", en: "Freezing water splitting iron"}
+    tanim: Kapalı demir bir kaptaki suyun donarken genişleyip kabı parçalaması.
+    alan: [termodinamik, mekanik]
+    durum: taslak
+
   - id: pinar
     ad: {tr: "Suyun kaynaktan akması", en: "Water flowing from a spring"}
     tanim: Suyun yerden ya da bir kaynaktan çıkıp akması.

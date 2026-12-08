@@ -5,6 +5,8 @@ Nur'da nerede anıldığı eklentiyle tarandı (`find_ayah`); bulunan yerler ba�
 her alıntı eklentinin `cite` aracıyla birebir denetlendi. Yasa ile yasa dışı kart arasındaki her
 bağlantı iki hakem onayı bekler (K-006).
 
+**Not (K-050):** Lokmân 28 ayet kartı silindi; A1 ve A2 ancak kart yeniden açılırsa kurulabilir. İtaat sırrı kartı duruyor.
+
 **Durum (2026-12-08):** Danışmanın kararıyla A ve B'deki 16 bağlantı, gereken üç ayet kartı ve beş
 Risale kartıyla birlikte eklendi: `baglantilar/kopruler.yaml`. A8'in Risale kartının kimliği
 `risale.dort-yuz-bin-taife` oldu. C (yeni yasa kartları) ve D (yasa–yasa, öğrencinin gözden

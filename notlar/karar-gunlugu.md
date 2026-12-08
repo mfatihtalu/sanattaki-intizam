@@ -247,4 +247,9 @@ Kur'an, hadis ve Risale-i Nur'da yer alan maddi olgular, dayandıkları manevi h
 Gerekçe: Danışmanın kararı: maddi olgular, dayandıkları manevi hakikatlerle bilimsel maddi yasalar arasında bir köprü olacak.
 Kim: danışman
 
+**K-050 · 2026-12-08 · Maddi olgusu olmayan kartlar silindi; İtaat sırrı kaldı**
+K-048 ve K-049'a göre olgu atfı olmayan kartlar silindi: ayet Kalem 1-2, Lokmân 28, Mürselât 1-7, Nâziât 1-5, Sâffât 1-4 (önbellekteki Arapça metin ve meal de çıkarıldı); hadis Gaybî haberler, Ölüler-cinler-melekler. İtaat sırrı danışmanın kararıyla kaldı: Risale bu sırrın kuvvetini, donarken demiri parçalayan suyla gösterir (Yirmidokuzuncu Söz, Altıncı Temsîl); bu olgu sözlüğe eklendi (`suyun-donarken-genlesmesi`) ve karta bağlandı. Artık her ayet, hadis ve Risale kartının en az bir olgusu var (52 olgu, 54 kart). Bilim kanadındaki `yasa.suyun-donarken-genlesmesi` kartı Faz 2'de bu olgunun yasa ucudur.
+Gerekçe: Danışmanın kararı: maddi dayanağı olmayan kart tutulmaz; İtaat sırrı önemli.
+Kim: danışman
+
 <!-- Yeni kayıtları buraya ekleyin -->
