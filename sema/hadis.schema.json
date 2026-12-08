@@ -92,6 +92,16 @@
                 },
                 "metin_id": {
                   "$ref": "ortak.schema.json#/$defs/metin_id"
+                },
+                "sunnah": {
+                  "type": "array",
+                  "minItems": 1,
+                  "uniqueItems": true,
+                  "items": {
+                    "type": "string",
+                    "pattern": "^[a-z0-9-]+:[0-9a-z]+$"
+                  },
+                  "description": "Bu yerde (misâlde) Risale'nin anlattığı rivayetin sunnah.com kimlikleri (K-062), ör. [bukhari:3572, muslim:2279c]. Yalnız sunnah.com sayfasında ravi ve hâdise misâlle karşılaştırılarak doğrulananlar; numara sayfadaki 'Reference' satırından, harf ekiyle. Metin ve dereceler hadis_al.py ile önbelleğe gelir."
                 }
               },
               "required": [

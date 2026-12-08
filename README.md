@@ -108,7 +108,7 @@ Ayrıntı: **[notlar/mimari.md](notlar/mimari.md)** (K-021, K-022, K-023).
 
 **Hadis ve meal**
 
-- Hadis kaynağı sunnah.com'dur (K-024). Hadis kartında `sunnah: bukhari:3583` gibi kimlik yazılır; metni ve dereceleri `araclar\hadis_al.py` getirir (elle yazılmaz). API anahtarı depoya konmaz.
+- Hadis kaynağı sunnah.com'dur (K-024). Hadis kartında `sunnah: bukhari:3583` gibi kimlik yazılır (tema kartında misâl yerinde liste: `sunnah: [bukhari:3572, muslim:2279c]`, K-062); metni ve dereceleri `araclar\hadis_al.py` getirir (elle yazılmaz). API anahtarı depoya konmaz.
 - Tek meal Diyanet İşleri Başkanlığı'nınkidir (K-025, K-027): kart ayetlerinin meali `kaynaklar\meal-diyanet.yaml` dosyasında (quran.ai, `tr-diyanet`); kartta yalnız `meal: {kaynak: tr-diyanet}` yazılır. Tamamı yalnız yerelde (Tanzil, yayımlanmaz).
 - Ayet kartının `vurgu` listesi, yemin edilen veya bakılması istenen şeyleri hem mealde hem Arapçada aynı renkle gösterir: `- meal: 'İncir'` ve `arapca: ['95:1:1']` (sure:ayet:kelime; durak işaretleri sayılmaz).
 

@@ -56,7 +56,7 @@ Her şeyin değişmeyen bir kimliği vardır; bağlantılar ve kararlar bu kimli
 | Kelime parçası (QAC) | sure:ayet:kelime:parça | `67:3:5:1` |
 | Risale cümlesi | e-Risale cümle kimliği (`metin_id`, K-016) | `sozler/29/.../c011` |
 | Keşif adayı | `yontem:kart1~kart2` (alfabetik) | `ortak_kavram:yasa.larmor~yasa.manyetik-rezonans` |
-| Hadis | sunnah.com kimliği `koleksiyon:numara` (K-024) | `bukhari:3583` → https://sunnah.com/bukhari:3583 |
+| Hadis | sunnah.com kimliği `koleksiyon:numara` (K-024; tema kartında misâl yerinde, K-062) | `bukhari:3583` → https://sunnah.com/bukhari:3583 |
 | Bilimsel kavram, yasa (isteğe bağlı) | Wikidata QID | kavramın `wikidata` alanı |
 
 ## Dosyalar (insanın yazdığı)

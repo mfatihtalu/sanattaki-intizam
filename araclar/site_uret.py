@@ -410,8 +410,11 @@ def vecheler_html(kid: str, vecheler) -> str:
     vech = []
     for n, x in enumerate(vecheler or [], 1):
         yerler = ortak.yer_ozeti([y["bolum"] for y in x["yerler"]])
+        refs = list(dict.fromkeys(r for y in x["yerler"] for r in y.get("sunnah") or []))   # K-062
+        sunnah = (' <span class="soluk">· sunnah.com: ' + ", ".join(
+            f'<a href="https://sunnah.com/{e(r)}" rel="noopener">{e(r)}</a>' for r in refs) + "</span>") if refs else ""
         vech.append(f'<li class="vech" id="{e(kid)}--{e(x["id"])}" value="{n}"><b>{e(x["ad"])}:</b> '
-                    f'{e(" ".join(x["oz"]["tr"].split()))} <span class="ref">— {e(yerler)}</span></li>')
+                    f'{e(" ".join(x["oz"]["tr"].split()))} <span class="ref">— {e(yerler)}</span>{sunnah}</li>')
     return f'<p class="vech-liste"><b>Veçheler:</b></p><ol class="vech-dis">{"".join(vech)}</ol>' if vech else ""
 
 

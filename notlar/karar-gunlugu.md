@@ -313,4 +313,9 @@ Hikmet (Hakîm) ve hendese (Adl, Mukaddir) fen olarak kayıtlı, sekiz alandan b
 Gerekçe: Danışmanın isteği; isim → olgu → yasa → fen → isim halkasının Risale'deki dayanağı.
 Kim: danışman
 
+**K-062 · 2026-12-09 · sunnah.com kimlikleri anahtarı beklemez; tema kartında misâl başına yazılır**
+Tema kartlarında (K-038, K-047) sunnah.com kimliği misâl yerine yazılır: `vecheler[].yerler[]: {bolum, metin_id, sunnah: [bukhari:3572, muslim:2279c]}`. Kimlik API anahtarı olmadan bulunur: sunnah.com sayfası açılır, ravi ve hâdise (yer, kişi sayısı, olay) Risale'nin misâliyle karşılaştırılır; numara sayfanın "Reference" satırından harf ekiyle alınır (ör. `muslim:2279c`). Uyuşmayan ya da kimlik biçimi belirsiz kayıt (birleşik "Sahih Muslim 3006-3014", Muvatta'nın "Book 9, Hadith 2" gibi) yazılmaz, doğrulama notu düşülür. Metin, bab ve dereceler yine yalnız `hadis_al.py` ile gelir (K-024); sıhhat hükmü verilmez. İlk kart: Su (Sekizinci İşâret; 9 misâlin 8'inde 13 kimlik).
+Gerekçe: Danışmanın isteği ("Kimlikler anahtarı beklemesin"); misâl başına kimlik, hangi rivayetin hangi misâli taşıdığını gösterir.
+Kim: danışman
+
 <!-- Yeni kayıtları buraya ekleyin -->

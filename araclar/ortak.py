@@ -395,8 +395,13 @@ def hadis_metni_yukle(yol: Path | None = None) -> tuple[dict[str, dict] | None, 
 
 
 def hadis_atiflari(kart: "Kart") -> list[str]:
-    """Kartın andığı hadislerin sunnah.com kimlikleri (hadis kartının 'sunnah' alanı)."""
-    return [kart.veri["sunnah"]] if isinstance(kart.veri.get("sunnah"), str) else []
+    """Kartın andığı hadislerin sunnah.com kimlikleri: kartın 'sunnah' alanı ve tema kartında veçhe
+    yerlerinin (misâllerin) 'sunnah' listeleri (K-062); sırayla, tekrarsız."""
+    refs = [kart.veri["sunnah"]] if isinstance(kart.veri.get("sunnah"), str) else []
+    for x in kart.veri.get("vecheler") or []:
+        for y in x.get("yerler") or []:
+            refs.extend(y.get("sunnah") or [])
+    return list(dict.fromkeys(refs))
 
 
 
