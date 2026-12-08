@@ -98,8 +98,6 @@ hakikat:
 
 kaynaklar: [nursi_kulliyat, erisale]
 
-durum: taslak
+durum: onayli   # danışman (hakem: Risale) inceledi ve onayladı, 2026-12-08
 sorumlu: danisman
 son_guncelleme: '2026-12-08'
-dogrulama_notlari:
-  - Veçhelere bölüş ve olgu adları ekip okumasıdır (K-045); gözden geçirilecek.
