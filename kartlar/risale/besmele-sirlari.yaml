@@ -1,0 +1,105 @@
+id: risale.besmele-sirlari
+tur: risale
+
+ad:
+  tr: Besmele'nin sırları
+  en: The mysteries of the Basmala
+
+oz:
+  tr: >-
+    Her şey Allah nâmına hareket eder; Besmele bu hakikatin ve kâinatı insana koşturan Rahmet'in
+    ünvanıdır.
+  en: >-
+    Everything acts in the name of God; the Basmala is the title of this truth and of the Mercy that
+    makes the universe serve man.
+
+kategori: iman_hakikati
+
+# Metinden birebir (Risale-i Nur eklentisi, e-Risale; cite ile denetlendi); kimliği yer.metin_id'de.
+orijinal_ifade: >-
+  Herşey Cenâb‑ı Hakk’ın nâmına hareket eder ki; zerrecikler gibi tohumlar, çekirdekler, başlarında
+  koca ağaçları taşıyor, dağ gibi yükleri kaldırıyorlar.
+
+# Veçheler (K-032, K-045): Birinci Söz ve Ondördüncü Lem'a'nın İkinci Makamı'ndaki altı sır; her
+# 'metin' kendi cümlesinden birebir. Bölüş ekip okumasıdır.
+vecheler:
+  - id: allah-namina
+    ad: Allah nâmına
+    metin: "Herşey Cenâb‑ı Hakk’ın nâmına hareket eder"
+  - id: uc-sikke
+    ad: üç sikke
+    metin: "Kâinât sîmâsında, arz sîmâsında ve insan sîmâsında birbiri içinde birbirinin nümûnesini gösteren üç sikke‑i Rubûbiyet var"
+    metin_id: sozler/1/makam-02/sir-01/c001
+  - id: vahidiyet-ehadiyet
+    ad: Vâhidiyet içinde Ehadiyet
+    metin: "dâima o Vâhidiyet içinde Ehadiyet cilvesini gösteriyor"
+    metin_id: sozler/1/makam-02/sir-02/c001
+  - id: rahmet
+    ad: Rahmet
+    metin: "bütün kâinâtı insana müteveccih eden ve her tarafta ona baktıran ve muâvenetine koşturan, bilbedâhe Rahmet’tir"
+    metin_id: sozler/1/makam-02/sir-03/c004
+  - id: ehadiyet-sikkesi
+    ad: Ehadiyet sikkesi
+    metin: "Vahdet arkasında Ehadiyet sikkesi bulunmak lâzımdır"
+    metin_id: sozler/1/makam-02/sir-04/c012
+  - id: suret-i-rahman
+    ad: sûret-i Rahmân
+    metin: "İnsan, ism-i Rahmân’ı tamamıyla gösterir bir sûrettedir."
+    metin_id: sozler/1/makam-02/sir-05/c010
+  - id: rahmet-yaklastirir
+    ad: ziyâ-yı Rahmet
+    metin: "fakat O’nun ziyâ-yı Rahmet’i, O’nu bize yakın ediyor"
+    metin_id: sozler/1/makam-02/sir-06/c012
+
+yer:
+  eser: Sözler
+  bolum: Birinci Söz
+  metin_id: sozler/1/c049
+
+# Aynı hakikatin öteki yerleri (K-045). İkinci Makam aslında Ondördüncü Lem'a'nındır; Birinci Söz'e de alınmıştır.
+yerler:
+  - {bolum: "Birinci Söz › Ondördüncü Lem'a'nın İkinci Makamı", metin_id: sozler/1/makam-02/c001..c010}
+  - {bolum: "Lem'alar › Ondördüncü Lem'a › İkinci Makam", metin_id: lemalar/14/makam-02/c001..c010}
+
+# Metnin bu hakikati anlatırken andığı ayetler (ayet kartı yalnız açıkladıkları için: 1:1, 1:5, 30:22)
+kuran_atiflari:
+  - {sure: 1, ayet: '1', metin_id: sozler/1/c001}
+  - {sure: 2, ayet: '60', metin_id: sozler/1/c058}
+  - {sure: 21, ayet: '69', metin_id: sozler/1/c059}
+  - {sure: 27, ayet: '29-30', metin_id: sozler/1/makam-02/c009}
+  - {sure: 16, ayet: '60', metin_id: sozler/1/makam-02/sir-02/c006}
+  - {sure: 1, ayet: '5', metin_id: sozler/1/makam-02/sir-04/c001..c004}
+  - {sure: 30, ayet: '22', metin_id: sozler/1/makam-02/sir-04/c008}
+  - {sure: 42, ayet: '11', metin_id: sozler/1/makam-02/sir-05/c007}
+  - {sure: 30, ayet: '27', metin_id: sozler/1/makam-02/sir-05/c008}
+
+temsil:
+  aciklama: >-
+    “Herbir nebât ve ağaç ve otların ipek gibi yumuşak kök ve damarları, “Bismillâh” der; sert olan
+    taş ve toprağı deler geçer.”
+  dayanak: kaynak_metin
+  metin_id: sozler/1/c054
+
+# Bilim kanadına köprü listesi (K-045); adlar ekip okumasıdır, bağlantı değildir.
+olgular:
+  - {ad: Tohumun koca ağacı taşıması, metin_id: sozler/1/c049}
+  - {ad: Yumuşak köklerin taşı ve toprağı delmesi, metin_id: sozler/1/c054..c056}
+  - {ad: İnce yaprakların şiddetli sıcakta yaş kalması, metin_id: sozler/1/c056..c059}
+  - {ad: Güneşin her parlak şeyde aksi, metin_id: sozler/1/makam-02/sir-02/c002..c005}
+  - {ad: Işığın yedi rengi, metin_id: sozler/1/makam-02/sir-02/c005}
+  - {ad: Hayvan annelerinin şefkati, metin_id: sozler/1/makam-02/sir-03/c026}
+
+hakikat:
+  aciklama: >-
+    “Mâdem herşey ma'nen “Bismillâh” der. Allah nâmına, Allah’ın ni'metlerini getirip bizlere
+    veriyorlar. Biz dahi “Bismillâh” demeliyiz. Allah nâmına vermeliyiz, Allah nâmına almalıyız.”
+  dayanak: kaynak_metin
+  metin_id: sozler/1/c060..c063
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-08'
+dogrulama_notlari:
+  - Veçhelere bölüş ve olgu adları ekip okumasıdır (K-045); gözden geçirilecek.

@@ -131,7 +131,7 @@ quran.ai `fetch_tafsir` ile doldurulabilir; önce hangi eserlerin esas alınaca�
 
 ## Karar bekleyenler
 
-1. ✓ **Tefsir eserleri** (K-042: Risale-i Nur ve Râzî): ayet kartlarındaki "en az iki tefsir" için hangi eserler esas alınsın
+1. ✓ **Tefsir eserleri** (K-042; K-044 ile yalnız Risale-i Nur): ayet kartlarındaki "en az iki tefsir" için hangi eserler esas alınsın
    (quran.ai'da bulunanlar arasından; ör. Taberî, Râzî, İbn Kesîr)? Karar verilince Claude oturumu
    28 kartı doldurabilir.
 2. **Yeni bağlantı türü `kapsar`** (Faz 2'ye ertelendi, K-040) (risale → risale, yalnız `kaynak_metin`): çatı kartı ve sırlar için.

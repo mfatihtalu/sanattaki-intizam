@@ -53,6 +53,10 @@ yer:
   baski: e-Risale dijital metni (Risale-i Nur eklentisi)
   metin_id: sozler/33/pencere-03/c001
 
+# Aynı hakikatin öteki yerleri (K-045)
+yerler:
+  - {bolum: "Birinci Söz › Ondördüncü Lem'a'nın İkinci Makamı › Üçüncü Sır", metin_id: sozler/1/makam-02/sir-03/c030..c031}
+
 hakikat:
   aciklama: >-
     “Hadsiz bir kudret ve muhît bir ilim ve nihâyetsiz bir hikmet sâhibinden başka kimin haddi

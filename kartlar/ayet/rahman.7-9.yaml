@@ -56,8 +56,7 @@ konu: [gök, nizam]
 tefsir_notlari:
   - kaynak: Risale-i Nur (e-Risale)
     not: null
-  - kaynak: Fahreddin er-Râzî, Mefâtîhu'l-gayb (ar-alrazi)
-    not: null
+    metin_id: null
 
 # Risale-i Nur ayetteki dört mîzanı kâinattaki muvâzenenin dört mertebesine işaret sayar
 # (Otuzuncu Lem'a, İkinci Nükte): tefsir notuna ve bağlantı aşamasında (K-040)
@@ -70,7 +69,7 @@ sorumlu: danisman
 son_guncelleme: '2026-12-08'
 
 dogrulama_notlari:
-  - Tefsir notları doldurulacak (en az iki tefsir).
+  - Risale tefsir notu doldurulacak; Risale ayete değinmiyorsa not bunu söyler (K-044).
   - >-
-    Diyanet meali "mîzân"ı "tartı" diye çevirir (55:7'de de); tefsirlerdeki "denge, adalet"
-    anlamları tefsir notlarında ayrıca yazılmalı.
+    Diyanet meali "mîzân"ı "tartı" diye çevirir (55:7'de de); Risale'nin "mîzân"ı
+    nasıl açıkladığı tefsir notuna yazılmalı (Otuzuncu Lem'a, İkinci Nükte; K-044).

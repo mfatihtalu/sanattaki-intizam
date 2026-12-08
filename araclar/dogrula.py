@@ -275,8 +275,9 @@ def kartlari_denetle(rapor: Rapor, registry, bib: set[str] | None, kuran) -> dic
                                        f"'{gorulen_kelime[(s, a, k)]}' ve '{x['meal']}'")
                         gorulen_kelime[(s, a, k)] = x["meal"]
             dolu = sum(1 for t in v.get("tefsir_notlari") or [] if t.get("not"))
-            if v.get("durum") in ("incelemede", "onayli") and dolu < 2:
-                rapor.hata(f"{konum}: incelemeye/onaya gönderilmeden önce en az iki tefsir notu doldurulmalı (dolu: {dolu})")
+            # Tefsir yalnız Risale-i Nur (K-044): incelemeden önce Risale notu dolu olmalı
+            if v.get("durum") in ("incelemede", "onayli") and dolu < 1:
+                rapor.hata(f"{konum}: incelemeye/onaya gönderilmeden önce Risale tefsir notu doldurulmalı")
 
         elif kart.tur == "risale":
             if onayli and not v.get("orijinal_ifade"):

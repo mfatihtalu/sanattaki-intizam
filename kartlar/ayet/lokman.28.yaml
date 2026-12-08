@@ -50,8 +50,7 @@ konu: [insan ve nefs, ahiret]
 tefsir_notlari:
   - kaynak: Risale-i Nur (e-Risale)
     not: null
-  - kaynak: Fahreddin er-Râzî, Mefâtîhu'l-gayb (ar-alrazi)
-    not: null
+    metin_id: null
 
 # Risale-i Nur kudret sırlarını bu ayetin açıklaması olarak sunar: tefsir notuna ve
 # bağlantı aşamasında (K-040) tefsir_eder bağlantısına girecek (Yirmidokuzuncu Söz Üçüncü Esâs,
@@ -64,7 +63,7 @@ sorumlu: danisman
 son_guncelleme: '2026-12-08'
 
 dogrulama_notlari:
-  - Tefsir notları doldurulacak (en az iki tefsir).
+  - Risale tefsir notu doldurulacak; Risale ayete değinmiyorsa not bunu söyler (K-044).
   - >-
     Ayet ne yemin ne de bakma daveti içerir; Risale'nin kudret sırlarına dayanak yaptığı ayet
     olarak alındı (notlar/baglanti-onerileri.md). Manevi sayfasında "Diğer" grubunda görünür.

@@ -69,8 +69,8 @@ ETIKET = {
     "taslak": "TASLAK", "incelemede": "İNCELEMEDE", "onayli": "ONAYLI",
 }
 
-TUR_BASLIK = {"ayet": "Kur'an", "mucize": "Hadisler", "risale": "Risonur", "yasa": "Bilim"}
-TUR_SIRASI = ("ayet", "mucize", "risale", "yasa")  # sunumdaki bölüm sırası: bilimsel yasalar en sonda
+TUR_BASLIK = {"ayet": "Kur'an", "hadis": "Hadisler", "mucize": "Mucizeler", "risale": "Risonur", "yasa": "Bilim"}
+TUR_SIRASI = ("ayet", "hadis", "mucize", "risale", "yasa")  # sunumdaki bölüm sırası: bilimsel yasalar en sonda
 
 ARAP_RAKAM = str.maketrans("0123456789", "٠١٢٣٤٥٦٧٨٩")
 
@@ -247,6 +247,9 @@ def slayt_risale(kart: Kart, ctx) -> list[str]:
     s += ["::: {.kunye}", md(f"Kategori: {e(v.get('kategori'))}" + (f" · Baskı: {yer['baski']}" if yer.get("baski") else "")), ":::", ""]
     s += _notlar([
         ("Veçheler", [f"{i}. {x['ad']}: {x['metin']}" for i, x in enumerate(v.get("vecheler") or [], 1)] or None),
+        ("Fiziksel olgular", [x["ad"] for x in v.get("olgular") or []] or None),
+        ("Öteki yerleri", ortak.yer_ozeti([y["bolum"] for y in v.get("yerler") or []]) or None),
+        ("Andığı ayetler", ", ".join(f"{a['sure']}:{a['ayet']}" for a in v.get("kuran_atiflari") or []) or None),
         ("Kaynaklar", ", ".join(v.get("kaynaklar", []))),
         ("Açık doğrulama notları", v.get("dogrulama_notlari")),
     ])
@@ -350,7 +353,24 @@ def slayt_mucize(kart: Kart, ctx) -> list[str]:
     return s
 
 
-URETICI = {"yasa": slayt_yasa, "risale": slayt_risale, "ayet": slayt_ayet, "mucize": slayt_mucize}
+def slayt_hadis(kart: Kart, ctx) -> list[str]:
+    """Hadis kartı (K-046): öz ve Risale'deki yeri; hadis metni yazılmaz (K-024)."""
+    v = kart.veri
+    ry = v.get("risale_yeri") or {}
+    s = [f"## {md(kart.ad)} {{.kart .kart-hadis}}", "", *_rozet(kart)]
+    s += ["::: {.oz}", md(v["oz"]["tr"]), ":::", ""]
+    s += ["::: {.bant .kaynak}", "**Risale:** " + md(" › ".join(x for x in (ry.get("eser"), ry.get("bolum")) if x)), ":::", ""]
+    s += _mana(kart, ctx["mana"])
+    s += _baglanti_satirlari(kart, ctx["baglantilar"], ctx["kimlikler"], ctx["onay"])
+    s += _notlar([
+        ("Kaynak (e-Risale dipnotu)", v.get("risale_kaynagi")),
+        ("sunnah.com", v.get("sunnah")),
+        ("Açık doğrulama notları", v.get("dogrulama_notlari")),
+    ])
+    return s
+
+
+URETICI = {"yasa": slayt_yasa, "risale": slayt_risale, "ayet": slayt_ayet, "hadis": slayt_hadis, "mucize": slayt_mucize}
 
 
 # --- Kur'anî hakikatler: gruplar ---------------------------------------------

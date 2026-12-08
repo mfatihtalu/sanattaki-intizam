@@ -135,6 +135,7 @@ _METIN_ALANLARI = {
     "yasa": ("ad", "oz", "calisma_prensibi", "gecerlilik", "kullanim"),
     "ayet": ("ad", "oz", "meal", "vurgu", "anahtar_kelimeler"),
     "mucize": ("ad", "oz", "ufuk"),
+    "hadis": ("ad", "oz"),
     "risale": ("ad", "oz", "orijinal_ifade", "temsil", "hakikat"),
 }
 _ATLANAN_ANAHTARLAR = {"en", "kaynak", "dayanak", "metin_id", "kelime", "baski"}

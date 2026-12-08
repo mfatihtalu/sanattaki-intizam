@@ -51,8 +51,7 @@ konu: [kasem, gök ve gök cisimleri, zaman]
 tefsir_notlari:
   - kaynak: Risale-i Nur (e-Risale)
     not: null
-  - kaynak: Fahreddin er-Râzî, Mefâtîhu'l-gayb (ar-alrazi)
-    not: null
+    metin_id: null
 
 kaynaklar: [quran_ai, diyanet_meali]
 
@@ -61,8 +60,8 @@ sorumlu: danisman
 son_guncelleme: '2026-12-07'
 
 dogrulama_notlari:
-  - Tefsir notları doldurulacak (en az iki tefsir).
-  - Yemin edilenlerin anlamları (anahtar kelimeler) tefsirlerle karşılaştırılacak.
+  - Risale tefsir notu doldurulacak; Risale ayete değinmiyorsa not bunu söyler (K-044).
+  - Yemin edilenlerin anlamları (anahtar kelimeler) Risale'de anılıyorsa onunla karşılaştırılacak (K-044).
   - >-
-    35. ayetteki zamirin (innehâ) Sekar'a mı yoksa başka bir şeye mi döndüğü tefsirlerden
-    kontrol edilecek.
+    35. ayetteki zamirin (innehâ) Sekar'a mı yoksa başka bir şeye mi döndüğü Risale'de anılıyorsa
+    ondan kontrol edilecek (K-044).

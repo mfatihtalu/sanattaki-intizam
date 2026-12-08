@@ -71,12 +71,13 @@
     "konu": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
     "tefsir_notlari": {
       "type": "array",
-      "description": "En az iki tefsirden not. 'not: null' doldurulmamış yer tutucudur.",
+      "description": "Tefsir notu. Projede tefsir yalnız Risale-i Nur'dur (K-044): kaynak 'Risale-i Nur (e-Risale)', metin_id ayetin anlatıldığı cümle(ler). 'not: null' doldurulmamış yer tutucudur.",
       "items": {
         "type": "object",
         "properties": {
           "kaynak": { "type": "string" },
-          "not": { "type": ["string", "null"] }
+          "not": { "type": ["string", "null"] },
+          "metin_id": { "$ref": "ortak.schema.json#/$defs/metin_id" }
         },
         "required": ["kaynak", "not"],
         "additionalProperties": false

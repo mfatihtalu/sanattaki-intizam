@@ -73,6 +73,26 @@ class DogrulaTesti(unittest.TestCase):
             hatalar = dogrula.dogrula().hatalar
         self.assertTrue(any("agac-mucizeleri" in h for h in hatalar), hatalar)
 
+    def test_hadis_karti_ve_risale_tefsiri(self):
+        # K-046: hadis kartı şemaya uyar (sunnah kimliği biçimi); K-044: incelemeden önce Risale tefsir notu
+        def bozuk_hadis(k):
+            yol = k / "kartlar/hadis/rahman-suretinde-insan.yaml"
+            yol.write_text(yol.read_text(encoding="utf-8").replace("sunnah: null", "sunnah: 'buhari 12'"), encoding="utf-8")
+        with gecici_depo(bozuk_hadis):
+            hatalar = dogrula.dogrula().hatalar
+        self.assertTrue(any("rahman-suretinde-insan" in h for h in hatalar), hatalar)
+        def tefsirsiz(k):
+            yol = k / "kartlar/ayet/mulk.3-4.yaml"
+            yol.write_text(yol.read_text(encoding="utf-8").replace("durum: taslak", "durum: incelemede"), encoding="utf-8")
+        with gecici_depo(tefsirsiz):
+            hatalar = dogrula.dogrula().hatalar
+        self.assertTrue(any("mulk.3-4" in h and "Risale tefsir notu" in h for h in hatalar), hatalar)
+        def tefsirli(k):
+            yol = k / "kartlar/ayet/fatiha.1.yaml"
+            yol.write_text(yol.read_text(encoding="utf-8").replace("durum: taslak", "durum: incelemede"), encoding="utf-8")
+        with gecici_depo(tefsirli):
+            self.assertEqual(dogrula.dogrula().hatalar, [])
+
     def test_yer_ozeti(self):
         # K-039: veçhe yerleri kısa yazılır; sıra sayılı misal/hâdise toplanır, öteki bölümler bir kez geçer
         import ortak

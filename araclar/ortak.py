@@ -24,7 +24,7 @@ KAVRAM_DIZINI = KOK / "kavramlar"
 ADAY_KARARLARI = KOK / "adaylar" / "kararlar.yaml"
 CANLI_DIZINI = KOK / "gorseller" / "canli"   # yasa sayfalarının canlı görselleri (K-030)
 
-KART_TURLERI = ("yasa", "ayet", "mucize", "risale")
+KART_TURLERI = ("yasa", "ayet", "hadis", "mucize", "risale")
 DURUM_SIRASI = {"taslak": 0, "incelemede": 1, "onayli": 2}
 
 
@@ -361,7 +361,9 @@ def hadis_metni_yukle(yol: Path | None = None) -> tuple[dict[str, dict] | None, 
 
 
 def hadis_atiflari(kart: "Kart") -> list[str]:
-    """Kartın andığı hadislerin sunnah.com kimlikleri (mucize kartının 'rivayetler[].sunnah')."""
+    """Kartın andığı hadislerin sunnah.com kimlikleri (mucize kartının 'rivayetler[].sunnah', hadis kartının 'sunnah')."""
+    if isinstance(kart.veri.get("sunnah"), str):
+        return [kart.veri["sunnah"]]
     return [r["sunnah"] for r in kart.veri.get("rivayetler") or []
             if isinstance(r, dict) and isinstance(r.get("sunnah"), str)]
 

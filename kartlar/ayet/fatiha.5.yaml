@@ -1,0 +1,55 @@
+id: ayet.fatiha.5
+tur: ayet
+
+ad:
+  tr: Ancak Sana kulluk eder, yalnız Senden yardım dileriz
+  en: You alone we worship, You alone we ask for help
+
+oz:
+  tr: >-
+    Kul, kulluğunu ve yardım dileğini doğrudan ve yalnız Allah'a yöneltir.
+  en: >-
+    The servant turns his worship and his plea for help to God alone, directly.
+
+sure:
+  numara: 1
+  ad: Fâtiha
+
+ayetler:
+  baslangic: 5
+  bitis: 5
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [diger]
+
+# Vurgu: Risale'nin üzerinde durduğu ifadeler (K-027); mealde ve Arapçada aynı renk.
+vurgu:
+  - meal: "Ancak Sana kulluk eder"
+    arapca: ['1:5:1-2']
+  - meal: "yalnız Senden yardım dileriz"
+    arapca: ['1:5:3-4']
+
+konu: [tevhid, ibadet]
+
+# Tefsir yalnız Risale-i Nur (K-044): Risale'nin bu ayeti anlattığı yer; not ekip özetidir.
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Dördüncü Sır: kesret içindeki vahdete bakan fikir dağılır; bu doğrudan hitâbı herkese mümkün kılan, her şeyde gösterilen Ehadiyet sikkesi ve onun üstündeki Rahmet sikkesidir.
+    metin_id: sozler/1/makam-02/sir-04/c001..c017
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-08'
+
+dogrulama_notlari:
+  - >-
+    Risale'nin bu ayeti öteki yerlerdeki açıklamaları taramada eklenecek.

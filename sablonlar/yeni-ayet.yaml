@@ -35,11 +35,10 @@ anahtar_kelimeler:
 
 konu: []
 
-tefsir_notlari:     # en az iki tefsir: önce Risale-i Nur (find_ayah), ikinci Râzî (fetch_tafsir, ar-alrazi); K-042
+tefsir_notlari:     # tefsir yalnız Risale-i Nur (K-044): find_ayah → bağlamında oku → cite; değinmiyorsa notta söyle
   - kaynak: Risale-i Nur (e-Risale)
     not: null
-  - kaynak: Fahreddin er-Râzî, Mefâtîhu'l-gayb (ar-alrazi)
-    not: null
+    metin_id: null        # ayetin anlatıldığı cümle(ler)
 
 risale_yorumu:
   yer: null

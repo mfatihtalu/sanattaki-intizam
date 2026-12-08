@@ -1,0 +1,30 @@
+# Yeni hadis kartı şablonu (K-046)
+# Kopyalayın: kartlar/hadis/<ad>.yaml
+# Risale'nin andığı ve açıkladığı hadis. Hadis metni karta yazılmaz (K-024); sıhhat hükmü verilmez.
+id: hadis.ornek-ad
+tur: hadis
+
+ad:
+  tr: ''                # kısa ad, Türkçe
+  en: ''
+oz:
+  tr: ''                # tek cümle: hadisin Risale'deki açıklaması
+  en: ''
+
+risale_yeri:
+  eser: Sözler
+  bolum: ''             # ör. Birinci Söz › Beşinci Sır
+  metin_id: null        # hadisin anıldığı cümle
+
+yerler: []              # hadisin anıldığı öteki yerler: - {bolum: '...', metin_id: ...}
+
+risale_kaynagi: null    # e-Risale dipnotundaki kaynak (eklentinin 'source' alanı), olduğu gibi
+sunnah: null            # sunnah.com kimliği (ör. bukhari:6227); bilinmiyorsa null, doğrulama notu düş
+
+kavramlar: []
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: ''
+son_guncelleme: 'YYYY-AA-GG'
+dogrulama_notlari: []

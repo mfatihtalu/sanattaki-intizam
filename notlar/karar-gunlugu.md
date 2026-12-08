@@ -217,4 +217,19 @@ Risale ve mucize kartlarında yer bilgisi e-Risale cümle kimliğidir (`metin_id
 Gerekçe: Sistem incelemesinin (K-037) dördüncü karar bekleyen konusu; cümle kimliği değişmez ve yeniden doğrulanabilir (K-016).
 Kim: danışman
 
+**K-044 · 2026-12-08 · Tefsir yalnız Risale-i Nur**
+Ayet kartlarında tefsir yalnız Risale-i Nur'dur; K-042'deki Râzî kaldırıldı. Kart incelemeye gitmeden en az bir Risale tefsir notu dolu olmalı (doğrulayıcı); not, Risale'nin ayeti anlattığı yerin kısa ve sadık özeti ve o yerin cümle kimliğidir (`tefsir_notlari[].metin_id`, ayet şemasına eklendi). Ayeti birkaç yerde anlatıyorsa her yer ayrı not olur; değinmiyorsa not bunu söyler. 31 ayet kartının yer tutucuları ve "tefsirlerle karşılaştırılacak" doğrulama notları buna göre değişti.
+Gerekçe: Danışmanın kararı: Külliyat zaten çok geniş; onu başka tefsirlerle daha da genişletmeye gerek yok.
+Kim: danışman
+
+**K-045 · 2026-12-08 · Risale merkezli tarama; kart birimi hakikattir**
+Manevi kanat Risale-i Nur merkezli kurulur: Külliyat Sözler'in Birinci Söz'ünden başlayarak sırayla okunur, hakikatler, sırlar, düsturlar ve kanunlar özlü kartlarda toplanır; Risale'nin açıkladığı ayet ve hadisler de kart olur. Bilim kanadını öğrenci her gün genişletir. Kart birimi metin bölümü değil hakikattir: aynı hakikati anlatan yerler tek kartta toplanır, kart sayısını çoğaltmak amaç değildir. Risale şemasına eklenenler: `yerler` (aynı hakikatin öteki yerleri), `kuran_atiflari` (metnin andığı ayetler, cümle kimliğiyle), `olgular` (metinde geçen fiziksel olgular; Durum sayfasında bilim kanadına liste, bağlantı değildir), `iman_hakikati` kategorisi; `yer.sayfa` ve `yer.baski` artık zorunlu değil (K-043). Ayet kartı ölçütü: Risale ayeti açıklıyor ya da bir hakikate dayanak yapıyorsa kart; geçerken anılan ayet yalnız atıfta kalır. Tarama kaydı `notlar/risale-taramasi.md`. İlk bölüm Birinci Söz: `risale.besmele-sirlari` (yedi veçhe), ayet kartları Fâtiha 1, Fâtiha 5, Rûm 22, `hadis.rahman-suretinde-insan`; Üçüncü Sır'daki dört yüz bin tâife yeri mevcut `risale.dort-yuz-bin-taife` kartına eklendi.
+Gerekçe: Danışmanın planı ve onayı: geniş Külliyattaki hakikatleri özlü kartlarda toplamak, aynı toplamayı bilim tarafında da yapıp iki düğüm bulutunu bir sonraki adımda birleştirmek; maddi keşiflerle manevi hakikatlerin ışığını birlikte kullanarak özgün çalışmalar üretmek.
+Kim: danışman
+
+**K-046 · 2026-12-08 · Hadis kart türü**
+Yeni kart türü `hadis` (`sema/hadis.schema.json`, `sablonlar/yeni-hadis.yaml`, `kartlar/hadis/`): Risale'nin açıkladığı hadis. Kartta kısa ad, tek cümlelik öz (Risale'nin açıklaması), Risale'deki yeri, e-Risale dipnotundaki kaynak gösterimi ve varsa sunnah.com kimliği bulunur; hadis metni yazılmaz, sıhhat hükmü verilmez (K-024). Site (Manevi'de "Hadisler" bölümü, ana sayfada düğme), slaytlar, keşif ve veritabanı yeni türü tanıyor. Slaytlarda mucize bölümünün başlığı "Hadisler"den "Mucizeler"e döndü; "Hadisler" artık hadis kartlarının bölümüdür.
+Gerekçe: Danışmanın onayladığı plan: Risale'de ele alınan ayetler ve hadisler kartlara dönüştürülecek.
+Kim: danışman
+
 <!-- Yeni kayıtları buraya ekleyin -->

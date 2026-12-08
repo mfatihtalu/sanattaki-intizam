@@ -47,8 +47,7 @@ konu: [kasem, kitap ve yazı, bilgi]
 tefsir_notlari:
   - kaynak: Risale-i Nur (e-Risale)
     not: null
-  - kaynak: Fahreddin er-Râzî, Mefâtîhu'l-gayb (ar-alrazi)
-    not: null
+    metin_id: null
 
 kaynaklar: [quran_ai, diyanet_meali]
 
@@ -57,4 +56,4 @@ sorumlu: danisman
 son_guncelleme: '2026-12-07'
 
 dogrulama_notlari:
-  - Tefsir notları doldurulacak (en az iki tefsir).
+  - Risale tefsir notu doldurulacak; Risale ayete değinmiyorsa not bunu söyler (K-044).
