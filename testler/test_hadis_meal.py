@@ -32,11 +32,12 @@ HADIS_KARTI = "kartlar/hadis/su.yaml"
 
 
 def _sunnah(ref: str):
-    """Kartın misâl kimliklerini (K-062) siler, karta tek bir 'sunnah' kimliği yazar."""
+    """Bütün hadis kartlarının misâl kimliklerini (K-062) siler, Su kartına tek bir 'sunnah' kimliği yazar."""
     def degistir(k: Path) -> None:
+        for kart in (k / "kartlar/hadis").glob("*.yaml"):
+            kart.write_text(re.sub(r", sunnah: \[[^\]]*\]", "", kart.read_text(encoding="utf-8")), encoding="utf-8")
         yol = k / HADIS_KARTI
-        metin = re.sub(r", sunnah: \[[^\]]*\]", "", yol.read_text(encoding="utf-8"))
-        yol.write_text(metin + f"sunnah: '{ref}'\n", encoding="utf-8")
+        yol.write_text(yol.read_text(encoding="utf-8") + f"sunnah: '{ref}'\n", encoding="utf-8")
     return degistir
 
 
