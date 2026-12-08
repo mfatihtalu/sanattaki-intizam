@@ -53,6 +53,26 @@ class DogrulaTesti(unittest.TestCase):
             hatalar = dogrula.dogrula().hatalar
         self.assertTrue(any("kemal-i-intizam" in h and "birebir" in h for h in hatalar), hatalar)
 
+    def test_mucize_vecheleri(self):
+        # K-038: mucize kartının veçheleri şemaya uyar; kimlikler tekil, her veçhenin en az bir yeri var
+        self.assertEqual(dogrula.dogrula().hatalar, [])
+        def bozuk(k):
+            yol = k / "kartlar/mucize/agac-mucizeleri.yaml"
+            t = yol.read_text(encoding="utf-8").replace("- id: yol-vermesi", "- id: konusmasi")
+            yol.write_text(t, encoding="utf-8")
+        with gecici_depo(bozuk):
+            hatalar = dogrula.dogrula().hatalar
+        self.assertTrue(any("konusmasi" in h and "tekrarlanmış" in h for h in hatalar), hatalar)
+        def yersiz(k):
+            yol = k / "kartlar/mucize/agac-mucizeleri.yaml"
+            t = yol.read_text(encoding="utf-8")
+            i = t.index("    yerler:\n      - bolum: Beşinci Misâl")
+            j = t.index("    ufuk:", i)
+            yol.write_text(t[:i] + "    yerler: []\n" + t[j:], encoding="utf-8")
+        with gecici_depo(yersiz):
+            hatalar = dogrula.dogrula().hatalar
+        self.assertTrue(any("agac-mucizeleri" in h for h in hatalar), hatalar)
+
     def test_tekrarlanan_kavram(self):
         ek = "\n  - id: rezonans\n    ad: {tr: Rezonans}\n    durum: taslak\n"
         with gecici_depo(lambda k: _ekle(k / "kavramlar/ayet-konulari.yaml", ek)):

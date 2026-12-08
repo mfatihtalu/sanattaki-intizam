@@ -339,6 +339,15 @@ def kartlari_denetle(rapor: Rapor, registry, bib: set[str] | None, kuran) -> dic
             if rivayetler and all(r.get("sihhat") in ("zayif", "mevzu") for r in rivayetler):
                 rapor.uyari(f"{konum}: bütün rivayetler zayıf veya mevzu olarak işaretli")
 
+            # Veçheler (K-038): kimlik tekil; kaynak_metin ufkunun alıntısı kartın ufkunda durur
+            gorulen = set()
+            for x in v.get("vecheler") or []:
+                if x["id"] in gorulen:
+                    rapor.hata(f"{konum}: veçhe kimliği '{x['id']}' tekrarlanmış")
+                gorulen.add(x["id"])
+                if onayli and any(not y.get("metin_id") for y in x["yerler"]):
+                    rapor.hata(f"{konum}: 'onayli' mucize kartında veçhe '{x['id']}' yerlerinin cümle kimliği zorunlu")
+
             # Teknoloji ufku (K-010)
             ufuk = v.get("ufuk") or {}
             if onayli and ufuk.get("dayanak") == "kaynak_metin" and not ufuk.get("alinti"):

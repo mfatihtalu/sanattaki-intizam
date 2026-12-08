@@ -317,6 +317,17 @@ def kart_html(veri: Veri, d: dict) -> str:
         ry = v.get("risale_yeri") or {}
         yer = " › ".join(x for x in (ETIKET.get(ry.get("eser"), ry.get("eser") or ""), ry.get("bolum") or "") if x)
         govde.append(f'<p class="oz">{e(v["oz"]["tr"])}' + (f' <span class="ref">— {e(yer)}</span>' if yer else "") + "</p>")
+        # Veçheler (K-038): çeşit, öz, Risale'deki yerler ve varsa kendi ufku
+        vech = []
+        for n, x in enumerate(v.get("vecheler") or [], 1):
+            yerler = ", ".join(y["bolum"] for y in x["yerler"])
+            xu = x.get("ufuk")
+            vech.append(f'<li class="vech" id="{e(kid)}--{e(x["id"])}" value="{n}"><b>{e(x["ad"])}:</b> '
+                        f'{e(" ".join(x["oz"]["tr"].split()))} <span class="ref">— {e(yerler)}</span>'
+                        + (f'<br><span class="soluk"><b>Ufuk:</b> {e(xu["alan"])}. '
+                           f'{e(" ".join(xu["aciklama"].split()))}</span>' if xu else "") + "</li>")
+        if vech:
+            govde.append(f'<p class="vech-liste"><b>Veçheler:</b></p><ol class="vech-dis">{"".join(vech)}</ol>')
         u = v.get("ufuk") or {}
         govde.append(f'<p><b>Teknoloji ufku: {e(u.get("alan", ""))}</b> <span class="soluk">({e(KURAN_ADI.get(u.get("dayanak"), u.get("dayanak") or ""))})</span><br>'
                      f'{e(" ".join(str(u.get("aciklama", "")).split()))}</p>')
@@ -604,10 +615,10 @@ def ana_sayfa(veri: Veri) -> str:
     govde = f"""<p class="cerceve-giris">Kâinat ve Kur'an, aynı Zât'ın iki eseri. Biri kudretinin, diğeri kelâmının eseri.
 Biri diğerini tefsir eder.</p>
 <div class="cerceve">
-<div class="c-yasa"><b>Bilimsel yasa</b><br>Şeriat-ı fıtriyenin bilimce keşfedilmiş maddeleri · ölçüt: deney, matematik, orijinal kaynak</div>
 <div class="c-ayet"><b>Ayet</b><br>Kelâm; kâinata bakmaya davet eder · ölçüt: tefsir usulü</div>
 <div class="c-mucize"><b>Mucize</b><br>Hârik-ı âdet; her biri bir teknoloji ufku · esas: Kur'an, 19. Mektup, 20. Söz</div>
-<div class="c-risale"><b>Risale kanunu</b><br>Köprü: fiziksel temsille hakikati anlatır · ölçüt: eser, bölüm, baskı</div>
+<div class="c-risale"><b>Risale</b><br>Köprü: fiziksel temsille hakikati anlatır · ölçüt: eser, bölüm, baskı</div>
+<div class="c-yasa"><b>Bilimsel yasa</b><br>Şeriat-ı fıtriyenin bilimce keşfedilmiş maddeleri · ölçüt: deney, matematik, orijinal kaynak</div>
 </div>
 <div class="sayilar">{sayi_html}</div>"""
     return sayfa(veri, "index.html", "Ana sayfa", govde)

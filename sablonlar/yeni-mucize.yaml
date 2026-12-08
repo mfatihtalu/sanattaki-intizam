@@ -34,6 +34,15 @@ ufuk:
   alinti: null          # dayanak kaynak_metin ise onay için zorunlu
   metin_id: null        # alıntının cümle kimliği
 
+vecheler: []    # isteğe bağlı (K-038): aynı temadaki mucizeler tek kartta toplanınca çeşitleri, ör.
+                #   - id: yerinden-cikip-gelmesi
+                #     ad: Yerinden çıkıp gelmesi
+                #     oz: {tr: '...', en: '...'}
+                #     yerler:                              # Risale'de anlatıldığı yerler
+                #       - bolum: Birinci Misâl
+                #         metin_id: mektubat/19/.../misal-01/c001..c007
+                #     ufuk: {alan: '...', aciklama: '...', dayanak: ekip_yorumu}   # isteğe bağlı
+
 kavramlar: []   # isteğe bağlı: kavramlar/*.yaml kimlikleri (ör. rezonans, nizam); K-023
 
 kaynaklar: [nursi_kulliyat, erisale]

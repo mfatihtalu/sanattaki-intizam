@@ -1,0 +1,150 @@
+id: mucize.agac-mucizeleri
+tur: mucize
+
+ad:
+  tr: Ağaç mucizeleri
+  en: The miracles of the trees
+
+oz:
+  tr: >-
+    Ağaçlar Resûl-i Ekrem'in emrini insanlar gibi dinledi: çağrılınca yerinden çıkıp yanına geldi,
+    konuştu, birleşip perde oldu ve yol verdi.
+  en: >-
+    Trees heeded the Noble Messenger's command as people do: when called they left their places and
+    came to him, spoke, joined to form a screen, and made way for him.
+
+peygamber: Hz. Muhammed (asm)
+
+risale_yeri:
+  eser: 19_mektup
+  bolum: Mu'cizât-ı Ahmediye › Dokuzuncu İşâret
+  sayfa: null
+  baski: e-Risale dijital metni (Risale-i Nur eklentisi)
+  metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/c001..c007
+
+ufuk:
+  alan: Robotik, biyoalgılama ve akıllı yapılar
+  aciklama: >-
+    Ekip önerisi: Ağaçların bir emirle yerinden kalkması, konuşması, birleşip ayrılması ve yol
+    vermesi; uzaktan yönetilen hareketli sistemler, bitkilerle iletişim, kendiliğinden birleşen
+    yapılar ve akıllı malzemeler ufkuna işaret olarak okunabilir. Her veçhenin ufku ayrıca yazıldı.
+  dayanak: ekip_yorumu
+  alinti: null
+  metin_id: null
+
+# Veçheler (K-038): Dokuzuncu İşâret'in sekiz misali mucizenin çeşitlerine göre toplandı; bir misal
+# birden çok veçheye girebilir (ör. İkinci Misâl'de ağaç hem geldi hem şehâdet etti).
+vecheler:
+  - id: yerinden-cikip-gelmesi
+    ad: Yerinden çıkıp gelmesi
+    oz:
+      tr: >-
+        Çağrılan ağaç yerinden çıkıp yanına geldi ve emirle yerine döndü; biri yeri yararak geldi,
+        biri selâm için gelip etrafında döndü, biri cinlere delil olarak gelip gitti, bir hurma
+        salkımı da ağacın başından kopup geldi.
+      en: >-
+        The tree that was called left its place, came to him and returned at his command; one came
+        splitting the ground, one came to greet him and circled him, one came and went as a proof
+        for the jinn, and a cluster of dates broke from the palm and came.
+    yerler:
+      - bolum: Birinci Misâl
+        metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-01/c001..c007
+      - bolum: İkinci Misâl
+        metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-02/c001..c021
+      - bolum: Altıncı Misâl
+        metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-06/c001..c003
+      - bolum: Yedinci Misâl
+        metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-07/c001..c005
+      - bolum: Sekizinci Misâl
+        metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-08/c001..c011
+    ufuk:
+      alan: Robotik ve uzaktan yönetim
+      aciklama: >-
+        Ekip önerisi: Yerinde sabit duran şeylerin bir çağrıyla yer değiştirip geri dönmesi,
+        uzaktan yönetilen hareketli sistemlere, bitkilerin hareket mekanizmalarının anlaşılmasına
+        ve ürünün bir çağrıyla toplanıp getirildiği hasat otomasyonuna işaret olarak okunabilir.
+      dayanak: ekip_yorumu
+  - id: konusmasi
+    ad: Konuşması
+    oz:
+      tr: >-
+        Bir ağaç bir bedevînin istediği şâhid olarak üç defa Resûl-i Ekrem'in sıdkına şehâdet etti,
+        biri Allah'tan izin isteyip selâm vermek için geldi, biri de Nusaybin cinlerinin gelişini
+        haber verdi.
+      en: >-
+        One tree, as the witness a bedouin asked for, testified three times to the Noble Messenger's
+        truthfulness; another asked God's leave and came to greet him; another announced the coming
+        of the jinn of Nusaybin.
+    yerler:
+      - bolum: İkinci Misâl
+        metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-02/c001..c021
+      - bolum: Altıncı Misâl
+        metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-06/c001..c003
+      - bolum: Yedinci Misâl
+        metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-07/c001..c005
+    ufuk:
+      alan: Bitkilerle iletişim ve algılama
+      aciklama: >-
+        Ekip önerisi: Ağacın soruya karşılık vermesi ve insanın göremediğinin gelişini haber vermesi,
+        bitkilerin tepkilerini okuyan biyoalgılayıcılara ve insan duyularının algılayamadığını
+        bildiren erken uyarı sistemlerine işaret olarak okunabilir.
+      dayanak: ekip_yorumu
+  - id: birlesip-perde-olmasi
+    ad: Birleşip perde ve duvar olması
+    oz:
+      tr: >-
+        Settâreli bir yer bulunmayınca iki ağaç birleşip perde oldu; bir başka seferde ağaçlar
+        birleşti, taşlar duvar oldu ve iş bitince ayrılıp yerlerine döndüler.
+      en: >-
+        When no screened place could be found two trees joined to form a screen; on another journey
+        trees joined and stones formed a wall, and afterwards they separated and returned to their
+        places.
+    yerler:
+      - bolum: Üçüncü Misâl
+        metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-03/c001..c015
+      - bolum: Dördüncü Misâl
+        metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-04/c001..c010
+    ufuk:
+      alan: Kendiliğinden birleşen ve uyarlanabilir yapılar
+      aciklama: >-
+        Ekip önerisi: Parçaların bir emirle bir araya gelip yapı kurması ve iş bitince ayrılması,
+        kendiliğinden birleşen modüler sistemlere ve ihtiyaca göre biçim alıp eski hâline dönen
+        uyarlanabilir yapılara işaret olarak okunabilir.
+      dayanak: ekip_yorumu
+  - id: yol-vermesi
+    ad: Yol vermesi
+    oz:
+      tr: >-
+        Gazve-i Tâif'te gece yolundaki sidre ağacı, atı incitmemek için ikiye ayrılıp Resûl-i
+        Ekrem'e yol verdi ve o hâlde kaldı.
+      en: >-
+        During the Taif campaign a lote tree on the night path split in two so as not to hurt his
+        horse, making way for the Noble Messenger, and remained so.
+    yerler:
+      - bolum: Beşinci Misâl
+        metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-05/c001..c005
+    ufuk:
+      alan: Akıllı malzemeler
+      aciklama: >-
+        Ekip önerisi: Geçene zarar vermemek için ikiye ayrılıp yol vermek, çevresini algılayıp
+        biçim değiştiren akıllı malzemelere ve engelden kendiliğinden kaçınan sistemlere işaret
+        olarak okunabilir.
+      dayanak: ekip_yorumu
+
+kavramlar: [canlilar]
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-08'
+
+dogrulama_notlari:
+  - >-
+    Teknoloji ufukları ekip önerisidir; gözden geçirilecek.
+  - >-
+    Veçhelere bölüş ekip okumasıdır: İşâret mucizeyi "ağaçların insanlar gibi emrini dinlemeleri ve
+    yerinden kalkıp yanına geldikleridir" diye tanımlar (isaret-09/c001); misaller çeşitlerine göre
+    toplandı (K-038).
+  - >-
+    Sayfa numarası basılı bir baskıyla eşleştirilecek.

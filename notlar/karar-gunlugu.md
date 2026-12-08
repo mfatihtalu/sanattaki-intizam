@@ -187,4 +187,9 @@ Sistemin bütünü incelendi; bulgular, öneriler ve karar bekleyen konular `not
 Gerekçe: Danışmanın isteği: sistemin tasarımsal ve organizasyonel eksikleri çıkarılsın, rapora dayanarak iyileştirmeler başlatılsın. Karar gerektiren öneriler (şema, süreç, iş bölümü) ayrıca soruldu.
 Kim: danışman (Claude ile)
 
+**K-038 · 2026-12-08 · Mucize kartları temaya göre gruplanır; çeşitler veçhe olur**
+19. Mektup'taki mucizeler artık her misal ayrı kart olarak değil, temasına göre tek kartta toplanır (K-033'ün "her Misal bir kart" kuralının yerine). Kartın `vecheler` alanı mucizenin çeşitlerini taşır: her veçhede kısa ad, tek cümlelik öz, Risale'deki yerler (`yerler`: bölüm ve cümle kimliği) ve isteğe bağlı kendi teknoloji ufku. Bir misal birden çok veçheye girebilir. İlk uygulama: Dokuzuncu İşâret'in sekiz kartı `mucize.agac-mucizeleri` kartında dört veçhede toplandı (yerinden çıkıp gelmesi, konuşması, birleşip perde ve duvar olması, yol vermesi); eski sekiz kart silindi, ufukları ilgili veçhelere taşındı. Şemaya `vecheler` eklendi (`sema/mucize.schema.json`), şablon, doğrulayıcı, site ve slayt buna göre güncellendi. Aynı gün ana sayfanın çerçeve kutularında "Risale kanunu" adı "Risale" oldu ve "Bilimsel yasa" kutusu en sona alındı.
+Gerekçe: Danışmanın isteği: ağaçla ilgili hadisler tek kartta toplansın, ağacın yerinden çıkıp yürümesi, konuşması gibi veçhelere ayrılsın.
+Kim: danışman
+
 <!-- Yeni kayıtları buraya ekleyin -->
