@@ -39,8 +39,8 @@ from slayt_uret import ETIKET
 # GitHub'da derlenirken deponun güncel adı ortamdan gelir (depo yeniden adlandırılırsa bağlantılar bozulmasın)
 DEPO = "https://github.com/" + os.environ.get("GITHUB_REPOSITORY", "mfatihtalu/sanattaki-intizam")
 DOSYA_URL = DEPO + "/blob/main/"
-SAYFALAR = [("index.html", "Ana sayfa"), ("manevi.html", "Manevi"), ("olgular.html", "Olgular"), ("maddi/index.html", "Maddi"),
-            ("harita.html", "İlişki haritası"), ("adaylar.html", "Keşif adayları"), ("durum.html", "Durum"),
+SAYFALAR = [("index.html", "Ana sayfa"), ("manevi.html", "Manevi"), ("maddi/index.html", "Maddi"),
+            ("harita.html", "İlişki haritası"), ("durum.html", "Durum"),
             ("veritabani.html", "Veritabanı")]
 TUR_ADI = {"ayet": "Kur'an", "hadis": "Hadisler", "risale": "Risale-i Nur", "yasa": "Bilim", "kavram": "Kavram", "olgu": "Olgu"}
 TUR_SIRASI = ("ayet", "hadis", "risale", "yasa")
@@ -156,6 +156,18 @@ a.kutu:hover { box-shadow:0 3px 12px rgba(80,60,20,.12); text-decoration:none; }
 a.sayi, a.sayi:hover { display:block; color:inherit; text-decoration:none; } a.sayi:hover { box-shadow:0 3px 12px rgba(80,60,20,.12); }
 a.sayi b { color:var(--vurgu); }
 .cerceve-giris { font-size:1.08rem; margin:.4rem 0 .9rem; }
+.kopru { display:grid; grid-template-columns:minmax(0,3fr) auto minmax(0,1.25fr) auto minmax(0,1.25fr); gap:.5rem;
+  align-items:stretch; margin:1.2rem 0 1.4rem; }
+.kanat { border:1px solid var(--cizgi); border-top:4px solid; border-radius:10px; padding:.7rem .9rem .5rem; background:#fffdf8; }
+.kanat h2 { margin:0 0 .2rem; font-size:1rem; letter-spacing:.04em; text-transform:uppercase; }
+.kanat .sayilar { margin:.5rem 0; grid-template-columns:repeat(auto-fill,minmax(110px,1fr)); }
+.kanat p { margin:.2rem 0 0; color:var(--soluk); font-size:.85rem; }
+.k-manevi { border-top-color:var(--ayet); } .k-manevi h2 { color:var(--ayet); }
+.k-kopru { border-top-color:var(--olgu); background:#fff8ec; } .k-kopru h2 { color:var(--olgu); }
+.k-maddi { border-top-color:var(--yasa); } .k-maddi h2 { color:var(--yasa); }
+.kopru .ok { align-self:center; font-size:1.8rem; color:var(--olgu); }
+.cizge-sayilar h2 { font-size:1rem; letter-spacing:.04em; text-transform:uppercase; color:var(--soluk); margin:0; }
+@media (max-width: 820px) { .kopru { grid-template-columns:minmax(0,1fr); } .kopru .ok { justify-self:center; transform:rotate(90deg); line-height:1; } }
 .sayi b { display:block; font-size:1.7rem; line-height:1.1; } .sayi span { color:var(--soluk); font-size:.85rem; }
 .cerceve { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:.7rem; margin-bottom:1.2rem; }
 .cerceve div { background:var(--kagit); border-left:4px solid; padding:.6rem .8rem; border-radius:4px; font-size:.93rem; }
@@ -663,14 +675,18 @@ def ana_sayfa(veri: Veri) -> str:
     bekleyen = sum(1 for a in veri.aday if a["durum"] == "bekliyor")
     tanzil = next((k["satir_sayisi"] for k in veri.korpus if k["ad"] == "tanzil-uthmani"), 0)
     # Her sayı, gösterdiği şeyin sayfasına gider; Manevi'deki türler adresteki #tür ile süzülür
-    sayilar = [(say["ayet"], "Ayetler", "manevi.html#ayet"), (say["hadis"], "Hadisler", "manevi.html#hadis"),
-               (say["risale"], "RisoNur", "manevi.html#risale"), (say["olgu"], "Olgular", "olgular.html"),
-               (say["yasa"], "Bilimsel", "maddi/index.html"),
-               (say["kavram"], "Kavramlar", "harita.html"), (len(veri.kenar), "Bağlantılar", "harita.html"),
-               (bekleyen, "Keşif adayı", "adaylar.html")]
+    def kutular(liste):
+        return "".join(f'<a class="sayi" href="{e(h)}"><b>{n:,}</b><span>{e(a)}</span></a>' for n, a, h in liste)
+    # Köprü (K-049): Manevi (ayet, hadis, Risale) ← Olgular → Maddi (bilimsel yasalar)
+    manevi = kutular([(say["ayet"], "Ayetler", "manevi.html#ayet"), (say["hadis"], "Hadisler", "manevi.html#hadis"),
+                      (say["risale"], "RisoNur", "manevi.html#risale")])
+    kopru = kutular([(say["olgu"], "Olgular", "olgular.html")])
+    maddi = kutular([(say["yasa"], "Bilimsel", "maddi/index.html")])
+    # Çizge ve keşif ayrı
+    cizge = [(say["kavram"], "Kavramlar", "harita.html"), (len(veri.kenar), "Bağlantılar", "harita.html"),
+             (bekleyen, "Keşif adayı", "adaylar.html")]
     if tanzil:   # Tanzil yalnız tam derlemede (GitHub) vardır; yerel derlemede sıfır göstermek yanıltır
-        sayilar.append((tanzil, "ayet (Kur'an tam metni)", "veritabani.html"))
-    sayi_html = "".join(f'<a class="sayi" href="{e(h)}"><b>{n:,}</b><span>{e(a)}</span></a>' for n, a, h in sayilar)
+        cizge.append((tanzil, "ayet (Kur'an tam metni)", "veritabani.html"))
     govde = f"""<p class="cerceve-giris">Kâinat ve Kur'an, aynı Zât'ın birbirini tefsir eden iki eseri. Biri kudretin eseri,
 diğeri kelâmın.</p>
 <div class="cerceve">
@@ -680,7 +696,17 @@ diğeri kelâmın.</p>
 <div class="c-olgu"><b>Olgu</b><br>Köprü: ayet, hadis ve Risale'nin vurguladığı maddi olgu; bir yanı manevi hakikat, öbür yanı bilimsel yasa</div>
 <div class="c-yasa"><b>Bilimsel yasa</b><br>Şeriat-ı fıtriyenin bilimce keşfedilmiş maddeleri · ölçüt: deney, matematik, orijinal kaynak</div>
 </div>
-<div class="sayilar">{sayi_html}</div>"""
+<div class="kopru">
+<section class="kanat k-manevi"><h2>Manevi</h2><div class="sayilar">{manevi}</div>
+<p>Ayet, hadis ve Risale'nin anlattığı hakikatler</p></section>
+<div class="ok" aria-hidden="true">⟷</div>
+<section class="kanat k-kopru"><h2>Köprü</h2><div class="sayilar">{kopru}</div>
+<p>Bu metinlerin vurguladığı maddi olgular: bir yanı manevi hakikat, öbür yanı bilimsel yasa</p></section>
+<div class="ok" aria-hidden="true">⟷</div>
+<section class="kanat k-maddi"><h2>Maddi</h2><div class="sayilar">{maddi}</div>
+<p>Olguları açıklayan bilimsel yasalar</p></section>
+</div>
+<section class="cizge-sayilar"><h2>Çizge ve keşif</h2><div class="sayilar">{kutular(cizge)}</div></section>"""
     return sayfa(veri, "index.html", "Ana sayfa", govde)
 
 
