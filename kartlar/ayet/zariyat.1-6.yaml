@@ -57,6 +57,12 @@ tefsir_notlari:
     not: null
     metin_id: null
 
+# Maddi olgular (K-049): olgu sözlüğündeki kimlikler (olgular/olgular.yaml); olgu, hakikat ile yasa arasında köprüdür.
+olgular:
+  - {olgu: ruzgar, arapca: ['51:1:1-2']}
+  - {olgu: bulut-ve-yagmur, arapca: ['51:2:1-2']}
+  - {olgu: gemilerin-yuzmesi, arapca: ['51:3:1-2']}
+
 kaynaklar: [quran_ai, diyanet_meali]
 
 durum: taslak

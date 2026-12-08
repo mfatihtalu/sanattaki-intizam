@@ -1,0 +1,327 @@
+# Olgu sözlüğü (K-049)
+#
+# Kur'an, hadis ve Risale-i Nur'un vurguladığı maddi olgular. Her olgu bir köprü düğümüdür:
+# bir yanında onu anan ayet, hadis ve Risale kartları (manevi hakikat), öbür yanında Faz 2'de
+# bağlanacak bilimsel yasalar. Kartlar 'olgular' alanıyla buradaki kimliğe atıf yapar.
+#
+# Tanım, olgunun kendisini anlatan tarafsız, tek cümlelik betimlemedir (ekip yazımı); olgunun
+# bilimsel açıklaması yasa kartındadır. Hadislerdeki hârika hâdiselerde olgu, hâdisenin aştığı
+# olağan işleyiştir (ör. su kaynaktan akar). 'alan' bilim kanadının alanlarıdır.
+#
+# Kimlik: küçük harf, rakam ve '-'. Adlar ve eşlemeler ekip okumasıdır; durum taslak.
+
+olgular:
+
+  # --- Gök ---------------------------------------------------------------------
+
+  - id: gunes
+    ad: {tr: "Güneş ve ışığı", en: "The Sun and its light"}
+    tanim: Güneşin ışık ve ısı yayarak yeryüzünü aydınlatması.
+    alan: [yer_uzay, optik_dalgalar]
+    durum: taslak
+
+  - id: ay
+    ad: {tr: "Ay ve evreleri", en: "The Moon and its phases"}
+    tanim: Ay'ın gökte görünmesi ve hilâlden dolunaya evreler geçirmesi.
+    alan: [yer_uzay]
+    durum: taslak
+
+  - id: yildizlar
+    ad: {tr: "Yıldızlar ve yerleri", en: "Stars and their positions"}
+    tanim: Yıldızların gökte belirli yerlerde ve kümelerde görünüp doğması ve batması.
+    alan: [yer_uzay]
+    durum: taslak
+
+  - id: gezegenler
+    ad: {tr: "Gezegenlerin görünür hareketi", en: "The apparent motion of the planets"}
+    tanim: Gezegenlerin gündüz görünmeyip gece sabit yıldızlar arasında yer değiştirerek görünmesi.
+    alan: [yer_uzay]
+    durum: taslak
+
+  - id: yorungeler
+    ad: {tr: "Gök cisimlerinin yörüngeleri", en: "Orbits of heavenly bodies"}
+    tanim: Güneşin, gezegenlerin ve uyduların belirli yollarda düzenli olarak dolanması.
+    alan: [yer_uzay, mekanik]
+    durum: taslak
+
+  - id: sapan-tasi
+    ad: {tr: "Sapanla döndürülen taş", en: "A stone whirled in a sling"}
+    tanim: İpe bağlı taşın döndürülürken merkeze bağlı kalarak dairesel yolda dolanması.
+    alan: [mekanik]
+    durum: taslak
+
+  - id: gok
+    ad: {tr: "Göğün yapısı", en: "The structure of the sky"}
+    tanim: Göğün katlı, yüksek ve çatlaksız bir kubbe gibi görünmesi.
+    alan: [yer_uzay]
+    durum: taslak
+
+  - id: gece-gunduz
+    ad: {tr: "Gece ile gündüzün ardışması", en: "The alternation of night and day"}
+    tanim: Gece ile gündüzün birbiri ardınca gelip birbirini örtmesi.
+    alan: [yer_uzay]
+    durum: taslak
+
+  - id: gunun-vakitleri
+    ad: {tr: "Tan, kuşluk, ikindi ve alacakaranlık", en: "Dawn, forenoon, afternoon and twilight"}
+    tanim: Güneşin gökteki yerine göre gün içinde ışığın ve vaktin değişmesi.
+    alan: [yer_uzay, optik_dalgalar]
+    durum: taslak
+
+  - id: yerkurenin-hareketi
+    ad: {tr: "Yerkürenin hareketi", en: "The motion of the Earth"}
+    tanim: Yerkürenin büyük bir hızla yörüngesinde gezdiği hâlde üzerindeki eşyanın dağılmaması.
+    alan: [yer_uzay, mekanik]
+    durum: taslak
+
+  # --- Yer, su ve hava ---------------------------------------------------------
+
+  - id: yer
+    ad: {tr: "Yeryüzü ve yayılması", en: "The earth and its spreading"}
+    tanim: Yeryüzünün yayılıp döşenmiş, üzerinde yaşanabilir bir yüzey olması.
+    alan: [yer_uzay]
+    durum: taslak
+
+  - id: daglar
+    ad: {tr: "Dağlar", en: "Mountains"}
+    tanim: Dağların yeryüzünde yüksek ve sabit kütleler olarak durması.
+    alan: [yer_uzay]
+    durum: taslak
+
+  - id: sarsinti
+    ad: {tr: "Yerin ve dağların sarsılması", en: "Shaking of the ground and mountains"}
+    tanim: Yerin, dağların ve yapıların titreyip sarsılması.
+    alan: [yer_uzay, mekanik]
+    durum: taslak
+
+  - id: deniz
+    ad: {tr: "Deniz", en: "The sea"}
+    tanim: Denizlerin yeryüzünün büyük bölümünü kaplayan su kütleleri olması.
+    alan: [yer_uzay]
+    durum: taslak
+
+  - id: ruzgar
+    ad: {tr: "Rüzgâr", en: "Wind"}
+    tanim: Havanın yer değiştirerek esmesi ve yük taşıması.
+    alan: [yer_uzay, mekanik]
+    durum: taslak
+
+  - id: bulut-ve-yagmur
+    ad: {tr: "Bulut ve yağmur", en: "Clouds and rain"}
+    tanim: Su yüklü bulutların toplanıp yağmur yağdırması.
+    alan: [yer_uzay, termodinamik]
+    durum: taslak
+
+  - id: pinar
+    ad: {tr: "Suyun kaynaktan akması", en: "Water flowing from a spring"}
+    tanim: Suyun yerden ya da bir kaynaktan çıkıp akması.
+    alan: [yer_uzay]
+    durum: taslak
+
+  - id: tatli-ve-tuzlu-su
+    ad: {tr: "Tatlı ve acı su", en: "Fresh and brackish water"}
+    tanim: Suların içindeki maddelere göre tatlı ya da acı olması.
+    alan: [kimya]
+    durum: taslak
+
+  - id: su-ile-canlanma
+    ad: {tr: "Kuru toprağın suyla canlanması", en: "Dry land revived by water"}
+    tanim: Kuru toprağa ulaşan suyun ekin ve bitki bitirmesi.
+    alan: [biyoloji, yer_uzay]
+    durum: taslak
+
+  - id: baharda-canlanma
+    ad: {tr: "Baharda canlanma", en: "The revival of spring"}
+    tanim: Baharda yeryüzündeki bitki ve canlıların topluca yeniden canlanması.
+    alan: [biyoloji]
+    durum: taslak
+
+  # --- Madde, ışık ve hareket --------------------------------------------------
+
+  - id: gunesin-aksi
+    ad: {tr: "Güneşin parlak şeylerde aksi", en: "The Sun reflected in shining things"}
+    tanim: Güneşin görüntüsünün su damlasından denize kadar her parlak ve şeffaf yüzeyde yansıması.
+    alan: [optik_dalgalar]
+    durum: taslak
+
+  - id: aynalarda-aks
+    ad: {tr: "Aynalarda yansıma", en: "Reflection in mirrors"}
+    tanim: Merkezdeki bir ışığın çevresindeki her aynada eksiksiz ve aynı oranda yansıması.
+    alan: [optik_dalgalar]
+    durum: taslak
+
+  - id: isigin-renkleri
+    ad: {tr: "Işığın yedi rengi", en: "The seven colours of light"}
+    tanim: Beyaz ışığın yedi renkten oluşması.
+    alan: [optik_dalgalar]
+    durum: taslak
+
+  - id: isik-kaynagi
+    ad: {tr: "Işık saçan cisimler", en: "Light-emitting objects"}
+    tanim: Bazı cisimlerin kendiliğinden ışık yayması.
+    alan: [optik_dalgalar]
+    durum: taslak
+
+  - id: kivilcim
+    ad: {tr: "Kıvılcım saçılması", en: "Striking sparks"}
+    tanim: Sert cisimlerin birbirine çarpmasıyla kıvılcım çıkması.
+    alan: [mekanik, termodinamik]
+    durum: taslak
+
+  - id: yanma
+    ad: {tr: "Ateşin yanması ve sönmesi", en: "Fire burning and going out"}
+    tanim: Ateşin yakıtı ve havası oldukça yanıp bunlar kesilince sönmesi.
+    alan: [kimya, termodinamik]
+    durum: taslak
+
+  - id: ses
+    ad: {tr: "Cisimlerden ses çıkması", en: "Sound from objects"}
+    tanim: Titreşen cisimlerin ses çıkarması.
+    alan: [mekanik, optik_dalgalar]
+    durum: taslak
+
+  - id: maddenin-miktari
+    ad: {tr: "Yiyecek ve suyun miktarı", en: "The amount of food and water"}
+    tanim: Bir kaptaki yiyecek ya da suyun, dışarıdan eklenmedikçe çoğalmaması.
+    alan: [mekanik, kimya]
+    durum: taslak
+
+  - id: terazi-ve-denge
+    ad: {tr: "Terazi ve denge", en: "The balance and equilibrium"}
+    tanim: Terazinin iki kefesindeki ağırlıkların denkleşmesiyle dengede durması.
+    alan: [mekanik]
+    durum: taslak
+
+  - id: kucuk-kuvvetle-gemi
+    ad: {tr: "Küçük kuvvetle büyük gemiyi çevirmek", en: "Turning a great ship with a small force"}
+    tanim: Düzenli bir düzenekte küçük bir kuvvetin koca bir gemiyi döndürebilmesi.
+    alan: [mekanik, muhendislik]
+    durum: taslak
+
+  - id: gemilerin-yuzmesi
+    ad: {tr: "Gemilerin suda yüzmesi", en: "Ships floating on water"}
+    tanim: Gemilerin su üzerinde yüzüp kolayca süzülmesi.
+    alan: [mekanik]
+    durum: taslak
+
+  - id: havada-yolculuk
+    ad: {tr: "Havada uzun yol almak", en: "Travelling far through the air"}
+    tanim: Bir cismin havada taşınarak kısa zamanda uzun mesafe kat etmesi.
+    alan: [mekanik, muhendislik]
+    durum: taslak
+
+  # --- Canlılar ----------------------------------------------------------------
+
+  - id: tohumun-agaci-tasimasi
+    ad: {tr: "Tohumun ağacı taşıması", en: "The seed bearing the tree"}
+    tanim: Küçücük bir tohum ya da çekirdeğin, koca bir ağacın ve canlının programını taşıması.
+    alan: [biyoloji]
+    durum: taslak
+
+  - id: koklerin-tasi-delmesi
+    ad: {tr: "Yumuşak köklerin taşı delmesi", en: "Soft roots piercing stone"}
+    tanim: Bitkilerin yumuşak kök ve damarlarının sert taş ve toprağı delip ilerlemesi.
+    alan: [biyoloji, mekanik]
+    durum: taslak
+
+  - id: yapraklarin-yas-kalmasi
+    ad: {tr: "İnce yaprakların sıcakta yaş kalması", en: "Thin leaves staying moist in the heat"}
+    tanim: İnce yaprakların şiddetli sıcakta kurumadan yaş kalması.
+    alan: [biyoloji, termodinamik]
+    durum: taslak
+
+  - id: agaclarin-hareketi
+    ad: {tr: "Ağaçların hareketi", en: "The movement of trees"}
+    tanim: Ağaçların kökleriyle yerinde durup yalnız büyüme ve yönelmeyle hareket etmesi.
+    alan: [biyoloji]
+    durum: taslak
+
+  - id: incir-ve-zeytin
+    ad: {tr: "İncir ve zeytin", en: "The fig and the olive"}
+    tanim: İncir ve zeytin ağaçları ve meyveleri.
+    alan: [biyoloji]
+    durum: taslak
+
+  - id: canli-turleri
+    ad: {tr: "Canlı türlerinin çeşitliliği", en: "The diversity of living species"}
+    tanim: Yeryüzündeki yüz binlerce bitki ve hayvan türünün her birinin ayrı rızık, sûret ve donanımla yaşaması.
+    alan: [biyoloji]
+    durum: taslak
+
+  - id: buyuk-ve-kucuk-canli
+    ad: {tr: "Büyük ve küçük canlıda aynı yapı", en: "The same nature in great and small creatures"}
+    tanim: Küçük bir balıkla balinanın, bir mikropla gergedanın aynı canlılık yapısını taşıması.
+    alan: [biyoloji]
+    durum: taslak
+
+  - id: zayif-canlilarin-beslenmesi
+    ad: {tr: "Zayıf canlıların kolay beslenmesi", en: "The weak being well fed"}
+    tanim: Meyve kurtları, balıklar ve yavrular gibi güçsüz canlıların, güçlülerden daha kolay beslenmesi.
+    alan: [biyoloji]
+    durum: taslak
+
+  - id: annelerin-sefkati
+    ad: {tr: "Hayvan annelerinin şefkati", en: "The compassion of animal mothers"}
+    tanim: Hayvan annelerinin yavrularını kendilerini feda edercesine koruması.
+    alan: [biyoloji]
+    durum: taslak
+
+  - id: hayvan-davranisi
+    ad: {tr: "Hayvanların davranışı", en: "Animal behaviour"}
+    tanim: Hayvanların yuva kurma, ağ örme, yol bulma ve sesle anlaşma gibi davranışları.
+    alan: [biyoloji]
+    durum: taslak
+
+  - id: sut
+    ad: {tr: "Hayvanların süt vermesi", en: "Animals giving milk"}
+    tanim: Dişi hayvanların yavrularını beslemek için süt vermesi.
+    alan: [biyoloji]
+    durum: taslak
+
+  - id: deve
+    ad: {tr: "Devenin yaratılışı", en: "The creation of the camel"}
+    tanim: Devenin kendine özgü beden yapısıyla yaratılması.
+    alan: [biyoloji]
+    durum: taslak
+
+  - id: erkek-ve-disi
+    ad: {tr: "Erkek ve dişi", en: "Male and female"}
+    tanim: Canlıların erkek ve dişi olarak iki cins hâlinde yaratılması.
+    alan: [biyoloji]
+    durum: taslak
+
+  - id: dogum-ve-nesil
+    ad: {tr: "Doğum ve nesil", en: "Birth and lineage"}
+    tanim: Canlıların doğurup doğurulmasıyla neslin sürmesi.
+    alan: [biyoloji]
+    durum: taslak
+
+  - id: insanin-sekillenmesi
+    ad: {tr: "İnsanın şekillenmesi", en: "The shaping of man"}
+    tanim: İnsan bedeninin düzgün bir biçimde şekillendirilmesi.
+    alan: [biyoloji]
+    durum: taslak
+
+  - id: dil-ve-renk
+    ad: {tr: "Dillerin ve renklerin çeşitliliği", en: "The diversity of tongues and colours"}
+    tanim: İnsanların dillerinin, seslerinin ve renklerinin birbirinden farklı olması.
+    alan: [biyoloji]
+    durum: taslak
+
+  - id: iyilesme
+    ad: {tr: "Yaraların ve hastalıkların iyileşmesi", en: "The healing of wounds and illness"}
+    tanim: Yaralanan ya da hastalanan bedenin zamanla iyileşmesi.
+    alan: [biyoloji]
+    durum: taslak
+
+  - id: yaslanma
+    ad: {tr: "Yaşlanma", en: "Ageing"}
+    tanim: Canlının zamanla yaşlanması; insanda saçın ağarması.
+    alan: [biyoloji]
+    durum: taslak
+
+  - id: gorme
+    ad: {tr: "Görme", en: "Sight"}
+    tanim: Cisimlerin, ışığın göze ulaşmasıyla görülmesi.
+    alan: [optik_dalgalar, biyoloji]
+    durum: taslak

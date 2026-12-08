@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Olgu sözlüğü",
+  "description": "olgular/*.yaml dosyaları. Olgular Kur'an, hadis ve Risale-i Nur'un vurguladığı maddi olgulardır; dayandıkları manevi hakikatle bilimsel yasa arasında köprü düğümüdür (K-049). Kartlar 'olgular' alanıyla olguya atıf yapar; Faz 2'de olgudan yasaya bağ kurulur. 'alan' bilim kanadının alanlarıdır (yasa kartının etiketler.alan değerleri).",
+  "type": "object",
+  "properties": {
+    "olgular": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "ad": {
+            "$ref": "ortak.schema.json#/$defs/iki_dil"
+          },
+          "tanim": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Tek cümlelik, olgunun kendisini anlatan tarafsız betimleme (ekip yazımı)."
+          },
+          "alan": {
+            "$ref": "yasa.schema.json#/properties/etiketler/properties/alan"
+          },
+          "durum": {
+            "$ref": "ortak.schema.json#/$defs/durum"
+          },
+          "not": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "ad",
+          "tanim",
+          "alan",
+          "durum"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "olgular"
+  ],
+  "additionalProperties": false
+}

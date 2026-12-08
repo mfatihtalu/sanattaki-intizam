@@ -22,6 +22,7 @@ vecheler:
       en: 'Rain fell before he lowered his raised hands.'
     yerler:
       - {bolum: 'Birinci Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-14/misal-01/c001..c013}
+    olgular: [{olgu: bulut-ve-yagmur}]
   - id: dua-ve-bedduanin-kabulu
     ad: 'Duâ ve bedduânın kabulü'
     oz:
@@ -42,6 +43,7 @@ vecheler:
       - {bolum: 'Yedinci Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-14/misal-07/c001..c017}
       - {bolum: 'Sekizinci Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-14/misal-08/c001..c023}
       - {bolum: 'Dokuzuncu Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-14/misal-09/c001..c031}
+    olgular: [{olgu: tatli-ve-tuzlu-su}, {olgu: sut}, {olgu: yaslanma}]
 
 kavramlar: []
 kaynaklar: [nursi_kulliyat, erisale]

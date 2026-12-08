@@ -39,6 +39,7 @@ vecheler:
       en: 'On the night of his birth a light shone, idols fell, Chosroes'' palace cracked and the Magian fire went out.'
     yerler:
       - {bolum: 'Üçüncü Kısım', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-16/kisim-03/c001..c045}
+    olgular: [{olgu: yanma}]
 
 kavramlar: [kitap-ve-yazi]
 kaynaklar: [nursi_kulliyat, erisale]

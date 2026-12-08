@@ -61,10 +61,10 @@ temsil:
   dayanak: kaynak_metin
   metin_id: sozler/5/c004
 
-# Bilim kanadına köprü listesi (K-045); adlar ekip okumasıdır, bağlantı değildir.
+# Maddi olgular (K-049): olgu sözlüğündeki kimlikler (olgular/olgular.yaml); olgu, hakikat ile yasa arasında köprüdür.
 olgular:
-  - {ad: 'En zayıf canlıların en iyi beslenmesi (meyve kurtları, balıklar, yavrular)', metin_id: sozler/5/c046..c048}
-  - {ad: 'Rızkın güçle değil aczle gelmesi (balık ve tilki, yavru ve canavar, ağaç ve hayvan)', metin_id: sozler/5/c049}
+  - {olgu: zayif-canlilarin-beslenmesi, metin_id: sozler/5/c046..c048}
+  - {olgu: zayif-canlilarin-beslenmesi, metin_id: sozler/5/c049}
 
 hakikat:
   aciklama: >-

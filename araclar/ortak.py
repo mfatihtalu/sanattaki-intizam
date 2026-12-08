@@ -21,6 +21,7 @@ BAGLANTI_DIZINI = KOK / "baglantilar"
 KAYNAKCA = KOK / "kaynaklar" / "kaynakca.bib"
 BAGLANTI_TURLERI = SEMA_DIZINI / "baglanti_turleri.yaml"
 KAVRAM_DIZINI = KOK / "kavramlar"
+OLGU_DIZINI = KOK / "olgular"         # olgu sözlüğü: manevi hakikat ile yasa arasında köprü (K-049)
 ADAY_KARARLARI = KOK / "adaylar" / "kararlar.yaml"
 CANLI_DIZINI = KOK / "gorseller" / "canli"   # yasa sayfalarının canlı görselleri (K-030)
 
@@ -133,10 +134,19 @@ def baglantilari_yukle() -> tuple[list[tuple[Path, object]], list[str]]:
 
 def kavram_dosyalarini_yukle() -> tuple[list[tuple[Path, object]], list[str]]:
     """kavramlar/*.yaml dosyalarını ham hâliyle döndürür (şema doğrulaması dogrula.py'de)."""
+    return sozluk_dosyalarini_yukle(KAVRAM_DIZINI)
+
+
+def olgu_dosyalarini_yukle() -> tuple[list[tuple[Path, object]], list[str]]:
+    """olgular/*.yaml dosyalarını (olgu sözlüğü, K-049) ham hâliyle döndürür."""
+    return sozluk_dosyalarini_yukle(OLGU_DIZINI)
+
+
+def sozluk_dosyalarini_yukle(dizin: Path) -> tuple[list[tuple[Path, object]], list[str]]:
     dosyalar: list[tuple[Path, object]] = []
     hatalar: list[str] = []
-    if KAVRAM_DIZINI.exists():
-        for yol in sorted(list(KAVRAM_DIZINI.glob("*.yaml")) + list(KAVRAM_DIZINI.glob("*.yml"))):
+    if dizin.exists():
+        for yol in sorted(list(dizin.glob("*.yaml")) + list(dizin.glob("*.yml"))):
             try:
                 dosyalar.append((yol, yaml_oku(yol)))
             except yaml.YAMLError as e:
@@ -364,6 +374,16 @@ def hadis_atiflari(kart: "Kart") -> list[str]:
     """Kartın andığı hadislerin sunnah.com kimlikleri (hadis kartının 'sunnah' alanı)."""
     return [kart.veri["sunnah"]] if isinstance(kart.veri.get("sunnah"), str) else []
 
+
+
+def kart_olgu_atiflari(veri: dict) -> list[tuple[dict, dict | None]]:
+    """Kartın olgu atıfları (K-049): (atıf, veçhe) çiftleri; kart düzeyindekilerde veçhe None.
+    Hadis tema kartında ve derleme ayet kartında atıf veçhede de durabilir (yeri veçhenin yeridir)."""
+    sonuc = [(x, None) for x in veri.get("olgular") or [] if isinstance(x, dict)]
+    for vc in veri.get("vecheler") or []:
+        if isinstance(vc, dict):
+            sonuc += [(x, vc) for x in vc.get("olgular") or [] if isinstance(x, dict)]
+    return sonuc
 
 def derleme_mi(veri: dict) -> bool:
     """Derleme ayet kartı mı (K-047, ör. ayet.mucizeler): ayetler veçhelerde, kartın kendi aralığı yok."""

@@ -173,25 +173,7 @@
       "additionalProperties": false
     },
     "olgular": {
-      "type": "array",
-      "description": "Metinde temsil ya da örnek olarak geçen fiziksel olgular (K-045): kısa ad ve cümle kimliği. Bilim kanadının yasa sırası için köprü listesi; Durum sayfasında toplanır. Bağlantı değildir.",
-      "items": {
-        "type": "object",
-        "properties": {
-          "ad": {
-            "type": "string",
-            "minLength": 1
-          },
-          "metin_id": {
-            "$ref": "ortak.schema.json#/$defs/metin_id"
-          }
-        },
-        "required": [
-          "ad",
-          "metin_id"
-        ],
-        "additionalProperties": false
-      }
+      "$ref": "ortak.schema.json#/$defs/olgu_atiflari"
     },
     "hakikat": {
       "type": "object",

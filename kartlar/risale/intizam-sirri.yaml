@@ -40,6 +40,10 @@ hakikat:
 
 kavramlar: [nizam]
 
+# Maddi olgular (K-049): olgu sözlüğündeki kimlikler (olgular/olgular.yaml); olgu, hakikat ile yasa arasında köprüdür.
+olgular:
+  - {olgu: kucuk-kuvvetle-gemi, metin_id: sozler/10/hatime/c012}
+
 kaynaklar: [nursi_kulliyat, erisale]
 
 durum: taslak

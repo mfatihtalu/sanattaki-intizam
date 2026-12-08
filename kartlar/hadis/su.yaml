@@ -24,6 +24,7 @@ vecheler:
       - {bolum: 'Birinci Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-08/misal-01/c001..c009}
       - {bolum: 'İkinci Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-08/misal-02/c001..c011}
       - {bolum: 'Üçüncü Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-08/misal-03/c001..c024}
+    olgular: [{olgu: pinar}]
   - id: az-suyun-cogalmasi
     ad: 'Az suyun çoğalması'
     oz:
@@ -34,6 +35,7 @@ vecheler:
       - {bolum: 'Beşinci Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-08/misal-05/c001..c008}
       - {bolum: 'Altıncı Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-08/misal-06/c001..c010}
       - {bolum: 'Yedinci Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-08/misal-07/c001..c013}
+    olgular: [{olgu: maddenin-miktari}]
   - id: yagmur-ve-pinar
     ad: 'Yağmur ve pınar'
     oz:
@@ -42,6 +44,7 @@ vecheler:
     yerler:
       - {bolum: 'Sekizinci Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-08/misal-08/c001..c006}
       - {bolum: 'Dokuzuncu Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-08/misal-09/c001..c016}
+    olgular: [{olgu: bulut-ve-yagmur}, {olgu: pinar}]
 
 kavramlar: [su]
 kaynaklar: [nursi_kulliyat, erisale]

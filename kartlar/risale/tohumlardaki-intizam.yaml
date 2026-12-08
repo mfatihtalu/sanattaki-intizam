@@ -119,6 +119,10 @@ hakikat:
 # nizâm, ilim ve canlıların tohumları metinde açıkça geçer.
 kavramlar: [nizam, bilgi, canlilar]
 
+# Maddi olgular (K-049): olgu sözlüğündeki kimlikler (olgular/olgular.yaml); olgu, hakikat ile yasa arasında köprüdür.
+olgular:
+  - {olgu: tohumun-agaci-tasimasi, metin_id: sualar/15/makam-02/dort-kudsi-kelime-i-miraciye/ikinci-kudsi-kelime-i-miraciye/c003}
+
 kaynaklar: [nursi_kulliyat, erisale]
 
 durum: taslak

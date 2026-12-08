@@ -29,6 +29,7 @@ vecheler:
       - {bolum: Altıncı Misâl, metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-06/c001..c003}
       - {bolum: Yedinci Misâl, metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-07/c001..c005}
       - {bolum: Sekizinci Misâl, metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-08/c001..c011}
+    olgular: [{olgu: agaclarin-hareketi}]
   - id: konusmasi
     ad: Konuşması
     oz:
@@ -38,6 +39,7 @@ vecheler:
       - {bolum: İkinci Misâl, metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-02/c001..c021}
       - {bolum: Altıncı Misâl, metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-06/c001..c003}
       - {bolum: Yedinci Misâl, metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-07/c001..c005}
+    olgular: [{olgu: ses}]
 
   - id: diregin-aglamasi
     ad: Kuru direğin ağlaması
@@ -46,6 +48,7 @@ vecheler:
       en: When he moved to the pulpit, the dry palm trunk he leaned on wept aloud until he touched it.
     yerler:
       - {bolum: Onuncu İşâret, metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-10/c001..c020}
+    olgular: [{olgu: ses}]
 
 kavramlar: [canlilar]
 

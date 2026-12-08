@@ -114,12 +114,14 @@
               "additionalProperties": false
             }
           },
-          "tefsir_notlari": { "$ref": "#/properties/tefsir_notlari" }
+          "tefsir_notlari": { "$ref": "#/properties/tefsir_notlari" },
+          "olgular": { "$ref": "ortak.schema.json#/$defs/olgu_atiflari" }
         },
         "required": ["id", "ad", "oz", "ayet_yerleri", "tefsir_notlari"],
         "additionalProperties": false
       }
     },
+    "olgular": { "$ref": "ortak.schema.json#/$defs/olgu_atiflari" },
     "kaynaklar": { "$ref": "ortak.schema.json#/$defs/kaynak_listesi" },
     "kavramlar": { "$ref": "ortak.schema.json#/$defs/kavram_listesi" },
     "tefekkur_notu": { "$ref": "ortak.schema.json#/$defs/tefekkur_notu" },

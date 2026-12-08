@@ -15,6 +15,8 @@ Denetlenenler:
     biri 'bilim', biri 'ilahiyat' veya 'risale' alanından iki onay)
   * Kavram sözlüğü (kavramlar/*.yaml) şemaya uyuyor mu; kartların 'kavramlar' alanındaki
     kimlikler sözlükte var mı? (K-023)
+  * Olgu sözlüğü (olgular/*.yaml) şemaya uyuyor mu; kartların 'olgular' atıfları sözlükte var mı,
+    yerleri (Risale/hadiste cümle kimliği, ayette kelimeler) belli mi? (K-049)
   * Keşif adaylarına verilen kararlar (adaylar/kararlar.yaml) ve bağlantıların 'aday' alanı
     tutarlı mı? (K-023)
 """
@@ -85,6 +87,8 @@ class Rapor:
     kuran_eksik: list = field(default_factory=list)  # önbellekte olmayan (sure, ayet)
     kavramlar: dict = field(default_factory=dict)  # kimlik -> kavram (kavramlar/*.yaml)
     kavram_dosyasi: dict = field(default_factory=dict)  # kimlik -> dosya yolu
+    olgular: dict = field(default_factory=dict)  # kimlik -> olgu (olgular/*.yaml, K-049)
+    olgu_dosyasi: dict = field(default_factory=dict)  # kimlik -> dosya yolu
     aday_kararlari: list = field(default_factory=list)  # adaylar/kararlar.yaml kayıtları
     meal: dict | None = None  # (sure, ayet) -> Diyanet meali (kaynaklar/meal-diyanet.yaml, K-025)
     meal_eksik: list = field(default_factory=list)
@@ -144,6 +148,28 @@ def kavramlari_denetle(rapor: Rapor, registry) -> None:
                 rapor.hata(f"{goreli(rapor.kavram_dosyasi[kid])}: kavram '{kid}': üst kavram '{ust}' tanımlı değil")
             elif ust == kid:
                 rapor.hata(f"{goreli(rapor.kavram_dosyasi[kid])}: kavram '{kid}' kendisinin üst kavramı olamaz")
+
+
+
+def olgulari_denetle(rapor: Rapor, registry) -> None:
+    """Olgu sözlüğü (K-049): şema ve kimliklerin tekilliği."""
+    dogrulayici = Draft202012Validator(ortak.sema_oku("olgu.schema.json"), registry=registry)
+    dosyalar, yukleme_hatalari = ortak.olgu_dosyalarini_yukle()
+    for h in yukleme_hatalari:
+        rapor.hata(h)
+    for yol, icerik in dosyalar:
+        konum = goreli(yol)
+        hatalar = list(dogrulayici.iter_errors(icerik))
+        for h in hatalar:
+            rapor.hata(f"{konum}: {_sema_hatasi_metni(h)}")
+        if hatalar or not isinstance(icerik, dict):
+            continue
+        for o in icerik.get("olgular") or []:
+            if o["id"] in rapor.olgular:
+                rapor.hata(f"{konum}: olgu '{o['id']}' zaten tanımlı ({goreli(rapor.olgu_dosyasi[o['id']])})")
+                continue
+            rapor.olgular[o["id"]] = o
+            rapor.olgu_dosyasi[o["id"]] = yol
 
 
 # --- Kart denetimleri ------------------------------------------------------
@@ -249,6 +275,25 @@ def kartlari_denetle(rapor: Rapor, registry, bib: set[str] | None, kuran) -> dic
         for alan in ("ad", "oz"):
             if isinstance(v.get(alan), dict) and not v[alan].get("en"):
                 rapor.uyari(f"{konum}: '{alan}' alanında İngilizce ('en') eksik")
+
+        # 3a) Olgu atıfları (K-049): sözlükte olmalı; kart düzeyinde Risale ve hadiste cümle kimliği,
+        # ayette kelimeler (veçhedeki atfın yeri veçhenin yeridir)
+        for x, vc in ortak.kart_olgu_atiflari(v):
+            if "olgu" not in x:
+                continue  # biçim şemada denetlenir
+            if x["olgu"] not in rapor.olgular:
+                rapor.hata(f"{konum}: olgu '{x['olgu']}' sözlükte yok (olgular/*.yaml)")
+            if vc is None and kart.tur in ("risale", "hadis") and not x.get("metin_id"):
+                rapor.uyari(f"{konum}: olgu '{x['olgu']}' için cümle kimliği (metin_id) yok")
+            if kart.tur == "ayet":
+                parcalar = (vc.get("ayet_yerleri") or []) if vc else ortak.ayet_parcalari(v)
+                kapsam = {c for p in parcalar for c in ortak.parca_ayetleri(p)}
+                for ref in x.get("arapca") or []:
+                    coz = ortak.arapca_ref_coz(ref)
+                    if coz and (coz[0], coz[1]) not in kapsam:
+                        rapor.hata(f"{konum}: olgu '{x['olgu']}': {ref} kartın ayetlerinde değil")
+                if not x.get("arapca") and not x.get("metin_id"):
+                    rapor.uyari(f"{konum}: olgu '{x['olgu']}' için ayetteki kelimeler (arapca) ya da Risale yeri (metin_id) yok")
 
         # 3b) Kavramlar (K-023)
         for kavram in v.get("kavramlar") or []:
@@ -544,7 +589,12 @@ def dogrula() -> Rapor:
         except ValueError as h:
             rapor.hata(f"{ad} önbelleği okunamadı: {h}")
     kavramlari_denetle(rapor, registry)
+    olgulari_denetle(rapor, registry)
     kimlikler = kartlari_denetle(rapor, registry, bib, kuran)
+    kullanilan = {x.get("olgu") for k in rapor.kartlar for x, _ in ortak.kart_olgu_atiflari(k.veri)}
+    for oid in rapor.olgular:
+        if oid not in kullanilan:
+            rapor.uyari(f"{goreli(rapor.olgu_dosyasi[oid])}: olgu '{oid}' hiçbir kartta anılmıyor")
     baglantilari_denetle(rapor, registry, kimlikler)
     aday_kararlarini_denetle(rapor, registry, kimlikler)
     canli_gorselleri_denetle(rapor, kimlikler)
@@ -582,6 +632,8 @@ def raporu_yazdir(rapor: Rapor) -> None:
     print(f"Bağlantılar  : {len(rapor.baglantilar)}  (hakem onayı tamam {onayli_bag}, bekleyen {len(rapor.baglanti_onay) - onayli_bag})")
     etiketli = sum(1 for k in rapor.kartlar if k.veri.get("kavramlar"))
     print(f"Kavramlar    : {len(rapor.kavramlar)}  (kavramlar alanı dolu kart: {etiketli})")
+    olgulu = sum(1 for k in rapor.kartlar if ortak.kart_olgu_atiflari(k.veri))
+    print(f"Olgular      : {len(rapor.olgular)}  (olgu atfı olan kart: {olgulu})")
     print(f"Aday kararı  : {len(rapor.aday_kararlari)}")
     print()
     if rapor.hatalar:

@@ -7,6 +7,7 @@
                       solda alanlara göre ağaç; görseller gorseller/canli/<kart>.js → canli/ (K-030)
     harita.html       ilişki haritası: kartlar, kavramlar, bağlantılar ve keşif adayları
     adaylar.html      keşif adayları (+ adaylar.csv)
+    olgular.html      olgular: ayet, hadis ve Risale'nin vurguladığı maddi olgular, kaynaklarıyla (K-049)
     durum.html        ilerleme: kart ve bağlantı sayıları, tekrar eden doğrulama işleri, hakem bekleyen
                       bağlantılar, görseli ya da kavramı eksik kartlar (K-037)
     veritabani.html   veritabanı: indirme, korpuslar ve lisansları, tablolar, örnek sorgular
@@ -38,10 +39,10 @@ from slayt_uret import ETIKET
 # GitHub'da derlenirken deponun güncel adı ortamdan gelir (depo yeniden adlandırılırsa bağlantılar bozulmasın)
 DEPO = "https://github.com/" + os.environ.get("GITHUB_REPOSITORY", "mfatihtalu/sanattaki-intizam")
 DOSYA_URL = DEPO + "/blob/main/"
-SAYFALAR = [("index.html", "Ana sayfa"), ("manevi.html", "Manevi"), ("maddi/index.html", "Maddi"),
+SAYFALAR = [("index.html", "Ana sayfa"), ("manevi.html", "Manevi"), ("olgular.html", "Olgular"), ("maddi/index.html", "Maddi"),
             ("harita.html", "İlişki haritası"), ("adaylar.html", "Keşif adayları"), ("durum.html", "Durum"),
             ("veritabani.html", "Veritabanı")]
-TUR_ADI = {"ayet": "Kur'an", "hadis": "Hadisler", "risale": "Risale-i Nur", "yasa": "Bilim", "kavram": "Kavram"}
+TUR_ADI = {"ayet": "Kur'an", "hadis": "Hadisler", "risale": "Risale-i Nur", "yasa": "Bilim", "kavram": "Kavram", "olgu": "Olgu"}
 TUR_SIRASI = ("ayet", "hadis", "risale", "yasa")
 KATALOG_TURLERI = ("ayet", "hadis", "risale")   # bilimsel yasaların kendi bölümü var (maddi/)
 DURUM_ADI = {"taslak": "taslak", "incelemede": "incelemede", "onayli": "onaylı"}
@@ -64,6 +65,7 @@ class Veri:
         self.kenar = [dict(r) for r in q("SELECT * FROM kenar ORDER BY id")]
         self.turler = {r["ad"]: dict(r) for r in q("SELECT * FROM baglanti_turu")}
         self.kavram_bag = [dict(r) for r in q("SELECT * FROM dugum_kavram")]
+        self.olgu_bag = [dict(r) for r in q("SELECT * FROM dugum_olgu")]
         self.aday = [dict(r) | {"kanit_v": json.loads(r["kanit"] or "{}"), "turler_v": json.loads(r["olasi_turler"] or "[]")}
                      for r in q("SELECT * FROM aday ORDER BY durum != 'bekliyor', skor DESC, kimlik")]
         self.basari = [dict(r) for r in q("SELECT * FROM yontem_basarisi ORDER BY yontem")]
@@ -83,7 +85,10 @@ class Veri:
         db.close()
 
     def kartlar(self, tur: str | None = None) -> list[dict]:
-        return [d for d in self.dugum.values() if d["tur"] != "kavram" and (tur is None or d["tur"] == tur)]
+        return [d for d in self.dugum.values() if d["tur"] not in ("kavram", "olgu") and (tur is None or d["tur"] == tur)]
+
+    def olgular(self) -> list[dict]:
+        return [d for d in self.dugum.values() if d["tur"] == "olgu"]
 
     def ad(self, kid: str) -> str:
         d = self.dugum.get(kid)
@@ -127,7 +132,7 @@ def sayfa(veri: Veri, dosya: str, baslik: str, govde: str, bas_ek: str = "", son
 
 CSS = """
 :root { --zemin:#fbf8f1; --kagit:#fffdf8; --cizgi:#e5dcc8; --metin:#25221c; --soluk:#6b7280; --vurgu:#6b5d3f;
-  --ayet:#24804f; --hadis:#0f766e; --risale:#6d28d9; --yasa:#2563c9; --kavram:#8a8a8a; }
+  --ayet:#24804f; --hadis:#0f766e; --risale:#6d28d9; --yasa:#2563c9; --kavram:#8a8a8a; --olgu:#c27803; }
 * { box-sizing: border-box; }
 body { margin:0; background:var(--zemin); color:var(--metin); font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif; }
 a { color:#1f5fbf; } a:hover { text-decoration:underline; }
@@ -156,6 +161,10 @@ a.sayi b { color:var(--vurgu); }
 .cerceve div { background:var(--kagit); border-left:4px solid; padding:.6rem .8rem; border-radius:4px; font-size:.93rem; }
 .c-ayet { border-color:var(--ayet)!important; } .c-hadis { border-color:var(--hadis)!important; }
 .c-risale { border-color:var(--risale)!important; } .c-yasa { border-color:var(--yasa)!important; }
+.c-olgu { border-color:var(--olgu)!important; }
+.olgular a { color:var(--olgu); }
+.kart.t-olgu { border-left-color:var(--olgu); }
+.kart.t-olgu ul.kaynak { margin:.3rem 0 .2rem; padding-left:1.2rem; } .kart.t-olgu ul.kaynak li { margin:.12rem 0; }
 .suzgec { position:sticky; top:52px; z-index:5; display:flex; flex-wrap:wrap; gap:.5rem; align-items:center; padding:.6rem 0; background:var(--zemin); }
 .suzgec input { flex:1 1 240px; padding:.45rem .7rem; border:1px solid var(--cizgi); border-radius:6px; font:inherit; background:#fff; }
 .suzgec button { padding:.35rem .8rem; border:1px solid var(--cizgi); border-radius:999px; background:#fff; cursor:pointer; font:inherit; font-size:.9rem; }
@@ -335,8 +344,6 @@ def kart_html(veri: Veri, d: dict) -> str:
         for alan, ad in (("temsil", "Temsil"), ("hakikat", "Hakikat")):
             if (v.get(alan) or {}).get("aciklama"):
                 govde.append(f'<p><b>{ad}:</b> {e(" ".join(v[alan]["aciklama"].split()))}</p>')
-        if v.get("olgular"):
-            govde.append('<p class="soluk"><b>Fiziksel olgular:</b> ' + " · ".join(e(x["ad"]) for x in v["olgular"]) + "</p>")
         if v.get("yerler"):
             govde.append('<p class="soluk"><b>Öteki yerleri:</b> ' + e(ortak.yer_ozeti([y["bolum"] for y in v["yerler"]])) + "</p>")
         atif = ", ".join(f'{a["sure"]}:{a["ayet"]}' for a in v.get("kuran_atiflari") or [])
@@ -355,8 +362,13 @@ def kart_html(veri: Veri, d: dict) -> str:
         atif = ", ".join(f'{a["sure"]}:{a["ayet"]}' for a in v.get("kuran_atiflari") or [])
         if atif:
             govde.append(f'<p class="soluk">Andığı ayetler: {e(atif)}</p>')
+    olgu_idler = list(dict.fromkeys(b["olgu"] for b in veri.olgu_bag if b["dugum"] == kid))
+    if olgu_idler:   # maddi olgular: hakikat ile yasa arasındaki köprü (K-049)
+        govde.append('<p class="olgular"><b>Olgular:</b> ' + " · ".join(
+            f'<a href="olgular.html#{e(o)}">{e(veri.ad(o))}</a>' for o in olgu_idler) + "</p>")
     durum = DURUM_ADI.get(d["durum"], d["durum"] or "")
-    ara = " ".join([d["ad_tr"] or "", d["oz_tr"] or "", kid, ayet_etiketi(v) if tur == "ayet" else ""]).lower()
+    ara = " ".join([d["ad_tr"] or "", d["oz_tr"] or "", kid, ayet_etiketi(v) if tur == "ayet" else ""]
+                   + [veri.ad(o) for o in olgu_idler]).lower()
     return (f'<article class="kart t-{tur}" id="{e(kid)}" data-tur="{tur}" data-ara="{e(ara)}">'
             f'<h3>{e(d["ad_tr"] or kid)}</h3>'
             f'<div class="kunye"><span class="rozet">{e(TUR_ADI[tur])}</span><span class="rozet">{e(durum)}</span>'
@@ -466,7 +478,7 @@ window.addEventListener('hashchange',adres);adres();})();
 
 # --- İlişki haritası ------------------------------------------------------------------
 
-RENK = {"ayet": "#24804f", "hadis": "#0f766e", "risale": "#6d28d9", "yasa": "#2563c9", "kavram": "#9a9a9a"}
+RENK = {"ayet": "#24804f", "hadis": "#0f766e", "risale": "#6d28d9", "yasa": "#2563c9", "kavram": "#9a9a9a", "olgu": "#c27803"}
 
 
 def harita(veri: Veri) -> str:
@@ -479,8 +491,9 @@ def harita(veri: Veri) -> str:
         if d["tur"] == "ayet" and not ortak.derleme_mi(d["v"]):   # derleme kartı adıyla görünür (K-047)
             etiket = ayet_etiketi(d["v"])
         dugumler.append({"id": d["id"], "label": etiket, "group": d["tur"], "title": f'{TUR_ADI[d["tur"]]}: {d["ad_tr"] or d["id"]}',
-                         "adres": "" if d["tur"] == "kavram" else kart_adresi(veri, d["id"]),
-                         "color": RENK[d["tur"]], "shape": "dot", "size": 9 if d["tur"] == "kavram" else 16,
+                         "adres": "" if d["tur"] == "kavram" else (f'olgular.html#{d["id"]}' if d["tur"] == "olgu" else kart_adresi(veri, d["id"])),
+                         "color": RENK[d["tur"]], "shape": "diamond" if d["tur"] == "olgu" else "dot",
+                         "size": 9 if d["tur"] == "kavram" else 12 if d["tur"] == "olgu" else 16,
                          "font": {"size": 11 if d["tur"] == "kavram" else 14, "color": "#555" if d["tur"] == "kavram" else "#222"}})
     for k in veri.kenar:
         kenarlar.append({"from": k["kaynak"], "to": k["hedef"], "label": k["tur"], "katman": "baglanti",
@@ -491,19 +504,24 @@ def harita(veri: Veri) -> str:
     for b in veri.kavram_bag:
         kenarlar.append({"from": b["dugum"], "to": b["kavram"], "katman": "kavram", "width": 0.6,
                          "color": {"color": "#c9c3b5"}, "title": b["nereden"]})
+    for b in {(b["dugum"], b["olgu"]) for b in veri.olgu_bag}:
+        kenarlar.append({"from": b[0], "to": b[1], "katman": "olgu", "width": 1,
+                         "color": {"color": "#e2b46a"}, "title": "olgu"})
     for a in veri.aday:
         if a["durum"] != "bekliyor":
             continue
         kenarlar.append({"from": a["a"], "to": a["b"], "katman": "aday", "dashes": [4, 6], "width": 1.4,
                          "label": a["tur_onerisi"] or "", "color": {"color": "#d98c1f"}, "font": {"size": 10, "color": "#b06f10"},
                          "title": f'aday · {a["yontem"]} · skor {a["skor"]:.2f}'})
-    lejant = "".join(f'<span><i style="background:{RENK[t]}"></i>{e(TUR_ADI[t])}</span>' for t in (*TUR_SIRASI, "kavram"))
+    lejant = "".join(f'<span><i style="background:{RENK[t]}"></i>{e(TUR_ADI[t])}</span>' for t in (*TUR_SIRASI, "olgu", "kavram"))
     govde = f"""<h1>İlişki haritası</h1>
 <p class="alt">Bilimsel yasalar, Kur'anî hakikatler, Risale-i Nur'un açıkladığı hadisler ve Risale-i Nur'daki kanunlar:
 her biri kendi ölçütüyle derlenen ve türü belli bağlantılarla birbirine bağlanan bir bilgi çizgesi.</p>
 <p class="soluk">Kartlar, kavramlar ve aralarındaki ilişkiler. Düğüme tıklayınca adı, çift tıklayınca kartın sayfası açılır.
-Düz çizgi: metnin kurduğu bağlantı · kesik çizgi: ekip yorumu · turuncu kesik: incelenmemiş keşif adayı · ince gri: kavram bağı.</p>
-<div class="suzgec"><label><input type="checkbox" id="k-kavram" checked> Kavram bağları</label>
+Düz çizgi: metnin kurduğu bağlantı · kesik çizgi: ekip yorumu · turuncu kesik: incelenmemiş keşif adayı · ince gri: kavram bağı
+· sarı: olgu bağı (eşkenar dörtgen düğümler olgulardır; K-049).</p>
+<div class="suzgec"><label><input type="checkbox" id="k-olgu" checked> Olgu bağları</label>
+<label><input type="checkbox" id="k-kavram" checked> Kavram bağları</label>
 <label><input type="checkbox" id="k-aday" checked> Keşif adayları</label><span class="lejant">{lejant}</span></div>
 <div id="harita"></div>
 <p id="secim" class="soluk">Bir düğüme tıklayın.</p>"""
@@ -514,11 +532,13 @@ var dugumler=new vis.DataSet({json.dumps(dugumler, ensure_ascii=False)});
 var tum={json.dumps(kenarlar, ensure_ascii=False)};
 tum.forEach(function(k,i){{k.id=i;}});
 var kenarlar=new vis.DataSet(tum);
-function suz(){{var kv=document.getElementById('k-kavram').checked, ad=document.getElementById('k-aday').checked;
-kenarlar.forEach(function(k){{var gizli=(k.katman==='kavram'&&!kv)||(k.katman==='aday'&&!ad);
+function suz(){{var kv=document.getElementById('k-kavram').checked, ad=document.getElementById('k-aday').checked,
+ol=document.getElementById('k-olgu').checked;
+kenarlar.forEach(function(k){{var gizli=(k.katman==='kavram'&&!kv)||(k.katman==='aday'&&!ad)||(k.katman==='olgu'&&!ol);
 if(k.hidden!==gizli)kenarlar.update({{id:k.id,hidden:gizli}});}});}}
 document.getElementById('k-kavram').addEventListener('change',suz);
 document.getElementById('k-aday').addEventListener('change',suz);
+document.getElementById('k-olgu').addEventListener('change',suz);
 var ag=new vis.Network(document.getElementById('harita'),{{nodes:dugumler,edges:kenarlar}},
 {{physics:{{solver:'forceAtlas2Based',forceAtlas2Based:{{gravitationalConstant:-45,springLength:110}},stabilization:{{iterations:300}}}},
 interaction:{{hover:true,tooltipDelay:120}},edges:{{smooth:{{type:'continuous'}}}}}});
@@ -644,7 +664,8 @@ def ana_sayfa(veri: Veri) -> str:
     tanzil = next((k["satir_sayisi"] for k in veri.korpus if k["ad"] == "tanzil-uthmani"), 0)
     # Her sayı, gösterdiği şeyin sayfasına gider; Manevi'deki türler adresteki #tür ile süzülür
     sayilar = [(say["ayet"], "Ayetler", "manevi.html#ayet"), (say["hadis"], "Hadisler", "manevi.html#hadis"),
-               (say["risale"], "RisoNur", "manevi.html#risale"), (say["yasa"], "Bilimsel", "maddi/index.html"),
+               (say["risale"], "RisoNur", "manevi.html#risale"), (say["olgu"], "Olgular", "olgular.html"),
+               (say["yasa"], "Bilimsel", "maddi/index.html"),
                (say["kavram"], "Kavramlar", "harita.html"), (len(veri.kenar), "Bağlantılar", "harita.html"),
                (bekleyen, "Keşif adayı", "adaylar.html")]
     if tanzil:   # Tanzil yalnız tam derlemede (GitHub) vardır; yerel derlemede sıfır göstermek yanıltır
@@ -656,10 +677,63 @@ diğeri kelâmın.</p>
 <div class="c-ayet"><b>Ayet</b><br>Kelâm; kâinata bakmaya davet eder · tefsir: Risale-i Nur</div>
 <div class="c-hadis"><b>Hadis</b><br>Risale'nin andığı ve açıkladığı hadisler · ölçüt: Risale'deki yer, sunnah.com</div>
 <div class="c-risale"><b>Risale</b><br>Köprü: fiziksel temsille hakikati anlatır · ölçüt: eser, bölüm, cümle kimliği</div>
+<div class="c-olgu"><b>Olgu</b><br>Köprü: ayet, hadis ve Risale'nin vurguladığı maddi olgu; bir yanı manevi hakikat, öbür yanı bilimsel yasa</div>
 <div class="c-yasa"><b>Bilimsel yasa</b><br>Şeriat-ı fıtriyenin bilimce keşfedilmiş maddeleri · ölçüt: deney, matematik, orijinal kaynak</div>
 </div>
 <div class="sayilar">{sayi_html}</div>"""
     return sayfa(veri, "index.html", "Ana sayfa", govde)
+
+
+# --- Olgular: manevi hakikat ile bilimsel yasa arasındaki köprü (K-049) -------------------
+
+def olgular_sayfasi(veri: Veri) -> str:
+    kaynak = defaultdict(list)
+    for b in veri.olgu_bag:
+        kaynak[b["olgu"]].append(b)
+    gruplar: dict[str, list[dict]] = defaultdict(list)
+    for d in veri.olgular():
+        alan = (d["v"].get("alan") or ["diger"])[0]
+        gruplar[ETIKET.get(alan, alan)].append(d)
+    bolumler = []
+    for alan in sorted(gruplar, key=lambda a: a.casefold()):
+        kartlar = []
+        for d in sorted(gruplar[alan], key=lambda d: (d["ad_tr"] or "").casefold()):
+            satir, gorulen = [], set()
+            for b in sorted(kaynak[d["id"]], key=lambda b: (TUR_SIRASI.index(veri.dugum[b["dugum"]]["tur"]), b["dugum"])):
+                k = veri.dugum[b["dugum"]]
+                vech = next((x["ad"] for x in k["v"].get("vecheler") or [] if x.get("id") == b["vech"]), None) if b["vech"] else None
+                anahtar = (b["dugum"], vech)
+                if anahtar in gorulen:
+                    continue
+                gorulen.add(anahtar)
+                ad = ayet_etiketi(k["v"]) + " · " + (k["ad_tr"] or "") if k["tur"] == "ayet" else (k["ad_tr"] or b["dugum"])
+                satir.append(f'<li><span class="rozet">{e(TUR_ADI[k["tur"]])}</span> '
+                             f'<a href="{e(kart_adresi(veri, b["dugum"]))}">{e(ad)}</a>'
+                             + (f' <span class="soluk">› {e(vech)}</span>' if vech else "") + "</li>")
+            alanlar = ", ".join(ETIKET.get(a, a) for a in d["v"].get("alan") or [])
+            ara = " ".join([d["ad_tr"] or "", d["oz_tr"] or "", alanlar]).lower()
+            kartlar.append(
+                f'<article class="kart t-olgu" id="{e(d["id"])}" data-ara="{e(ara)}"><h3>{e(d["ad_tr"] or d["id"])}</h3>'
+                f'<div class="kunye"><span class="rozet">{e(alanlar)}</span><span class="rozet">{e(DURUM_ADI.get(d["durum"], d["durum"] or ""))}</span>'
+                f'<a href="{DOSYA_URL}{e(d["dosya"])}">sözlük dosyası</a></div>'
+                f'<p class="oz">{e(d["oz_tr"] or "")}</p>'
+                f'<p><b>Manevi:</b> {len(satir)} yer</p><ul class="kaynak">{"".join(satir)}</ul>'
+                '<p class="soluk"><b>Maddi:</b> bilimsel yasaya bağı Faz 2\'de kurulacak (K-040).</p></article>')
+        bolumler.append(f'<section><h2>{e(alan)} ({len(kartlar)})</h2>{"".join(kartlar)}</section>')
+    govde = f"""<h1>Olgular</h1>
+<p class="alt">Kur'an, hadis ve Risale-i Nur'un vurguladığı maddi olgular. Her olgu bir köprüdür: bir yanında onu anan
+ayet, hadis ve Risale kartları (dayandığı manevi hakikat), öbür yanında açıklayan bilimsel yasa (K-049).
+Hadislerdeki hârika hâdiselerde olgu, hâdisenin aştığı olağan işleyiştir.</p>
+<div class="suzgec"><input id="ara" type="search" placeholder="Ara: olgu, tanım, alan…"></div>
+{"".join(bolumler)}"""
+    betik = """<script>
+(function(){var ara=document.getElementById('ara');ara.addEventListener('input',function(){
+var q=ara.value.toLowerCase().trim();document.querySelectorAll('article.kart').forEach(function(k){
+k.style.display=(!q||k.dataset.ara.indexOf(q)>=0)?'':'none';});
+document.querySelectorAll('main section').forEach(function(s){
+s.style.display=s.querySelector('article.kart:not([style*="none"])')?'':'none';});});})();
+</script>"""
+    return sayfa(veri, "olgular.html", "Olgular", govde, son_ek=betik)
 
 
 # --- Durum: ilerleme ve açık işler (K-037) ----------------------------------------
@@ -723,10 +797,7 @@ def durum(veri: Veri) -> str:
         f'<tr><td>{bag(k["kaynak"])} → {bag(k["hedef"])}</td><td>{e(k["tur"])}</td>'
         f'<td>{e(KURAN_ADI.get(k["kuran"], k["kuran"]))}</td><td>{e(k["guven"] or "-")}</td>'
         f'<td>{e(_gereken_hakem(veri, k))}</td><td class="n">{k["onay_sayisi"]}</td></tr>' for k in bekleyen_bag)
-    olgular = [(x["ad"], d["id"]) for d in kartlar if d["tur"] == "risale" for x in d["v"].get("olgular") or []]
-    olgu_html = ('<ul>' + "".join(f'<li>{e(ad)} <span class="soluk">— {bag(kid)}</span></li>'
-                                  for ad, kid in sorted(olgular, key=lambda x: x[0].casefold())) + '</ul>'
-                 if olgular else '<p class="soluk">Henüz yok.</p>')
+    olgusuz = [d for d in kartlar if d["tur"] != "yasa" and d["id"] not in {b["dugum"] for b in veri.olgu_bag}]
     if veri.kenar:
         bag_bolumu = ('<p class="soluk">Yasa ile yasa dışı bir kart arasındaki bağlantı, biri bilimden biri ilahiyat ya da '
                       'Risale alanından iki hakem onayı olmadan onaylı sayılmaz (K-006).</p>'
@@ -753,10 +824,11 @@ ayrıntı: <a href="{DOSYA_URL}notlar/sistem-incelemesi.md">sistem incelemesi</a
 <h2>Hakem bekleyen bağlantılar</h2>
 {bag_bolumu}
 <h2>Eksikler</h2>{"".join(eksik)}
-<h2>Risale'deki fiziksel olgular</h2>
-<p class="soluk">Risale kartlarında temsil ya da örnek olarak geçen fiziksel olgular (K-045). Bilim kanadı yasa sırasını
-buradan seçebilir; bu liste bağlantı değildir.</p>
-{olgu_html}
+<h2>Olgular</h2>
+<p class="soluk"><a href="olgular.html">{len(veri.olgular())} olgu</a>, {len(veri.olgu_bag)} atıf (K-049). Bilim kanadı yasa sırasını
+Olgular sayfasından seçebilir.</p>
+<details class="liste"><summary>Olgu atfı olmayan ayet, hadis ve Risale kartı: {len(olgusuz)}</summary><ul>
+{"".join(f'<li>{bag(d["id"])} <span class="soluk">({e(TUR_ADI[d["tur"]])})</span></li>' for d in olgusuz)}</ul></details>
 <p><a href="adaylar.html">Keşif adayları</a>: {bekleyen_aday} aday karar bekliyor.</p>"""
     return sayfa(veri, "durum.html", "Durum", govde)
 
@@ -873,7 +945,7 @@ def main() -> int:
     dizin.mkdir(parents=True, exist_ok=True)
     veri = Veri(args.vt)
     (dizin / "site.css").write_text(CSS.strip() + "\n", encoding="utf-8")
-    for ad, uret in (("index.html", ana_sayfa), ("manevi.html", katalog), ("harita.html", harita),
+    for ad, uret in (("index.html", ana_sayfa), ("manevi.html", katalog), ("olgular.html", olgular_sayfasi), ("harita.html", harita),
                      ("veritabani.html", veritabani), ("durum.html", durum)):
         (dizin / ad).write_text(uret(veri), encoding="utf-8")
     (dizin / "adaylar.html").write_text(adaylar(veri, dizin), encoding="utf-8")
@@ -889,7 +961,7 @@ def main() -> int:
     for js in ortak.CANLI_DIZINI.glob("*.js"):
         (dizin / "canli" / js.name).write_bytes(js.read_bytes())
     canli = sum(1 for d in yasalar if canli_var(d))
-    print(f"✓ Site → {dizin}: index, manevi, maddi/ ({len(yasalar)} yasa, {canli} canlı görsel), harita, adaylar, durum, veritabani")
+    print(f"✓ Site → {dizin}: index, manevi, olgular, maddi/ ({len(yasalar)} yasa, {canli} canlı görsel), harita, adaylar, durum, veritabani")
     return 0
 
 

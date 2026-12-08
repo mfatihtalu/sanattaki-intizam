@@ -48,6 +48,7 @@ quarto render ciktilar\slaytlar.qmd       # HTML (asıl tasarım) + PowerPoint (
 | `kartlar/yasa`, `ayet`, `hadis`, `risale` | Her kart ayrı bir YAML dosyası |
 | `baglantilar/` | Kartlar arası bağlantılar (ilişkiler kartlarda değil, burada tutulur): `yasalar.yaml` yasa-yasa, `pilot-mr.yaml` ve `kopruler.yaml` alanlar arası; Faz 2'ye kadar boş (K-040) |
 | `kavramlar/` | Kavram sözlüğü: kartları ortak kavramlar üzerinden birbirine bağlayan düğümler (K-023) |
+| `olgular/` | Olgu sözlüğü: ayet, hadis ve Risale'nin vurguladığı maddi olgular; manevi hakikat ile bilimsel yasa arasında köprü (K-049) |
 | `adaylar/kararlar.yaml` | Keşif adaylarından reddedilen ve ertelenenler (K-023) |
 | `kaynaklar/korpuslar.yaml` | Dış korpusların kaydı: adres, sürüm, lisans, sha256 (K-022) |
 | `testler/` | Araçların testleri (`python -m unittest discover -s testler`) |
@@ -110,6 +111,10 @@ Ayrıntı: **[notlar/mimari.md](notlar/mimari.md)** (K-021, K-022, K-023).
 - Hadis kaynağı sunnah.com'dur (K-024). Hadis kartında `sunnah: bukhari:3583` gibi kimlik yazılır; metni ve dereceleri `araclar\hadis_al.py` getirir (elle yazılmaz). API anahtarı depoya konmaz.
 - Tek meal Diyanet İşleri Başkanlığı'nınkidir (K-025, K-027): kart ayetlerinin meali `kaynaklar\meal-diyanet.yaml` dosyasında (quran.ai, `tr-diyanet`); kartta yalnız `meal: {kaynak: tr-diyanet}` yazılır. Tamamı yalnız yerelde (Tanzil, yayımlanmaz).
 - Ayet kartının `vurgu` listesi, yemin edilen veya bakılması istenen şeyleri hem mealde hem Arapçada aynı renkle gösterir: `- meal: 'İncir'` ve `arapca: ['95:1:1']` (sure:ayet:kelime; durak işaretleri sayılmaz).
+
+**Olgular (K-049)**
+
+- Kur'an, hadis ve Risale'deki maddi olgular, dayandıkları manevi hakikatlerle bilimsel yasalar arasında köprüdür. Olgu `olgular/olgular.yaml`'da bir kez tanımlanır; kart `olgular` alanıyla atıf yapar (ayette kelimeler, Risale ve hadiste cümle kimliği). Sitede Olgular sayfası; Faz 2'de olgudan yasaya bağ kurulur.
 
 **Kavramlar**
 

@@ -80,14 +80,14 @@ temsil:
   dayanak: kaynak_metin
   metin_id: sozler/1/c054
 
-# Bilim kanadına köprü listesi (K-045); adlar ekip okumasıdır, bağlantı değildir.
+# Maddi olgular (K-049): olgu sözlüğündeki kimlikler (olgular/olgular.yaml); olgu, hakikat ile yasa arasında köprüdür.
 olgular:
-  - {ad: Tohumun koca ağacı taşıması, metin_id: sozler/1/c049}
-  - {ad: Yumuşak köklerin taşı ve toprağı delmesi, metin_id: sozler/1/c054..c056}
-  - {ad: İnce yaprakların şiddetli sıcakta yaş kalması, metin_id: sozler/1/c056..c059}
-  - {ad: Güneşin her parlak şeyde aksi, metin_id: sozler/1/makam-02/sir-02/c002..c005}
-  - {ad: Işığın yedi rengi, metin_id: sozler/1/makam-02/sir-02/c005}
-  - {ad: Hayvan annelerinin şefkati, metin_id: sozler/1/makam-02/sir-03/c026}
+  - {olgu: tohumun-agaci-tasimasi, metin_id: sozler/1/c049}
+  - {olgu: koklerin-tasi-delmesi, metin_id: sozler/1/c054..c056}
+  - {olgu: yapraklarin-yas-kalmasi, metin_id: sozler/1/c056..c059}
+  - {olgu: gunesin-aksi, metin_id: sozler/1/makam-02/sir-02/c002..c005}
+  - {olgu: isigin-renkleri, metin_id: sozler/1/makam-02/sir-02/c005}
+  - {olgu: annelerin-sefkati, metin_id: sozler/1/makam-02/sir-03/c026}
 
 hakikat:
   aciklama: >-

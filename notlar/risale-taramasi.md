@@ -17,8 +17,9 @@ de kart olur. Bilim kanadı aynı toplamayı yasalar için yapar; iki düğüm b
 5. **Ayet:** maddi dayanağı olan ve Risale'nin açıkladığı ya da bir hakikate dayanak yaptığı ayet kart olur, tefsir notu
    o yerdir (K-044). Geçerken anılan ayetler yalnız Risale kartının `kuran_atiflari` alanında kalır.
 6. **Hadis:** maddi dayanağı olan ve Risale'nin açıkladığı hadis kart olur (K-046, K-048); metin yazılmaz, kaynak e-Risale dipnotudur.
-7. **Fiziksel olgular:** metinde temsil ya da örnek olarak geçenler Risale kartının `olgular` alanına
-   yazılır; Durum sayfasında toplanır ve bilim kanadının yasa sırasını besler.
+7. **Olgular (K-049):** metnin vurguladığı maddi olgular olgu sözlüğüne (`olgular/olgular.yaml`) bir kez
+   yazılır, kart `olgular` alanıyla cümle kimliğini vererek atıf yapar. Olgu, hakikat ile yasa arasında köprüdür;
+   Olgular sayfasında toplanır ve bilim kanadının yasa sırasını besler.
 8. **Kayıt:** her bölüm aşağıdaki tabloya işlenir.
 
 ## Kayıt

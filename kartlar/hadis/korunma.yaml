@@ -23,6 +23,7 @@ vecheler:
     yerler:
       - {bolum: 'Birinci Hâdise', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-15/sube-03/hadise-01/c001..c007}
       - {bolum: 'Dördüncü Hâdise', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-15/sube-03/hadise-04/c001..c018}
+    olgular: [{olgu: gorme}]
   - id: kastin-bosa-cikmasi
     ad: 'Kastın boşa çıkması'
     oz:

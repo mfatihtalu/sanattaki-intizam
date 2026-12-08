@@ -98,6 +98,29 @@ class DogrulaTesti(unittest.TestCase):
                 hatalar = dogrula.dogrula().hatalar
             self.assertTrue(any(beklenen in h for h in hatalar), (bozuk.__name__, hatalar))
 
+    def test_olgular(self):
+        # K-049: olgu atıfları sözlükte olmalı; ayetteki kelimeler kartın ayetlerinde; kullanılmayan olgu uyarı
+        r = dogrula.dogrula()
+        self.assertTrue(r.olgular and not any("olgu" in u for u in r.uyarilar), r.uyarilar)
+        def bilinmeyen(k):
+            p = k / "kartlar/ayet/kaf.6.yaml"
+            p.write_text(p.read_text(encoding="utf-8").replace("{olgu: gok,", "{olgu: boyle-olgu-yok,"), encoding="utf-8")
+        def disarida(k):
+            p = k / "kartlar/ayet/kaf.6.yaml"
+            p.write_text(p.read_text(encoding="utf-8").replace("'50:6:4-5']}", "'50:7:1']}"), encoding="utf-8")
+        def kullanilmayan(k):
+            p = k / "olgular/olgular.yaml"
+            p.write_text(p.read_text(encoding="utf-8") + "\n  - id: deneme-olgu\n    ad: {tr: Deneme, en: Test}\n"
+                         "    tanim: Deneme.\n    alan: [mekanik]\n    durum: taslak\n", encoding="utf-8")
+        with gecici_depo(bilinmeyen):
+            self.assertTrue(any("boyle-olgu-yok" in h for h in dogrula.dogrula().hatalar))
+        with gecici_depo(disarida):
+            self.assertTrue(any("50:7:1" in h for h in dogrula.dogrula().hatalar))
+        with gecici_depo(kullanilmayan):
+            r = dogrula.dogrula()
+            self.assertEqual(r.hatalar, [])
+            self.assertTrue(any("deneme-olgu" in u for u in r.uyarilar), r.uyarilar)
+
     def test_hadis_karti_ve_risale_tefsiri(self):
         # K-046: hadis kartı şemaya uyar (sunnah kimliği biçimi); K-044: incelemeden önce Risale tefsir notu
         def bozuk_hadis(k):
@@ -220,7 +243,12 @@ class VeritabaniTesti(unittest.TestCase):
             self.assertEqual(q("SELECT COUNT(*) FROM ayet WHERE korpus = 'tanzil-uthmani'"), [(6236,)])
             self.assertEqual(q("SELECT COUNT(*) FROM ayet WHERE besmele_ofset > 0"), [(112,)])
             kart_sayisi = len(dogrula.dogrula().kartlar)
-            self.assertEqual(q("SELECT COUNT(*) FROM dugum WHERE tur != 'kavram'"), [(kart_sayisi,)])
+            self.assertEqual(q("SELECT COUNT(*) FROM dugum WHERE tur NOT IN ('kavram', 'olgu')"), [(kart_sayisi,)])
+            # Olgular (K-049): sözlükteki her olgu bir düğüm; atıflar dugum_olgu'da
+            r = dogrula.dogrula()
+            self.assertEqual(q("SELECT COUNT(*) FROM dugum WHERE tur = 'olgu'"), [(len(r.olgular),)])
+            atif = sum(len(ortak.kart_olgu_atiflari(k.veri)) for k in r.kartlar)
+            self.assertEqual(q("SELECT COUNT(*) FROM dugum_olgu"), [(atif,)])
             self.assertEqual(q("SELECT COUNT(*) FROM kenar"), [(len(dogrula.dogrula().baglantilar),)])
             self.assertEqual(q("SELECT ad FROM korpus ORDER BY ad"), [
                 ("quran-ai-diyanet",), ("quran-ai-onbellek",), ("sunnah-com-secki",), ("tanzil-tr-diyanet",),

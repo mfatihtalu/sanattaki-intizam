@@ -121,10 +121,10 @@ CREATE TABLE capraz_denetim (
 
 -- Bilgi çizgesi ----------------------------------------------------------------
 
--- Düğümler: kartlar (yasa, ayet, hadis, risale) ve kavramlar ('kavram.<kimlik>')
+-- Düğümler: kartlar (yasa, ayet, hadis, risale), kavramlar ('kavram.<kimlik>') ve olgular ('olgu.<kimlik>', K-049)
 CREATE TABLE dugum (
     id      TEXT PRIMARY KEY,
-    tur     TEXT NOT NULL,       -- yasa | ayet | hadis | risale | kavram
+    tur     TEXT NOT NULL,       -- yasa | ayet | hadis | risale | kavram | olgu
     ad_tr   TEXT,
     ad_en   TEXT,
     oz_tr   TEXT,
@@ -156,6 +156,15 @@ CREATE TABLE dugum_kavram (
     nereden TEXT NOT NULL,
     PRIMARY KEY (dugum, kavram, nereden)
 );
+
+-- Kartın vurguladığı maddi olgular (K-049): olgu düğümü 'olgu.<kimlik>'; veçhe ve cümle kimliği varsa
+CREATE TABLE dugum_olgu (
+    dugum    TEXT NOT NULL REFERENCES dugum(id),
+    olgu     TEXT NOT NULL REFERENCES dugum(id),
+    vech     TEXT,
+    metin_id TEXT
+);
+CREATE INDEX dugum_olgu_olgu ON dugum_olgu(olgu);
 
 -- Kartın andığı hadisler (sunnah.com kimliği; hadis kartının 'sunnah' alanı, rol 'kart')
 CREATE TABLE dugum_hadis (
@@ -237,10 +246,12 @@ SELECT yontem,
        ROUND(1.0 * SUM(durum = 'kabul') / NULLIF(SUM(durum IN ('kabul', 'reddedildi')), 0), 3) AS isabet
 FROM aday GROUP BY yontem;
 
--- Bütün ilişkiler tek görünümde: incelenmiş bağlantılar, kavram bağları ve bekleyen adaylar
+-- Bütün ilişkiler tek görünümde: incelenmiş bağlantılar, kavram ve olgu bağları ve bekleyen adaylar
 CREATE VIEW iliski AS
 SELECT kaynak AS a, hedef AS b, tur, 'baglanti' AS katman, kuran AS nereden, guven AS ayrinti FROM kenar
 UNION ALL
 SELECT dugum, kavram, 'kavram', 'kavram', nereden, NULL FROM dugum_kavram
+UNION ALL
+SELECT DISTINCT dugum, olgu, 'olgu', 'olgu', vech, metin_id FROM dugum_olgu
 UNION ALL
 SELECT a, b, COALESCE(tur_onerisi, 'aday'), 'aday', yontem, CAST(skor AS TEXT) FROM aday WHERE durum = 'bekliyor';

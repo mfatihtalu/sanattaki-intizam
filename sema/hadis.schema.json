@@ -99,6 +99,9 @@
               ],
               "additionalProperties": false
             }
+          },
+          "olgular": {
+            "$ref": "ortak.schema.json#/$defs/olgu_atiflari"
           }
         },
         "required": [
@@ -135,6 +138,9 @@
         ],
         "additionalProperties": false
       }
+    },
+    "olgular": {
+      "$ref": "ortak.schema.json#/$defs/olgu_atiflari"
     },
     "risale_kaynagi": {
       "type": [

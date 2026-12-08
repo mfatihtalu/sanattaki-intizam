@@ -44,6 +44,8 @@ risale_yorumu:
   yer: null
   ozet: null
 
+olgular: []     # ayetin vurguladığı maddi olgular (K-049): - {olgu: gunes, arapca: ['91:1:1']} (sözlük: olgular/olgular.yaml)
+
 kavramlar: []   # isteğe bağlı: kavramlar/*.yaml kimlikleri (ör. rezonans, nizam); K-023
 
 kaynaklar: [quran_ai]

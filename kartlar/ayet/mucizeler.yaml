@@ -40,6 +40,10 @@ vecheler:
           beşere havada böyle bir mesafeyi kat etme yolunun açık olduğuna işaret eder ve âdet kanunlarından istifade
           ederek o mertebeye yetişmeye teşvik eder.
         metin_id: sozler/20/makam-02/mukaddime/c016..c022
+    # Maddi olgular (K-049): olgu sözlüğündeki kimlikler; olgu, hakikat ile yasa arasında köprüdür.
+    olgular:
+      - {olgu: ruzgar, arapca: ['34:12:2']}
+      - {olgu: havada-yolculuk, arapca: ['34:12:3-6'], metin_id: sozler/20/makam-02/mukaddime/c016..c017}
 
 kaynaklar: [quran_ai, diyanet_meali, erisale]
 

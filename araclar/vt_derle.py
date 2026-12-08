@@ -15,7 +15,7 @@ Derlenenler (şema: araclar/vt_sema.sql):
     iskeleti üzerinde tam metin arama, varsa kelime/kök tablosu (Quranic Arabic Corpus).
   * Çapraz denetim: quran.ai önbelleğindeki her ayet, Tanzil metniyle harf iskeletinde
     karşılaştırılır (iki bağımsız kaynak).
-  * Bilgi çizgesi: kartlar ve kavramlar (düğüm), bağlantılar (kenar), kavram ve ayet bağları.
+  * Bilgi çizgesi: kartlar, kavramlar ve olgular (düğüm), bağlantılar (kenar), kavram, olgu ve ayet bağları.
   * Keşif katmanı: yöntemlerin önerdiği bağlantı adayları ve inceleme durumları.
 """
 from __future__ import annotations
@@ -227,6 +227,14 @@ def cizgeyi_yukle(db: sqlite3.Connection, rapor, c: cizge_mod.Cizge) -> None:
             kv.get("durum"), None, ortak.goreli(rapor.kavram_dosyasi[kid]), _json(kv)))
         db.execute("INSERT INTO dugum_ara VALUES (?,?,?)",
                    (f"kavram.{kid}", "kavram", " ".join(filter(None, [kv["ad"].get("tr"), kv.get("tanim")]))))
+    for oid, o in c.olgular.items():
+        db.execute("INSERT INTO dugum VALUES (?,?,?,?,?,?,?,?,?,?)", (
+            f"olgu.{oid}", "olgu", o["ad"].get("tr"), o["ad"].get("en"), o.get("tanim"), None,
+            o.get("durum"), None, ortak.goreli(rapor.olgu_dosyasi[oid]), _json(o)))
+        db.execute("INSERT INTO dugum_ara VALUES (?,?,?)",
+                   (f"olgu.{oid}", "olgu", " ".join(filter(None, [o["ad"].get("tr"), o.get("tanim")]))))
+    for kid, liste in c.kart_olgu.items():
+        db.executemany("INSERT INTO dugum_olgu VALUES (?,?,?,?)", [(kid, f"olgu.{o}", vc, m) for o, vc, m in liste])
     for kid, kv in c.kavramlar.items():
         db.executemany("INSERT INTO kavram_ust VALUES (?,?)",
                        [(f"kavram.{kid}", f"kavram.{u}") for u in kv.get("ust") or []])
@@ -310,7 +318,8 @@ def _derle(db: sqlite3.Connection, gecici: Path, rapor, args) -> int:
     c = cizge_mod.cizge_kur(rapor)
     cizgeyi_yukle(db, rapor, c)
     print(f"  ✓ {len(c.kartlar)} kart, {len(c.kavramlar)} kavram, {len(c.baglantilar)} bağlantı, "
-          f"{sum(len(v) for v in c.kart_kavram.values())} kavram bağı")
+          f"{sum(len(v) for v in c.kart_kavram.values())} kavram bağı, {len(c.olgular)} olgu, "
+          f"{sum(len(v) for v in c.kart_olgu.values())} olgu atfı")
 
     print("Keşif katmanı")
     adaylar = kesif.adaylari_uret(c)

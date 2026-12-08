@@ -36,8 +36,8 @@ temsil:                 # fiziksel örnek; yoksa bu bloğu silin
   dayanak: kaynak_metin # kaynak_metin veya ekip_ozeti
   metin_id: null
 
-olgular: []            # metinde geçen fiziksel olgular, bilim kanadına köprü listesi (K-045):
-                       #   - {ad: 'Köklerin taşı delmesi', metin_id: ...}
+olgular: []            # metnin vurguladığı maddi olgular (K-049): olgular/olgular.yaml'daki kimlik ve cümle kimliği
+                       #   - {olgu: koklerin-tasi-delmesi, metin_id: ...}   (sözlükte yoksa önce oraya ekle)
 
 hakikat:
   aciklama: ''

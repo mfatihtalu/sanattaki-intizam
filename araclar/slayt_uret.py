@@ -242,13 +242,20 @@ def slayt_risale(kart: Kart, ctx) -> list[str]:
     s += ["::: {.kunye}", md(f"Kategori: {e(v.get('kategori'))}" + (f" · Baskı: {yer['baski']}" if yer.get("baski") else "")), ":::", ""]
     s += _notlar([
         ("Veçheler", [f"{i}. {x['ad']}: {x['metin']}" for i, x in enumerate(v.get("vecheler") or [], 1)] or None),
-        ("Fiziksel olgular", [x["ad"] for x in v.get("olgular") or []] or None),
+        ("Olgular", _olgu_adlari(v, ctx)),
         ("Öteki yerleri", ortak.yer_ozeti([y["bolum"] for y in v.get("yerler") or []]) or None),
         ("Andığı ayetler", ", ".join(f"{a['sure']}:{a['ayet']}" for a in v.get("kuran_atiflari") or []) or None),
         ("Kaynaklar", ", ".join(v.get("kaynaklar", []))),
         ("Açık doğrulama notları", v.get("dogrulama_notlari")),
     ])
     return s
+
+
+def _olgu_adlari(v: dict, ctx) -> list[str] | None:
+    """Kartın (ve veçhelerinin) olgu atıflarının adları (K-049), konuşmacı notu için."""
+    adlar = dict.fromkeys(((ctx.get("olgular") or {}).get(x["olgu"]) or {}).get("ad", {}).get("tr") or x["olgu"]
+                          for x, _ in ortak.kart_olgu_atiflari(v))
+    return list(adlar) or None
 
 
 def ayet_etiketi(v: dict) -> str:
@@ -308,6 +315,7 @@ def slayt_ayet(kart: Kart, ctx) -> list[str]:
         ("Kelimeler", [f"{k['kelime']}: {k['anlam']}" for k in v.get("anahtar_kelimeler") or []]),
         ("Künye", kunye),
         ("Tefsir notları", tefsir),
+        ("Olgular", _olgu_adlari(v, ctx)),
         ("Risale'deki yorumu", (f"{ry.get('yer')}: {ry.get('ozet')}" if ry.get("yer") else None)),
         ("Kaynaklar", ", ".join(v.get("kaynaklar", []))),
         ("Arapça metin", "quran.ai, ar-uthmani-hafs (kaynaklar/kuran-metni.yaml)"),
@@ -360,6 +368,7 @@ def slayt_hadis(kart: Kart, ctx) -> list[str]:
     s += _baglanti_satirlari(kart, ctx["baglantilar"], ctx["kimlikler"], ctx["onay"])
     s += _notlar([
         ("Veçheler", [f"{x['ad']}: {' '.join(x['oz']['tr'].split())}" for x in vecheler] or None),
+        ("Olgular", _olgu_adlari(v, ctx)),
         ("Kaynak (e-Risale dipnotu)", v.get("risale_kaynagi")),
         ("sunnah.com", v.get("sunnah")),
         ("Açık doğrulama notları", v.get("dogrulama_notlari")),
@@ -471,7 +480,7 @@ def main() -> int:
 
     ctx = {"mana": args.mana, "baglantilar": baglantilar, "kimlikler": kimlikler,
            "onay": rapor.baglanti_onay, "kuran": rapor.kuran if "ayet" in turler else None,
-           "meal": rapor.meal}
+           "meal": rapor.meal, "olgular": rapor.olgular}
 
     satirlar = [
         "---",

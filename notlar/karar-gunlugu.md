@@ -242,4 +242,9 @@ Manevi kanatta yalnız maddi dayanağı olan bilgi kart olur: ayet, hadis ve Ris
 Gerekçe: Danışmanın kararı: amaç, ayet, hadis ve Risalelerde vurgu yapılan fiziksel olguları, müşahhas örnekleri ve maddi temsillerin dayandığı hakikatleri düğümlerde toplamak.
 Kim: danışman
 
+**K-049 · 2026-12-08 · Olgu: hakikat ile yasa arasında köprü düğümü**
+Kur'an, hadis ve Risale-i Nur'da yer alan maddi olgular, dayandıkları manevi hakikatlerle bilimsel yasalar arasında köprüdür. Olgu ayrı bir düğümdür: `olgular/olgular.yaml` sözlüğünde bir kez tanımlanır (kimlik, iki dilli ad, tek cümlelik tarafsız tanım, bilim kanadının alanları, durum; şema `sema/olgu.schema.json`). Ayet, hadis ve Risale kartları `olgular` alanıyla olguya atıf yapar: ayette Arapça kelimeler (`arapca`, vurgu biçiminde), Risale ve hadiste cümle kimliği (`metin_id`); hadis tema kartında ve derleme ayet kartında atıf veçhede de durabilir. Hadislerdeki hârika hâdiselerde olgu, hâdisenin aştığı olağan işleyiştir (ör. su kaynaktan akar). Risale kartlarındaki eski serbest olgu listesi (K-045) sözlüğe taşındı. Mevcut ayet, hadis ve Risale kartları dolduruldu: 51 olgu, 53 kart. Olgu atfı olmayan kartlar: ayet Kalem 1-2, Lokmân 28, Mürselât 1-7, Nâziât 1-5, Sâffât 1-4; hadis Gaybî haberler, Ölüler-cinler-melekler; Risale İtaat sırrı. Sitede yeni **Olgular** sayfası (her olgu, onu anan kartlar, Faz 2'de yasası), kartlarda "Olgular" satırı, ilişki haritasında olgu düğümleri; veritabanında `olgu` düğümleri ve `dugum_olgu` tablosu. Faz 2'de olgudan yasaya bağ kurulur (tür adı o zaman kararlaştırılacak). Olgu adları, tanımları ve eşlemeler ekip okumasıdır (durum taslak).
+Gerekçe: Danışmanın kararı: maddi olgular, dayandıkları manevi hakikatlerle bilimsel maddi yasalar arasında bir köprü olacak.
+Kim: danışman
+
 <!-- Yeni kayıtları buraya ekleyin -->
