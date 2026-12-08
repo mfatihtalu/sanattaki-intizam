@@ -241,6 +241,9 @@ def cizgeyi_yukle(db: sqlite3.Connection, rapor, c: cizge_mod.Cizge) -> None:
                    (f"esma.{eid}", "esma", " ".join(filter(None, [x["ad"].get("tr"), x["ad"].get("en")]))))
         db.executemany("INSERT INTO esma_fen VALUES (?,?,?,?)",
                        [(f"esma.{eid}", f["ad"], f["ifade"], f["metin_id"]) for f in x.get("fen") or []])
+        if x.get("cevsen"):   # Cevşen'deki yeri (K-054)
+            y = x["cevsen"]
+            db.execute("INSERT INTO esma_cevsen VALUES (?,?,?,?,?)", (f"esma.{eid}", None, y["bab"], y["metin_id"], y["ifade"]))
 
     def esma_yaz(olgu: str, kart: str | None, vech: str | None, yer: str | None, atif: dict) -> None:
         for e in atif.get("esma") or []:
@@ -261,6 +264,9 @@ def cizgeyi_yukle(db: sqlite3.Connection, rapor, c: cizge_mod.Cizge) -> None:
                         for y in o.get("yerler") or []])
         for y in o.get("yerler") or []:
             esma_yaz(oid, None, None, y["metin_id"], y)
+        db.executemany("INSERT INTO esma_cevsen VALUES (?,?,?,?,?)",   # Cevşen'in olguyu andığı ifade (K-054)
+                       [(f"esma.{i}", f"olgu.{oid}", cv["bab"], cv["metin_id"], cv["ifade"])
+                        for cv in o.get("cevsen") or [] for i in cv["isimler"] if i in c.esmalar])
     for kid, kv in c.kavramlar.items():
         db.executemany("INSERT INTO kavram_ust VALUES (?,?)",
                        [(f"kavram.{kid}", f"kavram.{u}") for u in kv.get("ust") or []])

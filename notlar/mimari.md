@@ -90,6 +90,7 @@ Her şeyin değişmeyen bir kimliği vardır; bağlantılar ve kararlar bu kimli
 | `olgu_yer` | Olgunun kart açılmayan Risale yerleri (K-051): `olgu.<kimlik>`, bölüm, cümle kimliği, özellik, Esmâ notu |
 | `esma_atif` | Temel katman (K-053): `esma.<kimlik>`, olgu, kart ya da kartsız yer (`yer_metin_id`), veçhe, metindeki ifade, kaynak (Risale cümlesi ya da ayet kelimeleri) |
 | `esma_fen` | Risale'nin bir fenni bir isme dayandırdığı yerler (K-053): isim, fen, ifade, cümle kimliği |
+| `esma_cevsen` | Cevşenü'l-Kebîr (K-054): ismin Cevşen'deki yeri (olgu boş) ve Cevşen'in bir olguyu andığı ifade; isim, olgu, bab, cümle kimliği, Arapça ifade |
 | `dugum_ayet` | Kartın andığı ayetler (ayet kartının kapsadığı, Risale ve hadis kartlarının atıfları) |
 | `kenar`, `baglanti_turu` | İncelenmiş bağlantılar ve türleri |
 | `aday`, `yontem_basarisi` | Keşif adayları ve yöntem başına isabet |

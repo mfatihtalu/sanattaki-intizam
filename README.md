@@ -119,6 +119,7 @@ Ayrıntı: **[notlar/mimari.md](notlar/mimari.md)** (K-021, K-022, K-023).
 **Esmâ (K-053)**
 
 - Esmâ temel katmandır: her olgu bir isme dayanır. Her olgu atfına ve kartsız yere metnin o bağlamda andığı isim yazılır (`esma`: isimler, birebir ifade ve cümle kimliği; ayette Diyanet mealindeki söz ve Arapça kelimeler). Metin isim anmıyorsa `esma_notu: isim bağlamda anılmıyor`; isim tahmin edilmez. İsim sözlüğü `esmalar/esmalar.yaml`; Risale'nin bir fenni bir isme dayandırdığı yerler orada `fen` alanında. Sitede Esmâ sayfası.
+- İsimler Cevşenü'l-Kebîr'den öğrenilir (K-054): her ismin Cevşen'deki yeri sözlükte (`cevsen`: bab, cümle kimliği, ifade); Cevşen bir olguyu kendi kelimesiyle anıyorsa (ör. "yâ Fâlika'l-habb": taneyi yaran) o ifade ve çağırdığı isim olgu sözlüğünde olgunun `cevsen` listesinde.
 
 **Kavramlar**
 

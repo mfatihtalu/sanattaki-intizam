@@ -193,6 +193,32 @@ def esmalari_denetle(rapor: Rapor, registry) -> None:
                 continue
             rapor.esmalar[x["id"]] = x
             rapor.esma_dosyasi[x["id"]] = yol
+            if x.get("cevsen"):
+                cevsen_yerini_denetle(rapor, f"{konum}: isim '{x['id']}'", x["cevsen"])
+
+
+def cevsen_yerini_denetle(rapor: Rapor, konum: str, y: dict) -> None:
+    """Cevşen yeri (K-054): bab numarası cümle kimliğiyle uyuşmalı."""
+    bab = ortak.cevsen_babi(y["metin_id"])
+    if bab is None:
+        rapor.hata(f"{konum}: {y['metin_id']} Cevşen'in 100 babı içinde değil")
+    elif bab != y["bab"]:
+        rapor.hata(f"{konum}: {y['metin_id']} {bab}. babda; 'bab: {y['bab']}' yazılmış")
+
+
+def olgu_cevsenini_denetle(rapor: Rapor) -> None:
+    """Olgunun Cevşen'deki anışları (K-054): isimler sözlükte, bab doğru, aynı ifade iki kez yazılmaz."""
+    for oid, o in rapor.olgular.items():
+        konum, gorulen = goreli(rapor.olgu_dosyasi[oid]), set()
+        for c in o.get("cevsen") or []:
+            yer = f"{konum}: olgu '{oid}' (Cevşen {c['bab']}. bab)"
+            cevsen_yerini_denetle(rapor, yer, c)
+            for isim in c["isimler"]:
+                if isim not in rapor.esmalar:
+                    rapor.hata(f"{yer}: isim '{isim}' Esmâ sözlüğünde yok (esmalar/*.yaml)")
+            if (c["metin_id"], c["ifade"]) in gorulen:
+                rapor.uyari(f"{yer}: aynı ifade iki kez yazılmış")
+            gorulen.add((c["metin_id"], c["ifade"]))
 
 
 def esma_atfini_denetle(rapor: Rapor, konum: str, olgu: str, x: dict, kapsam: set | None = None,
@@ -666,6 +692,7 @@ def dogrula() -> Rapor:
     esmalari_denetle(rapor, registry)
     kimlikler = kartlari_denetle(rapor, registry, bib, kuran)
     olgu_yerlerini_denetle(rapor)
+    olgu_cevsenini_denetle(rapor)
     kullanilan = {x.get("olgu") for k in rapor.kartlar for x, _ in ortak.kart_olgu_atiflari(k.veri)}
     kullanilan |= {oid for oid, o in rapor.olgular.items() if o.get("yerler")}
     for oid in rapor.olgular:
@@ -675,6 +702,7 @@ def dogrula() -> Rapor:
                    for e in x.get("esma") or [] for i in e.get("isimler") or []}
     anilan_isim |= {i for o in rapor.olgular.values() for y in o.get("yerler") or []
                     for e in y.get("esma") or [] for i in e.get("isimler") or []}
+    anilan_isim |= {i for o in rapor.olgular.values() for c in o.get("cevsen") or [] for i in c["isimler"]}
     for kid, x in rapor.esmalar.items():
         if kid not in anilan_isim and not x.get("fen"):
             rapor.uyari(f"{goreli(rapor.esma_dosyasi[kid])}: isim '{kid}' hiçbir olguda anılmıyor")
@@ -719,7 +747,9 @@ def raporu_yazdir(rapor: Rapor) -> None:
     print(f"Olgular      : {len(rapor.olgular)}  (olgu atfı olan kart: {olgulu})")
     esmali = sum(1 for k in rapor.kartlar for x, _ in ortak.kart_olgu_atiflari(k.veri) if x.get("esma"))
     notlu = sum(1 for k in rapor.kartlar for x, _ in ortak.kart_olgu_atiflari(k.veri) if x.get("esma_notu"))
-    print(f"Esmâ         : {len(rapor.esmalar)}  (ismi yazılı atıf: {esmali}, 'isim bağlamda anılmıyor': {notlu})")
+    print(f"Esmâ         : {len(rapor.esmalar)}  (ismi yazılı atıf: {esmali}, 'isim bağlamda anılmıyor': {notlu}; "
+          f"Cevşen yeri yazılı isim: {sum(1 for x in rapor.esmalar.values() if x.get('cevsen'))}, "
+          f"Cevşen'de ismi yazılı olgu: {sum(1 for o in rapor.olgular.values() if o.get('cevsen'))})")
     print(f"Aday kararı  : {len(rapor.aday_kararlari)}")
     print()
     if rapor.hatalar:

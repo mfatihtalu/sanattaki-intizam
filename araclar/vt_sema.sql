@@ -202,6 +202,17 @@ CREATE TABLE esma_fen (
     metin_id TEXT NOT NULL
 );
 
+-- Cevşenü'l-Kebîr (K-054): ismin Cevşen'deki yeri (olgu boş) ve Cevşen'in bir olguyu andığı ifade ile çağırdığı isim
+CREATE TABLE esma_cevsen (
+    esma     TEXT NOT NULL REFERENCES dugum(id),
+    olgu     TEXT REFERENCES dugum(id),
+    bab      INTEGER NOT NULL,
+    metin_id TEXT NOT NULL,
+    ifade    TEXT NOT NULL
+);
+CREATE INDEX esma_cevsen_esma ON esma_cevsen(esma);
+CREATE INDEX esma_cevsen_olgu ON esma_cevsen(olgu);
+
 -- Kartın andığı hadisler (sunnah.com kimliği; hadis kartının 'sunnah' alanı, rol 'kart')
 CREATE TABLE dugum_hadis (
     dugum      TEXT NOT NULL REFERENCES dugum(id),
@@ -291,5 +302,7 @@ UNION ALL
 SELECT DISTINCT dugum, olgu, 'olgu', 'olgu', vech, metin_id FROM dugum_olgu
 UNION ALL
 SELECT DISTINCT esma, olgu, 'esma', 'esma', ifade, kaynak FROM esma_atif
+UNION ALL
+SELECT DISTINCT esma, olgu, 'esma', 'cevsen', ifade, metin_id FROM esma_cevsen WHERE olgu IS NOT NULL
 UNION ALL
 SELECT a, b, COALESCE(tur_onerisi, 'aday'), 'aday', yontem, CAST(skor AS TEXT) FROM aday WHERE durum = 'bekliyor';

@@ -185,6 +185,26 @@ class DogrulaTesti(unittest.TestCase):
         with gecici_depo(ikisi):
             self.assertTrue(any("yasin.38" in u and "esma_notu" in u for u in dogrula.dogrula().uyarilar))
 
+    def test_cevsen(self):
+        # K-054: Cevşen yerinde bab cümle kimliğiyle uyuşmalı; olgunun Cevşen ifadesindeki isim sözlükte olmalı
+        self.assertEqual(ortak.cevsen_babi("hizbu-envaril-hakaik/cevsen-ul-kebir/c003"), 1)
+        self.assertEqual(ortak.cevsen_babi("hizbu-envaril-hakaik/cevsen-ul-kebir/c154"), 67)
+        self.assertEqual(ortak.cevsen_babi("hizbu-envaril-hakaik/cevsen-ul-kebir/c229"), 100)
+        self.assertIsNone(ortak.cevsen_babi("hizbu-envaril-hakaik/cevsen-ul-kebir/c230"))
+        self.assertIsNone(ortak.cevsen_babi("sozler/1/c001"))
+
+        def olgu(k, eski, yeni):
+            p = k / "olgular/olgular.yaml"
+            t = p.read_text(encoding="utf-8")
+            assert eski in t, eski
+            p.write_text(t.replace(eski, yeni, 1), encoding="utf-8")
+        yanlis_bab = lambda k: olgu(k, "{isimler: [falik], bab: 20,", "{isimler: [falik], bab: 21,")  # noqa: E731
+        bilinmeyen = lambda k: olgu(k, "{isimler: [falik], bab: 20,", "{isimler: [yokisim], bab: 20,")  # noqa: E731
+        with gecici_depo(yanlis_bab):
+            self.assertTrue(any("20. babda" in h for h in dogrula.dogrula().hatalar))
+        with gecici_depo(bilinmeyen):
+            self.assertTrue(any("yokisim" in h for h in dogrula.dogrula().hatalar))
+
     def test_hadis_karti_ve_risale_tefsiri(self):
         # K-046: hadis kartı şemaya uyar (sunnah kimliği biçimi); K-044: incelemeden önce Risale tefsir notu
         def bozuk_hadis(k):
@@ -313,6 +333,10 @@ class VeritabaniTesti(unittest.TestCase):
             self.assertEqual(q("SELECT COUNT(*) FROM dugum WHERE tur = 'esma'"), [(esma_sayisi,)])
             self.assertGreater(q("SELECT COUNT(*) FROM esma_atif")[0][0], 0)
             self.assertEqual(q("SELECT COUNT(*) FROM esma_atif WHERE esma NOT IN (SELECT id FROM dugum)"), [(0,)])
+            # K-054: Cevşen yeri yazılı her isim bir satır (olgu boş); olgu satırları sözlükteki olgulara gider
+            cevsenli = sum(1 for _, v in ortak.esma_dosyalarini_yukle()[0] for x in v["esmalar"] if x.get("cevsen"))
+            self.assertEqual(q("SELECT COUNT(*) FROM esma_cevsen WHERE olgu IS NULL"), [(cevsenli,)])
+            self.assertEqual(q("SELECT COUNT(*) FROM esma_cevsen WHERE olgu IS NOT NULL AND olgu NOT IN (SELECT id FROM dugum)"), [(0,)])
             # Olgular (K-049): sözlükteki her olgu bir düğüm; atıflar dugum_olgu'da
             r = dogrula.dogrula()
             self.assertEqual(q("SELECT COUNT(*) FROM dugum WHERE tur = 'olgu'"), [(len(r.olgular),)])
