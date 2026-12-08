@@ -20,45 +20,45 @@ esmalar:
   - id: allah
     ad: {tr: "Allah", en: "Allah"}
     cevsen: {bab: 1, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c002, ifade: "يَا اَللّٰهُ"}
-    durum: taslak
+    durum: onayli
 
   - id: rahman
     ad: {tr: "Rahmân", en: "ar-Raḥmān (the All-Merciful)"}
     cevsen: {bab: 1, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c002, ifade: "يَا رَحْمٰنُ"}
-    durum: taslak
+    durum: onayli
 
   - id: rahim
     ad: {tr: "Rahîm", en: "ar-Raḥīm (the All-Compassionate)"}
     cevsen: {bab: 1, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c002, ifade: "يَا رَح۪يمُ"}
-    durum: taslak
+    durum: onayli
 
   - id: hak
     ad: {tr: "Hak", en: "al-Ḥaqq (the Truth)"}
     cevsen: {bab: 84, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c193, ifade: "يَٓا اَحَقُّ"}
     not: "Cevşen'de yalın 'yâ Hak' geçmiyor; en yakın anış 'yâ Ehakk' (84. bab)."
-    durum: taslak
+    durum: onayli
 
   - id: rabb
     ad: {tr: "Rab", en: "ar-Rabb (the Lord and Sustainer)"}
     cevsen: {bab: 16, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c037, ifade: "يَا مَنْ هُوَ رَبُّ كُلِّ شَىْءٍ"}
-    durum: taslak
+    durum: onayli
 
   - id: rezzak
     ad: {tr: "Rezzâk", en: "ar-Razzāq (the Provider)"}
     cevsen: {bab: 64, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c148, ifade: "يَا رَزَّاقُ"}
     not: "Cevşen'de 'Rezzâk' (64. bab) ve 'Râzık' (ör. 'yâ Râzıka't-tıfl', 20. bab)."
-    durum: taslak
+    durum: onayli
 
   - id: kerim
     ad: {tr: "Kerîm", en: "al-Karīm (the Generous)"}
     cevsen: {bab: 1, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c002, ifade: "يَا كَر۪يمُ"}
-    durum: taslak
+    durum: onayli
 
   - id: cevvad
     ad: {tr: "Cevvâd", en: "al-Jawwād (the Most Bountiful)"}
     cevsen: {bab: 44, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c102, ifade: "يَٓا اَجْوَدُ مِنْ كُلِّ جَوَادٍ"}
     not: "Cevşen'de 'Cevâd', 'Ecved' kalıbında (44. bab)."
-    durum: taslak
+    durum: onayli
 
   - id: hakim
     ad: {tr: "Hakîm", en: "al-Ḥakīm (the All-Wise)"}
@@ -66,7 +66,7 @@ esmalar:
       - {ad: "hikmet-i eşya", ifade: "hikmetü'l-eşya", metin_id: sozler/20/makam-02/bir-nukte-i-muhimme-ve-bir/c009}
       - {ad: "hikmet", ifade: "fenn‑i hikmet, “Hakîm” ismine", metin_id: sozler/32/mevkif-03/mebhas-01/c005}
     cevsen: {bab: 1, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c002, ifade: "يَا حَك۪يمُ"}
-    durum: taslak
+    durum: onayli
 
   - id: safi
     ad: {tr: "Şâfî", en: "ash-Shāfī (the Healer)"}
@@ -74,7 +74,7 @@ esmalar:
       - {ad: "tıp", ifade: "“Şâfi” ismine dayanıp", metin_id: sozler/20/makam-02/bir-nukte-i-muhimme-ve-bir/c008}
       - {ad: "tıp", ifade: "fenn‑i tıb, “Şâfi” ismine", metin_id: sozler/32/mevkif-03/mebhas-01/c005}
     cevsen: {bab: 37, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c084, ifade: "يَا شَاف۪ى"}
-    durum: taslak
+    durum: onayli
 
   - id: mukaddir
     ad: {tr: "Mukaddir", en: "al-Muqaddir (the Determiner)"}
@@ -82,7 +82,7 @@ esmalar:
       - {ad: "hendese", ifade: "hendese âyinesinde", metin_id: sozler/20/makam-02/bir-nukte-i-muhimme-ve-bir/c006}
       - {ad: "hendese", ifade: "fenn‑i hendese, “Mukaddir” ismine", metin_id: sozler/32/mevkif-03/mebhas-01/c005}
     cevsen: {bab: 26, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c059, ifade: "يَا مُقَدِّرُ"}
-    durum: taslak
+    durum: onayli
 
   - id: adl
     ad: {tr: "Adl", en: "al-ʿAdl (the Just)"}
@@ -90,176 +90,176 @@ esmalar:
       - {ad: "hendese", ifade: "hendese âyinesinde", metin_id: sozler/20/makam-02/bir-nukte-i-muhimme-ve-bir/c006}
     cevsen: {bab: 80, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c183, ifade: "يَا عَادِلُ"}
     not: "Cevşen'de 'Âdil' (80. bab)."
-    durum: taslak
+    durum: onayli
 
   - id: kadir
     ad: {tr: "Kadîr", en: "al-Qadīr (the All-Powerful)"}
     cevsen: {bab: 68, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c157, ifade: "يَا قَد۪يرُ"}
-    durum: taslak
+    durum: onayli
 
   - id: celil
     ad: {tr: "Celîl (Zülcelâl)", en: "al-Jalīl (the Majestic)"}
     cevsen: {bab: 13, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c031, ifade: "يَا جَل۪يلُ"}
-    durum: taslak
+    durum: onayli
 
   - id: cemil
     ad: {tr: "Cemîl (Zülcemâl)", en: "al-Jamīl (the Beautiful)"}
     cevsen: {bab: 13, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c031, ifade: "يَا جَم۪يلُ"}
-    durum: taslak
+    durum: onayli
 
   - id: vahid
     ad: {tr: "Vâhid", en: "al-Wāḥid (the One)"}
     cevsen: {bab: 33, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c074, ifade: "يَا وَاحِدُ"}
-    durum: taslak
+    durum: onayli
 
   - id: ehad
     ad: {tr: "Ehad", en: "al-Aḥad (the Unique)"}
     cevsen: {bab: 84, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c192, ifade: "يَٓا اَحَدُ"}
-    durum: taslak
+    durum: onayli
 
   - id: samed
     ad: {tr: "Samed", en: "aṣ-Ṣamad (the Eternal Refuge)"}
     cevsen: {bab: 84, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c192, ifade: "يَا صَمَدُ"}
-    durum: taslak
+    durum: onayli
 
   - id: alim
     ad: {tr: "Alîm", en: "al-ʿAlīm (the All-Knowing)"}
     cevsen: {bab: 1, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c002, ifade: "يَا عَل۪يمُ"}
-    durum: taslak
+    durum: onayli
 
   - id: halik
     ad: {tr: "Hâlık", en: "al-Khāliq (the Creator)"}
     cevsen: {bab: 60, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c138, ifade: "يَا خَالِقُ"}
-    durum: taslak
+    durum: onayli
 
   - id: sani
     ad: {tr: "Sâni'", en: "aṣ-Ṣāniʿ (the Maker)"}
     cevsen: {bab: 9, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c021, ifade: "يَا صَانِعُ"}
-    durum: taslak
+    durum: onayli
 
   - id: fatir
     ad: {tr: "Fâtır", en: "al-Fāṭir (the Originator)"}
     cevsen: {bab: 41, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c094, ifade: "يَا فَاطِرُ"}
-    durum: taslak
+    durum: onayli
 
   - id: basir
     ad: {tr: "Basîr", en: "al-Baṣīr (the All-Seeing)"}
     cevsen: {bab: 45, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c104, ifade: "يَا بَص۪يرُ"}
-    durum: taslak
+    durum: onayli
 
   - id: aziz
     ad: {tr: "Azîz", en: "al-ʿAzīz (the Mighty)"}
     cevsen: {bab: 13, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c031, ifade: "يَا عَز۪يزُ"}
-    durum: taslak
+    durum: onayli
 
   - id: kayyum
     ad: {tr: "Kayyûm", en: "al-Qayyūm (the Self-Subsisting Sustainer)"}
     cevsen: {bab: 56, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c128, ifade: "يَا قَيُّومُ"}
-    durum: taslak
+    durum: onayli
 
   - id: baki
     ad: {tr: "Bâkî", en: "al-Bāqī (the Everlasting)"}
     cevsen: {bab: 37, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c084, ifade: "يَا بَاق۪ى"}
-    durum: taslak
+    durum: onayli
 
   # --- Cevşen'in olgularla birlikte andığı isimler (K-054) ---------------------------
 
   - id: bedi
     ad: {tr: "Bedî'", en: "al-Badīʿ (the Originator)"}
     cevsen: {bab: 68, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c157, ifade: "يَا بَد۪يعُ"}
-    durum: taslak
+    durum: onayli
 
   - id: rafi
     ad: {tr: "Râfi'", en: "ar-Rāfiʿ (the Exalter)"}
     cevsen: {bab: 9, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c021, ifade: "يَا رَافِعُ"}
-    durum: taslak
+    durum: onayli
 
-  - id: cail
-    ad: {tr: "Câil", en: "al-Jāʿil (the Maker)"}
-    cevsen: {bab: 80, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c183, ifade: "يَا جَاعِلُ"}
-    not: "Cevşen'in 'yâ men ceale' kalıbıyla andığı fiil: yeri döşek, dağları kazık, Güneş'i kandil kılan (67. bab)."
-    durum: taslak
 
   - id: mukallib
     ad: {tr: "Mukallib", en: "al-Muqallib (the Turner)"}
     cevsen: {bab: 96, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c219, ifade: "يَا مُقَلِّبُ"}
-    durum: taslak
+    durum: onayli
 
   - id: munsi
     ad: {tr: "Münşi'", en: "al-Munshiʾ (the Originator of clouds)"}
     cevsen: {bab: 99, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c226, ifade: "يَا مُنْشِىَٔ السَّحَابِ"}
-    durum: taslak
+    durum: onayli
 
   - id: munzil
     ad: {tr: "Münzil", en: "al-Munzil (the Sender-down)"}
     cevsen: {bab: 25, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c057, ifade: "يَا مُنْزِلَ الْبَرَكَاتِ"}
     not: "Yağmurda fiil kalıbıyla: 'lâ yünezzilü'l-gayse illâ hû' (90. bab)."
-    durum: taslak
+    durum: onayli
 
   - id: falik
     ad: {tr: "Fâlik", en: "al-Fāliq (the Splitter of the seed)"}
     cevsen: {bab: 60, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c138, ifade: "يَا فَالِقُ"}
-    durum: taslak
+    durum: onayli
 
   - id: musavvir
     ad: {tr: "Musavvir", en: "al-Muṣawwir (the Fashioner)"}
     cevsen: {bab: 26, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c059, ifade: "يَا مُصَوِّرُ"}
-    durum: taslak
+    durum: onayli
 
   - id: mulevvin
     ad: {tr: "Mülevvin", en: "al-Mulawwin (the Giver of colours)"}
     cevsen: {bab: 17, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c040, ifade: "يَا مُلَوِّنُ"}
-    durum: taslak
+    durum: onayli
 
   - id: mukevvir
     ad: {tr: "Mükevvir", en: "al-Mukawwir (the Coiler)"}
     cevsen: {bab: 93, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c213, ifade: "يَا مُكَوِّرَ كُلِّ شَىْءٍ وَ مُحَوِّلَهُ"}
-    durum: taslak
+    durum: onayli
 
   - id: muhavvil
     ad: {tr: "Muhavvil", en: "al-Muḥawwil (the Changer)"}
     cevsen: {bab: 49, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c112, ifade: "يَا مُحَوِّلُ"}
-    durum: taslak
+    durum: onayli
 
   - id: hay
     ad: {tr: "Hayy", en: "al-Ḥayy (the Ever-Living)"}
     cevsen: {bab: 56, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c128, ifade: "يَا حَىُّ"}
-    durum: taslak
+    durum: onayli
 
   - id: hamid
     ad: {tr: "Hamîd", en: "al-Ḥamīd (the Praiseworthy)"}
     cevsen: {bab: 72, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c166, ifade: "يَا حَم۪يدُ"}
-    durum: taslak
+    durum: onayli
 
   - id: munevvir
     ad: {tr: "Münevvir", en: "al-Munawwir (the Illuminator)"}
     cevsen: {bab: 26, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c059, ifade: "يَا مُنَوِّرُ"}
-    durum: taslak
+    durum: onayli
 
   - id: mursil
     ad: {tr: "Mürsil", en: "al-Mursil (the Sender)"}
     cevsen: {bab: 66, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c152, ifade: "يَا مَنْ يُرْسِلُ الرِّيَاحَ"}
     not: "Cevşen'de isim kalıbıyla değil, fiille anılır: rüzgârları rahmetinin önünde müjdeci gönderen (66. bab)."
-    durum: taslak
+    durum: onayli
 
   - id: musahhir
     ad: {tr: "Müsahhir", en: "al-Musakhkhir (the Subduer)"}
     cevsen: {bab: 61, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c140, ifade: "يَا مَنْ سَخَّرَ الشَّمْسَ وَ الْقَمَرَ"}
     not: "Cevşen'de isim kalıbıyla değil, fiille anılır: Güneş'i ve Ay'ı musahhar kılan (61. bab)."
-    durum: taslak
+    durum: onayli
 
   - id: muhyi
     ad: {tr: "Muhyî", en: "al-Muḥyī (the Giver of life)"}
     cevsen: {bab: 88, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c202, ifade: "يَا مُحْي۪ى"}
-    durum: taslak
+    durum: onayli
 
   - id: hadi
     ad: {tr: "Hâdî", en: "al-Hādī (the Guide)"}
     cevsen: {bab: 33, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c074, ifade: "يَا هَاد۪ى"}
     not: "Takdir edip yol gösteren: 'yâ men hüve kaddera fe-hedâ' (40. bab)."
-    durum: taslak
+    durum: onayli
 
   - id: sefik
     ad: {tr: "Şefîk", en: "ash-Shafīq (the Compassionate)"}
     cevsen: {bab: 58, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c133, ifade: "يَا شَف۪يقَ مَنْ لَا شَف۪يقَ لَهُ"}
-    durum: taslak
+    durum: onayli
+
+  - id: bari
+    ad: {tr: "Bârî", en: "al-Bāriʾ (the Maker of all from nothing)"}
+    cevsen: {bab: 79, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c181, ifade: "يَا بَارِىَٔ الذَّرِّ وَ النَّسَمِ"}
+    durum: onayli

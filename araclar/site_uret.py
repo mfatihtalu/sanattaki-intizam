@@ -868,7 +868,8 @@ dayandığını da söyler; o bağ, Faz 2'de olgudan yasaya giden yolun metindek
 <p class="alt">İsimler Cevşenü'l-Kebîr'den öğrenilir: Risale, bu münâcâtta binbir isimle Hâlık'ın emsalsiz bir tarzda
 tavsif ve tarif edildiğini söyler (Şuâlar, Onbeşinci Şuâ). Her ismin Cevşen'deki yeri ve Cevşen'in bir olguyu kendi
 kelimesiyle ya da olguda görünen işi andığı ifadeler (ör. “Ey taneyi yaran”; canlanmada ihyâ) yazılır; ifade fiil
-kalıbındaysa isim o fiilin ism-i fâilidir, eşleme ekip okumasıdır (K-054, K-055; Arapça metin eklentiden birebir, risaleoku.com).</p>
+kalıbındaysa isim, manayı taşıyan kelimeden okunur ve ifade o ismin manasını çağrıştırır; “kılmak” gibi genel
+fiilden isim türetilmez. Eşleme ekip okumasıdır (K-054, K-055, K-058; Arapça metin eklentiden birebir, risaleoku.com).</p>
 <div class="suzgec"><input id="ara" type="search" placeholder="Ara: isim, olgu…"></div>
 {"".join(kartlar)}"""
     betik = """<script>

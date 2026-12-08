@@ -287,4 +287,19 @@ Bütün olgu atıflarında özellik, rol ve Esmâ dolduğu için şemada zorunlu
 Gerekçe: Danışmanın kararı; köprünün taşıyıcısı olan alanlar eksik kalmasın.
 Kim: danışman
 
+**K-058 · 2026-12-08 · Cevşen ifadesi ismin manasını çağrıştırmalı; "Câil" kaldırıldı**
+Esmâ sayfasında bazı isimlerin "Cevşen'de olguyla birlikte" ifadeleri ismin manasını çağrıştırmıyordu. Sebep: K-054'te "yâ men ceale…" ("…kılan") kalıbındaki dokuz ifadeye fiilin ism-i fâili olarak "Câil" yazılmıştı; "ceale" genel bir fiildir, ifadenin manası fiilde değil, kılınan şeydedir. Kural: isim, ifadede manayı taşıyan kelimeden okunur ve ifade o ismin manasını çağrıştırmalıdır; "ceale" (kılmak) gibi genel fiilden isim türetilmez. Manayı taşıyan fiil (yukallibu, yürsilu, yünezzilu, yuhyî, sahhara) ism-i fâile dönüşür (Mukallib, Mürsil, Münzil, Muhyî, Müsahhir). Uygulama: "Güneş'i kandil kılan" ve "Ay'ı nur kılan" → Münevvir; "her şeye bir kadr (ölçü) kılan" → Mukaddir. Yer, Yerküre'nin hareketi, dağlar, yıldızlar, erkek ve dişi, doğum ve nesil olgularındaki "ceale" ifadeleri çıkarıldı; yer ve Yerküre'nin hareketi bağlamdaki isimleriyle kaldı. "Câil" sözlükten çıkarıldı (44 isim). İsmi kalmayan dört olgu (dağlar, yıldızlar, erkek ve dişi, doğum ve nesil) danışmanın okumasını bekliyor.
+Gerekçe: Danışmanın tespiti: bazı Cevşen ifadeleri altında yazıldıkları ismin manasını çağrıştırmıyor.
+Kim: danışman
+
+**K-059 · 2026-12-08 · "Kılan" ifadelerinin isimleri**
+K-058 ile ismi kalmayan dört olgunun Cevşen ifadesindeki ismi danışman okudu: dağları kazık kılan (67. bab) → Kayyûm; gökte burçlar kılan (83. bab) → Bedî'; eşyayı çift kılan (67. bab) → Bârî; sudan beşer kılan (83. bab) → Hâlık. Bârî sözlüğe Cevşen'deki yeriyle girdi: "yâ Bârie'z-zerri ve'n-neseme" (79. bab); sözlükte 45 isim. Satırların yanında "isim danışmanın okuması" notu var. 57 olgunun hepsi yine en az bir isme dayanıyor.
+Gerekçe: Danışmanın okuması (K-058'in istediği karar).
+Kim: danışman
+
+**K-060 · 2026-12-08 · İsim sözlüğü onaylı**
+Danışman (ilahiyat ve Risale hakemi, K-041) isim sözlüğündeki 45 ismin tamamını onayladı: adları, İngilizce karşılıkları, Cevşen'deki yerleri ve notları (`esmalar/esmalar.yaml`, `durum: onayli`). Olgu atıflarının ve olgu sözlüğünün durumu ayrıdır; onlar taslak kalır.
+Gerekçe: Danışmanın onayı.
+Kim: danışman
+
 <!-- Yeni kayıtları buraya ekleyin -->
