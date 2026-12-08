@@ -1,0 +1,75 @@
+id: ayet.rahman.7-9
+tur: ayet
+
+ad:
+  tr: Göğü yükseltti ve mîzanı koydu
+  en: He raised the sky and set the balance
+
+oz:
+  tr: >-
+    Allah'ın göğü yükseltip mîzanı koyduğu bildirilir ve insanlara tartıda haddi aşmamaları,
+    tartıyı doğru yapıp eksik tutmamaları emredilir.
+  en: >-
+    It is declared that God raised the sky and set the balance, and people are commanded not to
+    transgress in the balance but to weigh justly and not fall short.
+
+sure:
+  numara: 55
+  ad: Rahmân
+
+ayetler:
+  baslangic: 7
+  bitis: 9
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [diger]
+
+vurgu:
+  - meal: 'göğü'
+    arapca: ['55:7:1']
+  - meal: 'tartıyı koymuştur'
+    arapca: ['55:7:3-4']
+  - meal: 'tartıda'
+    arapca: ['55:8:3-4']
+  - meal: 'Tartmayı'
+    arapca: ['55:9:2']
+  - meal: 'tartıyı'
+    arapca: ['55:9:6']
+
+# Kelime anlamları quran.ai biçimbilim aracının karşılıklarından (fetch_word_morphology).
+anahtar_kelimeler:
+  - kelime: mîzân
+    anlam: tartı, denge
+  - kelime: vezn
+    anlam: tartma, ağırlık
+  - kelime: kıst
+    anlam: adalet, doğruluk
+
+konu: [gök, nizam]
+
+tefsir_notlari:
+  - kaynak: Taberî, Câmiu'l-beyân
+    not: null
+  - kaynak: Fahreddin er-Râzî, Mefâtîhu'l-gayb
+    not: null
+
+# Risale-i Nur ayetteki dört mîzanı kâinattaki muvâzenenin dört mertebesine işaret sayar
+# (Otuzuncu Lem'a, İkinci Nükte): bağlantı baglantilar/kopruler.yaml içinde (tefsir_eder).
+
+kaynaklar: [quran_ai, diyanet_meali]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-08'
+
+dogrulama_notlari:
+  - Tefsir notları doldurulacak (en az iki tefsir).
+  - >-
+    Diyanet meali "mîzân"ı "tartı" diye çevirir (55:7'de de); tefsirlerdeki "denge, adalet"
+    anlamları tefsir notlarında ayrıca yazılmalı.

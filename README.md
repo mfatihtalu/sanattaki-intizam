@@ -46,7 +46,7 @@ quarto render ciktilar\slaytlar.qmd       # HTML (asıl tasarım) + PowerPoint (
 |---|---|
 | `sema/` | Dört kart türünün şemaları, bağlantı şeması ve bağlantı türleri |
 | `kartlar/yasa`, `ayet`, `mucize`, `risale` | Her kart ayrı bir YAML dosyası |
-| `baglantilar/` | Kartlar arası bağlantılar (ilişkiler kartlarda değil, burada tutulur): `yasalar.yaml` yasa-yasa, `pilot-mr.yaml` alanlar arası |
+| `baglantilar/` | Kartlar arası bağlantılar (ilişkiler kartlarda değil, burada tutulur): `yasalar.yaml` yasa-yasa, `pilot-mr.yaml` ve `kopruler.yaml` alanlar arası |
 | `kavramlar/` | Kavram sözlüğü: kartları ortak kavramlar üzerinden birbirine bağlayan düğümler (K-023) |
 | `adaylar/kararlar.yaml` | Keşif adaylarından reddedilen ve ertelenenler (K-023) |
 | `kaynaklar/korpuslar.yaml` | Dış korpusların kaydı: adres, sürüm, lisans, sha256 (K-022) |

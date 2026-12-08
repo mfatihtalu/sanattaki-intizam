@@ -1,0 +1,73 @@
+id: risale.dort-yuz-bin-taife
+tur: risale
+
+ad:
+  tr: Dört yüz bin tâifenin şaşmayan idaresi
+  en: The unerring governance of four hundred thousand species
+
+oz:
+  tr: >-
+    Yeryüzündeki dört yüz bin çeşit hayvan ve bitkinin rızıkları, suretleri, silahları,
+    elbiseleri, talimatları ve terhisleri hiçbiri unutulmadan ve karıştırılmadan kemâl-i mîzan ve
+    intizamla idare edilir.
+  en: >-
+    The provisions, forms, weapons, garments, instructions and discharges of the four hundred
+    thousand kinds of animals and plants on earth are managed in perfect balance and order,
+    with none forgotten or confused.
+
+kategori: kainat_kanunu
+
+# Metinden birebir (Risale-i Nur eklentisi, e-Risale); kimliği yer.metin_id'de.
+orijinal_ifade: >-
+  Zeminin yüzünde dört yüz bin muhtelif tâifeden ibaret olan bütün hayvanat ve nebâtât
+  envâ'ının ordusu, bilmüşâhede ayrı ayrı erzâkları, sûretleri, silâhları, libâsları,
+  ta'limâtları, terhisâtları kemâl‑i mîzan ve intizamla; hiçbir şey unutulmayarak, hiçbirini
+  şaşırmayarak bir sûrette tedbir ve terbiye etmek öyle bir sikkedir ki; hiçbir şübhe kabûl
+  etmez, güneş gibi parlak bir sikke-i Vâhid-i Ehad’dir.
+
+# Veçheler (K-032): metnin saydığı idare yönleri, metindeki sırayla; her 'metin' birebir.
+vecheler:
+  - id: erzak
+    ad: "erzâk"
+    metin: "erzâkları"
+  - id: suret
+    ad: "sûret"
+    metin: "sûretleri"
+  - id: silah
+    ad: "silâh"
+    metin: "silâhları"
+  - id: libas
+    ad: "libâs"
+    metin: "libâsları"
+  - id: talimat
+    ad: "ta'limât"
+    metin: "ta'limâtları"
+  - id: terhisat
+    ad: "terhisât"
+    metin: "terhisâtları"
+
+yer:
+  eser: Sözler
+  bolum: Otuzüçüncü Söz › Üçüncü Pencere
+  sayfa: null
+  baski: e-Risale dijital metni (Risale-i Nur eklentisi)
+  metin_id: sozler/33/pencere-03/c001
+
+hakikat:
+  aciklama: >-
+    “Hadsiz bir kudret ve muhît bir ilim ve nihâyetsiz bir hikmet sâhibinden başka kimin haddi
+    var ki, o hadsiz derecede hàrika olan şu idareye karışsın.”
+  dayanak: kaynak_metin
+  metin_id: sozler/33/pencere-03/c002
+
+kavramlar: []
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-08'
+
+dogrulama_notlari:
+  - Veçheler, metnin saydığı altı idare yönüdür (ekip okuması; metin numaralamıyor).
+  - Sayfa numarası basılı bir baskıyla eşleştirilecek (yer.sayfa boş).

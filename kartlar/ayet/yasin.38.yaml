@@ -1,0 +1,71 @@
+id: ayet.yasin.38
+tur: ayet
+
+ad:
+  tr: Güneş kendisi için belirlenen yerde akar
+  en: The sun runs to its appointed resting place
+
+oz:
+  tr: >-
+    Güneşin kendisi için belirlenen yerde akıp gitmesinin, güçlü ve bilen Allah'ın takdiri olduğu
+    bildirilir.
+  en: >-
+    It is declared that the sun's running to its appointed place is the decree of the Mighty, the
+    All-Knowing.
+
+sure:
+  numara: 36
+  ad: Yâsîn
+
+ayetler:
+  baslangic: 38
+  bitis: 38
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [diger]
+
+vurgu:
+  - meal: 'Güneş'
+    arapca: ['36:38:1']
+  - meal: 'yörüngesinde'
+    arapca: ['36:38:3-4']
+  - meal: 'kanunudur'
+    arapca: ['36:38:6']
+
+# Kelime anlamları quran.ai biçimbilim aracının karşılıklarından (fetch_word_morphology).
+anahtar_kelimeler:
+  - kelime: tecrî
+    anlam: akar, yürür
+  - kelime: müstekarr
+    anlam: belirlenmiş yer, süre
+  - kelime: takdîr
+    anlam: ölçüyle belirleme; Diyanet meali "kanun" der
+
+konu: [gök ve gök cisimleri, nizam]
+
+tefsir_notlari:
+  - kaynak: Taberî, Câmiu'l-beyân
+    not: null
+  - kaynak: Fahreddin er-Râzî, Mefâtîhu'l-gayb
+    not: null
+
+# Risale-i Nur bu ayeti câzibe kanunuyla açıklar (Yirmibeşinci Söz, Otuzüçüncü Söz Yirmibirinci
+# Pencere): bağlantı baglantilar/kopruler.yaml içinde (tefsir_eder).
+
+kaynaklar: [quran_ai, diyanet_meali]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-08'
+
+dogrulama_notlari:
+  - Tefsir notları doldurulacak (en az iki tefsir).
+  - >-
+    "li-müstekarrin lehâ" için tefsirlerdeki anlamlar (karar yeri, belirlenmiş süre, yörünge)
+    tefsir notlarında ayrıca yazılmalı; Diyanet meali "yörüngesinde" der.

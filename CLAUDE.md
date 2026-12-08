@@ -33,7 +33,7 @@ Her alan kendi ölçütüyle derlenir; alanlar arası ilişkiler **türü belli 
 ```
 sema/                 # JSON şemaları (ortak, yasa, ayet, mucize, risale, baglanti) + baglanti_turleri.yaml
 kartlar/<tur>/        # her kart ayrı YAML; tur ∈ {yasa, ayet, mucize, risale}
-baglantilar/          # bağlantı listeleri (ilişkiler kartlarda DEĞİL, burada): yasalar.yaml (yasa-yasa), pilot-mr.yaml (alanlar arası)
+baglantilar/          # bağlantı listeleri (ilişkiler kartlarda DEĞİL, burada): yasalar.yaml (yasa-yasa), pilot-mr.yaml ve kopruler.yaml (alanlar arası)
 kavramlar/            # kavram sözlüğü (kaliplar.yaml, ayet-konulari.yaml); K-023
 adaylar/kararlar.yaml # keşif adaylarından reddedilen/ertelenenler; K-023
 kaynaklar/            # kaynakca.bib, korpuslar.yaml (dış korpus kaydı, K-022); önbellekler: kuran-metni.yaml (Arapça, quran.ai),
@@ -170,14 +170,14 @@ Bu projenin değeri, her bilginin nereden geldiğinin belli olmasına dayanır. 
 Mevcut kartlar (hepsi `taslak`):
 
 - Yasa (19): MR pilotu `yasa.larmor`, `yasa.boltzmann-dagilimi`, `yasa.manyetik-rezonans`, `yasa.bloch-denklemleri`, `yasa.faraday-induksiyon`, `yasa.maxwell-denklemleri` (öğrenci); `yasa.suyun-donarken-genlesmesi` (danışman; itaat sırrının temsili); fiziğin temel yasaları (K-036, danışman açtı, öğrenci gözden geçirecek): Newton'un üç yasası, evrensel kütle çekimi, enerjinin korunumu, termodinamiğin ikinci yasası, Coulomb, Ohm, Snell, Hooke, Arşimet, Kepler. Her birinin sade canlı görseli var.
-- Ayet (28), iki grupta: hiç bakmaz mısınız (5, `ayet.mulk.3-4` dahil), üzerine yemin edilenler (23). Meal Diyanet; vurgular mealde ve Arapçada aynı renkte (K-027); tefsir notları boş (`notlar/ayet-derlemesi.md`).
-- Mucize: `mucize.suleyman-ruzgar` ve 19. Mektup Dokuzuncu İşâret'ten 8 kart (ağaç mucizeleri, K-033); Risale (9): kudret sırları (K-035): çatı kartı `risale.kudrete-nisbeten-musavat` ve yedi sır (`nuraniyet`, `seffafiyet`, `mukabele`, `muvazene`, `intizam`, `tecerrud`, `itaat` + `-sirri`), `risale.tohumlardaki-intizam` (K-032)
+- Ayet (31): hiç bakmaz mısınız (5, `ayet.mulk.3-4` dahil), üzerine yemin edilenler (23) ve Risale'nin tefsir ettiği üç ayet ("Diğer" grubu: Lokmân 28, Yâsîn 38, Rahmân 7-9). Meal Diyanet; vurgular mealde ve Arapçada aynı renkte (K-027); tefsir notları boş (`notlar/ayet-derlemesi.md`).
+- Mucize: `mucize.suleyman-ruzgar` ve 19. Mektup Dokuzuncu İşâret'ten 8 kart (ağaç mucizeleri, K-033); Risale (14): kudret sırları (K-035): çatı kartı `risale.kudrete-nisbeten-musavat` ve yedi sır (`nuraniyet`, `seffafiyet`, `mukabele`, `muvazene`, `intizam`, `tecerrud`, `itaat` + `-sirri`), `risale.tohumlardaki-intizam` (K-032); köprü kartları: `cazibe-kanunu` (Otuzüçüncü Söz Yirmibirinci Pencere), `goklerin-sukuneti` (Otuzikinci Söz Birinci Mevkıf Zeyli), `seyyareler` (Üçüncü Mektûb), `kainattaki-mizan` (Otuzuncu Lem'a İkinci Nükte), `dort-yuz-bin-taife` (Otuzüçüncü Söz Üçüncü Pencere)
 
-Hadis, meal, yeni tür (K-024..K-026): hadis kaynağı sunnah.com (önbellek boş; API anahtarı bekleniyor), Diyanet meali kart ayetleri için hazır ve slaytlarda/sitede tek meal (115 ayet), `anlatir` türü ve `ortak_ayet` keşif yöntemi eklendi (henüz `anlatir` bağlantısı yok: Sebe 12 ve Enbiyâ 81 için ayet kartı yok).
+Hadis, meal, yeni tür (K-024..K-026): hadis kaynağı sunnah.com (önbellek boş; API anahtarı bekleniyor), Diyanet meali kart ayetleri için hazır ve slaytlarda/sitede tek meal (120 ayet), `anlatir` türü ve `ortak_ayet` keşif yöntemi eklendi (henüz `anlatir` bağlantısı yok: Sebe 12 ve Enbiyâ 81 için ayet kartı yok).
 
 Veritabanı ve keşif (K-021..K-023): `ciktilar/nizam.db` (Tanzil tam metin + quran.ai önbelleği, çapraz denetim, kartlar, 28 kavram, bağlantılar, adaylar). İlk adaylar: `ortak_kavram` Larmor ~ manyetik rezonans için `ayni_kalip` öneriyor; `metin_benzerligi` yasalar arasında 7 aday ve mevcut iki `turetilir` bağlantısını yeniden buldu; alanlar arası kelime benzerliği işe yaramıyor (anlamsal yöntem gerekli). Kartların `kavramlar` alanı henüz boş.
 
-Bağlantılar (hepsi hakem onayı bekliyor): `baglantilar/yasalar.yaml` içinde iki `turetilir` (Larmor → Bloch, manyetik rezonans → Bloch; `ekip_yorumu`); `baglantilar/pilot-mr.yaml` içinde iki `ornekler` (Larmor → itaat sırrı, Larmor → Mülk 3-4; `ekip_yorumu`) ve metnin kendisinin kurduğu ilk bağlantı: itaat sırrı → suyun donarken genleşmesi (`temsil_olarak_kullanir`, `kaynak_metin`).
+Bağlantılar (hepsi hakem onayı bekliyor): `baglantilar/yasalar.yaml` içinde iki `turetilir` (Larmor → Bloch, manyetik rezonans → Bloch; `ekip_yorumu`); `baglantilar/pilot-mr.yaml` içinde iki `ornekler` (Larmor → itaat sırrı, Larmor → Mülk 3-4; `ekip_yorumu`) ve metnin kendisinin kurduğu ilk bağlantı: itaat sırrı → suyun donarken genleşmesi (`temsil_olarak_kullanir`, `kaynak_metin`); `baglantilar/kopruler.yaml` içinde 16 köprü (8 `kaynak_metin`: kudret sırları → Lokmân 28, câzibe kanunu → Yâsîn 38 ve kütle çekimi, Kâf 6, Tekvîr 15-19, Rahmân 7-9, Mülk 3-4 tefsirleri; 8 `ekip_yorumu`).
 
 Pilotu tamamlamak için:
 
@@ -189,7 +189,7 @@ Pilotu tamamlamak için:
 
 - **Veri:** sunnah.com API anahtarı (kullanıcı ister), ayrı `hadis` kart türü (şema kararı), QAC dosyasının sunucuya konması, anlamsal keşif yöntemi (sunucuda), slaytların veritabanından okuması.
 
-**Sistem incelemesi (2026-12-08, K-037):** bulgular, öneriler ve karar bekleyen yedi konu `notlar/sistem-incelemesi.md` içinde (tefsir eserleri, `kapsar` türü, ikinci göz kuralı, Risale'de yer bilgisi, iş takibi, Manevi kart sayfaları, hakemler). Başlıca açık: Maddi ile Manevi arasında köprü kavram yok; bağlantı önerileri `notlar/baglanti-onerileri.md` içinde (kabul edilenler için yeni ayet, Risale ve yasa kartları gerekiyor).
+**Sistem incelemesi (2026-12-08, K-037):** bulgular, öneriler ve karar bekleyen yedi konu `notlar/sistem-incelemesi.md` içinde (tefsir eserleri, `kapsar` türü, ikinci göz kuralı, Risale'de yer bilgisi, iş takibi, Manevi kart sayfaları, hakemler). Başlıca açık: Maddi ile Manevi arasında köprü kavram yok; bağlantı önerileri `notlar/baglanti-onerileri.md` içinde; A ve B eklendi (`baglantilar/kopruler.yaml`), C (yeni yasa kartları: kaldıraç, yansıma, aerodinamik kaldırma, genetik kod) ve D (yasa-yasa, öğrenci) bekliyor.
 
 Sonraki fazlar: sistematik derleme (dört alan paralel), bağlantıların iki hakemle doğrulanması ve hakemler arası uyumun ölçülmesi (Cohen's kappa), üç katmanlı slaytlar (bilim / temsil / mana), web atlası, yayınlar.
 
@@ -201,4 +201,4 @@ Sonraki fazlar: sistematik derleme (dört alan paralel), bağlantıların iki ha
 - `notlar/ayet-derlemesi.md`: ayet taramasının yöntemi, sayıları, alma/dışlama kuralı
 - `notlar/mimari.md`: veri mimarisi, veritabanı tabloları, korpuslar ve lisanslar, keşif döngüsü, açık sorular
 - `notlar/sistem-incelemesi.md`: sistem incelemesi, öneriler, karar bekleyenler (K-037)
-- `notlar/baglanti-onerileri.md`: dört alan arası bağlantı önerileri (Risale'nin kendi kurduğu köprüler: Lokmân 28, câzibe kanunu, Kâf 6, Tekvîr 15-16, Rahmân 7-9); henüz eklenmedi, ekip kararı bekliyor
+- `notlar/baglanti-onerileri.md`: dört alan arası bağlantı önerileri (Risale'nin kendi kurduğu köprüler: Lokmân 28, câzibe kanunu, Kâf 6, Tekvîr 15-16, Rahmân 7-9); A ve B eklendi, C ve D bekliyor

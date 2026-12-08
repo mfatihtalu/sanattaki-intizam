@@ -1,0 +1,100 @@
+id: risale.kainattaki-mizan
+tur: risale
+
+ad:
+  tr: Kâinattaki mîzan
+  en: The balance in the cosmos
+
+oz:
+  tr: >-
+    Hücreden yıldıza, doğumdan ölüme, ışıktan karanlığa kadar her şey öyle hassas bir mîzan ve
+    ince bir ölçüyle tartılır ki hiçbir yerde gerçek bir isrâf ve abes görülmez, her şeyde
+    mükemmel bir intizam ve mevzûniyet görülür.
+  en: >-
+    From the cell to the stars, from birth to death, from light to darkness, everything is weighed
+    with such a sensitive balance and fine measure that nowhere is there real waste or futility,
+    and in everything perfect order and proportion are seen.
+
+kategori: kainat_kanunu
+
+# Metinden birebir (Risale-i Nur eklentisi, e-Risale); kimliği yer.metin_id'de.
+orijinal_ifade: >-
+  İşte, cesed‑i hayvanînin hüceyrâtından ve kandaki küreyvât-ı hamrâ ve beyzâdan ve zerrâtın
+  tahavvülâtından ve cihâzât-ı bedeniyenin tenâsübünden tut, tâ denizlerin vâridât ve
+  masârifine, tâ zemin altındaki çeşmelerin gelir ve sarfiyatlarına, tâ hayvanat ve nebâtâtın
+  tevellüdât ve vefiyâtlarına, tâ güz ve baharın tahribât ve tamiratlarına, tâ unsurların ve
+  yıldızların hidemât ve harekâtlarına, tâ mevt ve hayatın, ziyâ ve zulmetin ve harâret ve
+  bürûdetin değişmelerine ve döğüşmelerine ve çarpışmalarına kadar, o derece hassas bir mîzan
+  ile ve o kadar ince bir ölçü ile tanzim edilir ve tartılır ki, akl-ı beşer hiçbir yerde
+  hakîki olarak hiçbir isrâf, hiçbir abes görmediği gibi; hikmet-i insaniye dahi, herşeyde en
+  mükemmel bir intizam, en güzel bir mevzûniyet görüyor ve gösteriyor.
+
+# Veçheler (K-032): mîzanın tarttığı şeyler, metindeki sırayla (hücreden yıldızlara); her 'metin' birebir.
+vecheler:
+  - id: hucre
+    ad: "hüceyrât"
+    metin: "cesed‑i hayvanînin hüceyrâtından"
+  - id: kureyvat
+    ad: "küreyvât-ı hamrâ ve beyzâ"
+    metin: "kandaki küreyvât-ı hamrâ ve beyzâdan"
+  - id: zerrat
+    ad: "zerrâtın tahavvülâtı"
+    metin: "zerrâtın tahavvülâtından"
+  - id: cihazat
+    ad: "cihâzât-ı bedeniyenin tenâsübü"
+    metin: "cihâzât-ı bedeniyenin tenâsübünden"
+  - id: deniz
+    ad: "denizlerin vâridât ve masârifi"
+    metin: "denizlerin vâridât ve masârifine"
+  - id: cesme
+    ad: "çeşmelerin gelir ve sarfiyatı"
+    metin: "zemin altındaki çeşmelerin gelir ve sarfiyatlarına"
+  - id: tevellud
+    ad: "tevellüdât ve vefiyât"
+    metin: "hayvanat ve nebâtâtın tevellüdât ve vefiyâtlarına"
+  - id: mevsim
+    ad: "güz ve baharın tahribât ve tamiratı"
+    metin: "güz ve baharın tahribât ve tamiratlarına"
+  - id: yildiz
+    ad: "unsurların ve yıldızların hidemât ve harekâtı"
+    metin: "unsurların ve yıldızların hidemât ve harekâtlarına"
+  - id: zitlar
+    ad: "mevt ve hayat, ziyâ ve zulmet, harâret ve bürûdet"
+    metin: "mevt ve hayatın, ziyâ ve zulmetin ve harâret ve bürûdetin değişmelerine ve döğüşmelerine ve çarpışmalarına"
+
+yer:
+  eser: Lem'alar
+  bolum: Otuzuncu Lem'a › Otuzuncu Lem'anın İkinci Nüktesi
+  sayfa: null
+  baski: e-Risale dijital metni (Risale-i Nur eklentisi)
+  metin_id: lemalar/30/nukte-02/c013
+
+temsil:
+  aciklama: >-
+    “Ve bilhassa, seyyârâttan olan gemimiz, yani küre-i arz, bir senede yirmi dört bin senelik
+    bir dâirede gezer, seyahat eder. Ve o hàrika sür'atiyle beraber, zeminin yüzünde dizilmiş,
+    istif edilmiş eşyayı dağıtmıyor, sarsmıyor, fezâya fırlatmıyor. Eğer sür'ati bir parça
+    tezyîd veya tenkìs edilseydi, sekenesini havaya fırlatıp fezâda dağıtacaktı.”
+  dayanak: kaynak_metin
+  metin_id: lemalar/30/nukte-02/c017..c019
+
+hakikat:
+  aciklama: >-
+    “Ve ism‑i Adl’in cilve-i a'zamından gelen kâinâttaki adâlet-i tâmme, umum eşyanın
+    muvâzenelerini idare ediyor.”
+  dayanak: kaynak_metin
+  metin_id: lemalar/30/nukte-02/c031
+
+kavramlar: []
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-08'
+
+dogrulama_notlari:
+  - Veçheler, mîzanın kapsadığı alanların metindeki sırasıdır (ekip okuması; metin numaralamıyor).
+  - >-
+    Nükte Hicr 21 ile açılır ve Rahmân 7-9'u anar (c033); Hicr 21'in kartı yok.
+  - Sayfa numarası basılı bir baskıyla eşleştirilecek (yer.sayfa boş).
