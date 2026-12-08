@@ -1,0 +1,61 @@
+id: mucize.sifa-mucizeleri
+tur: mucize
+
+ad:
+  tr: 'Şifa mucizeleri'
+  en: 'The miracles of healing'
+
+oz:
+  tr: 'Hastalar ve yaralılar onun eli ve nefesiyle şifa buldu.'
+  en: 'The sick and the wounded were healed by his hand and breath.'
+
+peygamber: Hz. Muhammed (asm)
+
+risale_yeri:
+  eser: 19_mektup
+  bolum: 'Mu''cizât-ı Ahmediye › Onüçüncü İşâret'
+  sayfa: null
+  baski: e-Risale dijital metni (Risale-i Nur eklentisi)
+  metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-13/c001..c003
+
+ufuk:
+  alan: 'Tıp ve yenileyici tıp'
+  aciklama: 'Ekip önerisi; kopan uzvu yerine bağlama, görmeyi geri kazandırma.'
+  dayanak: ekip_yorumu
+  alinti: null
+  metin_id: null
+
+vecheler:
+  - id: uzuvlarin-yerine-gelmesi
+    ad: 'Uzuvların yerine gelmesi'
+    oz:
+      tr: 'Çıkan göz, kopan el, yarılan omuz ve kırık ayak yerine gelip iyileşti.'
+      en: 'An eye that had fallen out, a severed hand, a split shoulder and a broken leg were restored.'
+    yerler:
+      - {bolum: 'Birinci Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-13/misal-01/c001..c015}
+      - {bolum: 'Dördüncü Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-13/misal-04/c001..c024}
+      - {bolum: 'Beşinci Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-13/misal-05/c001..c002}
+  - id: hastaliklarin-iyilesmesi
+    ad: 'Hastalıkların iyileşmesi'
+    oz:
+      tr: 'Ağrıyan göz, kör göz, ur ve dili tutuk çocuk şifa buldu.'
+      en: 'Aching eyes, a blind man''s sight, a growth and a child who could not speak were healed.'
+    yerler:
+      - {bolum: 'İkinci Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-13/misal-02/c001..c005}
+      - {bolum: 'Üçüncü Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-13/misal-03/c001..c003}
+      - {bolum: 'Altıncı Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-13/misal-06/c001..c004}
+      - {bolum: 'Yedinci Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-13/misal-07/c001..c003}
+      - {bolum: 'Sekizinci Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-13/misal-08/c001..c032}
+
+kavramlar: []
+kaynaklar: [nursi_kulliyat, erisale]
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-08'
+dogrulama_notlari:
+  - >-
+    Teknoloji ufku ekip önerisidir; gözden geçirilecek.
+  - >-
+    Veçhelere bölüş ekip okumasıdır (K-038, K-039).
+  - >-
+    Sayfa numarası basılı bir baskıyla eşleştirilecek.

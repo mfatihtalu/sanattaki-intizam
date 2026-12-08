@@ -1,0 +1,67 @@
+id: mucize.irhasat
+tur: mucize
+
+ad:
+  tr: 'İrhâsât'
+  en: 'Signs before the prophethood'
+
+oz:
+  tr: 'Peygamberliğinden önce de onu haber veren ve gösteren hârikalar oldu.'
+  en: 'Before his prophethood, too, wonders announced and pointed to him.'
+
+peygamber: Hz. Muhammed (asm)
+
+risale_yeri:
+  eser: 19_mektup
+  bolum: 'Mu''cizât-ı Ahmediye › Onaltıncı İşâret'
+  sayfa: null
+  baski: e-Risale dijital metni (Risale-i Nur eklentisi)
+  metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-16/c001..c002
+
+ufuk:
+  alan: 'Tarihî kayıt ve metin karşılaştırma'
+  aciklama: 'Ekip önerisi; eski kitapları ve kayıtları karşılaştırıp iz sürme.'
+  dayanak: ekip_yorumu
+  alinti: null
+  metin_id: null
+
+vecheler:
+  - id: onceki-kitaplarin-haberi
+    ad: 'Önceki kitapların haberi'
+    oz:
+      tr: 'Tevrat, İncil ve Zebûr onun geleceğini haber verdi.'
+      en: 'The Torah, the Gospel and the Psalms foretold his coming.'
+    yerler:
+      - {bolum: 'Birinci Kısım', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-16/kisim-01/c001..c007}
+      - {bolum: 'Birinci Kısım', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-16/kisim-01/huccet-01/c001..c008}
+      - {bolum: 'Birinci Kısım', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-16/kisim-01/huccet-02/c001..c033}
+      - {bolum: 'Birinci Kısım', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-16/kisim-01/huccet-03/c001..c100}
+  - id: kahin-ve-ariflerin-haberi
+    ad: 'Kâhin ve âriflerin haberi'
+    oz:
+      tr: 'Fetret devrinde kâhinler ve ârifler onun geleceğini söyledi.'
+      en: 'In the interval before him, soothsayers and sages announced his coming.'
+    yerler:
+      - {bolum: 'İkinci Kısım', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-16/kisim-02/c001..c072}
+  - id: dogumundaki-harikalar
+    ad: 'Doğumundaki hârikalar'
+    oz:
+      tr: 'Doğduğu gece nur göründü, putlar düştü, Kisrâ''nın sarayı çatladı, Mecûsî ateşi söndü.'
+      en: 'On the night of his birth a light shone, idols fell, Chosroes'' palace cracked and the Magian fire went out.'
+    yerler:
+      - {bolum: 'Üçüncü Kısım', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-16/kisim-03/c001..c045}
+
+kavramlar: [kitap-ve-yazi]
+kaynaklar: [nursi_kulliyat, erisale]
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-08'
+dogrulama_notlari:
+  - >-
+    Teknoloji ufku ekip önerisidir; gözden geçirilecek.
+  - >-
+    Ufuk zayıf; ekip bu kart için ufku yeniden düşünmeli.
+  - >-
+    Veçhelere bölüş ekip okumasıdır (K-038, K-039).
+  - >-
+    Sayfa numarası basılı bir baskıyla eşleştirilecek.

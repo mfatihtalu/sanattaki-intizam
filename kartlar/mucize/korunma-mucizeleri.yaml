@@ -1,0 +1,60 @@
+id: mucize.korunma-mucizeleri
+tur: mucize
+
+ad:
+  tr: 'Korunma mucizeleri'
+  en: 'The miracles of protection'
+
+oz:
+  tr: 'Allah onu korudu: kastedenler onu göremedi, eli havada kaldı, kılıcı düştü.'
+  en: 'God protected him: those who plotted could not see him, their hands froze, their swords fell.'
+
+peygamber: Hz. Muhammed (asm)
+
+risale_yeri:
+  eser: 19_mektup
+  bolum: 'Mu''cizât-ı Ahmediye › Onbeşinci İşâret › Üçüncü Şûbe'
+  sayfa: null
+  baski: e-Risale dijital metni (Risale-i Nur eklentisi)
+  metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-15/sube-03/c001..c003
+
+ufuk:
+  alan: 'Güvenlik ve gizleme'
+  aciklama: 'Ekip önerisi; tehdidi etkisiz kılan ve görünmez kılan koruma.'
+  dayanak: ekip_yorumu
+  alinti: null
+  metin_id: null
+
+vecheler:
+  - id: gorunmez-olmasi
+    ad: 'Görünmez olması'
+    oz:
+      tr: 'Evini kuşatanların arasından görünmeden çıktı; taşla gelen onu göremedi.'
+      en: 'He walked unseen through those besieging his house; the man with the stone could not see him.'
+    yerler:
+      - {bolum: 'Birinci Hâdise', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-15/sube-03/hadise-01/c001..c007}
+      - {bolum: 'Dördüncü Hâdise', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-15/sube-03/hadise-04/c001..c018}
+  - id: kastin-bosa-cikmasi
+    ad: 'Kastın boşa çıkması'
+    oz:
+      tr: 'Takipçinin atı yere saplandı, kılıçlar elden düştü, atılan taş boşa gitti.'
+      en: 'A pursuer''s horse sank into the ground, swords fell from hands, a dropped stone missed.'
+    yerler:
+      - {bolum: 'İkinci Hâdise', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-15/sube-03/hadise-02/c001..c016}
+      - {bolum: 'Üçüncü Hâdise', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-15/sube-03/hadise-03/c001..c012}
+      - {bolum: 'Beşinci Hâdise', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-15/sube-03/hadise-05/c001..c006}
+      - {bolum: 'Altıncı Hâdise', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-15/sube-03/hadise-06/c001..c012}
+      - {bolum: 'Yedinci Hâdise', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-15/sube-03/hadise-07/c001..c013}
+
+kavramlar: []
+kaynaklar: [nursi_kulliyat, erisale]
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-08'
+dogrulama_notlari:
+  - >-
+    Teknoloji ufku ekip önerisidir; gözden geçirilecek.
+  - >-
+    Veçhelere bölüş ekip okumasıdır (K-038, K-039).
+  - >-
+    Sayfa numarası basılı bir baskıyla eşleştirilecek.

@@ -1,0 +1,65 @@
+id: mucize.hayvan-mucizeleri
+tur: mucize
+
+ad:
+  tr: 'Hayvan mucizeleri'
+  en: 'The miracles of animals'
+
+oz:
+  tr: 'Hayvanlar onu tanıdı: korudu, konuştu, secde etti.'
+  en: 'Animals knew him: they protected him, spoke and bowed.'
+
+peygamber: Hz. Muhammed (asm)
+
+risale_yeri:
+  eser: 19_mektup
+  bolum: 'Mu''cizât-ı Ahmediye › Onbeşinci İşâret › Birinci Şûbe'
+  sayfa: null
+  baski: e-Risale dijital metni (Risale-i Nur eklentisi)
+  metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-15/sube-01/c001..c003
+
+ufuk:
+  alan: 'Hayvan davranışı ve iletişimi'
+  aciklama: 'Ekip önerisi; hayvanlarla anlaşma ve onlarla birlikte çalışma.'
+  dayanak: ekip_yorumu
+  alinti: null
+  metin_id: null
+
+vecheler:
+  - id: korumasi
+    ad: 'Koruması ve yol göstermesi'
+    oz:
+      tr: 'Güvercin ve örümcek mağarayı korudu, arslan hizmetkârına yol gösterdi.'
+      en: 'Doves and a spider guarded the cave; a lion showed his servant the way.'
+    yerler:
+      - {bolum: 'Birinci Hâdise', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-15/sube-01/hadise-01/c001..c011}
+      - {bolum: 'Beşinci Hâdise', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-15/sube-01/hadise-05/c001..c005}
+  - id: konusmasi
+    ad: 'Konuşması ve secdesi'
+    oz:
+      tr: 'Kurt konuştu, deve secde edip konuştu, keler şehâdet etti.'
+      en: 'A wolf spoke, a camel bowed and spoke, a lizard bore witness.'
+    yerler:
+      - {bolum: 'İkinci Hâdise', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-15/sube-01/hadise-02/c001..c017}
+      - {bolum: 'Üçüncü Hâdise', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-15/sube-01/hadise-03/c001..c012}
+      - {bolum: 'Beşinci Hâdise', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-15/sube-01/hadise-05/c006..c017}
+  - id: atin-hizlanmasi
+    ad: 'Atın hızlanması'
+    oz:
+      tr: 'Bindiği yavaş at, o geceden sonra hiçbir atın yetişemediği bir at oldu.'
+      en: 'The slow horse he rode became, from that night, a horse none could match.'
+    yerler:
+      - {bolum: 'Dördüncü Hâdise', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-15/sube-01/hadise-04/c001..c012}
+
+kavramlar: [canlilar]
+kaynaklar: [nursi_kulliyat, erisale]
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-08'
+dogrulama_notlari:
+  - >-
+    Teknoloji ufku ekip önerisidir; gözden geçirilecek.
+  - >-
+    Veçhelere bölüş ekip okumasıdır (K-038, K-039).
+  - >-
+    Sayfa numarası basılı bir baskıyla eşleştirilecek.

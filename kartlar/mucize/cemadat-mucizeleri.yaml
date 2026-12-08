@@ -1,0 +1,70 @@
+id: mucize.cemadat-mucizeleri
+tur: mucize
+
+ad:
+  tr: 'Taş ve dağ mucizeleri'
+  en: 'The miracles of stones and mountains'
+
+oz:
+  tr: 'Taşlar, dağlar ve cansızlar onu tanıdı: tesbih etti, selâm verdi, emrine uydu.'
+  en: 'Stones, mountains and lifeless things knew him: they glorified God, greeted him and obeyed.'
+
+peygamber: Hz. Muhammed (asm)
+
+risale_yeri:
+  eser: 19_mektup
+  bolum: 'Mu''cizât-ı Ahmediye › Onbirinci ve Onikinci İşâret'
+  sayfa: null
+  baski: e-Risale dijital metni (Risale-i Nur eklentisi)
+  metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-11/c001..c002
+
+ufuk:
+  alan: 'Akıllı malzemeler, akustik ve aydınlatma'
+  aciklama: 'Ekip önerisi; ses veren, komutla hareket eden ve ışık saçan madde.'
+  dayanak: ekip_yorumu
+  alinti: null
+  metin_id: null
+
+vecheler:
+  - id: konusmasi
+    ad: 'Konuşması ve selâmı'
+    oz:
+      tr: 'Yemek ve çakıl tesbih etti, taş ve dağ selâm verdi, duvarlar âmin dedi, zehirli et haber verdi.'
+      en: 'Food and pebbles glorified God, stones and hills greeted him, walls said amen, poisoned meat warned him.'
+    yerler:
+      - {bolum: 'Birinci Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-11/misal-01/c001}
+      - {bolum: 'İkinci Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-11/misal-02/c001..c007}
+      - {bolum: 'Üçüncü Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-11/misal-03/c001..c005}
+      - {bolum: 'Dördüncü Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-11/misal-04/c001..c003}
+      - {bolum: 'Sekizinci Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-11/misal-08/c001..c016}
+      - {bolum: 'Onikinci İşâret › İkinci Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-12/misal-02/c001..c016}
+  - id: emre-uymasi
+    ad: 'Emre uyması'
+    oz:
+      tr: 'Dağ ve minber titredi, putlar işaretiyle düştü, bir avuç toprak her düşmanın gözüne ulaştı.'
+      en: 'A mountain and the pulpit trembled, idols fell at his sign, a handful of dust reached every enemy eye.'
+    yerler:
+      - {bolum: 'Beşinci Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-11/misal-05/c001..c012}
+      - {bolum: 'Altıncı Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-11/misal-06/c001..c002}
+      - {bolum: 'Yedinci Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-11/misal-07/c001..c003}
+      - {bolum: 'Onikinci İşâret › Birinci Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-12/misal-01/c001..c008}
+  - id: degnegin-donusmesi
+    ad: 'Değneğin ışık ve kılıç olması'
+    oz:
+      tr: 'Verdiği değnek karanlıkta ışık saçtı, bir başkası kılıç oldu.'
+      en: 'A staff he gave shone in the dark; another became a sword.'
+    yerler:
+      - {bolum: 'Onikinci İşâret › Üçüncü Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-12/misal-03/c001..c026}
+
+kavramlar: []
+kaynaklar: [nursi_kulliyat, erisale]
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-08'
+dogrulama_notlari:
+  - >-
+    Teknoloji ufku ekip önerisidir; gözden geçirilecek.
+  - >-
+    Veçhelere bölüş ekip okumasıdır (K-038, K-039).
+  - >-
+    Sayfa numarası basılı bir baskıyla eşleştirilecek.

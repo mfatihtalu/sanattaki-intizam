@@ -380,3 +380,39 @@ def ayet_listesi(ayetler: list[tuple[int, int]]) -> str:
         i += 1
     return ", ".join(parcalar)
 
+
+
+_SIRA_SAYI = {ad: i for i, ad in enumerate(
+    ["Birinci", "İkinci", "Üçüncü", "Dördüncü", "Beşinci", "Altıncı", "Yedinci", "Sekizinci", "Dokuzuncu",
+     "Onuncu", "Onbirinci", "Onikinci", "Onüçüncü", "Ondördüncü", "Onbeşinci", "Onaltıncı", "Onyedinci",
+     "Onsekizinci", "Ondokuzuncu", "Yirminci"], 1)}
+
+
+def yer_ozeti(bolumler: list[str]) -> str:
+    """Veçhe yerlerini kısa yazar (K-039): 'Birinci Misâl, İkinci Misâl, Dördüncü Misâl' → 'Misâl 1–2, 4'.
+    Sıra sayısıyla biten bölüm adları ('… Misâl', '… Hâdise') ön ekine göre toplanır; ötekiler bir kez yazılır."""
+    gruplar: dict[str, list[int]] = {}
+    sira: list[str] = []
+    for b in dict.fromkeys(bolumler):
+        m = re.fullmatch(r"(.*?)(\S+) (Misâl|Hâdise)", b)
+        if m and m.group(2) in _SIRA_SAYI:
+            anahtar = f"{m.group(1)}{m.group(3)}"
+            if anahtar not in gruplar:
+                gruplar[anahtar] = []
+                sira.append(anahtar)
+            gruplar[anahtar].append(_SIRA_SAYI[m.group(2)])
+        else:
+            sira.append(b)
+    parca = []
+    for s in sira:
+        if s not in gruplar:
+            parca.append(s)
+            continue
+        say = sorted(set(gruplar[s]))
+        araliklar, bas = [], say[0]
+        for onceki, x in zip(say, say[1:] + [None]):
+            if x != onceki + 1:
+                araliklar.append(str(bas) if bas == onceki else f"{bas}–{onceki}")
+                bas = x
+        parca.append(f"{s} {', '.join(araliklar)}")
+    return ", ".join(parca)

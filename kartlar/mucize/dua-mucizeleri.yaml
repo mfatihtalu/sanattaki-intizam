@@ -1,0 +1,68 @@
+id: mucize.dua-mucizeleri
+tur: mucize
+
+ad:
+  tr: 'Duâ mucizeleri'
+  en: 'The miracles of prayer'
+
+oz:
+  tr: 'Duâsı ve bedduâsı hemen kabul oldu; duâ edip dokunduğu şey değişti.'
+  en: 'His prayers and curses were answered at once; what he prayed over and touched was changed.'
+
+peygamber: Hz. Muhammed (asm)
+
+risale_yeri:
+  eser: 19_mektup
+  bolum: 'Mu''cizât-ı Ahmediye › Ondördüncü İşâret'
+  sayfa: null
+  baski: e-Risale dijital metni (Risale-i Nur eklentisi)
+  metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-14/c001..c003
+
+ufuk:
+  alan: 'İklim, su arıtma ve hayvancılık'
+  aciklama: 'Ekip önerisi; yağmuru yönetme, suyu tatlılaştırma, verimi artırma.'
+  dayanak: ekip_yorumu
+  alinti: null
+  metin_id: null
+
+vecheler:
+  - id: yagmur-duasi
+    ad: 'Yağmur duâsı'
+    oz:
+      tr: 'Elini kaldırıp indirmeden yağmur yağdı.'
+      en: 'Rain fell before he lowered his raised hands.'
+    yerler:
+      - {bolum: 'Birinci Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-14/misal-01/c001..c013}
+  - id: dua-ve-bedduanin-kabulu
+    ad: 'Duâ ve bedduânın kabulü'
+    oz:
+      tr: 'Duâ ettikleri muradına erdi; bedduâsı da hemen tuttu.'
+      en: 'Those he prayed for attained their aims; his curses took effect at once.'
+    yerler:
+      - {bolum: 'İkinci Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-14/misal-02/c001..c002}
+      - {bolum: 'Üçüncü Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-14/misal-03/c001..c056}
+      - {bolum: 'Dördüncü Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-14/misal-04/c001..c017}
+      - {bolum: 'Beşinci Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-14/misal-05/c001..c022}
+  - id: dokunusla-degisenler
+    ad: 'Duâ ve dokunuşla değişenler'
+    oz:
+      tr: 'Sular tatlılaştı, kısır keçiler süt verdi, başını okşadıklarının saçı ağarmadı.'
+      en: 'Waters turned sweet, barren goats gave milk, the hair he stroked did not turn grey.'
+    yerler:
+      - {bolum: 'Altıncı Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-14/misal-06/c001..c024}
+      - {bolum: 'Yedinci Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-14/misal-07/c001..c017}
+      - {bolum: 'Sekizinci Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-14/misal-08/c001..c023}
+      - {bolum: 'Dokuzuncu Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-14/misal-09/c001..c031}
+
+kavramlar: []
+kaynaklar: [nursi_kulliyat, erisale]
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-08'
+dogrulama_notlari:
+  - >-
+    Teknoloji ufku ekip önerisidir; gözden geçirilecek.
+  - >-
+    Veçhelere bölüş ekip okumasıdır (K-038, K-039).
+  - >-
+    Sayfa numarası basılı bir baskıyla eşleştirilecek.

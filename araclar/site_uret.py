@@ -320,7 +320,7 @@ def kart_html(veri: Veri, d: dict) -> str:
         # Veçheler (K-038): çeşit, öz, Risale'deki yerler ve varsa kendi ufku
         vech = []
         for n, x in enumerate(v.get("vecheler") or [], 1):
-            yerler = ", ".join(y["bolum"] for y in x["yerler"])
+            yerler = ortak.yer_ozeti([y["bolum"] for y in x["yerler"]])
             xu = x.get("ufuk")
             vech.append(f'<li class="vech" id="{e(kid)}--{e(x["id"])}" value="{n}"><b>{e(x["ad"])}:</b> '
                         f'{e(" ".join(x["oz"]["tr"].split()))} <span class="ref">— {e(yerler)}</span>'

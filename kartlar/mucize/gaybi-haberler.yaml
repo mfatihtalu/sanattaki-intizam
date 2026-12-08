@@ -1,0 +1,81 @@
+id: mucize.gaybi-haberler
+tur: mucize
+
+ad:
+  tr: 'Gaybî haberler'
+  en: 'Reports of the unseen'
+
+oz:
+  tr: 'Gelecekte olacakları ve uzakta olanları haber verdi; dediği gibi çıktı.'
+  en: 'He foretold what was to come and told of what happened far away; it came true as he said.'
+
+peygamber: Hz. Muhammed (asm)
+
+risale_yeri:
+  eser: 19_mektup
+  bolum: 'Mu''cizât-ı Ahmediye › Dördüncü, Beşinci ve Altıncı Nükteli İşâret'
+  sayfa: null
+  baski: e-Risale dijital metni (Risale-i Nur eklentisi)
+  metin_id: mektubat/19/mucizat-i-ahmediye-asm/dorduncu-nukteli-isaret/c001..c003
+
+ufuk:
+  alan: 'Öngörü ve erken uyarı'
+  aciklama: 'Ekip önerisi; veriden geleceği ve uzaktakini okuyan sistemler.'
+  dayanak: ekip_yorumu
+  alinti: null
+  metin_id: null
+
+vecheler:
+  - id: kisilerin-akibeti
+    ad: 'Kişilerin âkıbeti'
+    oz:
+      tr: 'Hasan''ın sulhunu, Ali''nin savaşlarını, Osman''ın, Hüseyin''in ve Ammâr''ın şehâdetini haber verdi.'
+      en: 'He foretold Hasan''s peace, Ali''s battles and the martyrdom of Uthman, Husayn and Ammar.'
+    yerler:
+      - {bolum: 'Beşinci Nükteli İşâret', metin_id: mektubat/19/mucizat-i-ahmediye-asm/besinci-nukteli-isaret/c001..c018}
+      - {bolum: 'Beşinci Nükteli İşâret', metin_id: mektubat/19/mucizat-i-ahmediye-asm/besinci-nukteli-isaret/c064..c065}
+      - {bolum: 'Beşinci Nükteli İşâret', metin_id: mektubat/19/mucizat-i-ahmediye-asm/besinci-nukteli-isaret/c076..c080}
+      - {bolum: 'Beşinci Nükteli İşâret', metin_id: mektubat/19/mucizat-i-ahmediye-asm/besinci-nukteli-isaret/c086..c094}
+      - {bolum: 'Altıncı Nükteli İşâret', metin_id: mektubat/19/mucizat-i-ahmediye-asm/altinci-nukteli-isaret/c001..c008}
+      - {bolum: 'Altıncı Nükteli İşâret', metin_id: mektubat/19/mucizat-i-ahmediye-asm/altinci-nukteli-isaret/c044..c058}
+      - {bolum: 'Altıncı Nükteli İşâret', metin_id: mektubat/19/mucizat-i-ahmediye-asm/altinci-nukteli-isaret/c073..c075}
+      - {bolum: 'Altıncı Nükteli İşâret', metin_id: mektubat/19/mucizat-i-ahmediye-asm/altinci-nukteli-isaret/c099..c102}
+      - {bolum: 'Altıncı Nükteli İşâret', metin_id: mektubat/19/mucizat-i-ahmediye-asm/altinci-nukteli-isaret/c134..c137}
+  - id: fetihler-ve-devletler
+    ad: 'Fetihler ve devletler'
+    oz:
+      tr: 'Mekke''den İstanbul''a fetihleri, Kisrâ''nın yıkılışını, Emevî ve Abbâsîleri, ümmetin fırkalarını haber verdi.'
+      en: 'He foretold the conquests from Mecca to Constantinople, the fall of Chosroes, the Umayyads, the Abbasids and the sects.'
+    yerler:
+      - {bolum: 'Beşinci Nükteli İşâret', metin_id: mektubat/19/mucizat-i-ahmediye-asm/besinci-nukteli-isaret/c057..c063}
+      - {bolum: 'Beşinci Nükteli İşâret', metin_id: mektubat/19/mucizat-i-ahmediye-asm/besinci-nukteli-isaret/c066..c068}
+      - {bolum: 'Beşinci Nükteli İşâret', metin_id: mektubat/19/mucizat-i-ahmediye-asm/besinci-nukteli-isaret/c074..c075}
+      - {bolum: 'Beşinci Nükteli İşâret', metin_id: mektubat/19/mucizat-i-ahmediye-asm/besinci-nukteli-isaret/c081..c085}
+      - {bolum: 'Altıncı Nükteli İşâret', metin_id: mektubat/19/mucizat-i-ahmediye-asm/altinci-nukteli-isaret/c009..c023}
+      - {bolum: 'Altıncı Nükteli İşâret', metin_id: mektubat/19/mucizat-i-ahmediye-asm/altinci-nukteli-isaret/c059..c066}
+      - {bolum: 'Altıncı Nükteli İşâret', metin_id: mektubat/19/mucizat-i-ahmediye-asm/altinci-nukteli-isaret/c126..c133}
+  - id: gizliyi-bilmesi
+    ad: 'Gizliyi ve uzaktakini bilmesi'
+    oz:
+      tr: 'Mûte savaşını ve Necâşî''nin ölümünü uzaktan, gizli mektubu, sihri ve saklı parayı yerinde bildi.'
+      en: 'He described the battle of Mu''ta and the Negus''s death from afar, and knew a hidden letter, a spell and buried money.'
+    yerler:
+      - {bolum: 'Beşinci Nükteli İşâret', metin_id: mektubat/19/mucizat-i-ahmediye-asm/besinci-nukteli-isaret/c069..c073}
+      - {bolum: 'Beşinci Nükteli İşâret', metin_id: mektubat/19/mucizat-i-ahmediye-asm/besinci-nukteli-isaret/c090..c091}
+      - {bolum: 'Altıncı Nükteli İşâret', metin_id: mektubat/19/mucizat-i-ahmediye-asm/altinci-nukteli-isaret/c067..c072}
+      - {bolum: 'Altıncı Nükteli İşâret', metin_id: mektubat/19/mucizat-i-ahmediye-asm/altinci-nukteli-isaret/c076..c098}
+      - {bolum: 'Altıncı Nükteli İşâret', metin_id: mektubat/19/mucizat-i-ahmediye-asm/altinci-nukteli-isaret/c103..c106}
+      - {bolum: 'Altıncı Nükteli İşâret', metin_id: mektubat/19/mucizat-i-ahmediye-asm/altinci-nukteli-isaret/c122..c125}
+
+kavramlar: [bilgi]
+kaynaklar: [nursi_kulliyat, erisale]
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-08'
+dogrulama_notlari:
+  - >-
+    Teknoloji ufku ekip önerisidir; gözden geçirilecek.
+  - >-
+    Veçhelere bölüş ekip okumasıdır (K-038, K-039).
+  - >-
+    Sayfa numarası basılı bir baskıyla eşleştirilecek.

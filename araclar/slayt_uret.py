@@ -320,7 +320,7 @@ def slayt_mucize(kart: Kart, ctx) -> list[str]:
     # Veçheler (K-038): çeşidin adı ve Risale'deki yerleri slaytta, özü ve ufku konuşmacı notunda
     vecheler = v.get("vecheler") or []
     if vecheler:
-        s += [f"{n}. **{md(x['ad'])}** ({md(', '.join(y['bolum'] for y in x['yerler']))})"
+        s += [f"{n}. **{md(x['ad'])}** ({md(ortak.yer_ozeti([y['bolum'] for y in x['yerler']]))})"
               for n, x in enumerate(vecheler, 1)] + [""]
 
     ufuk = v["ufuk"]

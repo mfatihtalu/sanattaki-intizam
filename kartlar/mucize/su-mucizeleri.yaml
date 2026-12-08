@@ -1,0 +1,68 @@
+id: mucize.su-mucizeleri
+tur: mucize
+
+ad:
+  tr: 'Su mucizeleri'
+  en: 'The miracles of water'
+
+oz:
+  tr: 'Parmaklarından su aktı, az su bir orduya yetti, duâsıyla yağmur yağdı.'
+  en: 'Water flowed from his fingers, a little water sufficed an army, and rain fell at his prayer.'
+
+peygamber: Hz. Muhammed (asm)
+
+risale_yeri:
+  eser: 19_mektup
+  bolum: 'Mu''cizât-ı Ahmediye › Sekizinci İşâret'
+  sayfa: null
+  baski: e-Risale dijital metni (Risale-i Nur eklentisi)
+  metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-08/mukaddime/c001..c004
+
+ufuk:
+  alan: 'Su teknolojileri'
+  aciklama: 'Ekip önerisi; su bulma, çoğaltma ve yağmuru yönetme.'
+  dayanak: ekip_yorumu
+  alinti: null
+  metin_id: null
+
+vecheler:
+  - id: parmaklarindan-su-akmasi
+    ad: 'Parmaklarından su akması'
+    oz:
+      tr: 'Az suya elini koydu, parmaklarından çeşme gibi su aktı.'
+      en: 'He put his hand into a little water and it gushed from his fingers like a spring.'
+    yerler:
+      - {bolum: 'Birinci Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-08/misal-01/c001..c009}
+      - {bolum: 'İkinci Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-08/misal-02/c001..c011}
+      - {bolum: 'Üçüncü Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-08/misal-03/c001..c024}
+  - id: az-suyun-cogalmasi
+    ad: 'Az suyun çoğalması'
+    oz:
+      tr: 'Çeşme, kuyu ve kırba bir orduya yetecek kadar çoğaldı.'
+      en: 'A spring, a well and a waterskin swelled enough to serve an army.'
+    yerler:
+      - {bolum: 'Dördüncü Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-08/misal-04/c001..c008}
+      - {bolum: 'Beşinci Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-08/misal-05/c001..c008}
+      - {bolum: 'Altıncı Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-08/misal-06/c001..c010}
+      - {bolum: 'Yedinci Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-08/misal-07/c001..c013}
+  - id: yagmur-ve-pinar
+    ad: 'Yağmur ve pınar'
+    oz:
+      tr: 'Elini kaldırınca bulut toplanıp yağmur yağdı; ayağını vurduğu yerden su çıktı.'
+      en: 'When he raised his hand clouds gathered and rain fell; water sprang where he struck the ground.'
+    yerler:
+      - {bolum: 'Sekizinci Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-08/misal-08/c001..c006}
+      - {bolum: 'Dokuzuncu Misâl', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-08/misal-09/c001..c016}
+
+kavramlar: [su]
+kaynaklar: [nursi_kulliyat, erisale]
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-08'
+dogrulama_notlari:
+  - >-
+    Teknoloji ufku ekip önerisidir; gözden geçirilecek.
+  - >-
+    Veçhelere bölüş ekip okumasıdır (K-038, K-039).
+  - >-
+    Sayfa numarası basılı bir baskıyla eşleştirilecek.

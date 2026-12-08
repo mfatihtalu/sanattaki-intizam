@@ -58,7 +58,7 @@ class DogrulaTesti(unittest.TestCase):
         self.assertEqual(dogrula.dogrula().hatalar, [])
         def bozuk(k):
             yol = k / "kartlar/mucize/agac-mucizeleri.yaml"
-            t = yol.read_text(encoding="utf-8").replace("- id: yol-vermesi", "- id: konusmasi")
+            t = yol.read_text(encoding="utf-8").replace("- id: emre-uyup-hareket-etmesi", "- id: konusmasi")
             yol.write_text(t, encoding="utf-8")
         with gecici_depo(bozuk):
             hatalar = dogrula.dogrula().hatalar
@@ -66,12 +66,20 @@ class DogrulaTesti(unittest.TestCase):
         def yersiz(k):
             yol = k / "kartlar/mucize/agac-mucizeleri.yaml"
             t = yol.read_text(encoding="utf-8")
-            i = t.index("    yerler:\n      - bolum: Beşinci Misâl")
-            j = t.index("    ufuk:", i)
-            yol.write_text(t[:i] + "    yerler: []\n" + t[j:], encoding="utf-8")
+            i = t.index("    yerler:\n", t.index("- id: konusmasi"))
+            j = t.index("kavramlar:", i)
+            yol.write_text(t[:i] + "    yerler: []\n\n" + t[j:], encoding="utf-8")
         with gecici_depo(yersiz):
             hatalar = dogrula.dogrula().hatalar
         self.assertTrue(any("agac-mucizeleri" in h for h in hatalar), hatalar)
+
+    def test_yer_ozeti(self):
+        # K-039: veçhe yerleri kısa yazılır; sıra sayılı misal/hâdise toplanır, öteki bölümler bir kez geçer
+        import ortak
+        yerler = ["Birinci Misâl", "İkinci Misâl", "Üçüncü Misâl", "Beşinci Misâl",
+                  "Onikinci İşâret › İkinci Misâl", "Onuncu İşâret", "Onuncu İşâret", "Beşinci Hâdise", "Birinci Hâdise"]
+        self.assertEqual(ortak.yer_ozeti(yerler),
+                         "Misâl 1–3, 5, Onikinci İşâret › Misâl 2, Onuncu İşâret, Hâdise 1, 5")
 
     def test_tekrarlanan_kavram(self):
         ek = "\n  - id: rezonans\n    ad: {tr: Rezonans}\n    durum: taslak\n"
