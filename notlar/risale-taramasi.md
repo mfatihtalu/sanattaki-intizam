@@ -42,6 +42,7 @@ de kart olur. Bilim kanadı aynı toplamayı yasalar için yapar; iki düğüm b
 | Altıncı Söz | — (emânetin satışı; olgular yalnız örnek, K-051) | — (Tevbe 111: maddi dayanak yok, K-048) | — | — | değişip geçme, tohumun çürüyüp filizlenmesi, görme, tat alma | Tevbe 111 |
 | Yedinci Söz | — (iki tılsım, iki ilâç; olgular yalnız örnek, K-051) | — | — | — | değişip geçme, görüntünün yenilenmesi, baharda canlanma, açlık ve iştah | Bakara 117, Bakara 156; Âl-i İmrân 114, Lokmân 33 (Fihrist) |
 | Sekizinci Söz | `risale.birden-her-sey` (bir şeyden her şey, her şeyden bir şey; c161–c163) | — (Bakara 255, Âl-i İmrân 19: maddi dayanak yok, K-048) | — ("Ene inde zanni abdî bî": maddi dayanak yok, K-048) | — | gece ile gündüzün ardışması, ses (havanın dalgalarında kelimelerin temessülü) | Bakara 255, Âl-i İmrân 19, Hûd 56 |
+| Dokuzuncu Söz | `risale.kainat-saati` (gece-gündüz, yıl, insan ömrü ve dünyanın ömrü büyük saatin milleri; Dördüncü Nükte, Beşinci Nükte c028–c031) | Rûm 17-18 | — ("Sübhâne Rabbiye'l-azîm / a'lâ": maddi dayanak yok, K-048) | — | Güneş (ikindide batışa meyli), yıldızlar (misafirhanenin lambaları) | Fâtiha 5, Fâtiha 6, En'âm 76, Bakara 117, Bakara 32 |
 
 Not (K-051): "zevâl tazelenmedir" hakikati (Yedinci Söz'de aynaların ve sinema perdelerinin tazelenmesiyle) Risale'de
 tekrar ediyor; metin onu bir olgunun işleyişine dayandırdığı yere gelince kart açılır, bu yer de o karta eklenir.
@@ -53,4 +54,10 @@ besin → beden). Yeni olgular: topraktan bitkilerin bitmesi, canlıların sudan
 beşerâ", Hâlık, K-059 okuması), besinin bedene dönüşmesi (Cevşen'de olgunun işi anılmıyor). Gece ve gündüz yerinin ismi
 paragraftan okundu (c159); danışman gözden geçirecek.
 
-Sıradaki: Dokuzuncu Söz.
+Not (Dokuzuncu Söz): namazın mânâsı (Birinci, İkinci, Üçüncü ve Beşinci Nükte) maddi dayanağı olmadığı için kart
+olmadı (K-048); Dördüncü Nükte'deki saat hakikati kart oldu. Haşir hakikati ("şu gecenin sabahı ve şu kışın baharı" kadar
+kesin, nukte-04/c016; baharda haşir, nukte-05/c039) Onuncu Söz'de geniş anlatılıyor: kart orada açılınca bu iki yer o
+kartın yerlerine eklenecek. Yeni olgular: mevsimlerin dönmesi, insan ömrünün evreleri (Cevşen'de ikisinin de işi
+anılmıyor). Rûm 17-18'in Onuncu Söz Zeyli ve Dokuzuncu Şuâ'daki açılışları oralarda ayet kartına eklenecek.
+
+Sıradaki: Onuncu Söz.

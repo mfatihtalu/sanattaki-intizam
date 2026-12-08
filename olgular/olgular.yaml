@@ -29,6 +29,8 @@ olgular:
     tanim: Güneşin ışık ve ısı yayarak yeryüzünü aydınlatması.
     alan: [yer_uzay, optik_dalgalar]
     durum: taslak
+    yerler:
+      - {bolum: "Sözler › Dokuzuncu Söz › Beşinci Nükte", metin_id: sozler/9/nukte-05/c017, ozellik: "İkindi vakti koca Güneş'in batışa meyletmesi, insanın misafir ve her şeyin geçici olduğunu ilan eder.", esma: [{isimler: [allah], ifade: "niam-ı İlâhiye’nin", metin_id: sozler/9/nukte-05/c017}]}
     cevsen:
       - {isimler: [munevvir], bab: 67, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c154, ifade: "يَا مَنْ جَعَلَ الشَّمْسَ سِرَاجًا"}
       - {isimler: [halik], bab: 78, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c179, ifade: "يَا خَالِقَ الشَّمْسِ وَ الْقَمَرِ الْمُن۪يرِ"}
@@ -47,6 +49,8 @@ olgular:
     tanim: Yıldızların gökte belirli yerlerde ve kümelerde görünüp doğması ve batması.
     alan: [yer_uzay]
     durum: taslak
+    yerler:
+      - {bolum: "Sözler › Dokuzuncu Söz › Beşinci Nükte", metin_id: sozler/9/nukte-05/c037, ozellik: "Gizlenmiş güneşler ve uyanık yıldızlar birer nefer gibi emre musahhar, âlem misafirhanesinin lambalarıdır.", esma: [{isimler: [celil], ifade: "Zât-ı Zülcelâl’in", metin_id: sozler/9/nukte-05/c037}]}
     cevsen:   # isim danışmanın okuması (K-059)
       - {isimler: [bedi], bab: 83, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c190, ifade: "يَا مَنْ جَعَلَ فِى السَّمَٓاءِ بُرُوجًا"}
 
@@ -98,6 +102,12 @@ olgular:
     cevsen:
       - {isimler: [halik], bab: 61, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c140, ifade: "يَا مَنْ خَلَقَ الظُّلُمَاتِ وَ النُّورَ"}
       - {isimler: [rabb], bab: 27, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c062, ifade: "يَا رَبَّ النُّورِ وَ الظَّلَامِ"}
+
+  - id: mevsimler
+    ad: {tr: "Mevsimlerin dönmesi", en: "The turning of the seasons"}
+    tanim: Yıl içinde baharın, yazın, güzün ve kışın sırayla gelip gitmesi.
+    alan: [yer_uzay]
+    durum: taslak
 
   - id: yerkurenin-hareketi
     ad: {tr: "Yerkürenin hareketi", en: "The motion of the Earth"}
@@ -472,6 +482,12 @@ olgular:
     durum: taslak
     cevsen:
       - {isimler: [rahim], bab: 78, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c179, ifade: "يَا رَاحِمَ الشَّيْخِ الْكَب۪يرِ"}
+
+  - id: omrun-evreleri
+    ad: {tr: "İnsan ömrünün evreleri", en: "The stages of human life"}
+    tanim: İnsan ömrünün ana rahminde başlayıp gençlik ve yaşlılıktan geçerek ölümle sona eren evrelerden oluşması.
+    alan: [biyoloji]
+    durum: taslak
 
   - id: gorme
     ad: {tr: "Görme", en: "Sight"}
