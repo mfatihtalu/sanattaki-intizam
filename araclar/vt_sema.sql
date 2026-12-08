@@ -195,6 +195,12 @@ CREATE INDEX esma_atif_esma ON esma_atif(esma);
 CREATE INDEX esma_atif_olgu ON esma_atif(olgu);
 
 -- Risale'nin bir isme dayandırdığı fen (K-053; Yirminci Söz'ün İkinci Makamı, Otuzikinci Söz)
+-- Fen ile bilim alanı (K-061): Risale'nin adını andığı fen, karşılık geldiği bilim alanı (ekip okuması)
+CREATE TABLE fen_alan (
+    fen  TEXT NOT NULL,   -- fennin adı (esma_fen.fen ile aynı)
+    alan TEXT NOT NULL
+);
+
 CREATE TABLE esma_fen (
     esma     TEXT NOT NULL REFERENCES dugum(id),
     fen      TEXT NOT NULL,

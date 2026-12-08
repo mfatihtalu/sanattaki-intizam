@@ -206,6 +206,18 @@ class DogrulaTesti(unittest.TestCase):
         with gecici_depo(bilinmeyen):
             self.assertTrue(any("yokisim" in h for h in dogrula.dogrula().hatalar))
 
+    def test_fenler(self):
+        # K-061: fendeki isim sözlükte olmalı; alan bilim alanlarından biri olmalı
+        def esma(k, eski, yeni):
+            p = k / "esmalar/esmalar.yaml"
+            t = p.read_text(encoding="utf-8")
+            assert eski in t, eski
+            p.write_text(t.replace(eski, yeni, 1), encoding="utf-8")
+        with gecici_depo(lambda k: esma(k, "{isimler: [hakem], ifade:", "{isimler: [yokisim], ifade:")):
+            self.assertTrue(any("fen" in h and "yokisim" in h for h in dogrula.dogrula().hatalar))
+        with gecici_depo(lambda k: esma(k, "alanlar: [kimya]", "alanlar: [simya]")):
+            self.assertTrue(any("simya" in h for h in dogrula.dogrula().hatalar))
+
     def test_hadis_karti_ve_risale_tefsiri(self):
         # K-046: hadis kartı şemaya uyar (sunnah kimliği biçimi); K-044: incelemeden önce Risale tefsir notu
         def bozuk_hadis(k):
@@ -338,6 +350,10 @@ class VeritabaniTesti(unittest.TestCase):
             cevsenli = sum(1 for _, v in ortak.esma_dosyalarini_yukle()[0] for x in v["esmalar"] if x.get("cevsen"))
             self.assertEqual(q("SELECT COUNT(*) FROM esma_cevsen WHERE olgu IS NULL"), [(cevsenli,)])
             self.assertEqual(q("SELECT COUNT(*) FROM esma_cevsen WHERE olgu IS NOT NULL AND olgu NOT IN (SELECT id FROM dugum)"), [(0,)])
+            # K-061: fen yerleri isimlere, fenler bilim alanlarına
+            self.assertGreater(q("SELECT COUNT(*) FROM esma_fen")[0][0], 0)
+            self.assertEqual(q("SELECT COUNT(*) FROM esma_fen WHERE esma NOT IN (SELECT id FROM dugum)"), [(0,)])
+            self.assertGreater(q("SELECT COUNT(*) FROM fen_alan")[0][0], 0)
             # Olgular (K-049): sözlükteki her olgu bir düğüm; atıflar dugum_olgu'da
             r = dogrula.dogrula()
             self.assertEqual(q("SELECT COUNT(*) FROM dugum WHERE tur = 'olgu'"), [(len(r.olgular),)])

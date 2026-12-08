@@ -302,4 +302,15 @@ Danışman (ilahiyat ve Risale hakemi, K-041) isim sözlüğündeki 45 ismin tam
 Gerekçe: Danışmanın onayı.
 Kim: danışman
 
+**K-061 · 2026-12-09 · Bilim alanları Risale'nin adını andığı fenlerle eşlendi**
+Olguların sekiz bilim alanı yalnız Risale'nin adını andığı fenlerle eşlendi. Fenler isim sözlüğünün sonundaki `fenler` bölümünde (`esmalar/esmalar.yaml`): her fen için metnin o fenni bir isme dayandırdığı ya da o fennin bir ismi tanıttırdığı yerler (isimler, birebir ifade, cümle kimliği; `cite` ile doğrulandı) ve karşılık geldiği bilim alanları. İsimlerdeki eski `fen` alanı buraya taşındı. Fen-isim bağı metnindir; fen-alan eşlemesi ekip okumasıdır.
+- Biyoloji → fenn-i tıb (Şâfî: Yirminci Söz, Otuzikinci Söz; Hakîm-i Zülcelâl: Onüçüncü Söz, Meyve'den Altıncı Mes'ele; Hakem: Otuzuncu Lem'a) ve fenn-i nebâtât ile fenn-i hayvanat (Vâhid, Ehad, Kadîr: Âyetü'l-Kübrâ).
+- Yer ve uzay → kozmoğrafya (Hakîm-i Zülcelâl: Otuzuncu Lem'a; Kadîr-i Zülcelâl ve Rubûbiyet: Otuzüçüncü Söz, Altıncı Pencere).
+- Mekanik ve mühendislik → fenn-i makine (Hakem: Otuzuncu Lem'a; "makine-i Rabbâniye": Onüçüncü Söz).
+- Kimya → fenn-i kimya (Hakem: Otuzuncu Lem'a).
+- Optik ve dalgalar, termodinamik, bilgi ve sinyal: Risale'de adı anılan bir fen bulunamadı; eşlenmedi.
+Hikmet (Hakîm) ve hendese (Adl, Mukaddir) fen olarak kayıtlı, sekiz alandan birine eşlenmedi. Yeni isim: Hakem (Cevşen'de fiille: "yâ men hakeme bi-tedbîrih", 81. bab; taslak). Veritabanında `fen_alan` tablosu; Maddi sayfasında "Bilim alanları ve Risale'nin fenleri" listesi, Esmâ sayfasında her ismin fenleri ve alanları.
+Gerekçe: Danışmanın isteği; isim → olgu → yasa → fen → isim halkasının Risale'deki dayanağı.
+Kim: danışman
+
 <!-- Yeni kayıtları buraya ekleyin -->

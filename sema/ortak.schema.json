@@ -267,6 +267,24 @@
         "ifade"
       ],
       "additionalProperties": false
+    },
+    "bilim_alani": {
+      "enum": [
+        "mekanik",
+        "termodinamik",
+        "istatistiksel_fizik",
+        "elektromanyetizma",
+        "optik_dalgalar",
+        "kuantum",
+        "gorelilik",
+        "kimya",
+        "biyoloji",
+        "yer_uzay",
+        "matematik",
+        "bilgi_sinyal",
+        "muhendislik"
+      ],
+      "description": "Bilim kanadının alanları (yasa etiketleriyle aynı)."
     }
   }
 }

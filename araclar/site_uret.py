@@ -70,6 +70,7 @@ class Veri:
         self.olgu_yer = [dict(r) for r in q("SELECT * FROM olgu_yer ORDER BY rowid")]   # kartsız yerler (K-051)
         self.esma_atif = [dict(r) for r in q("SELECT * FROM esma_atif ORDER BY rowid")]   # Esmâ (K-053)
         self.esma_fen = [dict(r) for r in q("SELECT * FROM esma_fen ORDER BY rowid")]
+        self.fen_alan = [dict(r) for r in q("SELECT * FROM fen_alan ORDER BY rowid")]   # K-061
         self.esma_cevsen = [dict(r) for r in q("SELECT * FROM esma_cevsen ORDER BY rowid")]   # Cevşen (K-054)
         self.aday = [dict(r) | {"kanit_v": json.loads(r["kanit"] or "{}"), "turler_v": json.loads(r["olasi_turler"] or "[]")}
                      for r in q("SELECT * FROM aday ORDER BY durum != 'bekliyor', skor DESC, kimlik")]
@@ -839,7 +840,12 @@ def esma_sayfasi(veri: Veri) -> str:
                     bolum = next((y["bolum"] for y in veri.olgu_yer if y["olgu"] == o and y["metin_id"] == a["yer_metin_id"]), a["yer_metin_id"])
                     yerler.append(f'{e(bolum)} <span class="soluk">“{e(a["ifade"])}”</span>')
             satir.append(f'<li><a href="olgular.html#{e(o)}">{e(veri.ad(o))}</a>: ' + "; ".join(dict.fromkeys(yerler)) + "</li>")
-        fen_html = "".join(f'<li><b>{e(f["fen"])}</b> <span class="soluk">“{e(f["ifade"])}”</span></li>' for f in fen[d["id"]])
+        fen_alanlari = defaultdict(list)
+        for x in veri.fen_alan:
+            fen_alanlari[x["fen"]].append(ETIKET.get(x["alan"], x["alan"]))
+        fen_html = "".join(f'<li><b>{e(f["fen"])}</b> <span class="soluk">“{e(f["ifade"])}”</span>'
+                           + (f' <span class="rozet">{e(", ".join(fen_alanlari[f["fen"]]))}</span>' if fen_alanlari[f["fen"]] else "")
+                           + "</li>" for f in fen[d["id"]])
         cv_satir = [f'<li><a href="olgular.html#{e(c["olgu"])}">{e(veri.ad(c["olgu"]))}</a>: <span class="ar-kisa" lang="ar">{e(c["ifade"])}</span>'
                     f' <span class="soluk">({c["bab"]}. bab)</span></li>'
                     for c in sorted(cevsen_olgu[d["id"]], key=lambda c: veri.ad(c["olgu"]).casefold())]
@@ -855,7 +861,7 @@ def esma_sayfasi(veri: Veri) -> str:
             f'<span class="rozet">{e(DURUM_ADI.get(d["durum"], d["durum"] or ""))}</span>'
             f'<a href="{DOSYA_URL}{e(d["dosya"])}">sözlük dosyası</a></div>'
             + cy_html + not_html
-            + (f'<p><b>Risale\'nin bu isme dayandırdığı fen:</b></p><ul class="kaynak">{fen_html}</ul>' if fen_html else "")
+            + (f'<p><b>Risale\'de bu ismi anan fen:</b></p><ul class="kaynak">{fen_html}</ul>' if fen_html else "")
             + (f'<p><b>Cevşen\'de olguyla birlikte:</b> {len(cv_satir)}</p><ul class="kaynak">{"".join(cv_satir)}</ul>' if cv_satir else "")
             + (f'<p><b>Metinlerde bağlamda anıldığı olgular:</b> {len(olgular)}</p><ul class="kaynak">{"".join(satir)}</ul>' if satir else "")
             + ("" if satir or cv_satir else '<p class="soluk">Henüz bir olguda anılmadı.</p>') + "</article>")
@@ -1068,8 +1074,23 @@ def bilim_dizini(veri: Veri) -> str:
         f'<p>{e(" ".join(d["v"]["oz"]["tr"].split()))}</p>'
         f'<p class="soluk">{e(", ".join(ETIKET.get(a, a) for a in (d["v"].get("etiketler") or {}).get("alan") or []))}'
         f'{" · ▶ canlı görsel" if canli_var(d) else ""}</p></a>' for d in kartlar)
+    # Bilim alanı → Risale'nin adını andığı fen → isimler (K-061)
+    fen_isim = defaultdict(list)
+    for x in veri.esma_fen:
+        if x["esma"] not in fen_isim[x["fen"]]:
+            fen_isim[x["fen"]].append(x["esma"])
+    alan_fen = defaultdict(list)
+    for x in veri.fen_alan:
+        alan_fen[x["alan"]].append(x["fen"])
+    olgu_alanlari = sorted({a for d in veri.olgular() for a in d["v"].get("alan") or []}, key=lambda a: ETIKET.get(a, a).casefold())
+    satirlar = "".join(
+        f'<li><b>{e(ETIKET.get(a, a))}</b>: ' + ("; ".join(
+            f'{e(fen)} (' + ", ".join(f'<a class="isim" href="../esma.html#{e(i)}">{e(veri.ad(i))}</a>' for i in fen_isim[fen]) + ")"
+            for fen in alan_fen[a]) if alan_fen[a] else '<span class="soluk">Risale\'de adı anılan bir fen yok</span>') + "</li>"
+        for a in olgu_alanlari)
+    fenler = f'<section class="fen-alan"><h2>Bilim alanları ve Risale\'nin fenleri</h2><ul class="kaynak">{satirlar}</ul></section>'
     govde = f"""<div class="bilim">{bilim_agaci(veri, None)}<article class="yasa">
-<div class="kutular">{kutular}</div></article></div>"""
+{fenler}<div class="kutular">{kutular}</div></article></div>"""
     return sayfa(veri, "maddi/index.html", "Maddi", govde, son_ek=AGAC_BETIK, kok="../")
 
 

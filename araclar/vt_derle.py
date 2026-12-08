@@ -239,11 +239,13 @@ def cizgeyi_yukle(db: sqlite3.Connection, rapor, c: cizge_mod.Cizge) -> None:
             x.get("durum"), None, ortak.goreli(rapor.esma_dosyasi[eid]), _json(x)))
         db.execute("INSERT INTO dugum_ara VALUES (?,?,?)",
                    (f"esma.{eid}", "esma", " ".join(filter(None, [x["ad"].get("tr"), x["ad"].get("en")]))))
-        db.executemany("INSERT INTO esma_fen VALUES (?,?,?,?)",
-                       [(f"esma.{eid}", f["ad"], f["ifade"], f["metin_id"]) for f in x.get("fen") or []])
         if x.get("cevsen"):   # Cevşen'deki yeri (K-054)
             y = x["cevsen"]
             db.execute("INSERT INTO esma_cevsen VALUES (?,?,?,?,?)", (f"esma.{eid}", None, y["bab"], y["metin_id"], y["ifade"]))
+    for f in c.fenler.values():   # Risale'nin fenleri ve isimleri (K-061)
+        db.executemany("INSERT INTO esma_fen VALUES (?,?,?,?)",
+                       [(f"esma.{i}", f["ad"]["tr"], y["ifade"], y["metin_id"]) for y in f["yerler"] for i in y["isimler"]])
+        db.executemany("INSERT INTO fen_alan VALUES (?,?)", [(f["ad"]["tr"], a) for a in f["alanlar"]])
 
     def esma_yaz(olgu: str, kart: str | None, vech: str | None, yer: str | None, atif: dict) -> None:
         for e in atif.get("esma") or []:

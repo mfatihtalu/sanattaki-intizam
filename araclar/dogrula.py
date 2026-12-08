@@ -92,7 +92,9 @@ class Rapor:
     kavram_dosyasi: dict = field(default_factory=dict)  # kimlik -> dosya yolu
     olgular: dict = field(default_factory=dict)  # kimlik -> olgu (olgular/*.yaml, K-049)
     olgu_dosyasi: dict = field(default_factory=dict)  # kimlik -> dosya yolu
-    esmalar: dict = field(default_factory=dict)  # kimlik -> isim (esmalar/*.yaml, K-053)
+    esmalar: dict = field(default_factory=dict)
+    fenler: dict = field(default_factory=dict)   # kimlik -> fen (esmalar/*.yaml 'fenler', K-061)
+    fen_dosyasi: dict = field(default_factory=dict)  # kimlik -> isim (esmalar/*.yaml, K-053)
     esma_dosyasi: dict = field(default_factory=dict)  # kimlik -> dosya yolu
     aday_kararlari: list = field(default_factory=list)  # adaylar/kararlar.yaml kayıtları
     meal: dict | None = None  # (sure, ayet) -> Diyanet meali (kaynaklar/meal-diyanet.yaml, K-025)
@@ -198,6 +200,17 @@ def esmalari_denetle(rapor: Rapor, registry) -> None:
             rapor.esma_dosyasi[x["id"]] = yol
             if x.get("cevsen"):
                 cevsen_yerini_denetle(rapor, f"{konum}: isim '{x['id']}'", x["cevsen"])
+        for f in icerik.get("fenler") or []:   # K-061
+            if f["id"] in rapor.fenler:
+                rapor.hata(f"{konum}: fen '{f['id']}' zaten tanımlı")
+                continue
+            rapor.fenler[f["id"]] = f
+            rapor.fen_dosyasi[f["id"]] = yol
+    for fid, f in rapor.fenler.items():
+        for y in f["yerler"]:
+            for isim in y["isimler"]:
+                if isim not in rapor.esmalar:
+                    rapor.hata(f"{goreli(rapor.fen_dosyasi[fid])}: fen '{fid}': isim '{isim}' Esmâ sözlüğünde yok")
 
 
 def cevsen_yerini_denetle(rapor: Rapor, konum: str, y: dict) -> None:
@@ -701,8 +714,9 @@ def dogrula() -> Rapor:
     anilan_isim |= {i for o in rapor.olgular.values() for y in o.get("yerler") or []
                     for e in y.get("esma") or [] for i in e.get("isimler") or []}
     anilan_isim |= {i for o in rapor.olgular.values() for c in o.get("cevsen") or [] for i in c["isimler"]}
+    anilan_isim |= {i for f in rapor.fenler.values() for y in f["yerler"] for i in y["isimler"]}
     for kid, x in rapor.esmalar.items():
-        if kid not in anilan_isim and not x.get("fen"):
+        if kid not in anilan_isim:
             rapor.uyari(f"{goreli(rapor.esma_dosyasi[kid])}: isim '{kid}' hiçbir olguda anılmıyor")
     baglantilari_denetle(rapor, registry, kimlikler)
     aday_kararlarini_denetle(rapor, registry, kimlikler)
@@ -748,6 +762,8 @@ def raporu_yazdir(rapor: Rapor) -> None:
     print(f"Esmâ         : {len(rapor.esmalar)}  (ismi yazılı atıf: {esmali}, 'isim bağlamda anılmıyor': {notlu}; "
           f"Cevşen yeri yazılı isim: {sum(1 for x in rapor.esmalar.values() if x.get('cevsen'))}, "
           f"Cevşen'de ismi yazılı olgu: {sum(1 for o in rapor.olgular.values() if o.get('cevsen'))})")
+    alanli = sorted({a for f in rapor.fenler.values() for a in f["alanlar"]})
+    print(f"Fenler       : {len(rapor.fenler)}  (bilim alanına eşlenen alan: {len(alanli)}: {', '.join(alanli)})")
     print(f"Aday kararı  : {len(rapor.aday_kararlari)}")
     print()
     if rapor.hatalar:
