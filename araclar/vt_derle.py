@@ -237,7 +237,7 @@ def cizgeyi_yukle(db: sqlite3.Connection, rapor, c: cizge_mod.Cizge) -> None:
         db.executemany("INSERT OR IGNORE INTO dugum_ayet VALUES (?,?,?,?)", [(kid, *x) for x in liste])
     for kid, refs in c.kart_hadis.items():
         db.executemany("INSERT OR IGNORE INTO dugum_hadis VALUES (?,?,?,?)",
-                       [(kid, *r.split(":", 1), "rivayet") for r in refs])
+                       [(kid, *r.split(":", 1), "kart") for r in refs])
     for ad, t in c.turler.items():
         db.execute("INSERT INTO baglanti_turu VALUES (?,?,?,?,?,?)", (
             ad, " ".join(str(t.get("aciklama", "")).split()), _json(t.get("kaynak_turleri", [])),

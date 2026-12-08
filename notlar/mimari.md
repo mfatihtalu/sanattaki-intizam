@@ -1,7 +1,7 @@
 # Veri mimarisi
 
 Kayıtlar: K-021 (mimari), K-022 (korpuslar), K-023 (kavram ve keşif katmanı), K-024 (hadis: sunnah.com),
-K-025 (meal: Diyanet), K-026 (ayet → mucize bağlantısı) · 2026-12-06/07 · danışman (Claude ile)
+K-025 (meal: Diyanet), K-026 (`anlatir` bağlantısı; K-047'den beri ayet → hadis) · 2026-12-06/07 · danışman (Claude ile)
 
 Bu not projenin verisinin nasıl düzenlendiğini anlatır: ne nerede durur, neyin kaynağı neresidir,
 yeni ilişkiler nasıl önerilir ve nasıl doğrulanır. Kartlar binlere, bağlantılar on binlere çıktığında
@@ -30,8 +30,8 @@ da aynı düzen geçerli kalacak biçimde kuruldu.
   │  aday (öneri) → inceleme → bağlantı   │   (sonra) anlamsal benzerlik, kök ortaklığı...
   └───────────────────▲───────────────────┘   kararlar: adaylar/kararlar.yaml
                       │
-  ┌──────────── Bilgi çizgesi ────────────┐   düğüm: kart (yasa, ayet, mucize, risale, ileride
-  │  düğüm · kenar · kavram · ayet bağı   │   hadis) ve kavram; kenar: türü belli bağlantı
+  ┌──────────── Bilgi çizgesi ────────────┐   düğüm: kart (yasa, ayet, hadis, risale) ve
+  │  düğüm · kenar · kavram · ayet bağı   │   kavram; kenar: türü belli bağlantı
   └───────────────────▲───────────────────┘   kartlar/, kavramlar/, baglantilar/
                       │
   ┌──────────────── Kaynak ───────────────┐   Kur'an: Tanzil (tam metin), quran.ai önbelleği, QAC
@@ -86,7 +86,7 @@ Her şeyin değişmeyen bir kimliği vardır; bağlantılar ve kararlar bu kimli
 | `capraz_denetim` | Aynı ayetin iki kaynakta karşılaştırması: Kur'an metni (quran.ai ↔ Tanzil, harf iskeleti) ve Diyanet meali (quran.ai ↔ Tanzil) |
 | `dugum`, `dugum_ara` | Kartlar ve kavramlar (tamamı JSON olarak) ve içeriklerinde tam metin arama |
 | `dugum_kavram` | Kartın kavram bağı ve nereden geldiği (`kart` veya `eslesme:yasa.kalip` gibi) |
-| `dugum_ayet` | Kartın andığı ayetler (ayet kartının kapsadığı, mucize kartının atıfları) |
+| `dugum_ayet` | Kartın andığı ayetler (ayet kartının kapsadığı, Risale ve hadis kartlarının atıfları) |
 | `kenar`, `baglanti_turu` | İncelenmiş bağlantılar ve türleri |
 | `aday`, `yontem_basarisi` | Keşif adayları ve yöntem başına isabet |
 | `iliski` | Bağlantılar, kavram bağları ve bekleyen adaylar tek görünümde |
@@ -149,7 +149,7 @@ Veritabanına bakmak için: Windows'ta **DB Browser for SQLite**, ya da `pip ins
 | Yöntem | Ne yapar | Durum |
 |---|---|---|
 | `ortak_kavram` | Aynı kavrama bağlı kartlar; nadir kavram ağır basar. İki yasa aynı kalıbı paylaşıyorsa `ayni_kalip` önerir | çalışıyor |
-| `ortak_ayet` | Aynı ayetleri anan kartlar; ayet kartı ile mucize kartının Kur'an atfı örtüşüyorsa `anlatir` önerir | çalışıyor |
+| `ortak_ayet` | Aynı ayetleri anan kartlar; ayet kartı ile hadis kartının Kur'an atfı örtüşüyorsa `anlatir` önerir | çalışıyor |
 | `metin_benzerligi` | Türkçe kart metinlerinde TF-IDF benzerliği (kaba gövdeleme) | çalışıyor; alan içinde işe yarıyor |
 | `anlamsal` | Çok dilli gömme modeliyle anlam benzerliği (Türkçe, Arapça, İngilizce) | sunucuda (Ollama), sırada |
 | `kok_ortakligi` | Ortak Arapça kök ve lemma (QAC) | QAC dosyası konunca |
@@ -190,7 +190,7 @@ ve aday sayfası slaytlarla birlikte yayınlanır.
 ## Kararlar ve açık sorular
 
 Kararlaştırıldı (2026-12-07): hadis kaynağı sunnah.com (K-024), Türkçe meal Diyanet (K-025),
-ayet → mucize bağlantı türü `anlatir` (K-026).
+ayet → hadis bağlantı türü `anlatir` (K-026; hedefi K-047'den beri hadis kartı).
 
 Açık:
 

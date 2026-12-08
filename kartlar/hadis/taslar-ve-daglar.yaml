@@ -1,29 +1,18 @@
-id: mucize.cemadat-mucizeleri
-tur: mucize
+id: hadis.taslar-ve-daglar
+tur: hadis
 
 ad:
-  tr: 'Taş ve dağ mucizeleri'
-  en: 'The miracles of stones and mountains'
+  tr: Taşlar ve dağlar
+  en: Stones and mountains
 
 oz:
   tr: 'Taşlar, dağlar ve cansızlar onu tanıdı: tesbih etti, selâm verdi, emrine uydu.'
   en: 'Stones, mountains and lifeless things knew him: they glorified God, greeted him and obeyed.'
 
-peygamber: Hz. Muhammed (asm)
-
 risale_yeri:
-  eser: 19_mektup
-  bolum: 'Mu''cizât-ı Ahmediye › Onbirinci ve Onikinci İşâret'
-  sayfa: null
-  baski: e-Risale dijital metni (Risale-i Nur eklentisi)
+  eser: Mektubat
+  bolum: 'Ondokuzuncu Mektûb › Mu''cizât-ı Ahmediye › Onbirinci ve Onikinci İşâret'
   metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-11/c001..c002
-
-ufuk:
-  alan: 'Akıllı malzemeler, akustik ve aydınlatma'
-  aciklama: 'Ekip önerisi; ses veren, komutla hareket eden ve ışık saçan madde.'
-  dayanak: ekip_yorumu
-  alinti: null
-  metin_id: null
 
 vecheler:
   - id: konusmasi
@@ -62,7 +51,5 @@ durum: taslak
 sorumlu: danisman
 son_guncelleme: '2026-12-08'
 dogrulama_notlari:
-  - >-
-    Teknoloji ufku ekip önerisidir; gözden geçirilecek.
   - >-
     Veçhelere bölüş ekip okumasıdır (K-038, K-039).

@@ -2,7 +2,7 @@
   "yaml.schemas": {
     "./sema/yasa.schema.json": "kartlar/yasa/*.yaml",
     "./sema/ayet.schema.json": "kartlar/ayet/*.yaml",
-    "./sema/mucize.schema.json": "kartlar/mucize/*.yaml",
+    "./sema/hadis.schema.json": "kartlar/hadis/*.yaml",
     "./sema/risale.schema.json": "kartlar/risale/*.yaml",
     "./sema/baglanti.schema.json": "baglantilar/*.yaml"
   },

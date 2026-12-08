@@ -9,8 +9,7 @@ Kullanım (API anahtarı gerekir; anahtar depoya yazılmaz):
 
 Windows PowerShell'de: $env:SUNNAH_API_KEY = "..." ; python araclar\\hadis_al.py
 
-Kartlar hadislere mucize kartının 'rivayetler' listesindeki 'sunnah' alanıyla bağlanır
-(ör. sunnah: bukhari:3583). Metin, bab ve dereceler API'den olduğu gibi yazılır; elle düzeltilmez.
+Kartlar hadislere hadis kartının 'sunnah' alanıyla bağlanır (ör. sunnah: bukhari:3583). Metin, bab ve dereceler API'den olduğu gibi yazılır; elle düzeltilmez.
 sunnah.com toplu kopyalamayı yasakladığı için depoya yalnız kartların andığı hadisler girer.
 """
 from __future__ import annotations

@@ -1,29 +1,18 @@
-id: mucize.su-mucizeleri
-tur: mucize
+id: hadis.su
+tur: hadis
 
 ad:
-  tr: 'Su mucizeleri'
-  en: 'The miracles of water'
+  tr: Su
+  en: Water
 
 oz:
   tr: 'Parmaklarından su aktı, az su bir orduya yetti, duâsıyla yağmur yağdı.'
   en: 'Water flowed from his fingers, a little water sufficed an army, and rain fell at his prayer.'
 
-peygamber: Hz. Muhammed (asm)
-
 risale_yeri:
-  eser: 19_mektup
-  bolum: 'Mu''cizât-ı Ahmediye › Sekizinci İşâret'
-  sayfa: null
-  baski: e-Risale dijital metni (Risale-i Nur eklentisi)
+  eser: Mektubat
+  bolum: 'Ondokuzuncu Mektûb › Mu''cizât-ı Ahmediye › Sekizinci İşâret'
   metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-08/mukaddime/c001..c004
-
-ufuk:
-  alan: 'Su teknolojileri'
-  aciklama: 'Ekip önerisi; su bulma, çoğaltma ve yağmuru yönetme.'
-  dayanak: ekip_yorumu
-  alinti: null
-  metin_id: null
 
 vecheler:
   - id: parmaklarindan-su-akmasi
@@ -60,7 +49,5 @@ durum: taslak
 sorumlu: danisman
 son_guncelleme: '2026-12-08'
 dogrulama_notlari:
-  - >-
-    Teknoloji ufku ekip önerisidir; gözden geçirilecek.
   - >-
     Veçhelere bölüş ekip okumasıdır (K-038, K-039).

@@ -1,29 +1,18 @@
-id: mucize.agac-mucizeleri
-tur: mucize
+id: hadis.agaclar
+tur: hadis
 
 ad:
-  tr: Ağaç mucizeleri
-  en: The miracles of the trees
+  tr: Ağaçlar
+  en: Trees
 
 oz:
   tr: Ağaçlar Resûl-i Ekrem'in emrini insanlar gibi dinledi; yerinden çıkıp geldi, konuştu, ayrılığına ağladı.
   en: Trees heeded the Noble Messenger's command as people do; they came, spoke and wept at his absence.
 
-peygamber: Hz. Muhammed (asm)
-
 risale_yeri:
-  eser: 19_mektup
-  bolum: Mu'cizât-ı Ahmediye › Dokuzuncu ve Onuncu İşâret
-  sayfa: null
-  baski: e-Risale dijital metni (Risale-i Nur eklentisi)
+  eser: Mektubat
+  bolum: Ondokuzuncu Mektûb › Mu'cizât-ı Ahmediye › Dokuzuncu ve Onuncu İşâret
   metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/c001..c007
-
-ufuk:
-  alan: Robotik, biyoalgılama, akıllı malzemeler
-  aciklama: Ekip önerisi; emirle hareket eden, birleşip ayrılan ve haber veren yapılar.
-  dayanak: ekip_yorumu
-  alinti: null
-  metin_id: null
 
 vecheler:
   - id: emre-uyup-hareket-etmesi
@@ -68,8 +57,6 @@ son_guncelleme: '2026-12-08'
 
 dogrulama_notlari:
   - >-
-    Teknoloji ufukları ekip önerisidir; gözden geçirilecek.
-  - >-
-    Veçhelere bölüş ekip okumasıdır: İşâret mucizeyi "ağaçların insanlar gibi emrini dinlemeleri ve
+    Veçhelere bölüş ekip okumasıdır: İşâret bu hâdiseleri "ağaçların insanlar gibi emrini dinlemeleri ve
     yerinden kalkıp yanına geldikleridir" diye tanımlar (isaret-09/c001); misaller çeşitlerine göre
     toplandı (K-038).

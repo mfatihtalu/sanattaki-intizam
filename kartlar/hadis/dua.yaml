@@ -1,29 +1,18 @@
-id: mucize.dua-mucizeleri
-tur: mucize
+id: hadis.dua
+tur: hadis
 
 ad:
-  tr: 'Duâ mucizeleri'
-  en: 'The miracles of prayer'
+  tr: Duâ
+  en: Prayer
 
 oz:
   tr: 'Duâsı ve bedduâsı hemen kabul oldu; duâ edip dokunduğu şey değişti.'
   en: 'His prayers and curses were answered at once; what he prayed over and touched was changed.'
 
-peygamber: Hz. Muhammed (asm)
-
 risale_yeri:
-  eser: 19_mektup
-  bolum: 'Mu''cizât-ı Ahmediye › Ondördüncü İşâret'
-  sayfa: null
-  baski: e-Risale dijital metni (Risale-i Nur eklentisi)
+  eser: Mektubat
+  bolum: 'Ondokuzuncu Mektûb › Mu''cizât-ı Ahmediye › Ondördüncü İşâret'
   metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-14/c001..c003
-
-ufuk:
-  alan: 'İklim, su arıtma ve hayvancılık'
-  aciklama: 'Ekip önerisi; yağmuru yönetme, suyu tatlılaştırma, verimi artırma.'
-  dayanak: ekip_yorumu
-  alinti: null
-  metin_id: null
 
 vecheler:
   - id: yagmur-duasi
@@ -60,7 +49,5 @@ durum: taslak
 sorumlu: danisman
 son_guncelleme: '2026-12-08'
 dogrulama_notlari:
-  - >-
-    Teknoloji ufku ekip önerisidir; gözden geçirilecek.
   - >-
     Veçhelere bölüş ekip okumasıdır (K-038, K-039).

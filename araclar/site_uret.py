@@ -2,7 +2,7 @@
 """Web sitesini üretir (K-028): ciktilar/ altında
 
     index.html        ana sayfa: proje, sayılar, bütün bölümlere bağlantılar
-    manevi.html      Kur'an, mucize ve Risale kartları (ayetler Arapça ve Diyanet mealiyle, vurgular aynı renkte)
+    manevi.html      Kur'an, hadis ve Risale kartları (ayetler Arapça ve Diyanet mealiyle, vurgular aynı renkte)
     maddi/            her bilimsel yasa için ayrı sayfa (canlı görsel, denklem, çalışma prensibi...) ve
                       solda alanlara göre ağaç; görseller gorseller/canli/<kart>.js → canli/ (K-030)
     harita.html       ilişki haritası: kartlar, kavramlar, bağlantılar ve keşif adayları
@@ -41,9 +41,9 @@ DOSYA_URL = DEPO + "/blob/main/"
 SAYFALAR = [("index.html", "Ana sayfa"), ("manevi.html", "Manevi"), ("maddi/index.html", "Maddi"),
             ("harita.html", "İlişki haritası"), ("adaylar.html", "Keşif adayları"), ("durum.html", "Durum"),
             ("veritabani.html", "Veritabanı")]
-TUR_ADI = {"ayet": "Kur'an", "hadis": "Hadisler", "mucize": "Mucizeler", "risale": "Risale-i Nur", "yasa": "Bilim", "kavram": "Kavram"}
-TUR_SIRASI = ("ayet", "hadis", "mucize", "risale", "yasa")
-KATALOG_TURLERI = ("ayet", "hadis", "mucize", "risale")   # bilimsel yasaların kendi bölümü var (maddi/)
+TUR_ADI = {"ayet": "Kur'an", "hadis": "Hadisler", "risale": "Risale-i Nur", "yasa": "Bilim", "kavram": "Kavram"}
+TUR_SIRASI = ("ayet", "hadis", "risale", "yasa")
+KATALOG_TURLERI = ("ayet", "hadis", "risale")   # bilimsel yasaların kendi bölümü var (maddi/)
 DURUM_ADI = {"taslak": "taslak", "incelemede": "incelemede", "onayli": "onaylı"}
 ADAY_DURUM = {"bekliyor": "İnceleme bekliyor", "kabul": "Kabul edildi (bağlantı oldu)",
               "bagli": "Kartlar zaten bağlı", "reddedildi": "Reddedildi", "ertelendi": "Ertelendi"}
@@ -127,7 +127,7 @@ def sayfa(veri: Veri, dosya: str, baslik: str, govde: str, bas_ek: str = "", son
 
 CSS = """
 :root { --zemin:#fbf8f1; --kagit:#fffdf8; --cizgi:#e5dcc8; --metin:#25221c; --soluk:#6b7280; --vurgu:#6b5d3f;
-  --ayet:#24804f; --hadis:#0f766e; --mucize:#c27803; --risale:#6d28d9; --yasa:#2563c9; --kavram:#8a8a8a; }
+  --ayet:#24804f; --hadis:#0f766e; --risale:#6d28d9; --yasa:#2563c9; --kavram:#8a8a8a; }
 * { box-sizing: border-box; }
 body { margin:0; background:var(--zemin); color:var(--metin); font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif; }
 a { color:#1f5fbf; } a:hover { text-decoration:underline; }
@@ -154,7 +154,7 @@ a.sayi b { color:var(--vurgu); }
 .sayi b { display:block; font-size:1.7rem; line-height:1.1; } .sayi span { color:var(--soluk); font-size:.85rem; }
 .cerceve { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:.7rem; margin-bottom:1.2rem; }
 .cerceve div { background:var(--kagit); border-left:4px solid; padding:.6rem .8rem; border-radius:4px; font-size:.93rem; }
-.c-ayet { border-color:var(--ayet)!important; } .c-hadis { border-color:var(--hadis)!important; } .c-mucize { border-color:var(--mucize)!important; }
+.c-ayet { border-color:var(--ayet)!important; } .c-hadis { border-color:var(--hadis)!important; }
 .c-risale { border-color:var(--risale)!important; } .c-yasa { border-color:var(--yasa)!important; }
 .suzgec { position:sticky; top:52px; z-index:5; display:flex; flex-wrap:wrap; gap:.5rem; align-items:center; padding:.6rem 0; background:var(--zemin); }
 .suzgec input { flex:1 1 240px; padding:.45rem .7rem; border:1px solid var(--cizgi); border-radius:6px; font:inherit; background:#fff; }
@@ -162,7 +162,7 @@ a.sayi b { color:var(--vurgu); }
 .suzgec button.secili { background:var(--vurgu); color:#fff; border-color:var(--vurgu); }
 .kart { background:var(--kagit); border:1px solid var(--cizgi); border-left:5px solid var(--kavram); border-radius:8px;
   padding:1rem 1.2rem; margin:1rem 0; scroll-margin-top:110px; }
-.kart.t-ayet { border-left-color:var(--ayet); } .kart.t-hadis { border-left-color:var(--hadis); } .kart.t-mucize { border-left-color:var(--mucize); }
+.kart.t-ayet { border-left-color:var(--ayet); } .kart.t-hadis { border-left-color:var(--hadis); }
 .kart.t-risale { border-left-color:var(--risale); } .kart.t-yasa { border-left-color:var(--yasa); }
 .kart h3 { margin:0 0 .2rem; font-size:1.15rem; } .kart .kunye { color:var(--soluk); font-size:.85rem; margin-bottom:.5rem; }
 .rozet { display:inline-block; font-size:.75rem; padding:.05rem .5rem; border-radius:999px; background:#efe7d4; color:#5b4f36; margin-right:.3rem; }
@@ -211,6 +211,8 @@ pre { background:#2b2a27; color:#f1ede4; padding:.8rem 1rem; border-radius:6px; 
 .oz .ref { color:var(--soluk); font-size:.88em; }
 .vech-dis { margin:.2rem 0 .6rem; padding-left:1.6rem; } .vech-dis li { margin:.15rem 0; }
 .vech-dis li.vech { background:none; } .vech-dis li::marker { color:var(--risale); font-weight:700; }
+.derleme-vech { border-top:1px solid #e6e6e6; margin-top:.7rem; padding-top:.3rem; }
+.derleme-vech h4 { margin:.3rem 0 .4rem; font-size:1rem; color:var(--ayet); }
 .vech-liste { font-size:.9rem; color:var(--soluk); } .vech-liste a { color:var(--risale); text-decoration:none; }
 .mana { background:#edf7f1; border-left:4px solid #24804f; padding:.6rem .9rem; border-radius:4px; margin:1.4rem 0 .6rem; }
 .mana p { margin:.3rem 0 0; }
@@ -264,6 +266,8 @@ def meal_html(metin: str, vurgu) -> str:
 
 
 def ayet_etiketi(v: dict) -> str:
+    if ortak.derleme_mi(v):
+        return ", ".join(ayet_etiketi(y) for y in ortak.ayet_parcalari(v))
     ay = v["ayetler"]
     aralik = str(ay["baslangic"]) if ay["baslangic"] == ay["bitis"] else f"{ay['baslangic']}-{ay['bitis']}"
     return f"{v['sure']['ad']} {v['sure']['numara']}:{aralik}"
@@ -298,7 +302,10 @@ def kart_html(veri: Veri, d: dict) -> str:
     kavramlar = sorted({b["kavram"] for b in veri.kavram_bag if b["dugum"] == kid})
     etiket = "".join(f"<span>{e(veri.ad(k))}</span>" for k in kavramlar)
     govde = []
-    if tur == "ayet":
+    if tur == "ayet" and ortak.derleme_mi(v):
+        govde.append(f'<p class="oz soluk">{e(v["oz"]["tr"])}</p>')
+        govde.append(derleme_html(veri, kid, v))
+    elif tur == "ayet":
         govde.append(arapca_html(v, veri.kuran))
         meal = ortak.kart_meali(v, veri.meal)
         if meal:
@@ -316,29 +323,6 @@ def kart_html(veri: Veri, d: dict) -> str:
             govde.append("<p><b>Kullanım:</b> " + ", ".join(e(str(x)) for x in v["kullanim"]) + "</p>")
         if v.get("gecerlilik"):
             govde.append(f'<p class="soluk"><b>Sınır:</b> {e(" ".join(str(v["gecerlilik"]).split()))}</p>')
-    elif tur == "mucize":
-        # Öz ve sonunda Risale'deki yeri (K-034)
-        ry = v.get("risale_yeri") or {}
-        yer = " › ".join(x for x in (ETIKET.get(ry.get("eser"), ry.get("eser") or ""), ry.get("bolum") or "") if x)
-        govde.append(f'<p class="oz">{e(v["oz"]["tr"])}' + (f' <span class="ref">— {e(yer)}</span>' if yer else "") + "</p>")
-        # Veçheler (K-038): çeşit, öz, Risale'deki yerler ve varsa kendi ufku
-        vech = []
-        for n, x in enumerate(v.get("vecheler") or [], 1):
-            yerler = ortak.yer_ozeti([y["bolum"] for y in x["yerler"]])
-            xu = x.get("ufuk")
-            vech.append(f'<li class="vech" id="{e(kid)}--{e(x["id"])}" value="{n}"><b>{e(x["ad"])}:</b> '
-                        f'{e(" ".join(x["oz"]["tr"].split()))} <span class="ref">— {e(yerler)}</span>'
-                        + (f'<br><span class="soluk"><b>Ufuk:</b> {e(xu["alan"])}. '
-                           f'{e(" ".join(xu["aciklama"].split()))}</span>' if xu else "") + "</li>")
-        if vech:
-            govde.append(f'<p class="vech-liste"><b>Veçheler:</b></p><ol class="vech-dis">{"".join(vech)}</ol>')
-        u = v.get("ufuk") or {}
-        govde.append(f'<p><b>Teknoloji ufku: {e(u.get("alan", ""))}</b> <span class="soluk">({e(KURAN_ADI.get(u.get("dayanak"), u.get("dayanak") or ""))})</span><br>'
-                     f'{e(" ".join(str(u.get("aciklama", "")).split()))}</p>')
-        # Ufuk alıntısı kartta dayanak olarak durur, sitede gösterilmez (K-034)
-        atif = ", ".join(f'{a["sure"]}:{a["ayet"]}' for a in v.get("kuran_atiflari") or [])
-        if atif:
-            govde.append(f'<p class="soluk">Kur\'an atıfları: {e(atif)}</p>')
     elif tur == "risale":
         govde.append(f'<p class="oz">{e(v["oz"]["tr"])}</p>')
         if v.get("orijinal_ifade"):
@@ -363,10 +347,14 @@ def kart_html(veri: Veri, d: dict) -> str:
         ry = v.get("risale_yeri") or {}
         yer = " › ".join(x for x in (ry.get("eser"), ry.get("bolum")) if x)
         govde.append(f'<p class="oz">{e(v["oz"]["tr"])}' + (f' <span class="ref">— {e(yer)}</span>' if yer else "") + "</p>")
+        govde.append(vecheler_html(kid, v.get("vecheler")))
         if v.get("risale_kaynagi"):
             govde.append(f'<p class="soluk"><b>Kaynak (e-Risale dipnotu):</b> {e(v["risale_kaynagi"])}</p>')
         if v.get("sunnah"):
             govde.append(f'<p class="soluk">sunnah.com: {e(v["sunnah"])}</p>')
+        atif = ", ".join(f'{a["sure"]}:{a["ayet"]}' for a in v.get("kuran_atiflari") or [])
+        if atif:
+            govde.append(f'<p class="soluk">Andığı ayetler: {e(atif)}</p>')
     durum = DURUM_ADI.get(d["durum"], d["durum"] or "")
     ara = " ".join([d["ad_tr"] or "", d["oz_tr"] or "", kid, ayet_etiketi(v) if tur == "ayet" else ""]).lower()
     return (f'<article class="kart t-{tur}" id="{e(kid)}" data-tur="{tur}" data-ara="{e(ara)}">'
@@ -376,6 +364,34 @@ def kart_html(veri: Veri, d: dict) -> str:
             + "".join(govde)
             + (f'<div class="etiketler">{etiket}</div>' if etiket else "")
             + kart_bagları(veri, kid) + "</article>")
+
+
+def vecheler_html(kid: str, vecheler) -> str:
+    """Hadis tema kartının veçheleri (K-038, K-047): ad, öz ve Risale'deki yerler kısaltılmış."""
+    vech = []
+    for n, x in enumerate(vecheler or [], 1):
+        yerler = ortak.yer_ozeti([y["bolum"] for y in x["yerler"]])
+        vech.append(f'<li class="vech" id="{e(kid)}--{e(x["id"])}" value="{n}"><b>{e(x["ad"])}:</b> '
+                    f'{e(" ".join(x["oz"]["tr"].split()))} <span class="ref">— {e(yerler)}</span></li>')
+    return f'<p class="vech-liste"><b>Veçheler:</b></p><ol class="vech-dis">{"".join(vech)}</ol>' if vech else ""
+
+
+def derleme_html(veri: "Veri", kid: str, v: dict) -> str:
+    """Derleme ayet kartı (K-047, ör. Mucizeler): her veçhe başlığı, ayetleri (Arapça ve meal) ve Risale notu."""
+    parca = []
+    for x in v.get("vecheler") or []:
+        ic = [f'<h4 id="{e(kid)}--{e(x["id"])}">{e(x["ad"])}</h4>']
+        for y in x.get("ayet_yerleri") or []:
+            ic.append(arapca_html(y, veri.kuran))
+            meal = ortak.kart_meali(y, veri.meal)
+            if meal:
+                ic.append(f'<p class="meal">{meal_html(meal, y.get("vurgu"))} <span class="soluk">({e(ayet_etiketi(y))})</span></p>')
+        ic.append(f'<p class="oz soluk">{e(" ".join(x["oz"]["tr"].split()))}</p>')
+        for n in x.get("tefsir_notlari") or []:
+            if n.get("not"):
+                ic.append(f'<p><b>Risale:</b> {e(" ".join(n["not"].split()))}</p>')
+        parca.append(f'<div class="derleme-vech">{"".join(ic)}</div>')
+    return "".join(parca)
 
 
 def risale_ifadesi(kid: str, v: dict) -> tuple[str, str]:
@@ -414,10 +430,12 @@ def katalog(veri: Veri) -> str:
         if tur == "ayet":
             gruplar = defaultdict(list)
             for d in kartlar:
-                gruplar[ayet_grubu(d["v"])].append(d)
+                gruplar["derleme" if ortak.derleme_mi(d["v"]) else ayet_grubu(d["v"])].append(d)
             ic = ""
-            for g in ("Hiç bakmazlar mı?", "Hiç düşünmezler mi?", "Hiç akletmezler mi?", "Üzerine yemin edilenler", "Diğer"):
-                if gruplar.get(g):
+            for g in ("Hiç bakmazlar mı?", "Hiç düşünmezler mi?", "Hiç akletmezler mi?", "Üzerine yemin edilenler", "derleme", "Diğer"):
+                if g == "derleme":   # derleme kartı (K-047, ör. Mucizeler): adı başlık olur
+                    ic += "".join(kart_html(veri, d) for d in sorted(gruplar[g], key=lambda d: d["ad_tr"] or ""))
+                elif gruplar.get(g):
                     sirali = sorted(gruplar[g], key=lambda d: (d["v"]["sure"]["numara"], d["v"]["ayetler"]["baslangic"]))
                     ic += f'<h3 class="grup">{e(g)} ({len(sirali)})</h3>' + "".join(kart_html(veri, d) for d in sirali)
         else:
@@ -448,7 +466,7 @@ window.addEventListener('hashchange',adres);adres();})();
 
 # --- İlişki haritası ------------------------------------------------------------------
 
-RENK = {"ayet": "#24804f", "hadis": "#0f766e", "mucize": "#c27803", "risale": "#6d28d9", "yasa": "#2563c9", "kavram": "#9a9a9a"}
+RENK = {"ayet": "#24804f", "hadis": "#0f766e", "risale": "#6d28d9", "yasa": "#2563c9", "kavram": "#9a9a9a"}
 
 
 def harita(veri: Veri) -> str:
@@ -458,7 +476,7 @@ def harita(veri: Veri) -> str:
         if d["tur"] == "kavram" and not kavram_kullanim.get(d["id"]):
             continue
         etiket = d["ad_tr"] or d["id"]
-        if d["tur"] == "ayet":
+        if d["tur"] == "ayet" and not ortak.derleme_mi(d["v"]):   # derleme kartı adıyla görünür (K-047)
             etiket = ayet_etiketi(d["v"])
         dugumler.append({"id": d["id"], "label": etiket, "group": d["tur"], "title": f'{TUR_ADI[d["tur"]]}: {d["ad_tr"] or d["id"]}',
                          "adres": "" if d["tur"] == "kavram" else kart_adresi(veri, d["id"]),
@@ -481,7 +499,7 @@ def harita(veri: Veri) -> str:
                          "title": f'aday · {a["yontem"]} · skor {a["skor"]:.2f}'})
     lejant = "".join(f'<span><i style="background:{RENK[t]}"></i>{e(TUR_ADI[t])}</span>' for t in (*TUR_SIRASI, "kavram"))
     govde = f"""<h1>İlişki haritası</h1>
-<p class="alt">Bilimsel yasalar, Kur'anî hakikatler, peygamber mucizeleri ve Risale-i Nur'daki kanunlar:
+<p class="alt">Bilimsel yasalar, Kur'anî hakikatler, Risale-i Nur'un açıkladığı hadisler ve Risale-i Nur'daki kanunlar:
 her biri kendi ölçütüyle derlenen ve türü belli bağlantılarla birbirine bağlanan bir bilgi çizgesi.</p>
 <p class="soluk">Kartlar, kavramlar ve aralarındaki ilişkiler. Düğüme tıklayınca adı, çift tıklayınca kartın sayfası açılır.
 Düz çizgi: metnin kurduğu bağlantı · kesik çizgi: ekip yorumu · turuncu kesik: incelenmemiş keşif adayı · ince gri: kavram bağı.</p>
@@ -626,19 +644,18 @@ def ana_sayfa(veri: Veri) -> str:
     tanzil = next((k["satir_sayisi"] for k in veri.korpus if k["ad"] == "tanzil-uthmani"), 0)
     # Her sayı, gösterdiği şeyin sayfasına gider; Manevi'deki türler adresteki #tür ile süzülür
     sayilar = [(say["ayet"], "Ayetler", "manevi.html#ayet"), (say["hadis"], "Hadisler", "manevi.html#hadis"),
-               (say["mucize"], "Mucizeler", "manevi.html#mucize"),
                (say["risale"], "RisoNur", "manevi.html#risale"), (say["yasa"], "Bilimsel", "maddi/index.html"),
                (say["kavram"], "Kavramlar", "harita.html"), (len(veri.kenar), "Bağlantılar", "harita.html"),
                (bekleyen, "Keşif adayı", "adaylar.html")]
     if tanzil:   # Tanzil yalnız tam derlemede (GitHub) vardır; yerel derlemede sıfır göstermek yanıltır
         sayilar.append((tanzil, "ayet (Kur'an tam metni)", "veritabani.html"))
     sayi_html = "".join(f'<a class="sayi" href="{e(h)}"><b>{n:,}</b><span>{e(a)}</span></a>' for n, a, h in sayilar)
-    govde = f"""<p class="cerceve-giris">Kâinat ve Kur'an, aynı Zât'ın birbirini tefsir eden iki eseri. Biri kudret mucizesi,
-diğeri kelâmi tercümesi.</p>
+    govde = f"""<p class="cerceve-giris">Kâinat ve Kur'an, aynı Zât'ın birbirini tefsir eden iki eseri. Biri kudretin eseri,
+diğeri kelâmın.</p>
 <div class="cerceve">
-<div class="c-ayet"><b>Ayet</b><br>Kelâm; kâinata bakmaya davet eder · ölçüt: tefsir usulü</div>
-<div class="c-mucize"><b>Mucize</b><br>Hârik-ı âdet; her biri bir teknoloji ufku · esas: Kur'an, 19. Mektup, 20. Söz</div>
-<div class="c-risale"><b>Risale</b><br>Köprü: fiziksel temsille hakikati anlatır · ölçüt: eser, bölüm, baskı</div>
+<div class="c-ayet"><b>Ayet</b><br>Kelâm; kâinata bakmaya davet eder · tefsir: Risale-i Nur</div>
+<div class="c-hadis"><b>Hadis</b><br>Risale'nin andığı ve açıkladığı hadisler · ölçüt: Risale'deki yer, sunnah.com</div>
+<div class="c-risale"><b>Risale</b><br>Köprü: fiziksel temsille hakikati anlatır · ölçüt: eser, bölüm, cümle kimliği</div>
 <div class="c-yasa"><b>Bilimsel yasa</b><br>Şeriat-ı fıtriyenin bilimce keşfedilmiş maddeleri · ölçüt: deney, matematik, orijinal kaynak</div>
 </div>
 <div class="sayilar">{sayi_html}</div>"""

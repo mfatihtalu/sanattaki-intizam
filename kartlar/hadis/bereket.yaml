@@ -1,29 +1,18 @@
-id: mucize.bereket-mucizeleri
-tur: mucize
+id: hadis.bereket
+tur: hadis
 
 ad:
-  tr: 'Bereket mucizeleri'
-  en: 'The miracles of abundance'
+  tr: Bereket
+  en: Abundance
 
 oz:
   tr: 'Az yemek onun bereketiyle çoğaldı; kalabalıklar doydu, erzak tükenmedi.'
   en: 'Little food multiplied through his blessing; crowds were fed and provisions did not run out.'
 
-peygamber: Hz. Muhammed (asm)
-
 risale_yeri:
-  eser: 19_mektup
-  bolum: 'Mu''cizât-ı Ahmediye › Yedinci Nükteli İşâret'
-  sayfa: null
-  baski: e-Risale dijital metni (Risale-i Nur eklentisi)
+  eser: Mektubat
+  bolum: 'Ondokuzuncu Mektûb › Mu''cizât-ı Ahmediye › Yedinci Nükteli İşâret'
   metin_id: mektubat/19/mucizat-i-ahmediye-asm/yedinci-nukteli-isaret/mukaddime/c001..c003
-
-ufuk:
-  alan: 'Gıda üretimi ve gıda güvenliği'
-  aciklama: 'Ekip önerisi; az kaynaktan çok kişiyi besleyen üretim.'
-  dayanak: ekip_yorumu
-  alinti: null
-  metin_id: null
 
 vecheler:
   - id: az-yemegin-cogalmasi
@@ -61,7 +50,5 @@ durum: taslak
 sorumlu: danisman
 son_guncelleme: '2026-12-08'
 dogrulama_notlari:
-  - >-
-    Teknoloji ufku ekip önerisidir; gözden geçirilecek.
   - >-
     Veçhelere bölüş ekip okumasıdır (K-038, K-039).

@@ -110,10 +110,8 @@ def cizge_kur(rapor) -> Cizge:
     # Kart → ayet
     for kid, kart in kartlar.items():
         v, liste = kart.veri, []
-        if kart.tur == "ayet":
-            s, ay = (v.get("sure") or {}).get("numara"), v.get("ayetler") or {}
-            if isinstance(s, int) and isinstance(ay.get("baslangic"), int) and isinstance(ay.get("bitis"), int):
-                liste += [(s, a, "kart") for a in range(ay["baslangic"], ay["bitis"] + 1)]
+        if kart.tur == "ayet":   # derleme kartında veçhelerin ayetleri (K-047)
+            liste += [(s, a, "kart") for p in ortak.ayet_parcalari(v) for s, a in ortak.parca_ayetleri(p)]
         for atif in v.get("kuran_atiflari") or []:
             liste += [(atif["sure"], a, "atif") for a in _ayet_parcasi(atif.get("ayet", ""))]
         if liste:
@@ -133,12 +131,12 @@ def cizge_kur(rapor) -> Cizge:
 # kartın kendi içeriğine dayanmalı; ekibin yorumunu geri yansıtmamalı.
 _METIN_ALANLARI = {
     "yasa": ("ad", "oz", "calisma_prensibi", "gecerlilik", "kullanim"),
-    "ayet": ("ad", "oz", "meal", "vurgu", "anahtar_kelimeler"),
-    "mucize": ("ad", "oz", "ufuk"),
-    "hadis": ("ad", "oz"),
+    "ayet": ("ad", "oz", "meal", "vurgu", "anahtar_kelimeler", "vecheler"),
+    "hadis": ("ad", "oz", "vecheler"),
     "risale": ("ad", "oz", "orijinal_ifade", "temsil", "hakikat"),
 }
-_ATLANAN_ANAHTARLAR = {"en", "kaynak", "dayanak", "metin_id", "kelime", "baski"}
+# Veçhelerde (K-047) kimlik, Risale'deki yerler ve tefsir notları da alınmaz.
+_ATLANAN_ANAHTARLAR = {"en", "kaynak", "dayanak", "metin_id", "kelime", "baski", "id", "yerler", "tefsir_notlari"}
 
 
 def _metinler(deger, anahtar: str | None = None):

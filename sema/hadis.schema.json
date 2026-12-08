@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "Hadis kartı",
-  "description": "Risale-i Nur'un andığı ve açıkladığı bir hadis (K-046). Hadis metni karta yazılmaz (K-024): kartta kısa ad, tek cümlelik öz, Risale'deki yeri, e-Risale dipnotundaki kaynak gösterimi ve varsa sunnah.com kimliği bulunur. Sıhhat hükmü verilmez.",
+  "description": "Risale-i Nur'un andığı ve açıkladığı hadis (K-046) ya da Risale'nin bir temada topladığı hadisler (ör. 19. Mektup'un bir İşâret'i; K-047). Hadis metni karta yazılmaz (K-024): kartta kısa ad, tek cümlelik öz, Risale'deki yeri, varsa e-Risale dipnotundaki kaynak gösterimi ve sunnah.com kimliği bulunur. Tema kartında hadislerin çeşitleri 'vecheler' alanındadır. Sıhhat hükmü verilmez.",
   "type": "object",
   "properties": {
     "id": {
@@ -19,7 +19,7 @@
     },
     "risale_yeri": {
       "type": "object",
-      "description": "Risale'nin hadisi andığı ve açıkladığı yer.",
+      "description": "Risale'nin hadisi (tema kartında hadisleri) andığı ve açıkladığı yer.",
       "properties": {
         "eser": {
           "type": "string",
@@ -57,6 +57,81 @@
         "required": [
           "bolum",
           "metin_id"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "vecheler": {
+      "type": "array",
+      "description": "Tema kartında (K-038, K-047) çeşitler: kısa ad, tek cümlelik öz ve Risale'de anlatıldığı yerler (ör. Birinci Misâl) cümle kimlikleriyle.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9-]+$",
+            "description": "Kart içinde tekil kısa kimlik."
+          },
+          "ad": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Kısa ad, ör. 'Yerinden çıkıp gelmesi'."
+          },
+          "oz": {
+            "$ref": "ortak.schema.json#/$defs/iki_dil"
+          },
+          "yerler": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "properties": {
+                "bolum": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "metin_id": {
+                  "$ref": "ortak.schema.json#/$defs/metin_id"
+                }
+              },
+              "required": [
+                "bolum"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [
+          "id",
+          "ad",
+          "oz",
+          "yerler"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "kuran_atiflari": {
+      "type": "array",
+      "description": "Risale'nin bu yerde andığı ayetler; metin_id ayetin anıldığı cümle.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "sure": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 114
+          },
+          "ayet": {
+            "type": "string",
+            "pattern": "^[0-9]+(-[0-9]+)?$"
+          },
+          "metin_id": {
+            "$ref": "ortak.schema.json#/$defs/metin_id"
+          }
+        },
+        "required": [
+          "sure",
+          "ayet"
         ],
         "additionalProperties": false
       }

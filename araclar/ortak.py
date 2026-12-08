@@ -24,7 +24,7 @@ KAVRAM_DIZINI = KOK / "kavramlar"
 ADAY_KARARLARI = KOK / "adaylar" / "kararlar.yaml"
 CANLI_DIZINI = KOK / "gorseller" / "canli"   # yasa sayfalarının canlı görselleri (K-030)
 
-KART_TURLERI = ("yasa", "ayet", "hadis", "mucize", "risale")
+KART_TURLERI = ("yasa", "ayet", "hadis", "risale")
 DURUM_SIRASI = {"taslak": 0, "incelemede": 1, "onayli": 2}
 
 
@@ -361,11 +361,31 @@ def hadis_metni_yukle(yol: Path | None = None) -> tuple[dict[str, dict] | None, 
 
 
 def hadis_atiflari(kart: "Kart") -> list[str]:
-    """Kartın andığı hadislerin sunnah.com kimlikleri (mucize kartının 'rivayetler[].sunnah', hadis kartının 'sunnah')."""
-    if isinstance(kart.veri.get("sunnah"), str):
-        return [kart.veri["sunnah"]]
-    return [r["sunnah"] for r in kart.veri.get("rivayetler") or []
-            if isinstance(r, dict) and isinstance(r.get("sunnah"), str)]
+    """Kartın andığı hadislerin sunnah.com kimlikleri (hadis kartının 'sunnah' alanı)."""
+    return [kart.veri["sunnah"]] if isinstance(kart.veri.get("sunnah"), str) else []
+
+
+def derleme_mi(veri: dict) -> bool:
+    """Derleme ayet kartı mı (K-047, ör. ayet.mucizeler): ayetler veçhelerde, kartın kendi aralığı yok."""
+    return bool(veri.get("vecheler")) and not veri.get("sure")
+
+
+def ayet_parcalari(veri: dict) -> list[dict]:
+    """Ayet kartının ayet aralıkları; her biri {'sure': {...}, 'ayetler': {...}, 'vurgu': ...}.
+    Tekil kart kendisini, derleme kartı veçhelerinin 'ayet_yerleri'ni verir (K-047)."""
+    if derleme_mi(veri):
+        return [y for x in veri["vecheler"] for y in x.get("ayet_yerleri") or []]
+    return [veri]
+
+
+def parca_ayetleri(parca: dict) -> list[tuple[int, int]]:
+    """Bir ayet aralığının (sure, ayet) çiftleri; alanlar eksik ya da bozuksa boş."""
+    sure = (parca.get("sure") or {}).get("numara")
+    ay = parca.get("ayetler") or {}
+    bas, son = ay.get("baslangic"), ay.get("bitis")
+    if not all(isinstance(x, int) for x in (sure, bas, son)):
+        return []
+    return [(sure, a) for a in range(bas, son + 1)]
 
 
 def ayet_listesi(ayetler: list[tuple[int, int]]) -> str:

@@ -232,4 +232,9 @@ Yeni kart türü `hadis` (`sema/hadis.schema.json`, `sablonlar/yeni-hadis.yaml`,
 Gerekçe: Danışmanın onayladığı plan: Risale'de ele alınan ayetler ve hadisler kartlara dönüştürülecek.
 Kim: danışman
 
+**K-047 · 2026-12-08 · Ayrı mucize türü kalktı: rivayetler Hadisler'de, Kur'an'dakiler "Mucizeler" kartında**
+Mucize kart türü kaldırıldı (şema, şablon, doğrulayıcı, site, slaytlar, keşif, veritabanı). Ondokuzuncu Mektûb'un on bir tema kartı `kartlar/hadis/` altına taşındı (`hadis.agaclar`, `hadis.su`...; adlar kısa konu adı oldu); hadis şemasına `vecheler` ve `kuran_atiflari` eklendi. Kur'an'ın andığı peygamber mucizeleri Ayetler altında tek bir derleme kartında toplanır: `ayet.mucizeler` ("Mucizeler"); her veçhe kendi ayetleri (`ayet_yerleri`) ve Risale tefsir notuyla. Ayet şeması derleme kartına izin veriyor (kendi `sure`/`ayetler`/`yapi` alanı olmaz). İlk veçhe Hz. Süleyman'ın rüzgârla yolculuğu (Sebe 12; Yirminci Söz'ün İkinci Makamı); Enbiyâ 81 Risale'de geçmediği için alınmadı. Teknoloji ufku alanı kaldırıldı; `ufuk_gosterir` bağlantı türü de kalktı, `anlatir` artık ayet → hadis, `adeti_asar` hadis ya da ayet → yasa. Slaytlardan mucize bölümü ve ufuk bandı çıktı; slayt sistemi duruyor. "Mucize" kelimesi etkin dosyalardan çıkarıldı; yalnız "Mucizeler" kartının kendisi, Risale'nin kendi başlıkları (Mu'cizât-ı Ahmediye) ve bu günlüğün eski kayıtları kaldı.
+Gerekçe: Danışmanın kararı: 19. Mektup'taki rivayetlerin tamamı hadis olduğu için Hadis başlığında toplanmalı; Kur'an'da anılan mucizeler ayet olarak Ayetler altında bir kartta durmalı.
+Kim: danışman
+
 <!-- Yeni kayıtları buraya ekleyin -->

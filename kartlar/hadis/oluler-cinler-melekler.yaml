@@ -1,29 +1,18 @@
-id: mucize.oluler-cinler-melekler
-tur: mucize
+id: hadis.oluler-cinler-melekler
+tur: hadis
 
 ad:
-  tr: 'Ölüler, cinler ve melekler'
-  en: 'The dead, the jinn and the angels'
+  tr: Ölüler, cinler ve melekler
+  en: The dead, the jinn and the angels
 
 oz:
   tr: 'Ölüler konuşup onu tasdik etti; melekler ve cinler görünüp konuştu.'
   en: 'The dead spoke to confirm him; angels and jinn appeared and spoke.'
 
-peygamber: Hz. Muhammed (asm)
-
 risale_yeri:
-  eser: 19_mektup
-  bolum: 'Mu''cizât-ı Ahmediye › Onbeşinci İşâret › İkinci Şûbe'
-  sayfa: null
-  baski: e-Risale dijital metni (Risale-i Nur eklentisi)
+  eser: Mektubat
+  bolum: 'Ondokuzuncu Mektûb › Mu''cizât-ı Ahmediye › Onbeşinci İşâret › İkinci Şûbe'
   metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-15/sube-02/c001..c003
-
-ufuk:
-  alan: 'İleri tıp ve görünmeyeni algılama'
-  aciklama: 'Ekip önerisi; hayatı geri getiren tıp ve görünmeyeni görme.'
-  dayanak: ekip_yorumu
-  alinti: null
-  metin_id: null
 
 vecheler:
   - id: olulerin-konusmasi
@@ -50,9 +39,5 @@ durum: taslak
 sorumlu: danisman
 son_guncelleme: '2026-12-08'
 dogrulama_notlari:
-  - >-
-    Teknoloji ufku ekip önerisidir; gözden geçirilecek.
-  - >-
-    Ufuk zayıf; ekip bu kart için ufku yeniden düşünmeli.
   - >-
     Veçhelere bölüş ekip okumasıdır (K-038, K-039).

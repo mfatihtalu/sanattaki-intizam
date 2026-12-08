@@ -1,29 +1,18 @@
-id: mucize.gaybi-haberler
-tur: mucize
+id: hadis.gaybi-haberler
+tur: hadis
 
 ad:
-  tr: 'Gaybî haberler'
-  en: 'Reports of the unseen'
+  tr: Gaybî haberler
+  en: Reports of the unseen
 
 oz:
   tr: 'Gelecekte olacakları ve uzakta olanları haber verdi; dediği gibi çıktı.'
   en: 'He foretold what was to come and told of what happened far away; it came true as he said.'
 
-peygamber: Hz. Muhammed (asm)
-
 risale_yeri:
-  eser: 19_mektup
-  bolum: 'Mu''cizât-ı Ahmediye › Dördüncü, Beşinci ve Altıncı Nükteli İşâret'
-  sayfa: null
-  baski: e-Risale dijital metni (Risale-i Nur eklentisi)
+  eser: Mektubat
+  bolum: 'Ondokuzuncu Mektûb › Mu''cizât-ı Ahmediye › Dördüncü, Beşinci ve Altıncı Nükteli İşâret'
   metin_id: mektubat/19/mucizat-i-ahmediye-asm/dorduncu-nukteli-isaret/c001..c003
-
-ufuk:
-  alan: 'Öngörü ve erken uyarı'
-  aciklama: 'Ekip önerisi; veriden geleceği ve uzaktakini okuyan sistemler.'
-  dayanak: ekip_yorumu
-  alinti: null
-  metin_id: null
 
 vecheler:
   - id: kisilerin-akibeti
@@ -73,7 +62,5 @@ durum: taslak
 sorumlu: danisman
 son_guncelleme: '2026-12-08'
 dogrulama_notlari:
-  - >-
-    Teknoloji ufku ekip önerisidir; gözden geçirilecek.
   - >-
     Veçhelere bölüş ekip okumasıdır (K-038, K-039).

@@ -21,11 +21,13 @@ her birleştirmede kendiliğinden yayımlanıyor. Zayıf olan üç yer var:
 
 ## Durum (2026-12-08)
 
-| | Yasa | Ayet | Mucize | Risale | Toplam |
+| | Yasa | Ayet | Hadis* | Risale | Toplam |
 |---|---|---|---|---|---|
 | Kart | 19 | 28 | 9 | 9 | 65 |
 | Açık doğrulama notu | 48 | 74 | 18 | 26 | 166 |
 | `kavramlar` alanı dolu | | | | | 10 |
+
+\* O tarihte ayrı bir türdeki 19. Mektup tema kartları; K-047 ile hadis kartlarına katıldı.
 
 - Bağlantılar: 7 (yasa–yasa 4, alanlar arası 3). Hakem kaydı olan: 0.
 - Keşif adayları: 99 (ortak kavram 62, metin benzerliği 37). Karara bağlanan: 0.
@@ -37,10 +39,9 @@ Tekrar eden doğrulama notları (sayılar kart başına):
 |---|---|---|
 | En az iki tefsir notu | 28 ayet | quran.ai `fetch_tafsir` ile, eser seçimi kararından sonra |
 | Yemin edilenlerin anlamları (tefsir farkları) | 22 ayet | aynı tefsir çalışmasıyla |
-| Sayfa numarasını basılı bir baskıyla eşleştirme | 9 risale, 8 mucize | karar 4'e bağlı |
+| Sayfa numarasını basılı bir baskıyla eşleştirme | 9 risale, 8 hadis* | karar 4'e bağlı |
 | Kaynakçadaki cilt/sayfa bilgisi | 12 yasa | öğrenci, orijinal eserlerden |
 | Danışmanın açtığı kartı öğrencinin gözden geçirmesi | 12 yasa | öğrenci |
-| Teknoloji ufku (ekip önerisi) gözden geçirme | 8 mucize | danışman |
 
 ## Bulgular ve öneriler
 
@@ -54,7 +55,7 @@ Bağlantı incelemesinde (adım 2) ilk köprüler önerildi: `notlar/baglanti-on
 
 **A2. Keşif katmanı gürültü üretiyordu.** `ortak_kavram` yöntemi, yalnız metin ya da tefsirle
 kurulabilen türleri de öneriyordu: ör. "canlılar" kavramı yüzünden Leyl 1-4 ve Âdiyât 1-6 ile sekiz
-ağaç mucizesi arasında 16 `anlatir` adayı. `anlatir` yalnız `kaynak_metin` ya da `klasik_tefsir` ile
+ağaç kartı arasında 16 `anlatir` adayı. `anlatir` yalnız `kaynak_metin` ya da `klasik_tefsir` ile
 kurulabildiği hâlde aday tablosu bunu "ekip yorumuyla kurulabilir" gösteriyordu (`kuran_izinli`
 okunmuyordu). **Düzeltildi** (aşağıda).
 
@@ -106,7 +107,7 @@ bir kısa "ne değişti" özeti (karar günlüğünden) ve yeni kurallarda önce
 bilinmesi gereken kural, hata mesajıyla öğrenilir.
 
 **B5. İş takibi yok.** Issue sayısı 0; yol haritası CLAUDE.md'de düzyazı. Öneri: GitHub Issues
-(etiketler: `yasa`, `ayet`, `mucize`, `risale`, `arac`, `hakem`) ve bir proje panosu (karar 5).
+(etiketler: `yasa`, `ayet`, `hadis`, `risale`, `arac`, `hakem`) ve bir proje panosu (karar 5).
 
 **B6. Bağlantı/kart oranı düşük.** Projenin değeri bağlantılarda. Öneri: her yeni kart birleştirme
 isteğinde en az bir bağlantı adayı değerlendirilsin (kabul ya da gerekçeli ret, `adaylar/kararlar.yaml`).

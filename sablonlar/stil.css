@@ -3,7 +3,6 @@
      mavi   = bilim (kullanım, sınır)
      turuncu= temsil
      yeşil  = mana / hakikat (tefekkür katmanı)
-     mor    = teknoloji ufku (mucize kartları)
      gri    = kaynak bilgisi
 */
 
@@ -14,8 +13,6 @@
   --temsil-zemin: #fdf6e7;
   --mana: #24804f;
   --mana-zemin: #edf7f1;
-  --ufuk: #6d28d9;
-  --ufuk-zemin: #f4effd;
   --soluk: #6b7280;
 }
 
@@ -44,7 +41,6 @@
 .reveal .bant.temsil  { border-color: var(--temsil); background: var(--temsil-zemin); }
 .reveal .bant.mana,
 .reveal .bant.hakikat { border-color: var(--mana);   background: var(--mana-zemin); }
-.reveal .bant.ufuk    { border-color: var(--ufuk);   background: var(--ufuk-zemin); font-size: 0.78em; }
 .reveal .bant.kaynak  { border-color: var(--soluk);  background: #f6f7f8; }
 
 .reveal .alinti {

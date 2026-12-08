@@ -12,6 +12,7 @@ from pathlib import Path
 from yardimci import KOK, gecici_depo, ozetsiz_kayit, sentetik_tanzil
 
 import dogrula
+import ortak
 
 
 def _ekle(yol: Path, metin: str) -> None:
@@ -53,25 +54,49 @@ class DogrulaTesti(unittest.TestCase):
             hatalar = dogrula.dogrula().hatalar
         self.assertTrue(any("kemal-i-intizam" in h and "birebir" in h for h in hatalar), hatalar)
 
-    def test_mucize_vecheleri(self):
-        # K-038: mucize kartının veçheleri şemaya uyar; kimlikler tekil, her veçhenin en az bir yeri var
+    def test_hadis_vecheleri(self):
+        # K-038, K-047: hadis tema kartının veçheleri şemaya uyar; kimlikler tekil, her veçhenin en az bir yeri var
         self.assertEqual(dogrula.dogrula().hatalar, [])
         def bozuk(k):
-            yol = k / "kartlar/mucize/agac-mucizeleri.yaml"
+            yol = k / "kartlar/hadis/agaclar.yaml"
             t = yol.read_text(encoding="utf-8").replace("- id: emre-uyup-hareket-etmesi", "- id: konusmasi")
             yol.write_text(t, encoding="utf-8")
         with gecici_depo(bozuk):
             hatalar = dogrula.dogrula().hatalar
         self.assertTrue(any("konusmasi" in h and "tekrarlanmış" in h for h in hatalar), hatalar)
         def yersiz(k):
-            yol = k / "kartlar/mucize/agac-mucizeleri.yaml"
+            yol = k / "kartlar/hadis/agaclar.yaml"
             t = yol.read_text(encoding="utf-8")
             i = t.index("    yerler:\n", t.index("- id: konusmasi"))
             j = t.index("kavramlar:", i)
             yol.write_text(t[:i] + "    yerler: []\n\n" + t[j:], encoding="utf-8")
         with gecici_depo(yersiz):
             hatalar = dogrula.dogrula().hatalar
-        self.assertTrue(any("agac-mucizeleri" in h for h in hatalar), hatalar)
+        self.assertTrue(any("agaclar" in h for h in hatalar), hatalar)
+
+    def test_derleme_ayet_karti(self):
+        # K-047: derleme kartı (Mucizeler) ayetlerini veçhelerinde taşır; kendi aralığı olmaz,
+        # vurgular veçhenin ayetlerinde denetlenir, incelemeden önce her veçhenin Risale notu dolu olmalı
+        kart = next(k for k in dogrula.dogrula().kartlar if k.id == "ayet.mucizeler")
+        self.assertTrue(ortak.derleme_mi(kart.veri))
+        self.assertIn((34, 12), [c for p in ortak.ayet_parcalari(kart.veri) for c in ortak.parca_ayetleri(p)])
+        yol = "kartlar/ayet/mucizeler.yaml"
+        def aralikli(k):
+            p = k / yol
+            p.write_text(p.read_text(encoding="utf-8").replace("konu: [peygamberler]",
+                         "konu: [peygamberler]\nsure: {numara: 34, ad: Sebe}"), encoding="utf-8")
+        def yanlis_vurgu(k):
+            p = k / yol
+            p.write_text(p.read_text(encoding="utf-8").replace("'34:12:1-6'", "'34:13:1'"), encoding="utf-8")
+        def notsuz(k):
+            p = k / yol
+            t = p.read_text(encoding="utf-8").replace("durum: taslak", "durum: incelemede")
+            i = t.index("        not: >-"); j = t.index("        metin_id:", i)
+            p.write_text(t[:i] + "        not: null\n" + t[j:], encoding="utf-8")
+        for bozuk, beklenen in ((aralikli, "mucizeler"), (yanlis_vurgu, "34:13:1"), (notsuz, "suleyman-ruzgar")):
+            with gecici_depo(bozuk):
+                hatalar = dogrula.dogrula().hatalar
+            self.assertTrue(any(beklenen in h for h in hatalar), (bozuk.__name__, hatalar))
 
     def test_hadis_karti_ve_risale_tefsiri(self):
         # K-046: hadis kartı şemaya uyar (sunnah kimliği biçimi); K-044: incelemeden önce Risale tefsir notu
@@ -172,7 +197,7 @@ class VeritabaniTesti(unittest.TestCase):
             kartlar = dogrula.dogrula().kartlar
             yasalar = [k for k in kartlar if k.tur == "yasa"]
             katalog = (cikti.parent / "manevi.html").read_text(encoding="utf-8")
-            # Manevi: ayet, mucize, Risale; yasalar Maddi sayfalarında (K-030, K-031)
+            # Manevi: ayet, hadis, Risale; yasalar Maddi sayfalarında (K-030, K-031)
             self.assertEqual(katalog.count('class="kart t-'), len(kartlar) - len(yasalar))
             self.assertNotIn('class="kart t-yasa', katalog)
             self.assertIn('class="v v1"', katalog)

@@ -121,10 +121,10 @@ CREATE TABLE capraz_denetim (
 
 -- Bilgi çizgesi ----------------------------------------------------------------
 
--- Düğümler: kartlar (yasa, ayet, mucize, risale) ve kavramlar ('kavram.<kimlik>')
+-- Düğümler: kartlar (yasa, ayet, hadis, risale) ve kavramlar ('kavram.<kimlik>')
 CREATE TABLE dugum (
     id      TEXT PRIMARY KEY,
-    tur     TEXT NOT NULL,       -- yasa | ayet | mucize | risale | kavram
+    tur     TEXT NOT NULL,       -- yasa | ayet | hadis | risale | kavram
     ad_tr   TEXT,
     ad_en   TEXT,
     oz_tr   TEXT,
@@ -157,7 +157,7 @@ CREATE TABLE dugum_kavram (
     PRIMARY KEY (dugum, kavram, nereden)
 );
 
--- Kartın andığı hadisler (sunnah.com kimliği; ör. mucize kartının rivayetler[].sunnah alanı)
+-- Kartın andığı hadisler (sunnah.com kimliği; hadis kartının 'sunnah' alanı, rol 'kart')
 CREATE TABLE dugum_hadis (
     dugum      TEXT NOT NULL REFERENCES dugum(id),
     koleksiyon TEXT NOT NULL,
@@ -166,8 +166,8 @@ CREATE TABLE dugum_hadis (
     PRIMARY KEY (dugum, koleksiyon, numara, rol)
 );
 
--- Kartın andığı ayetler: rol 'kart' (ayet kartının kapsadığı) veya 'atif' (ör. mucize kartının
--- kuran_atiflari alanı)
+-- Kartın andığı ayetler: rol 'kart' (ayet kartının kapsadığı; derleme kartında veçhelerinki) veya 'atif'
+-- (ör. Risale ya da hadis kartının kuran_atiflari alanı)
 CREATE TABLE dugum_ayet (
     dugum TEXT NOT NULL REFERENCES dugum(id),
     sure  INTEGER NOT NULL,

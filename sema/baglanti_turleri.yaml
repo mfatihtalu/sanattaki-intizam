@@ -48,28 +48,21 @@ turler:
     yonlu: true
 
   adeti_asar:
-    aciklama: Mucize, hedef yasanın alışılmış işleyişini aşar (hârik-ı âdet).
-    kaynak_turleri: [mucize]
-    hedef_turleri: [yasa]
-    yonlu: true
-
-  ufuk_gosterir:
     aciklama: >-
-      Mucizenin teknoloji ufku (kartın 'ufuk' alanı), hedefteki somut yasaya bağlanır
-      (ör. rüzgârla yolculuk → aerodinamik kaldırma). Ufuk Risale'de geçiyorsa (ör. 20. Söz)
-      kuran: kaynak_metin; ilke ekip tarafından uygulanıyorsa kuran: ekip_yorumu.
-    kaynak_turleri: [mucize]
+      Kaynaktaki hârika hâdise (hadis kartının rivayetleri ya da ayetin anlattığı), hedef yasanın
+      alışılmış işleyişini aşar (hârik-ı âdet).
+    kaynak_turleri: [hadis, ayet]
     hedef_turleri: [yasa]
     yonlu: true
 
   anlatir:
     aciklama: >-
-      Ayet, hedefteki mucizeyi anlatır ya da ona işaret eder (ör. Sebe 12 → Hz. Süleyman'ın rüzgârla
-      yolculuğu). Ayet mucizeyi açıkça anlatıyorsa kuran: kaynak_metin; ayetin o mucizeye işaret
-      ettiğini tefsir söylüyorsa klasik_tefsir (dayanakta eser ve baskı kimliği, ör. ar-tabari).
-      Ekip yorumuyla kurulamaz. Mucize kartının kuran_atiflari alanıyla tutarlı olmalı (K-026).
+      Ayet, hedefteki hadis kartının rivayet ettiği hâdiseyi anlatır ya da ona işaret eder. Ayet hâdiseyi
+      açıkça anlatıyorsa kuran: kaynak_metin; ayetin ona işaret ettiğini tefsir söylüyorsa klasik_tefsir
+      (dayanakta eser ve baskı kimliği). Ekip yorumuyla kurulamaz. Hadis kartının kuran_atiflari alanıyla
+      tutarlı olmalı (K-026, K-047).
     kaynak_turleri: [ayet]
-    hedef_turleri: [mucize]
+    hedef_turleri: [hadis]
     yonlu: true
     kuran_izinli: [kaynak_metin, klasik_tefsir]
 
