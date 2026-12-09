@@ -1,0 +1,82 @@
+id: risale.kainat-nakkassiz-olmaz
+tur: risale
+
+ad:
+  tr: Kâinat nakkaşsız olamaz
+  en: The universe cannot be without its Artist
+
+oz:
+  tr: >-
+    Her harfinde bir kaside yazılı bir kitap gibi olan kâinatı bir Sâni'e vermemek, her zerreye muhît ilim ve
+    kudret vermeyi gerektirir.
+  en: >-
+    Denying a Maker to a universe written like a book with a poem in every letter would require granting
+    all-embracing knowledge and power to every particle.
+
+kategori: iman_hakikati
+
+# Metinden birebir (Risale-i Nur eklentisi, e-Risale; cite ile denetlendi); kimliği yer.metin_id'de.
+orijinal_ifade: >-
+  Öyle de, şu kâinât nakkàşsız olmak, son derece muhâl‑ender muhâldir.
+
+# Veçheler (K-032, K-045): Birinci İşâret'in dört temsili; her 'metin' kendi cümlesinden birebir. Bölüş ekip okumasıdır.
+vecheler:
+  - id: kitab
+    ad: kitab
+    metin: "O noktada koca bir ağacın programı, fihristesi var."
+    metin_id: sozler/10/mukaddime/isaret-01/c018
+  - id: saray
+    ad: saray
+    metin: "nihâyet ihtilât içinde ve karışmış oldukları hâlde, nihâyet derecede imtiyaz ve farkla birbirlerinden ayrılıyor"
+    metin_id: sozler/10/mukaddime/isaret-01/c034
+  - id: gunes
+    ad: güneş
+    metin: "bir tek güneşi inkâr ve kabûl etmemekle, katarât sayısınca, kabarcıklar mikdarınca, parçalar adedince, hakîki ve bil'asâle güneşçikleri kabûl etmek lâzım geliyor"
+    metin_id: sozler/10/mukaddime/isaret-01/c038
+  - id: zerre
+    ad: zerre
+    metin: "Havanın herbir zerresi; herbir çiçek ile herbir meyveye, herbir yaprağa girer ve işleyebilir."
+    metin_id: sozler/10/mukaddime/isaret-01/c041
+
+yer:
+  eser: Sözler
+  bolum: Onuncu Söz › Mukaddime › Birinci İşâret
+  metin_id: sozler/10/mukaddime/isaret-01/c011
+
+yerler: []
+
+# Metnin bu hakikati anlatırken andığı ayetler (İsrâ 44: geçerken anılır, K-048)
+kuran_atiflari:
+  - {sure: 17, ayet: '44', metin_id: sozler/10/mukaddime/isaret-01/c051}
+
+temsil:
+  aciklama: >-
+    “Nasıl ki bir kitab, bâhusus öyle bir kitab ki; her kelimesi içinde küçük kalemle bir kitab yazılmış. Her harfi
+    içinde ince kalem ile muntazam bir kaside yazılmış. Kâtibsiz olmak, son derece muhâldir.”
+  dayanak: kaynak_metin
+  metin_id: sozler/10/mukaddime/isaret-01/c008..c010
+
+# Maddi olgular (K-049): olgu sözlüğündeki kimlikler (olgular/olgular.yaml); olgu, hakikat ile yasa arasında köprüdür.
+olgular:
+  - {olgu: tohumun-agaci-tasimasi, metin_id: sozler/10/mukaddime/isaret-01/c018, ozellik: "Çekirdek bir noktadır; o noktada koca bir ağacın programı ve fihristesi yazılıdır.", rol: dayanak, esma: [{isimler: [celil], ifade: "Zât-ı Zülcelâl’in", metin_id: sozler/10/mukaddime/isaret-01/c019}]}
+  - {olgu: baharda-canlanma, metin_id: sozler/10/mukaddime/isaret-01/c032, ozellik: "Her baharda yeryüzü üç yüz bin çeşit eserle süslenir; karışık hâlde iken her biri farkla ayrılır.", rol: dayanak, esma: [{isimler: [hakim, alim, kadir, sani], ifade: "nihâyetsiz hakîm, alîm, kadîr bir Sâni'", metin_id: sozler/10/mukaddime/isaret-01/c028}]}
+  - {olgu: gunesin-aksi, metin_id: sozler/10/mukaddime/isaret-01/c037, ozellik: "Güneşin aksi denizdeki her kabarcıkta ve karın her parçasında görünür; güneşi inkâr eden her kabarcıkta bir güneş kabul etmek zorunda kalır.", rol: dayanak, esma: [{isimler: [halik, celil], ifade: "Hàlık‑ı Zülcelâl’i", metin_id: sozler/10/mukaddime/isaret-01/c039}]}
+  - {olgu: havanin-zerreleri, metin_id: sozler/10/mukaddime/isaret-01/c041, ozellik: "Havanın her zerresi her çiçeğe, meyveye ve yaprağa girip işler; memur olmazsa hepsinin yapısını bilmesi gerekir.", rol: dayanak, esma: [{isimler: [halik, celil], ifade: "Hàlık‑ı Zülcelâl’i", metin_id: sozler/10/mukaddime/isaret-01/c039}]}
+  - {olgu: topraktan-bitkiler, metin_id: sozler/10/mukaddime/isaret-01/c045, ozellik: "Toprağın her zerresi bütün tohum ve çekirdeklere menşe olabilir; memur olmazsa bütün bitkilerin cihazlarını taşıması gerekir.", rol: dayanak, esma: [{isimler: [vahid, ehad], ifade: "Vâhid‑i Ehad’i", metin_id: sozler/10/mukaddime/isaret-01/c052}]}
+
+hakikat:
+  aciklama: >-
+    “Demek; Vâhid‑i Ehad’i kabûl etmemek ile, mevcûdât adedince ilâhları kabûl etmek lâzım gelir.”
+  dayanak: kaynak_metin
+  metin_id: sozler/10/mukaddime/isaret-01/c052
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-09'
+dogrulama_notlari:
+  - >-
+    Veçhelere bölüş ekip okumasıdır (K-045). Güneş, hava ve toprak olgularının ismi cümlede ve paragrafta anılmadığı
+    için Birinci İşâret'ten okundu (c039, c052); danışman gözden geçirecek. Hakikat Yirmiikinci Söz'de geniş anlatılıyor
+    (c001'in gönderdiği yerler); tarama oraya gelince yerler eklenecek.

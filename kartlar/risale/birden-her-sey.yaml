@@ -35,7 +35,8 @@ yer:
   bolum: Sekizinci Söz
   metin_id: sozler/8/c161..c163
 
-yerler: []
+yerler:
+  - {bolum: "Onuncu Söz › Mukaddime › Birinci İşâret", metin_id: sozler/10/mukaddime/isaret-01/c050}
 
 # Metnin bu hakikati anlatırken andığı ayetler (Söz'ün başındaki ayetler; maddi dayanakları yok, K-048)
 kuran_atiflari:

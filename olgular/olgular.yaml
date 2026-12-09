@@ -31,6 +31,7 @@ olgular:
     durum: taslak
     yerler:
       - {bolum: "Sözler › Dokuzuncu Söz › Beşinci Nükte", metin_id: sozler/9/nukte-05/c017, ozellik: "İkindi vakti koca Güneş'in batışa meyletmesi, insanın misafir ve her şeyin geçici olduğunu ilan eder.", esma: [{isimler: [allah], ifade: "niam-ı İlâhiye’nin", metin_id: sozler/9/nukte-05/c017}]}
+      - {bolum: "Sözler › Onuncu Söz › Mukaddime › İkinci İşâret", metin_id: sozler/10/mukaddime/isaret-02/c004, ozellik: "Güneş ışık vermeden olamaz; Ulûhiyet de peygamber göndererek kendini göstermeden olamaz.", esma: [{isimler: [allah], ifade: "Ulûhiyet de", metin_id: sozler/10/mukaddime/isaret-02/c005}]}
     cevsen:
       - {isimler: [munevvir], bab: 67, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c154, ifade: "يَا مَنْ جَعَلَ الشَّمْسَ سِرَاجًا"}
       - {isimler: [halik], bab: 78, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c179, ifade: "يَا خَالِقَ الشَّمْسِ وَ الْقَمَرِ الْمُن۪يرِ"}
@@ -340,6 +341,12 @@ olgular:
   - id: topraktan-bitkiler
     ad: {tr: "Topraktan bitkilerin bitmesi", en: "Plants growing from soil"}
     tanim: Bitkilerin aynı topraktan beslenerek birbirinden farklı gövde, yaprak ve meyveler oluşturması.
+    alan: [biyoloji, kimya]
+    durum: taslak
+
+  - id: havanin-zerreleri
+    ad: {tr: "Hava zerrelerinin canlılarda işlemesi", en: "Air particles at work in living things"}
+    tanim: Havanın zerrelerinin çiçek, meyve ve yaprakların içine girip yapılarına katılması.
     alan: [biyoloji, kimya]
     durum: taslak
 
