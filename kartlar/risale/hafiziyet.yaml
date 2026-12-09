@@ -1,0 +1,73 @@
+id: risale.hafiziyet
+tur: risale
+
+ad:
+  tr: Hafîziyet
+  en: The Preserver's keeping
+
+oz:
+  tr: >-
+    Göçüp giden her şeyin sûreti hâfızalarda, hayat tarihçesi çekirdeğinde korunduğuna göre insanın amelleri de
+    korunup hesaba çıkarılacaktır.
+  en: >-
+    Since the image of every passing thing is kept in memories and its life-history in its seed, human deeds too
+    are kept and will be brought to account.
+
+kategori: iman_hakikati
+
+# Metinden birebir (Risale-i Nur eklentisi, e-Risale; cite ile denetlendi); kimliği yer.metin_id'de.
+orijinal_ifade: >-
+  Zîra görüyoruz ki: Vazifesinin bitmesiyle ömrüne nihâyet verilen ve şu âlem‑i şehâdetten göçüp giden herşeyin;
+  Hafîz-i Zülcelâl, birçok sûretlerini elvâh-ı mahfûza hükmünde olan hâfızalarda ve bir türlü misâlî âyinelerde
+  hıfzedip, ekser tarihçe‑i hayatını çekirdeğinde, neticesinde nakşedip yazıyor.
+
+# Veçheler (K-032): her 'metin' orijinal ifadeden birebir, metindeki sırayla.
+vecheler:
+  - id: hafiza
+    ad: hâfıza
+    metin: "birçok sûretlerini elvâh-ı mahfûza hükmünde olan hâfızalarda ve bir türlü misâlî âyinelerde hıfzedip"
+  - id: cekirdek
+    ad: çekirdek
+    metin: "ekser tarihçe‑i hayatını çekirdeğinde, neticesinde nakşedip yazıyor"
+
+yer:
+  eser: Sözler
+  bolum: Onuncu Söz › On iki Hakikat › Yedinci Hakikat
+  metin_id: sozler/10/on-iki-hakikat/hakikat-07/c010
+
+# Aynı hakikat: fânî şeyin sûreti hâfızada, mâhiyeti tohumda kalır (Altıncı Hakikat, Beşinci Esâs); çekirdekte ağacın programı (Dokuzuncu Hakikat).
+yerler:
+  - {bolum: "Onuncu Söz › On iki Hakikat › Altıncı Hakikat › Beşinci Esâs", metin_id: sozler/10/on-iki-hakikat/hakikat-06/esas-05/c005..c011}
+  - {bolum: "Onuncu Söz › On iki Hakikat › Dokuzuncu Hakikat", metin_id: sozler/10/on-iki-hakikat/hakikat-09/c034}
+  - {bolum: "Onuncu Söz › On iki Sûret › Yedinci Sûret › Hâşiye", metin_id: sozler/10/on-iki-suret/suret-07/c009/h1/c003..c004}
+
+kuran_atiflari: []
+
+temsil:
+  aciklama: >-
+    “Güyâ her hâfıza ile her tohum, hıfz-ı zîneti için birer fotoğraf ve devam-ı bekàsı için birer menzildirler.”
+  dayanak: kaynak_metin
+  metin_id: sozler/10/on-iki-hakikat/hakikat-06/esas-05/c011
+
+# Maddi olgular (K-049): olgu sözlüğündeki kimlikler (olgular/olgular.yaml); olgu, hakikat ile yasa arasında köprüdür.
+olgular:
+  - {olgu: hafiza, metin_id: sozler/10/on-iki-hakikat/hakikat-07/c012, ozellik: "İnsan hâfızası göçüp giden şeylerin sûretlerini saklar; Hafîziyet kanununun genişliğini gösterir.", rol: dayanak, esma: [{isimler: [hafiz], ifade: "kanun-u Hafîziyet’in", metin_id: sozler/10/on-iki-hakikat/hakikat-07/c012}]}
+  - {olgu: tohumun-agaci-tasimasi, metin_id: sozler/10/on-iki-hakikat/hakikat-07/c013, ozellik: "Koca baharın bütün çiçekli, meyveli mevcudatının teşkilat kanunları ve sûretleri sınırlı tohumcuklarda yazılıp korunur, ikinci baharda neşredilir.", rol: dayanak, esma: [{isimler: [hafiz], ifade: "Hafîziyet’in", metin_id: sozler/10/on-iki-hakikat/hakikat-07/c014}]}
+
+hakikat:
+  aciklama: >-
+    “Acaba; geçici, âdi, bekàsız, ehemmiyetsiz şeylerde böyle muhâfaza edilirse, âlem‑i gaybda, âlem-i âhirette,
+    âlem-i ervâhta, Rubûbiyet-i âmmede mühim semere veren beşerin amelleri hıfz içinde gözetilmek sûretiyle,
+    ehemmiyetle zaptedilmemesi kàbil midir!”
+  dayanak: kaynak_metin
+  metin_id: sozler/10/on-iki-hakikat/hakikat-07/c015
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-09'
+dogrulama_notlari:
+  - >-
+    Veçhelere bölüş ekip okumasıdır (K-045). Hafîz ismi sözlüğe bu kartla eklendi (Cevşen bab 72); danışman gözden
+    geçirecek.

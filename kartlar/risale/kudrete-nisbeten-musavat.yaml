@@ -43,6 +43,10 @@ yer:
   baski: e-Risale dijital metni (Risale-i Nur eklentisi)
   metin_id: sozler/29/maksad-02/esas-03/c012..c014
 
+# Aynı hakikat: zâtî kudrette merâtib yoktur; bir bahar bir çiçek kadar kolaydır (Onuncu Söz Hâtimesi).
+yerler:
+  - {bolum: "Sözler › Onuncu Söz › Hâtime", metin_id: sozler/10/hatime/c027..c033}
+
 temsil:
   aciklama: >-
     “Bir baharı halketmek, bir çiçek kadar kolaydır.”
@@ -65,7 +69,7 @@ kaynaklar: [nursi_kulliyat, erisale]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-08'
+son_guncelleme: '2026-12-09'
 
 dogrulama_notlari:
   - >-

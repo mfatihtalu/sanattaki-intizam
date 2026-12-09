@@ -254,6 +254,11 @@ esmalar:
     cevsen: {bab: 79, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c181, ifade: "يَا بَارِىَٔ الذَّرِّ وَ النَّسَمِ"}
     durum: onayli
 
+  - id: hafiz
+    ad: {tr: "Hafîz", en: "al-Ḥafīẓ (the Preserver)"}
+    cevsen: {bab: 72, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c166, ifade: "يَا حَف۪يظُ"}
+    durum: taslak
+
   - id: hakem
     ad: {tr: "Hakem", en: "al-Ḥakam (the Judge)"}
     cevsen: {bab: 81, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c185, ifade: "يَا مَنْ حَكَمَ بِتَدْب۪يرِه۪"}

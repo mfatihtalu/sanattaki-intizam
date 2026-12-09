@@ -43,6 +43,7 @@ de kart olur. Bilim kanadı aynı toplamayı yasalar için yapar; iki düğüm b
 | Yedinci Söz | — (iki tılsım, iki ilâç; olgular yalnız örnek, K-051) | — | — | — | değişip geçme, görüntünün yenilenmesi, baharda canlanma, açlık ve iştah | Bakara 117, Bakara 156; Âl-i İmrân 114, Lokmân 33 (Fihrist) |
 | Sekizinci Söz | `risale.birden-her-sey` (bir şeyden her şey, her şeyden bir şey; c161–c163) | — (Bakara 255, Âl-i İmrân 19: maddi dayanak yok, K-048) | — ("Ene inde zanni abdî bî": maddi dayanak yok, K-048) | — | gece ile gündüzün ardışması, ses (havanın dalgalarında kelimelerin temessülü) | Bakara 255, Âl-i İmrân 19, Hûd 56 |
 | Dokuzuncu Söz | `risale.kainat-saati` (gece-gündüz, yıl, insan ömrü ve dünyanın ömrü büyük saatin milleri; Dördüncü Nükte, Beşinci Nükte c028–c031) | Rûm 17-18 | — ("Sübhâne Rabbiye'l-azîm / a'lâ": maddi dayanak yok, K-048) | — | Güneş (ikindide batışa meyli), yıldızlar (misafirhanenin lambaları) | Fâtiha 5, Fâtiha 6, En'âm 76, Bakara 117, Bakara 32 |
+| Onuncu Söz (Sûretler, Mukaddime, On iki Hakikat, Hâtime; Zeyl ayrı) | `risale.kainat-nakkassiz-olmaz` (Mukaddime, Birinci İşâret); `risale.esma-ahireti-ister` (On iki Hakikat'in kapıları); `risale.bahar-hasri` (Dokuzuncu Hakikat); `risale.hafiziyet` (Yedinci Hakikat); `risale.zeval-terhistir` (Altıncı Hakikat, Yedinci Esâs) | Rûm 50 | — ("Levlâke", "Dünya âhiretin mezraasıdır": maddi dayanak yok, K-048) | `risale.birden-her-sey` (Mukaddime c050), `risale.kainattaki-mizan` (Üçüncü Hakikat c016), `risale.kudrete-nisbeten-musavat` (Hâtime c027–c033); Hâtime'deki kudret sırları kartlarda zaten vardı | güneşin ziyâsı (Mukaddime, İkinci İşâret), bitkilerin dikenleri (Altıncı Sûret hâşiyesi) | İsrâ 44, Bakara 117, Lokmân 13, Lokmân 28, Nahl 60, En'âm 149, Yâsîn 78-79, Hac 1-2, Nisâ 87, İnfitâr 13-14, Zilzâl 1-8, Kâria 1-11, Nahl 77 |
 
 Not (K-051): "zevâl tazelenmedir" hakikati (Yedinci Söz'de aynaların ve sinema perdelerinin tazelenmesiyle) Risale'de
 tekrar ediyor; metin onu bir olgunun işleyişine dayandırdığı yere gelince kart açılır, bu yer de o karta eklenir.
@@ -60,4 +61,11 @@ kesin, nukte-04/c016; baharda haşir, nukte-05/c039) Onuncu Söz'de geniş anlat
 kartın yerlerine eklenecek. Yeni olgular: mevsimlerin dönmesi, insan ömrünün evreleri (Cevşen'de ikisinin de işi
 anılmıyor). Rûm 17-18'in Onuncu Söz Zeyli ve Dokuzuncu Şuâ'daki açılışları oralarda ayet kartına eklenecek.
 
-Sıradaki: Onuncu Söz.
+Not (Onuncu Söz): On iki Sûret temsilî hikâyedir, hakikatleri On iki Hakikat'te; kart Hakikatlerden açıldı, Sûret
+hâşiyelerinden yalnız hafıza (Yedinci Sûret) ve dikenler (Altıncı Sûret) alındı. Haşir hakikatinin Dokuzuncu Söz'deki iki
+yeri (nukte-04/c016, nukte-05/c039) `risale.bahar-hasri` kartına eklendi. Yedinci Söz'ün "zevâl tazelenmedir" yeri (c073)
+`risale.zeval-terhistir` kartına bağlandı. Yeni olgular: hava zerreleri, hafıza, dikenler; yeni isim: Hafîz (Cevşen bab 72).
+Hakikat başlıklarındaki isimler (ör. "İsm-i Hafîz ve Rakîb'in cilvesidir") cümle kimliği taşımadığı için Esmâ'ya
+yazılmadı; isimler cümleden, paragraftan ya da Hakikat'in içinden okundu.
+
+Sıradaki: Onuncu Söz'ün Zeyli (Birinci–Beşinci Parça), sonra Onbirinci Söz.

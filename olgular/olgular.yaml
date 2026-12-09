@@ -362,6 +362,14 @@ olgular:
     alan: [biyoloji, termodinamik]
     durum: taslak
 
+  - id: dikenler
+    ad: {tr: "Bitkilerin dikenleri", en: "Thorns of plants"}
+    tanim: Bazı ağaç ve bitkilerin dikenlerle donanarak kendilerini koruması.
+    alan: [biyoloji]
+    durum: taslak
+    yerler:
+      - {bolum: "Sözler › Onuncu Söz › On iki Sûret › Altıncı Sûret › Hâşiye", metin_id: sozler/10/on-iki-suret/suret-06/c002/h1/c002, ozellik: "Hayatı korumak için dikenli ağaç ve bitkiler süngülerini takınca yeryüzü süngü takmış bir ordugâha benzer.", esma: [{isimler: [kadir, hakim], ifade: "nihâyetsiz Kadîr bir Sultan’ın, nihâyet derecede Hakîm bir Hâkim’in", metin_id: sozler/10/on-iki-suret/suret-06/c002/h1/c004}]}
+
   - id: agaclarin-hareketi
     ad: {tr: "Ağaçların hareketi", en: "The movement of trees"}
     tanim: Ağaçların kökleriyle yerinde durup yalnız büyüme ve yönelmeyle hareket etmesi.
@@ -511,6 +519,12 @@ olgular:
     durum: taslak
     yerler:
       - {bolum: "Sözler › Altıncı Söz › Üçüncü Kâr", metin_id: sozler/6/kar-03/c010..c011, ozellik: "Dildeki tat alma yiyecekleri yoklayan bir denetçidir; Rezzâk-ı Kerîm'e satılınca rahmet hazinelerinin nâzırı olur.", esma: [{isimler: [fatir, hakim], ifade: "Fâtır-ı Hakîm’ine", metin_id: sozler/6/kar-03/c010}, {isimler: [rezzak, kerim], ifade: "Rezzâk-ı Kerîm’e", metin_id: sozler/6/kar-03/c011}]}
+
+  - id: hafiza
+    ad: {tr: "Hafızanın sûretleri saklaması", en: "Memory keeping images"}
+    tanim: İnsan hafızasının gördüğü ve yaşadığı şeylerin sûretlerini saklaması.
+    alan: [biyoloji, bilgi_sinyal]
+    durum: taslak
 
   - id: istah
     ad: {tr: "Açlık ve iştah", en: "Hunger and appetite"}

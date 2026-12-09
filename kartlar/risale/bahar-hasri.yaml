@@ -1,0 +1,93 @@
+id: risale.bahar-hasri
+tur: risale
+
+ad:
+  tr: Bahar haşrin nümûnesidir
+  en: Spring is a model of the resurrection
+
+oz:
+  tr: >-
+    Ölmüş yeryüzünün baharda diriltilip üç yüz binden fazla türün karışık hâlde şaşmadan haşredilmesi, insanların
+    haşrinin gözle görünen nümûnesidir.
+  en: >-
+    The revival of the dead earth in spring, raising over three hundred thousand kinds intermixed yet without
+    confusion, is a visible model of the resurrection of mankind.
+
+kategori: iman_hakikati
+
+# Metinden birebir (Risale-i Nur eklentisi, e-Risale; cite ile denetlendi); kimliği yer.metin_id'de.
+orijinal_ifade: >-
+  Evet, şu âlemin Mutasarrıf‑ı Zîşan’ı, her asırda, her senede, her günde bu dar, muvakkat rû-yi zeminde Haşr-i
+  Ekberin ve meydân-ı Kıyâmet’in pek çok emsâlini ve nümûnelerini ve işârâtını icâd ediyor.
+
+# Veçheler (K-032, K-045): her 'metin' kendi cümlesinden birebir. Bölüş ekip okumasıdır.
+vecheler:
+  - id: aynen
+    ad: aynen
+    metin: "Bütün ağaçların, otların köklerini ve bir kısım hayvanları aynen ihyâ edip iâde ediyor."
+    metin_id: sozler/10/on-iki-hakikat/hakikat-09/c009
+  - id: misliyet
+    ad: misliyet
+    metin: "Başkalarını ayniyet derecesinde bir misliyet sûretinde icâd ediyor."
+    metin_id: sozler/10/on-iki-hakikat/hakikat-09/c010
+  - id: imtiyaz
+    ad: imtiyaz ve teşhîs
+    metin: "maddeten farkları pek az olan tohumcuklar, o kadar karışmışken kemâl-i imtiyaz ve teşhîs ile"
+    metin_id: sozler/10/on-iki-hakikat/hakikat-09/c011
+  - id: her-devirde
+    ad: her devirde
+    metin: "hattâ gece‑gündüzün tebdilinde, hattâ cevv-i havada bulutların icâd ve ifnâsında"
+    metin_id: sozler/10/on-iki-hakikat/hakikat-09/c037
+
+yer:
+  eser: Sözler
+  bolum: Onuncu Söz › On iki Hakikat › Dokuzuncu Hakikat
+  metin_id: sozler/10/on-iki-hakikat/hakikat-09/c007
+
+# Aynı hakikat: baharın haşre nümûne olması (Onuncu Söz'ün öteki hakikatleri ve Dokuzuncu Söz).
+yerler:
+  - {bolum: "Onuncu Söz › On iki Hakikat › Beşinci Hakikat", metin_id: sozler/10/on-iki-hakikat/hakikat-05/c040}
+  - {bolum: "Onuncu Söz › On iki Hakikat › Yedinci Hakikat", metin_id: sozler/10/on-iki-hakikat/hakikat-07/c027}
+  - {bolum: "Onuncu Söz › On iki Hakikat › Sekizinci Hakikat", metin_id: sozler/10/on-iki-hakikat/hakikat-08/c003}
+  - {bolum: "Dokuzuncu Söz › Dördüncü Nükte", metin_id: sozler/9/nukte-04/c016}
+  - {bolum: "Dokuzuncu Söz › Beşinci Nükte", metin_id: sozler/9/nukte-05/c039}
+
+# Metnin bu hakikati anlatırken andığı ayetler (Rûm 50'nin kartı var)
+kuran_atiflari:
+  - {sure: 30, ayet: '50', metin_id: sozler/10/on-iki-hakikat/hakikat-09/c041}
+
+temsil:
+  aciklama: >-
+    “Acaba; mu'ciz‑nümâ bir kâtib bulunsa, harfleri, ya bozulmuş veya mahvolmuş üç yüz bin kitabı, tek bir sahifede
+    karıştırmaksızın, galatsız, sehivsiz, noksansız, hepsini beraber, gayet güzel bir sûrette bir saatte yazarsa; birisi
+    sana dese: “Şu kâtib, kendi te'lif ettiği senin suya düşmüş olan kitabını yeniden, bir dakika zarfında hâfızasından
+    yazacak.””
+  dayanak: kaynak_metin
+  metin_id: sozler/10/on-iki-hakikat/hakikat-09/c016
+
+# Maddi olgular (K-049): olgu sözlüğündeki kimlikler (olgular/olgular.yaml); olgu, hakikat ile yasa arasında köprüdür.
+olgular:
+  - {olgu: baharda-canlanma, metin_id: sozler/10/on-iki-hakikat/hakikat-09/c008, ozellik: "Beş-altı günde üç yüz binden fazla bitki ve hayvan türü haşredilir; köklerin ve bazı hayvanların kendisi, ötekilerin misli diriltilir.", rol: dayanak, esma: [{isimler: [kadir, rahim, alim, hakim], ifade: "bir Kadîr-i Rahîm, bir Alîm-i Hakîm", metin_id: sozler/10/on-iki-hakikat/hakikat-09/c001}]}
+  - {olgu: tohumun-curuyup-filizlenmesi, metin_id: sozler/10/on-iki-hakikat/hakikat-09/c011, ozellik: "Maddece farkı pek az tohumcuklar karışık hâlde iken her biri kendi türüyle, şaşmadan, süratle ve kolayca diriltilir.", rol: dayanak, esma: [{isimler: [kadir, rahim, alim, hakim], ifade: "bir Kadîr-i Rahîm, bir Alîm-i Hakîm", metin_id: sozler/10/on-iki-hakikat/hakikat-09/c001}]}
+  - {olgu: gece-gunduz, metin_id: sozler/10/on-iki-hakikat/hakikat-09/c037, ozellik: "Gece ile gündüzün değişmesi de bahar haşrine benzeyen, haşre nümûne ve emâre olan bir nakıştır.", rol: dayanak, esma: [{isimler: [muhyi], ifade: "لَمُحْيِ الْمَوْتٰى", metin_id: sozler/10/on-iki-hakikat/hakikat-09/c041}]}
+  - {olgu: bulut-ve-yagmur, metin_id: sozler/10/on-iki-hakikat/hakikat-09/c037, ozellik: "Havada bulutların yaratılıp yok edilmesi haşre nümûne ve emâredir.", rol: dayanak, esma: [{isimler: [muhyi], ifade: "لَمُحْيِ الْمَوْتٰى", metin_id: sozler/10/on-iki-hakikat/hakikat-09/c041}]}
+  - {olgu: sapan-tasi, metin_id: sozler/10/on-iki-hakikat/hakikat-09/c035, ozellik: "Küre-i arzı bir sapan taşı gibi çeviren Kadîr, âhirete giden misafirlerin yolunda arzı kaldırıp dağıtabilir.", rol: ornek, esma: [{isimler: [kadir], ifade: "Zât-ı Kadîr", metin_id: sozler/10/on-iki-hakikat/hakikat-09/c035}]}
+
+hakikat:
+  aciklama: >-
+    “Hiç kàbil midir ki, bu işleri yapan Zât’a bir şey ağır gelebilsin! Semâvât ve arzı altı günde halkedemesin!
+    İnsanı bir sayha ile haşredemesin!”
+  dayanak: kaynak_metin
+  metin_id: sozler/10/on-iki-hakikat/hakikat-09/c012..c014
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-09'
+dogrulama_notlari:
+  - >-
+    Veçhelere bölüş ekip okumasıdır (K-045). Bahar ve tohum olgularının ismi Dokuzuncu Hakikat'in giriş cümlesinden
+    (c001), gece-gündüz ve bulut olgularınınki aynı paragrafta anılan ayetten (c041, Muhyî) okundu; Dokuzuncu Hakikat'in
+    başlığındaki isimler (Hayy-ı Kayyûm, Muhyî, Mümît) cümle kimliği taşımadığı için yazılmadı. Haşir hakikati Onuncu
+    Söz'ün Zeyli ve Dokuzuncu Şuâ'da da geniş anlatılıyor; tarama oralara gelince yerler eklenecek.

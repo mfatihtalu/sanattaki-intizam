@@ -69,6 +69,10 @@ yer:
   baski: e-Risale dijital metni (Risale-i Nur eklentisi)
   metin_id: lemalar/30/nukte-02/c013
 
+# Aynı hakikat: her şeye hassas mîzanlarla vücut verilmesi (Onuncu Söz).
+yerler:
+  - {bolum: "Sözler › Onuncu Söz › On iki Hakikat › Üçüncü Hakikat", metin_id: sozler/10/on-iki-hakikat/hakikat-03/c016}
+
 temsil:
   aciklama: >-
     “Ve bilhassa, seyyârâttan olan gemimiz, yani küre-i arz, bir senede yirmi dört bin senelik
@@ -95,7 +99,7 @@ kaynaklar: [nursi_kulliyat, erisale]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-08'
+son_guncelleme: '2026-12-09'
 
 dogrulama_notlari:
   - Veçheler, mîzanın kapsadığı alanların metindeki sırasıdır (ekip okuması; metin numaralamıyor).
