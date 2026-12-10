@@ -71,7 +71,7 @@ olgular:
   - {olgu: gece-gunduz, metin_id: sozler/9/nukte-05/c028, ozellik: "Gece ile gündüz, beyaz sahifenin siyah sahifeye çevrilmesi gibi dönüşür; büyük saatin sâniyesidir.", rol: dayanak, esma: [{isimler: [mukallib, kadir, celil], ifade: "مُقَلِّبُ الَّيْلِ وَالنَّهَارِ olan Kadîr‑i Zülcelâl’in", metin_id: sozler/9/nukte-05/c028}]}
   - {olgu: mevsimler, metin_id: sozler/9/nukte-05/c028, ozellik: "Yazın süslü yeşil sahifesi kışın soğuk beyaz sahifesine çevrilir; günün vakitleri bu yıllık dönüşü küçük ölçekte tekrarlar.", rol: dayanak, esma: [{isimler: [musahhir, hakim, allah], ifade: "مُسَخِّرُ الشَّمْسِ وَالْقَمَرِ olan Hakîm‑i Zülkemâl’in icraat-ı İlâhiye’sini", metin_id: sozler/9/nukte-05/c028}]}
   - {olgu: omrun-evreleri, metin_id: sozler/9/nukte-04/c002, ozellik: "İnsan ömrünün evreleri büyük saatin saatleridir; ana rahmi, gençlik, ihtiyarlık ve ölüm günün vakitlerinde hatırlanır.", rol: dayanak, esma: [{isimler: [hak], ifade: "Cenâb‑ı Hakk’ın", metin_id: sozler/9/nukte-04/c002}]}
-  - {olgu: gunun-vakitleri, metin_id: sozler/9/nukte-04/c017, ozellik: "Beş vaktin her biri bir dönüm noktasıdır; günlük tasarruf yıllık, asırlık ve dehrî tasarrufları hatırlatır.", rol: dayanak, esma: [{isimler: [samed], ifade: "kudret‑i Samedâniye’nin", metin_id: sozler/9/nukte-04/c017}]}
+  - {olgu: gunun-vakitleri, metin_id: sozler/9/nukte-04/c017, ozellik: "Beş vaktin her biri bir dönüm noktasıdır; günlük tasarruf yıllık, asırlık ve dehrî tasarrufları hatırlatır.", rol: dayanak}
 
 yer:
   eser: Sözler

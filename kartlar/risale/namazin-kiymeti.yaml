@@ -54,7 +54,7 @@ temsiller:
     olgular: [gece-gunduz]
 
 olgular:
-  - {olgu: gece-gunduz, metin_id: sozler/4/c028, ozellik: "Günün yirmi dört saati, insana her gün verilen ömür sermâyesidir.", rol: dayanak, esma: [{isimler: [rabb, halik], ifade: "Rabbimiz, Hàlık’ımızdır", metin_id: sozler/4/c025}]}
+  - {olgu: gece-gunduz, metin_id: sozler/4/c028, ozellik: "Günün yirmi dört saati, insana her gün verilen ömür sermâyesidir.", rol: dayanak}
 
 yer:
   eser: Sözler

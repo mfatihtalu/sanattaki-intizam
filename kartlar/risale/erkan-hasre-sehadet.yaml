@@ -105,8 +105,8 @@ vecheler:
       metin_id: sozler/10/parca-01/nokta-02/c093
       esma: [{isimler: [hakim, hafiz], ifade: "hakîmâne bir takdir ve müdakkikàne bir kayıt ve hafîzâne bir kitabet", metin_id: sozler/10/parca-01/nokta-02/c094}]
     olgular:
-      - {olgu: hafiza, metin_id: sozler/10/parca-01/nokta-02/c094, ozellik: "Her zîhayatın hayat sergüzeşti kuvve-i hâfızalarında yazılır; bu ihâtalı kayıt ancak Mahkeme-i Kübrâ'daki umumî muhâkeme için olabilir.", rol: dayanak, esma: [{isimler: [hakim, hafiz], ifade: "hakîmâne bir takdir ve müdakkikàne bir kayıt ve hafîzâne bir kitabet", metin_id: sozler/10/parca-01/nokta-02/c094}]}
-      - {olgu: tohumun-agaci-tasimasi, metin_id: sozler/10/parca-01/nokta-02/c094, ozellik: "Her zîhayatın hayat sergüzeşti çekirdeklerinde yazılır; bu hafîzâne kitabet ancak dâimî mükâfat ve mücâzât için olabilir.", rol: dayanak, esma: [{isimler: [hakim, hafiz], ifade: "hakîmâne bir takdir ve müdakkikàne bir kayıt ve hafîzâne bir kitabet", metin_id: sozler/10/parca-01/nokta-02/c094}]}
+      - {olgu: hafiza, metin_id: sozler/10/parca-01/nokta-02/c094, ozellik: "Her zîhayatın hayat sergüzeşti kuvve-i hâfızalarında yazılır; bu ihâtalı kayıt ancak Mahkeme-i Kübrâ'daki umumî muhâkeme için olabilir.", rol: dayanak}
+      - {olgu: tohumun-agaci-tasimasi, metin_id: sozler/10/parca-01/nokta-02/c094, ozellik: "Her zîhayatın hayat sergüzeşti çekirdeklerinde yazılır; bu hafîzâne kitabet ancak dâimî mükâfat ve mücâzât için olabilir.", rol: dayanak}
 
 yer:
   eser: Sözler

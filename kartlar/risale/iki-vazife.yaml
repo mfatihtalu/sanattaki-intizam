@@ -63,7 +63,7 @@ vecheler:
       metin_id: sozler/5/c052
       esma: [{isimler: [rezzak, kerim], ifade: "Cenâb-ı Rezzâk-ı Kerîm", metin_id: sozler/5/c051}]
     olgular:
-      - {olgu: hayvan-davranisi, metin_id: sozler/5/c053..c054, ozellik: "Dünya hayatına lâzım amel ve iktidarda insan en aşağı bir serçe kuşuna yetişmez; ilim, iftikar ve ibâdette hayvanların sultanı hükmündedir.", rol: dayanak, esma: [{isimler: [rezzak, kerim], ifade: "Cenâb-ı Rezzâk-ı Kerîm", metin_id: sozler/5/c051}]}
+      - {olgu: hayvan-davranisi, metin_id: sozler/5/c053..c054, ozellik: "Dünya hayatına lâzım amel ve iktidarda insan en aşağı bir serçe kuşuna yetişmez; ilim, iftikar ve ibâdette hayvanların sultanı hükmündedir.", rol: dayanak}
 
 yer:
   eser: Sözler

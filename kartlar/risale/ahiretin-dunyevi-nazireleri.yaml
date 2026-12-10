@@ -72,9 +72,9 @@ vecheler:
       - {olgu: insanin-sekillenmesi, metin_id: sozler/10/parca-04/c014, ozellik: "Nutfeden alakaya, alakadan mudğaya, oradan insan hilkatine kadar olan neş'e-i ûlâ gözle görülür; neş'e-i uhrâ onun misli, belki daha kolayıdır.", rol: dayanak, esma: [{isimler: [kadir, alim], ifade: "bir Zât-ı Kadîr-i Alîm", metin_id: sozler/10/parca-04/c007}]}
       - {olgu: yanma, metin_id: sozler/10/parca-04/c017, ozellik: "Yemyeşil ağaçtan ateş çıkarılması insana yapılan büyük ihsânlardandır; böyle nimet veren Zât insanı kabre girip kalkmamak üzere başıboş bırakmaz.", rol: dayanak, esma: [{isimler: [hak], ifade: "Cenâb‑ı Hak", metin_id: sozler/10/parca-04/c017}]}
       - {olgu: baharda-canlanma, metin_id: sozler/10/parca-04/c018, ozellik: "Ölmüş ağaçların dirilip yeşillenmesi gözle görülür; odun gibi kemiklerin hayat bulması ona kıyas edilir.", rol: dayanak, esma: [{isimler: [kadir, alim], ifade: "bir Zât-ı Kadîr-i Alîm", metin_id: sozler/10/parca-04/c007}]}
-      - {olgu: agacin-meyveye-yonelmesi, metin_id: sozler/10/parca-04/c020, ozellik: "Koca ağacı idare eden onun meyvesini terk etmez; semâvât ve arzın meyvesi olan insan da başıboş bırakılmaz.", rol: ornek, esma: [{isimler: [kadir, celil], ifade: "Kadîr‑i Zülcelâl’dir", metin_id: sozler/10/parca-04/c028}]}
-      - {olgu: gece-gunduz, metin_id: sozler/10/parca-04/c027, ozellik: "Gece ve gündüz bir kitabın sahifeleri gibi kolayca çevrilir; dünya ve âhiret de iki menzil gibi kapanıp açılır.", rol: dayanak, esma: [{isimler: [kadir, celil], ifade: "Kadîr‑i Zülcelâl’dir", metin_id: sozler/10/parca-04/c028}]}
-      - {olgu: mevsimler, metin_id: sozler/10/parca-04/c027, ozellik: "Kış ve yaz bir kitabın sahifeleri gibi kolayca çevrilir; dünya ve âhiret de iki menzil gibi kapanıp açılır.", rol: dayanak, esma: [{isimler: [kadir, celil], ifade: "Kadîr‑i Zülcelâl’dir", metin_id: sozler/10/parca-04/c028}]}
+      - {olgu: agacin-meyveye-yonelmesi, metin_id: sozler/10/parca-04/c020, ozellik: "Koca ağacı idare eden onun meyvesini terk etmez; semâvât ve arzın meyvesi olan insan da başıboş bırakılmaz.", rol: ornek}
+      - {olgu: gece-gunduz, metin_id: sozler/10/parca-04/c027, ozellik: "Gece ve gündüz bir kitabın sahifeleri gibi kolayca çevrilir; dünya ve âhiret de iki menzil gibi kapanıp açılır.", rol: dayanak}
+      - {olgu: mevsimler, metin_id: sozler/10/parca-04/c027, ozellik: "Kış ve yaz bir kitabın sahifeleri gibi kolayca çevrilir; dünya ve âhiret de iki menzil gibi kapanıp açılır.", rol: dayanak}
 
   - id: nesr-i-suhuf
     ad: Tekvîr 10 · amel defterlerinin neşri
@@ -85,7 +85,7 @@ vecheler:
       metin_id: sozler/10/parca-04/c043
       esma: [{isimler: [hakim, hafiz, mudebbir, murebbi, latif], ifade: "Hakîmâne, Hafîzâne, Müdebbirâne, Mürebbiyâne, Latîfâne", metin_id: sozler/10/parca-04/c048}]
     olgular:
-      - {olgu: tohumun-agaci-tasimasi, metin_id: sozler/10/parca-04/c046, ozellik: "Meyvedâr ağacın ve çiçekli otun bütün amelleri tarih-i hayatlarıyla çekirdeklerinde yazılır; başka baharda dal, budak, yaprak, çiçek ve meyveleriyle sahife-i a'mâlini neşreder.", rol: dayanak, esma: [{isimler: [hakim, hafiz, mudebbir, murebbi, latif], ifade: "Hakîmâne, Hafîzâne, Müdebbirâne, Mürebbiyâne, Latîfâne", metin_id: sozler/10/parca-04/c048}]}
+      - {olgu: tohumun-agaci-tasimasi, metin_id: sozler/10/parca-04/c046, ozellik: "Meyvedâr ağacın ve çiçekli otun bütün amelleri tarih-i hayatlarıyla çekirdeklerinde yazılır; başka baharda dal, budak, yaprak, çiçek ve meyveleriyle sahife-i a'mâlini neşreder.", rol: dayanak}
 
   - id: tekvir
     ad: Tekvîr 1 · güneşin dürülmesi
@@ -123,7 +123,7 @@ vecheler:
         esma: [{isimler: [allah, rabb], ifade: "İzn-i İlâhî ile sardığı ziyâyı, emr-i Rabbânî ile", metin_id: sozler/10/parca-04/c058}]
         olgular: [gece-gunduz, bulut-ve-yagmur, ay, gunes-lekeleri]
     olgular:
-      - {olgu: gunes, metin_id: sozler/10/parca-04/c053, ozellik: "Güneş, dünyayı ışıklandıran pırlanta-misâl bir lamba gibi hazine-i rahmetten çıkarılıp gösterilmiştir; dünya kapanınca perdelerine sarılıp kaldırılacaktır.", rol: ornek, esma: [{isimler: [hak], ifade: "Cenâb‑ı Hak tarafından", metin_id: sozler/10/parca-04/c053}]}
+      - {olgu: gunes, metin_id: sozler/10/parca-04/c053, ozellik: "Güneş, dünyayı ışıklandıran pırlanta-misâl bir lamba gibi hazine-i rahmetten çıkarılıp gösterilmiştir; dünya kapanınca perdelerine sarılıp kaldırılacaktır.", rol: ornek}
       - {olgu: gece-gunduz, metin_id: sozler/10/parca-04/c055, ozellik: "Güneş zeminin başına ziyâyı zulmetle nöbetleşe sarar; her akşam metâ'ını toplayıp gizlenir.", rol: dayanak, esma: [{isimler: [allah, rabb], ifade: "İzn-i İlâhî ile sardığı ziyâyı, emr-i Rabbânî ile", metin_id: sozler/10/parca-04/c058}]}
       - {olgu: bulut-ve-yagmur, metin_id: sozler/10/parca-04/c055, ozellik: "Bulut perdesi Güneş'in ziyâ alışverişini azaltır.", rol: dayanak, esma: [{isimler: [allah, rabb], ifade: "İzn-i İlâhî ile sardığı ziyâyı, emr-i Rabbânî ile", metin_id: sozler/10/parca-04/c058}]}
       - {olgu: ay, metin_id: sozler/10/parca-04/c056, ozellik: "Ay, Güneş'in yüzüne karşı perde olup ziyâ muâmelesini bir derece çeker.", rol: dayanak, esma: [{isimler: [allah, rabb], ifade: "İzn-i İlâhî ile sardığı ziyâyı, emr-i Rabbânî ile", metin_id: sozler/10/parca-04/c058}]}

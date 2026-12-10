@@ -49,7 +49,7 @@ temsiller:
 
 olgular:
   - {olgu: baharda-canlanma, metin_id: sozler/10/parca-05/c001, ozellik: "Her sene baharda ayakta duran sayısız ölmüş ağacın cenazesi diriltilir; bitki ve hayvanlardan üç yüz bin nev' haşir ve neşrin nümûnesi olarak haşredilir.", rol: dayanak, esma: [{isimler: [kadir, hakim], ifade: "hadsiz bir kudret‑i ezeliye ve hesabsız ve isrâfsız bir hikmet-i ebediye", metin_id: sozler/10/parca-05/c001}]}
-  - {olgu: canli-turleri, metin_id: sozler/10/parca-05/c001, ozellik: "Rızka muhtaç bütün zîrûhlar kemâl-i şefkatle hârika bir tarzda iâşe ettirilir; bu bâkî rahmet âhireti istilzam eder.", rol: dayanak, esma: [{isimler: [sani, hakim], ifade: "bu kâinâtın Sâni'-i Hakîm’inin bütün esmâsı", metin_id: sozler/10/parca-05/c001}]}
+  - {olgu: canli-turleri, metin_id: sozler/10/parca-05/c001, ozellik: "Rızka muhtaç bütün zîrûhlar kemâl-i şefkatle hârika bir tarzda iâşe ettirilir; bu bâkî rahmet âhireti istilzam eder.", rol: dayanak}
 
 yer:
   eser: Sözler

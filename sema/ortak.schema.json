@@ -122,19 +122,13 @@
           "rol"
         ],
         "additionalProperties": false,
-        "oneOf": [
-          {
-            "required": [
-              "esma"
-            ]
-          },
-          {
-            "required": [
-              "esma_notu"
-            ]
-          }
-        ],
-        "$comment": "K-057: özellik, rol ve Esmâ (ya isim ya 'isim bağlamda anılmıyor' notu, ikisinden yalnız biri) zorunlu."
+        "not": {
+          "required": [
+            "esma",
+            "esma_notu"
+          ]
+        },
+        "$comment": "K-057, K-070: özellik ve rol zorunlu; Esmâ ya isim ya 'isim bağlamda anılmıyor' notu, ikisi birden değil. Ayet ve hadiste biri zorunludur (doğrulayıcı denetler); Risale kartında ikisi de yazılmazsa isim atfın düzeyindeki hakikatten kalıtılır (ortak.esma_kalit)."
       }
     },
     "olgu_ozelligi": {

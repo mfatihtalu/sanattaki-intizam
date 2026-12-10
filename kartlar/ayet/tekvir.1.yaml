@@ -46,12 +46,8 @@ tefsir_notlari:
       leke büyüyünce ziyâyı geri alıp kendi başına sarabilir.
     metin_id: sozler/10/parca-04/c052..c058
 
-# Maddi olgular (K-049): olgu sözlüğündeki kimlikler; isim ve özellik Risale'nin bu ayeti anlattığı yerden (K-064).
-olgular:
-  - {olgu: gunes, arapca: ['81:1:2'], ozellik: "Güneş zeminin başına ziyâyı zulmetle nöbetleşe sarar ve her akşam metâ'ını toplar; bir vakit memuriyetinden infisâl edip ziyâsını kendi başına saracaktır.", rol: dayanak, esma: [{isimler: [allah, rabb], ifade: "İzn-i İlâhî ile sardığı ziyâyı, emr-i Rabbânî ile", metin_id: sozler/10/parca-04/c058}]}
-  - {olgu: gece-gunduz, arapca: ['81:1:2-3'], ozellik: "Gece ile gündüzün nöbetleşmesi, Güneş'in ziyâyı zemine sarıp her akşam toplamasıdır; tekvîrin günlük nazîridir.", rol: dayanak, esma: [{isimler: [allah, rabb], ifade: "İzn-i İlâhî ile sardığı ziyâyı, emr-i Rabbânî ile", metin_id: sozler/10/parca-04/c058}]}
-  - {olgu: ay, arapca: ['81:1:2-3'], ozellik: "Ay, Güneş'in yüzüne karşı perde olup ziyâ muâmelesini bir derece çeker.", rol: dayanak, esma: [{isimler: [allah, rabb], ifade: "İzn-i İlâhî ile sardığı ziyâyı, emr-i Rabbânî ile", metin_id: sozler/10/parca-04/c058}]}
-  - {olgu: gunes-lekeleri, arapca: ['81:1:2-3'], ozellik: "Güneş'in yüzündeki şimdilik küçük, fakat büyümeye yüz tutmuş iki leke büyüyünce, Güneş yerin başına sardığı ziyâyı geri alıp kendi başına sarabilir.", rol: dayanak, esma: [{isimler: [allah, rabb], ifade: "İzn-i İlâhî ile sardığı ziyâyı, emr-i Rabbânî ile", metin_id: sozler/10/parca-04/c058}]}
+# Maddi olgular (K-049, K-070): bu ayeti anlatan yer Risale kartında; olgular orada (site kartı bağlar).
+olgular: []
 
 kaynaklar: [quran_ai, diyanet_meali, erisale]
 

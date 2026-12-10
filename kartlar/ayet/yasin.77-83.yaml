@@ -68,15 +68,8 @@ tefsir_notlari:
       sahifeleri gibi çeviren Kadîr-i Zülcelâl dünya ve âhireti de iki menzil gibi kapayıp açar.
     metin_id: sozler/10/parca-04/c022..c029
 
-# Maddi olgular (K-049): olgu sözlüğündeki kimlikler (olgular/olgular.yaml); olgu, hakikat ile yasa arasında köprüdür.
-# İsim ve özellik Risale'nin bu ayetleri anlattığı yerden okunur (K-064).
-olgular:
-  - {olgu: insanin-sekillenmesi, arapca: ['36:77:5-7'], ozellik: "Nutfeden alakaya, alakadan mudğaya, oradan insan hilkatine kadar olan neş'e-i ûlâ gözle görülür; neş'e-i uhrâ onun misli, belki daha kolayıdır.", rol: dayanak, esma: [{isimler: [kadir, alim], ifade: "bir Zât-ı Kadîr-i Alîm", metin_id: sozler/10/parca-04/c007}]}
-  - {olgu: yanma, arapca: ['36:80:3-7'], ozellik: "Yemyeşil ağaçtan ateş çıkarılması insana yapılan büyük ihsânlardandır; böyle nimet veren Zât insanı kabre girip kalkmamak üzere başıboş bırakmaz.", rol: dayanak, esma: [{isimler: [hak], ifade: "Cenâb‑ı Hak", metin_id: sozler/10/parca-04/c017}]}
-  - {olgu: baharda-canlanma, arapca: ['36:80:5-6'], ozellik: "Risale'ye göre 'yaş ağaç' remzen ölmüş ağaçların dirilip yeşillenmesini gösterir; odun gibi kemiklerin hayat bulması ona kıyas edilir.", rol: dayanak, esma: [{isimler: [kadir, alim], ifade: "bir Zât-ı Kadîr-i Alîm", metin_id: sozler/10/parca-04/c007}]}
-  - {olgu: agacin-meyveye-yonelmesi, arapca: ['36:81:3-5'], ozellik: "Gökler ve yer bir ağaç, insan onun meyvesidir; koca ağacı idare eden onun meyvesini terk etmez.", rol: ornek, esma: [{isimler: [kadir, celil], ifade: "Kadîr‑i Zülcelâl’dir", metin_id: sozler/10/parca-04/c028}]}
-  - {olgu: gece-gunduz, arapca: ['36:83:3-6'], ozellik: "Her şeyin dizgini elinde olan Zât gece ve gündüzü bir kitabın sahifeleri gibi kolayca çevirir.", rol: dayanak, esma: [{isimler: [kadir, celil], ifade: "Kadîr‑i Zülcelâl’dir", metin_id: sozler/10/parca-04/c028}]}
-  - {olgu: mevsimler, arapca: ['36:83:3-6'], ozellik: "Her şeyin dizgini elinde olan Zât kış ve yazı bir kitabın sahifeleri gibi kolayca çevirir; dünya ve âhireti de iki menzil gibi kapar, açar.", rol: dayanak, esma: [{isimler: [kadir, celil], ifade: "Kadîr‑i Zülcelâl’dir", metin_id: sozler/10/parca-04/c028}]}
+# Maddi olgular (K-049, K-070): bu ayeti anlatan yer Risale kartında; olgular orada (site kartı bağlar).
+olgular: []
 
 kaynaklar: [quran_ai, diyanet_meali, erisale]
 

@@ -73,7 +73,7 @@ vecheler:
           - {temsilde: "tohumlar, çekirdekler", hakikatte: "ömür dakikaları", metin_id: sozler/6/kar-01/c004}
         olgular: [tohumun-curuyup-filizlenmesi]
     olgular:
-      - {olgu: tohumun-curuyup-filizlenmesi, metin_id: sozler/6/kar-01/c004..c005, ozellik: "Tohum görünüşte çürür, sonra çiçek açıp başak verir; Bâkî'ye verilen fânî ömür bâkî meyve verir.", rol: ornek, esma: [{isimler: [kayyum, baki, celil], ifade: "Kayyûm‑u Bâkî olan Zât-ı Zülcelâl’e", metin_id: sozler/6/kar-01/c002}]}
+      - {olgu: tohumun-curuyup-filizlenmesi, metin_id: sozler/6/kar-01/c004..c005, ozellik: "Tohum görünüşte çürür, sonra çiçek açıp başak verir; Bâkî'ye verilen fânî ömür bâkî meyve verir.", rol: ornek}
   - id: kar-03
     ad: "Üçüncü Kâr · duyguların kıymeti birden bine"
     hakikat:

@@ -14,10 +14,14 @@ de kart olur. Bilim kanadı aynı toplamayı yasalar için yapar; iki düğüm b
    özlü hakikati ve onu akla yaklaştıran temsili kart olur, köprü düzeninde ve maksadıyla (K-065). Olgu kartın şartı
    değil, bilime köprüsüdür; rolü `dayanak` ya da `ornek` (K-051). Kart açılmayan bir yerde geçen olgu, olgu
    sözlüğünde olgunun `yerler` listesine yazılır (bölüm, cümle kimliği, özellik).
-4. **Kart birimi hakikattir:** bölümün dayandığı ortak hakikat tek kartta toplanır, sırları veçhe olur.
-   Hakikat mevcut bir kartta varsa yeni kart açılmaz; yer o kartın `yerler` alanına eklenir.
-5. **Ayet (K-069):** Risale'nin kendisinin açıkladığı ayet kart olur, tefsir notu o yerdir (K-044). Geçerken anılan
-   ayetler yalnız Risale kartının `kuran_atiflari` alanında kalır.
+4. **Kart birimi hakikattir; bölüm başına bir kart (K-070):** bölümün dayandığı ortak hakikat tek kartta toplanır.
+   Ayrı kart yalnız kendi temsili olan yeni bir hakikat için açılır. Hakikat mevcut bir kartta varsa yeni kart ya da
+   veçhe açılmaz; yer o kartın `yerler` alanına eklenir. Kendi hakikati, temsili ya da olgusu olan kısım veçhe olur;
+   metnin saydığı, temsili ve olgusu olmayan öğeler `hakikat.parcalar`a yazılır.
+5. **Ayet (K-069, K-070):** Risale'nin bir bölümü ayetle açılıyorsa ya da ayeti açıkça tefsir ediyorsa ayet kart olur,
+   tefsir notu o yerdir (K-044). Geçerken, bir suâlin ya da delilin içinde anılan ayet yalnız Risale kartının
+   `kuran_atiflari` alanında kalır. Ayet kartı hafiftir: tefsir notu ve vurgu; aynı yeri anlatan Risale kartı varsa
+   olgular orada yazılır (site ayet kartında o Risale kartını gösterir).
 6. **Hadis (K-069):** Risale'nin açıkladığı hadis kart olur (K-046); metin yazılmaz, kaynak e-Risale dipnotudur.
 7. **Olgular (K-049, K-051):** metnin vurguladığı maddi olgular olgu sözlüğüne (`olgular/olgular.yaml`) bir kez
    yazılır, kart `olgular` alanıyla cümle kimliğini vererek atıf yapar. Her atıfta ve her kartsız yerde metnin olguda
@@ -25,10 +29,11 @@ de kart olur. Bilim kanadı aynı toplamayı yasalar için yapar; iki düğüm b
    özellik üzerinden kurulur. Olgular sayfasında toplanır ve bilim kanadının yasa sırasını besler.
    **Esmâ (K-053):** her olgu bir isme dayanır. Olguyu yazmadan önce bağlamda (cümle → paragraf → bölüm) metnin
    andığı ismi bul; atfa ve kartsız yere `esma` (isimler, birebir ifade, cümle kimliği; `cite` ile doğrula) yaz,
-   özelliği o ismin işi olarak oku. Metin bir isim anmıyorsa `esma_notu: isim bağlamda anılmıyor`.
+   özelliği o ismin işi olarak oku. Metin bir isim anmıyorsa `esma_notu: isim bağlamda anılmıyor`. Risale kartında
+   atıf düzeyinin hakikatindeki ismi kalıtır (K-070): ismi yalnız atfın bağlamında farklı bir isim anılıyorsa yaz.
    Yeni olguda ya da yeni isimde Cevşenü'l-Kebîr'e de bak (K-054, K-055): olgu ya da olguda görünen iş orada anılıyorsa ifadeyi ve
    çağırdığı ismi olgunun `cevsen` listesine, yeni ismin Cevşen yerini sözlüğe yaz.
-8. **Kayıt:** her bölüm aşağıdaki tabloya işlenir.
+8. **Kayıt:** her bölüm aşağıdaki tabloya kısa bir satırla işlenir; CLAUDE.md'de yalnız "sıradaki" güncellenir (K-070).
 
 ## Kayıt
 
@@ -44,7 +49,7 @@ de kart olur. Bilim kanadı aynı toplamayı yasalar için yapar; iki düğüm b
 | Sekizinci Söz | `risale.dunyanin-tilsimi` (K-067: iki kardeş, kuyu, ağaç, arslan, ejderha; c143–c173); `risale.birden-her-sey` (bir şeyden her şey, her şeyden bir şey; c161–c163) | — (Bakara 255, Âl-i İmrân 19: maddi dayanak yok, K-048) | — ("Ene inde zanni abdî bî": maddi dayanak yok, K-048) | — | ses (havanın dalgalarında kelimelerin temessülü; gece ile gündüz yeri K-067 ile karta taşındı) | Bakara 255, Âl-i İmrân 19, Hûd 56 |
 | Dokuzuncu Söz | `risale.kainat-saati` (gece-gündüz, yıl, insan ömrü ve dünyanın ömrü büyük saatin milleri; Dördüncü Nükte, Beşinci Nükte c028–c031) | Rûm 17-18 | — ("Sübhâne Rabbiye'l-azîm / a'lâ": maddi dayanak yok, K-048) | — | Güneş (ikindide batışa meyli), yıldızlar (misafirhanenin lambaları) | Fâtiha 5, Fâtiha 6, En'âm 76, Bakara 117, Bakara 32 |
 | Onuncu Söz (Sûretler, Mukaddime, On iki Hakikat, Hâtime; Zeyl ayrı) | `risale.kainat-nakkassiz-olmaz` (Mukaddime, Birinci İşâret); `risale.esma-ahireti-ister` (On iki Hakikat'in kapıları); `risale.bahar-hasri` (Dokuzuncu Hakikat); `risale.hafiziyet` (Yedinci Hakikat); `risale.zeval-terhistir` (Altıncı Hakikat, Yedinci Esâs) | Rûm 50 | — ("Levlâke", "Dünya âhiretin mezraasıdır": maddi dayanak yok, K-048) | `risale.birden-her-sey` (Mukaddime c050), `risale.kainattaki-mizan` (Üçüncü Hakikat c016), `risale.kudrete-nisbeten-musavat` (Hâtime c027–c033); Hâtime'deki kudret sırları kartlarda zaten vardı | güneşin ziyâsı (Mukaddime, İkinci İşâret), bitkilerin dikenleri (Altıncı Sûret hâşiyesi) | İsrâ 44, Bakara 117, Lokmân 13, Lokmân 28, Nahl 60, En'âm 149, Yâsîn 78-79, Hac 1-2, Nisâ 87, İnfitâr 13-14, Zilzâl 1-8, Kâria 1-11, Nahl 77 |
-| Onuncu Söz'ün Zeyli (Birinci–Beşinci Parça) | `risale.ahiret-hayatin-esasi` (Birinci Parça, Birinci Nokta); `risale.erkan-hasre-sehadet` (Birinci Parça, İkinci Nokta); `risale.hayat-erkani-isbat-eder` (İkinci Parça); `risale.hasr-bir-anda` (Üçüncü Parça); `risale.ahiretin-dunyevi-nazireleri` (Dördüncü Parça); `risale.ahiret-dunya-kadar-kati` (Beşinci Parça) | Yâsîn 77-83, Tekvîr 1, Tekvîr 10, Nahl 77 (Rûm 17-18 ve Rûm 50'ye not eklendi) | — | `risale.bahar-hasri` (beş yer), `risale.esma-ahireti-ister` (Birinci Parça c044, Beşinci Parça), `risale.hafiziyet` (Birinci Parça c094, Dördüncü Parça c046) | — | Tekvîr 1, Hac 1, Zilzâl 1, İnfitâr 1, İnşikâk 1, Nebe 1, Gâşiye 1, Ra'd 16, Yâsîn 29, A'râf 172, Bakara 117 |
+| Onuncu Söz'ün Zeyli (Birinci–Beşinci Parça) | `risale.ahiret-hayatin-esasi` (Birinci Parça, Birinci Nokta); `risale.erkan-hasre-sehadet` (Birinci Parça, İkinci Nokta); `risale.hayat-erkani-isbat-eder` (İkinci Parça); `risale.hasr-bir-anda` (Üçüncü Parça); `risale.ahiretin-dunyevi-nazireleri` (Dördüncü Parça); `risale.ahiret-dunya-kadar-kati` (Beşinci Parça) | Yâsîn 77-83, Tekvîr 1, Tekvîr 10 (Rûm 17-18 ve Rûm 50'ye not eklendi) | — | `risale.bahar-hasri` (beş yer), `risale.esma-ahireti-ister` (Birinci Parça c044, Beşinci Parça), `risale.hafiziyet` (Birinci Parça c094, Dördüncü Parça c046) | — | Tekvîr 1, Hac 1, Zilzâl 1, İnfitâr 1, İnşikâk 1, Nebe 1, Gâşiye 1, Ra'd 16, Yâsîn 29, Nahl 77 (suâlin içinde; K-070), A'râf 172, Bakara 117 |
 
 Not (K-051): "zevâl tazelenmedir" hakikati (Yedinci Söz'de aynaların ve sinema perdelerinin tazelenmesiyle) Risale'de
 tekrar ediyor; metin onu bir olgunun işleyişine dayandırdığı yere gelince kart açılır, bu yer de o karta eklenir.
@@ -90,8 +95,8 @@ Not (Onuncu Söz'ün Zeyli): beş parça ayrı zamanlarda yazılmış (1927–19
 İkinci Parça Otuzuncu Lem'a'nın Beşinci Nüktesinin Dördüncü Remzi ile aynı metindir (yerleri kartlarda). Her parçanın
 özlü hakikati kart oldu; Birinci Parça'nın iki Noktası iki ayrı hakikat (âhiret akîdesinin hayattaki yeri; îmânın
 rükünlerinin haşre şehâdeti) olduğu için iki kart. Nübüvvet maksadı ilk kez burada anıldı (rükünlerin şehâdeti ve
-hayatın peygamberlere işâreti). Dördüncü Parça Yâsîn 77-83 ile Tekvîr 1 ve 10'u, Üçüncü Parça Nahl 77'yi açıklıyor:
-dört ayet kartı açıldı (K-069). Yeni olgular: güneş lekeleri, bir merkezden yanan elektrik lambaları (Cevşen: Münevvir),
+hayatın peygamberlere işâreti). Dördüncü Parça Yâsîn 77-83 ile Tekvîr 1 ve 10'u açıklıyor:
+üç ayet kartı açıldı (K-069); Üçüncü Parça'nın suâlindeki Nahl 77 için açılan kart K-070 ile kaldırıldı, atıfta kaldı. Yeni olgular: güneş lekeleri, bir merkezden yanan elektrik lambaları (Cevşen: Münevvir),
 çürüyen maddede kaynaşan canlılar (Cevşen: Hayy, Muhyî), sineklerin çoğalması. Yeni isimler (Cevşen yerleriyle,
 taslak): Mürettib, Müdebbir, Mürebbî, Latîf. Elektrik, bahar ve sinekler metinde "misâl" diye anılıyor; dayanak okundu
 (danışman gözden geçirecek).

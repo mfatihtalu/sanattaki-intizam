@@ -26,7 +26,7 @@ hakikat:
   esma: [{isimler: [kadir, celil], ifade: "Kadîr‑i Zülcelâl", metin_id: sozler/29/maksad-02/esas-03/c008}]
 
 olgular:
-  - {olgu: baharda-canlanma, metin_id: sozler/29/maksad-02/esas-03/c005, ozellik: "Bir baharı yaratmak bir çiçek kadar kolaydır; Kadîr-i Zülcelâl koca bahar çiçeğini yerin başına bir çiçek gibi takar.", rol: dayanak, esma: [{isimler: [kadir, celil], ifade: "Kadîr‑i Zülcelâl", metin_id: sozler/29/maksad-02/esas-03/c008}]}
+  - {olgu: baharda-canlanma, metin_id: sozler/29/maksad-02/esas-03/c005, ozellik: "Bir baharı yaratmak bir çiçek kadar kolaydır; Kadîr-i Zülcelâl koca bahar çiçeğini yerin başına bir çiçek gibi takar.", rol: dayanak}
 
 vecheler:
   - id: zatiye

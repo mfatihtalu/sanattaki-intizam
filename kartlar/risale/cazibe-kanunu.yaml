@@ -58,7 +58,7 @@ temsiller:
     olgular: [yorungeler, sapan-tasi]
 
 olgular:
-  - {olgu: yorungeler, metin_id: sozler/33/pencere-21/c003, ozellik: "Büyüklük, uzaklık ve hızları farklı on iki seyyare Güneş'e câzibe kanunuyla bağlanıp kemâl-i intizam ve mîzanla, bir saniye şaşmadan döner.", rol: dayanak, esma: [{isimler: [allah, vahid, rabb], ifade: "azamet-i kudret-i İlâhiye’yi ve vahdâniyet-i Rabbâniye’yi", metin_id: sozler/33/pencere-21/c003}]}
+  - {olgu: yorungeler, metin_id: sozler/33/pencere-21/c003, ozellik: "Büyüklük, uzaklık ve hızları farklı on iki seyyare Güneş'e câzibe kanunuyla bağlanıp kemâl-i intizam ve mîzanla, bir saniye şaşmadan döner.", rol: dayanak}
   - {olgu: yorungeler, metin_id: sozler/25/sule-01/sua-02/lema-01/c027, ozellik: "Câzibe-i umumiye seyyâreleri Güneş'e bağlar, muhtelif fakat muntazam hareketle döndürür; Sâni'-i Hakîm sebepleri işine perde eder.", rol: dayanak, esma: [{isimler: [sani, hakim], ifade: "Sâni'‑i Hakîm", metin_id: sozler/25/sule-01/sua-02/lema-01/c027}]}
   - {olgu: sapan-tasi, metin_id: sozler/25/sule-01/sua-02/lema-01/c027, ozellik: "Seyyâreler sapan taşları gibi Güneş'e bağlı döner.", rol: ornek, esma: [{isimler: [sani, hakim], ifade: "Sâni'‑i Hakîm", metin_id: sozler/25/sule-01/sua-02/lema-01/c027}]}
 

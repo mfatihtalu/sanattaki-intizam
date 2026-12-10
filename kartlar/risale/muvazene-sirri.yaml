@@ -49,7 +49,7 @@ temsiller:
     olgular: [terazi-ve-denge]
 
 olgular:
-  - {olgu: terazi-ve-denge, metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-03/c002, ozellik: "Hakiki, hassas ve çok büyük bir terazinin gözlerinde iki güneş de iki zerre de bulunsa aynı kuvvetle bir gözü göğe, öbürü yere iner.", rol: dayanak, esma: [{isimler: [kadir, celil], ifade: "Kadîr‑i Zülcelâl", metin_id: sozler/29/maksad-02/esas-03/c008}]}
+  - {olgu: terazi-ve-denge, metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-03/c002, ozellik: "Hakiki, hassas ve çok büyük bir terazinin gözlerinde iki güneş de iki zerre de bulunsa aynı kuvvetle bir gözü göğe, öbürü yere iner.", rol: dayanak}
   - {olgu: terazi-ve-denge, metin_id: sozler/10/hatime/c014..c016, ozellik: "Hassas ve büyük bir terazi iki cevizi de iki güneşi de aynı kuvvetle tartar, kaldırır, indirir.", rol: dayanak, esma: [{isimler: [kadir], ifade: "Kadîr‑i Mutlak", metin_id: sozler/10/hatime/c019}]}
 
 yer:

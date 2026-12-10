@@ -189,6 +189,47 @@ class DogrulaTesti(unittest.TestCase):
         with gecici_depo(rolsuz):   # K-057: özellik ve rol zorunlu
             self.assertTrue(any("yasin.38" in h and "'rol'" in h for h in dogrula.dogrula().hatalar))
 
+    def test_esma_kalitimi(self):
+        # K-070: Risale kartında ismi yazılmamış olgu atfı, düzeyinin hakikatinden ismi kalıtır; ayet ve hadiste
+        # kalıtım yok (K-057); isim ile not birlikte yazılmaz
+        v = yaml.safe_load((KOK / "kartlar/risale/hasr-bir-anda.yaml").read_text(encoding="utf-8"))
+        atiflar = ortak.kart_olgu_atiflari(v)
+        sinek = next(x for x, vc in atiflar if x["olgu"] == "sinekler")
+        vech = next(vc for x, vc in atiflar if x["olgu"] == "sinekler")
+        self.assertTrue(sinek.get("esma_kalitim"))
+        self.assertEqual(sinek["esma"], vech["hakikat"]["esma"])
+        self.assertNotIn("esma", next(y for y in vech["olgular"] if y["olgu"] == "sinekler"))   # dosya değişmez
+        elektrik = next(x for x, _ in atiflar if x["olgu"] == "elektrik-lambalari")
+        self.assertFalse(elektrik.get("esma_kalitim"))   # kendi ismi var (Hâlık), kalıtmaz
+        self.assertEqual(elektrik["esma"][0]["isimler"], ["halik"])
+
+        def kart(k, yol, eski, yeni):
+            p = k / yol
+            t = p.read_text(encoding="utf-8")
+            assert eski in t, eski
+            p.write_text(t.replace(eski, yeni, 1), encoding="utf-8")
+        hadis_esmasiz = lambda k: kart(k, "kartlar/hadis/su.yaml",  # noqa: E731
+            ', esma: [{isimler: [hak], ifade: "Cenâb-ı Hak", metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-10/c042..c043}]', "")
+        with gecici_depo(hadis_esmasiz):
+            self.assertTrue(any("su.yaml" in h and "K-057" in h for h in dogrula.dogrula().hatalar))
+        risale_ikisi = lambda k: kart(k, "kartlar/risale/hasr-bir-anda.yaml",  # noqa: E731
+            "rol: dayanak}", "rol: dayanak, esma_notu: isim bağlamda anılmıyor, esma: [{isimler: [rabb], ifade: x, metin_id: sozler/10/c001}]}")
+        with gecici_depo(risale_ikisi):
+            self.assertTrue(any("hasr-bir-anda" in h and "birlikte yazılmaz" in h for h in dogrula.dogrula().hatalar))
+
+    def test_metin_araligi_ve_ilgili_risale(self):
+        # K-070: ayet kartının tefsir notu, cümle aralığı örtüşen Risale kartını gösterir (saklanmaz, çıkarılır)
+        self.assertEqual(ortak.metin_araligi("sozler/10/parca-04/c002..c009"), ("sozler/10/parca-04", 2, 9))
+        self.assertEqual(ortak.metin_araligi("sozler/10/parca-05/c001/h1/c006"), ("sozler/10/parca-05/c001/h1", 6, 6))
+        self.assertIsNone(ortak.metin_araligi("gecersiz"))
+        self.assertTrue(ortak.araliklar_ortusur("sozler/10/parca-04/c002..c009", "sozler/10/parca-04/c007"))
+        self.assertFalse(ortak.araliklar_ortusur("sozler/10/parca-04/c013..c020", "sozler/10/parca-04/c022..c029"))
+        self.assertFalse(ortak.araliklar_ortusur("sozler/10/parca-04/c010", "sozler/9/parca-04/c010"))
+        kart = yaml.safe_load((KOK / "kartlar/risale/ahiretin-dunyevi-nazireleri.yaml").read_text(encoding="utf-8"))
+        ids = ortak.risale_metin_idleri(kart)
+        self.assertIn("sozler/10/parca-04/c046", ids)   # veçhedeki olgu atfı da sayılır
+        self.assertTrue(any(ortak.araliklar_ortusur("sozler/10/parca-04/c041..c048", b) for b in ids))
+
     def test_maksad(self):
         # K-067: Risale kartı metnin andığı maksada bağlanır (ya da not düşer); maksat sözlükte, ifade anış sözü
         # içerir, kartta en fazla iki farklı maksat; sözlük iki kattan fazla olmaz

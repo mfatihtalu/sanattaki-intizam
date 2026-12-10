@@ -372,6 +372,13 @@ def kart_sirasi(veri: Veri, dugum: str) -> tuple:
     return ortak.risale_kart_sirasi(d["v"]) if d["tur"] == "risale" else ((), dugum)
 
 
+def ilgili_risale_kartlari(veri: "Veri", v: dict) -> list[dict]:
+    """Ayet kartının tefsir notlarındaki cümle aralıklarıyla örtüşen yerleri olan Risale kartları (K-070)."""
+    notlar = [n["metin_id"] for n in v.get("tefsir_notlari") or [] if isinstance(n.get("metin_id"), str)]
+    return [r for r in veri.kartlar("risale")
+            if any(ortak.araliklar_ortusur(a, b) for a in notlar for b in ortak.risale_metin_idleri(r["v"]))]
+
+
 def kart_html(veri: Veri, d: dict) -> str:
     v, kid, tur = d["v"], d["id"], d["tur"]
     kavramlar = sorted({b["kavram"] for b in veri.kavram_bag if b["dugum"] == kid})
@@ -390,6 +397,12 @@ def kart_html(veri: Veri, d: dict) -> str:
         for n in v.get("tefsir_notlari") or []:
             if n.get("not"):
                 govde.append(f'<p><b>Risale:</b> {e(" ".join(n["not"].split()))}</p>')
+        # Ayetin anlatıldığı yeri taşıyan Risale kartları (K-070): tefsir notunun cümle aralığıyla örtüşen yerler;
+        # ayetin olguları o kartlardadır. Saklanan bir bağlantı değil, cümle kimliklerinden her derlemede çıkarılır.
+        ilgili = ilgili_risale_kartlari(veri, v)
+        if ilgili:
+            govde.append('<p class="soluk"><b>Risale kartı:</b> ' + ", ".join(
+                f'<a href="{e(kart_adresi(veri, r["id"]))}">{e(r["v"]["ad"]["tr"])}</a>' for r in ilgili) + "</p>")
     elif tur == "yasa":
         govde.append(f'<p class="oz">{e(v["oz"]["tr"])}</p>')
         if (v.get("denklem") or {}).get("latex"):
@@ -488,7 +501,7 @@ def risale_kopru_html(veri: "Veri", kid: str, v: dict) -> str:
             f'<span class="rol r-{e(x.get("rol") or "")}">{e(ROL_ADI.get(x.get("rol"), x.get("rol") or ""))}</span>'
             + (f'<br><span class="soluk">{e(x["ozellik"])}</span>' if x.get("ozellik") else "")
             + (f' <span class="isimler">{_isimler_html(veri, x.get("esma"))}</span>' if x.get("esma") else "") + "</li>"
-            for x in olgular)
+            for x in (ortak.esma_kalit(y, hakikat) for y in olgular))   # isim yazılmamışsa hakikatten (K-070)
         return ('<div class="kopru3">'
                 f'<div class="k-hakikat"><div class="k-baslik">Hakikat · Esmâ</div>{sol}</div>'
                 f'<div class="k-temsil"><div class="k-baslik">Temsil</div>'

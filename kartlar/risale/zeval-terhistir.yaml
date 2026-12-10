@@ -48,8 +48,8 @@ temsiller:
     olgular: [degisip-gecme]
 
 olgular:
-  - {olgu: mevsimler, metin_id: sozler/10/on-iki-hakikat/hakikat-06/esas-07/c001, ozellik: "Güzde yaz ve bahar mahlûkatının gidişi i'dam değil terhistir; yeni baharda gelecek mahlûkata yer boşaltılır.", rol: dayanak, esma: [{isimler: [rabb], ifade: "muazzam bir Rubûbiyet", metin_id: sozler/10/on-iki-hakikat/hakikat-06/c002}]}
-  - {olgu: degisip-gecme, metin_id: sozler/10/on-iki-hakikat/hakikat-06/esas-07/c001/h1/c001, ozellik: "Ağacın uçlarındaki meyve, çiçek ve yapraklar vazifesi bitince gider ki arkalarından gelenlere kapı kapanmasın.", rol: ornek, esma: [{isimler: [rabb], ifade: "muazzam bir Rubûbiyet", metin_id: sozler/10/on-iki-hakikat/hakikat-06/c002}]}
+  - {olgu: mevsimler, metin_id: sozler/10/on-iki-hakikat/hakikat-06/esas-07/c001, ozellik: "Güzde yaz ve bahar mahlûkatının gidişi i'dam değil terhistir; yeni baharda gelecek mahlûkata yer boşaltılır.", rol: dayanak}
+  - {olgu: degisip-gecme, metin_id: sozler/10/on-iki-hakikat/hakikat-06/esas-07/c001/h1/c001, ozellik: "Ağacın uçlarındaki meyve, çiçek ve yapraklar vazifesi bitince gider ki arkalarından gelenlere kapı kapanmasın.", rol: ornek}
 
 yer:
   eser: Sözler

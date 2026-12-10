@@ -82,7 +82,7 @@ olgular:
   - {olgu: baharda-canlanma, metin_id: sozler/10/mukaddime/isaret-01/c032, ozellik: "Her baharda yeryüzü üç yüz bin çeşit eserle süslenir; karışık hâlde iken her biri farkla ayrılır.", rol: dayanak, esma: [{isimler: [hakim, alim, kadir, sani], ifade: "nihâyetsiz hakîm, alîm, kadîr bir Sâni'", metin_id: sozler/10/mukaddime/isaret-01/c028}]}
   - {olgu: gunesin-aksi, metin_id: sozler/10/mukaddime/isaret-01/c037, ozellik: "Güneşin aksi denizdeki her kabarcıkta ve karın her parçasında görünür; güneşi inkâr eden her kabarcıkta bir güneş kabul etmek zorunda kalır.", rol: ornek, esma: [{isimler: [halik, celil], ifade: "Hàlık‑ı Zülcelâl’i", metin_id: sozler/10/mukaddime/isaret-01/c039}]}
   - {olgu: havanin-zerreleri, metin_id: sozler/10/mukaddime/isaret-01/c041, ozellik: "Havanın her zerresi her çiçeğe, meyveye ve yaprağa girip işler; memur olmazsa hepsinin yapısını bilmesi gerekir.", rol: dayanak, esma: [{isimler: [halik, celil], ifade: "Hàlık‑ı Zülcelâl’i", metin_id: sozler/10/mukaddime/isaret-01/c039}]}
-  - {olgu: topraktan-bitkiler, metin_id: sozler/10/mukaddime/isaret-01/c045, ozellik: "Toprağın her zerresi bütün tohum ve çekirdeklere menşe olabilir; memur olmazsa bütün bitkilerin cihazlarını taşıması gerekir.", rol: dayanak, esma: [{isimler: [vahid, ehad], ifade: "Vâhid‑i Ehad’i", metin_id: sozler/10/mukaddime/isaret-01/c052}]}
+  - {olgu: topraktan-bitkiler, metin_id: sozler/10/mukaddime/isaret-01/c045, ozellik: "Toprağın her zerresi bütün tohum ve çekirdeklere menşe olabilir; memur olmazsa bütün bitkilerin cihazlarını taşıması gerekir.", rol: dayanak}
 
 yer:
   eser: Sözler

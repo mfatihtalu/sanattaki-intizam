@@ -50,6 +50,9 @@ def _sema_hatasi_metni(h, liste: bool = False) -> str:
         secenek = " ya da ".join(f"'{s['required'][0]}'" for s in h.validator_value)
         karar = "K-067" if "maksad" in secenek else "K-057"
         return f"{yol}: {secenek} alanlarından tam olarak biri yazılmalı ({karar})"
+    if v == "not" and isinstance(h.validator_value, dict) and h.validator_value.get("required") == ["esma", "esma_notu"]:
+        return (f"{yol}: 'esma' ile 'esma_notu' birlikte yazılmaz; tam olarak biri yazılır, Risale kartında ikisi de "
+                f"yazılmazsa isim hakikatten kalıtılır (K-057, K-070)")
     if v == "additionalProperties":
         m = re.findall(r"'([^']+)'", h.message)
         return f"{yol}: tanımsız alan: {', '.join(m) or h.message} (yazım hatası olabilir)"
@@ -429,6 +432,10 @@ def kartlari_denetle(rapor: Rapor, registry, bib: set[str] | None, kuran) -> dic
         for x, vc in ortak.kart_olgu_atiflari(v):
             if "olgu" not in x:
                 continue  # biçim şemada denetlenir
+            if kart.tur != "risale" and not x.get("esma") and not x.get("esma_notu"):
+                # K-057: ayet ve hadiste kalıtım yok (K-070 yalnız Risale kartında)
+                rapor.hata(f"{konum}: olgu '{x['olgu']}': 'esma' ya da 'esma_notu' alanlarından tam olarak biri "
+                           f"yazılmalı (K-057)")
             if x["olgu"] not in rapor.olgular:
                 rapor.hata(f"{konum}: olgu '{x['olgu']}' sözlükte yok (olgular/*.yaml)")
             if vc is None and kart.tur in ("risale", "hadis") and not x.get("metin_id"):
@@ -820,7 +827,9 @@ def raporu_yazdir(rapor: Rapor) -> None:
     print(f"Olgular      : {len(rapor.olgular)}  (olgu atfı olan kart: {olgulu})")
     esmali = sum(1 for k in rapor.kartlar for x, _ in ortak.kart_olgu_atiflari(k.veri) if x.get("esma"))
     notlu = sum(1 for k in rapor.kartlar for x, _ in ortak.kart_olgu_atiflari(k.veri) if x.get("esma_notu"))
-    print(f"Esmâ         : {len(rapor.esmalar)}  (ismi yazılı atıf: {esmali}, 'isim bağlamda anılmıyor': {notlu}; "
+    kalitan = sum(1 for k in rapor.kartlar for x, _ in ortak.kart_olgu_atiflari(k.veri) if x.get("esma_kalitim"))
+    print(f"Esmâ         : {len(rapor.esmalar)}  (ismi yazılı atıf: {esmali}, hakikatten kalıtan: {kalitan}, "
+          f"'isim bağlamda anılmıyor': {notlu}; "
           f"Cevşen yeri yazılı isim: {sum(1 for x in rapor.esmalar.values() if x.get('cevsen'))}, "
           f"Cevşen'de ismi yazılı olgu: {sum(1 for o in rapor.olgular.values() if o.get('cevsen'))})")
     maksadli = sum(1 for k in rapor.kartlar if k.veri.get("maksad"))

@@ -47,8 +47,8 @@ temsiller:
     olgular: [yerkurenin-hareketi]
 
 olgular:
-  - {olgu: gezegenler, metin_id: mektubat/3/c008, ozellik: "Seyyâreler güneşin dairesinden çıkıp sabit yıldızlar dairesine girer, gökte yeni yeni nakışlar gösterir; Rubûbiyet'in haşmetini ve Ulûhiyet'in saltanatını gösterir.", rol: dayanak, esma: [{isimler: [rabb, allah], ifade: "haşmet-i Rubûbiyet’ini ve şa'şaa-i saltanat-ı Ulûhiyet’ini", metin_id: mektubat/3/c013}]}
-  - {olgu: yerkurenin-hareketi, metin_id: mektubat/3/c013, ozellik: "Zemin seyyarelerle birlikte kâinat fezâsında bir gemi, bir tayyare gibi kemâl-i intizamla döndürülür ve gezdirilir.", rol: dayanak, esma: [{isimler: [rabb, allah], ifade: "haşmet-i Rubûbiyet’ini ve şa'şaa-i saltanat-ı Ulûhiyet’ini", metin_id: mektubat/3/c013}]}
+  - {olgu: gezegenler, metin_id: mektubat/3/c008, ozellik: "Seyyâreler güneşin dairesinden çıkıp sabit yıldızlar dairesine girer, gökte yeni yeni nakışlar gösterir; Rubûbiyet'in haşmetini ve Ulûhiyet'in saltanatını gösterir.", rol: dayanak}
+  - {olgu: yerkurenin-hareketi, metin_id: mektubat/3/c013, ozellik: "Zemin seyyarelerle birlikte kâinat fezâsında bir gemi, bir tayyare gibi kemâl-i intizamla döndürülür ve gezdirilir.", rol: dayanak}
 
 yer:
   eser: Mektubat

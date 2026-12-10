@@ -51,7 +51,7 @@ vecheler:
       metin_id: sozler/10/on-iki-hakikat/hakikat-02/c002
       esma: [{isimler: [rahman, rahim], ifade: "O Rahmân‑ı Rahîm’in", metin_id: sozler/10/on-iki-hakikat/hakikat-02/c029}]
     olgular:
-      - {olgu: zayif-canlilarin-beslenmesi, metin_id: sozler/10/on-iki-hakikat/hakikat-02/c002, ozellik: "En âciz ve zayıftan en güçlüye her canlıya lâyık rızık verilir; rızık iktidarla değil ihtiyaçla gelir.", rol: dayanak, esma: [{isimler: [rahman, rahim], ifade: "O Rahmân‑ı Rahîm’in", metin_id: sozler/10/on-iki-hakikat/hakikat-02/c029}]}
+      - {olgu: zayif-canlilarin-beslenmesi, metin_id: sozler/10/on-iki-hakikat/hakikat-02/c002, ozellik: "En âciz ve zayıftan en güçlüye her canlıya lâyık rızık verilir; rızık iktidarla değil ihtiyaçla gelir.", rol: dayanak}
       - {olgu: annelerin-sefkati, metin_id: sozler/10/on-iki-hakikat/hakikat-02/c008, ozellik: "Bitki, hayvan ve insan annelerinin şefkatle ve süt gibi latif gıdayla âciz yavruları terbiye etmesi geniş bir rahmetin cilvesidir.", rol: dayanak, esma: [{isimler: [rahim, kerim, sefik], ifade: "nihâyetsiz Rahîm, Kerîm, Şefîk bir Zât’ın", metin_id: sozler/10/on-iki-hakikat/hakikat-02/c008/h1/c001}]}
 
   - id: hikmet-ve-adalet
@@ -61,7 +61,7 @@ vecheler:
       metin_id: sozler/10/on-iki-hakikat/hakikat-03/c016
       esma: [{isimler: [adl, celil, cemil, hakim], ifade: "Âdil olan O Zât‑ı Celîl-i Zülcemâl’in ve Hakîm olan O Zât-ı Cemîl-i Zülcelâl’in", metin_id: sozler/10/on-iki-hakikat/hakikat-03/c026}]
     olgular:
-      - {olgu: terazi-ve-denge, metin_id: sozler/10/on-iki-hakikat/hakikat-03/c016, ozellik: "Her şeye hassas mîzanlarla, kendine has ölçülerle vücut ve sûret verilip yerli yerine konması nihâyetsiz bir adâleti gösterir.", rol: dayanak, esma: [{isimler: [adl, celil, cemil, hakim], ifade: "Âdil olan O Zât‑ı Celîl-i Zülcemâl’in ve Hakîm olan O Zât-ı Cemîl-i Zülcelâl’in", metin_id: sozler/10/on-iki-hakikat/hakikat-03/c026}]}
+      - {olgu: terazi-ve-denge, metin_id: sozler/10/on-iki-hakikat/hakikat-03/c016, ozellik: "Her şeye hassas mîzanlarla, kendine has ölçülerle vücut ve sûret verilip yerli yerine konması nihâyetsiz bir adâleti gösterir.", rol: dayanak}
 
   - id: cud-ve-cemal
     ad: "Cûd ve Cemâl"
@@ -70,7 +70,7 @@ vecheler:
       metin_id: sozler/10/on-iki-hakikat/hakikat-04/c002
       esma: [{isimler: [sani, celil], ifade: "Sâni'-i Zülcelâl’in", metin_id: sozler/10/on-iki-hakikat/hakikat-04/c017}]
     olgular:
-      - {olgu: gunes, metin_id: sozler/10/on-iki-hakikat/hakikat-04/c002, ozellik: "Ay ile Güneş lamba, yeryüzü her mevsimde yenilenen bir nimet sofrası yapılmıştır; hadsiz bir cûdu gösterir.", rol: dayanak, esma: [{isimler: [sani, celil], ifade: "Sâni'-i Zülcelâl’in", metin_id: sozler/10/on-iki-hakikat/hakikat-04/c017}]}
+      - {olgu: gunes, metin_id: sozler/10/on-iki-hakikat/hakikat-04/c002, ozellik: "Ay ile Güneş lamba, yeryüzü her mevsimde yenilenen bir nimet sofrası yapılmıştır; hadsiz bir cûdu gösterir.", rol: dayanak}
 
   - id: sefkat
     ad: "Şefkat"
@@ -88,8 +88,8 @@ vecheler:
       metin_id: sozler/10/on-iki-hakikat/hakikat-06/c002
       esma: [{isimler: [rabb], ifade: "muazzam bir Rubûbiyet", metin_id: sozler/10/on-iki-hakikat/hakikat-06/c002}]
     olgular:
-      - {olgu: mevsimler, metin_id: sozler/10/on-iki-hakikat/hakikat-06/c002, ozellik: "Mevsimlerin değişmesi gibi haşmetli icraat, perde arkasında muazzam bir Rubûbiyet'in hükmettiğini gösterir.", rol: dayanak, esma: [{isimler: [rabb], ifade: "muazzam bir Rubûbiyet", metin_id: sozler/10/on-iki-hakikat/hakikat-06/c002}]}
-      - {olgu: gezegenler, metin_id: sozler/10/on-iki-hakikat/hakikat-06/c002, ozellik: "Gezegenlerin uçak gibi hareketleri azametli bir Rubûbiyet'in saltanatını gösterir.", rol: dayanak, esma: [{isimler: [rabb], ifade: "muazzam bir Rubûbiyet", metin_id: sozler/10/on-iki-hakikat/hakikat-06/c002}]}
+      - {olgu: mevsimler, metin_id: sozler/10/on-iki-hakikat/hakikat-06/c002, ozellik: "Mevsimlerin değişmesi gibi haşmetli icraat, perde arkasında muazzam bir Rubûbiyet'in hükmettiğini gösterir.", rol: dayanak}
+      - {olgu: gezegenler, metin_id: sozler/10/on-iki-hakikat/hakikat-06/c002, ozellik: "Gezegenlerin uçak gibi hareketleri azametli bir Rubûbiyet'in saltanatını gösterir.", rol: dayanak}
 
   - id: hikmet-ve-inayet
     ad: "Hikmet, İnâyet, Rahmet, Adâlet"
@@ -98,7 +98,7 @@ vecheler:
       metin_id: sozler/10/on-iki-hakikat/hakikat-10/c035
       esma: [{isimler: [allah], ifade: "Esmâ‑i İlâhiye’ye", metin_id: sozler/10/on-iki-hakikat/hakikat-10/c035}]
     olgular:
-      - {olgu: tohumun-agaci-tasimasi, metin_id: sozler/10/on-iki-hakikat/hakikat-10/c035, ozellik: "Her çekirdeğin bir ağaç kadar gayesi vardır; bize rızık olması binlerce hikmetinden yalnız biridir.", rol: dayanak, esma: [{isimler: [allah], ifade: "Esmâ‑i İlâhiye’ye", metin_id: sozler/10/on-iki-hakikat/hakikat-10/c035}]}
+      - {olgu: tohumun-agaci-tasimasi, metin_id: sozler/10/on-iki-hakikat/hakikat-10/c035, ozellik: "Her çekirdeğin bir ağaç kadar gayesi vardır; bize rızık olması binlerce hikmetinden yalnız biridir.", rol: dayanak}
 
 yer:
   eser: Sözler

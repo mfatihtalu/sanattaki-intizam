@@ -46,7 +46,7 @@ temsiller:
     olgular: [gunesin-aksi]
 
 olgular:
-  - {olgu: gunesin-aksi, metin_id: sozler/10/hatime/c010, ozellik: "Güneş cilvesini bir zerreye verdiği kolaylıkla hadsiz şeffaf şeye de verir.", rol: dayanak, esma: [{isimler: [kadir], ifade: "Kadîr‑i Mutlak", metin_id: sozler/10/hatime/c019}]}
+  - {olgu: gunesin-aksi, metin_id: sozler/10/hatime/c010, ozellik: "Güneş cilvesini bir zerreye verdiği kolaylıkla hadsiz şeffaf şeye de verir.", rol: dayanak}
 
 yer:
   eser: Sözler

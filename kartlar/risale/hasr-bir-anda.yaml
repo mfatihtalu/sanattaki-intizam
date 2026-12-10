@@ -89,8 +89,8 @@ vecheler:
       metin_id: sozler/10/parca-03/c006
       esma: [{isimler: [hakim, murettib, mudebbir, murebbi], ifade: "Hakîm, Mürettib, Müdebbir, Mürebbî", metin_id: sozler/10/parca-03/mesele-03/c002}]
     olgular:
-      - {olgu: baharda-canlanma, metin_id: sozler/10/parca-03/mesele-03/c001, ozellik: "Birkaç gün içinde bütün ağaçların yaprak, çiçek ve meyveleri geçen baharınkiler gibi berk sür'atiyle inşâ edilir; tohumlar, kökler ve ölmüş ağaçlar birden dirilir.", rol: dayanak, esma: [{isimler: [hakim, murettib, mudebbir, murebbi], ifade: "Hakîm, Mürettib, Müdebbir, Mürebbî", metin_id: sozler/10/parca-03/mesele-03/c002}]}
-      - {olgu: sinekler, metin_id: sozler/10/parca-03/mesele-03/c001, ozellik: "Bir sinek kabilesinin bir senede neşrolan efrâdı Âdem'den beri gelen bütün insanlardan fazladır; her baharda birkaç gün içinde inşâ ve ihyâ edilir.", rol: dayanak, esma: [{isimler: [hakim, murettib, mudebbir, murebbi], ifade: "Hakîm, Mürettib, Müdebbir, Mürebbî", metin_id: sozler/10/parca-03/mesele-03/c002}]}
+      - {olgu: baharda-canlanma, metin_id: sozler/10/parca-03/mesele-03/c001, ozellik: "Birkaç gün içinde bütün ağaçların yaprak, çiçek ve meyveleri geçen baharınkiler gibi berk sür'atiyle inşâ edilir; tohumlar, kökler ve ölmüş ağaçlar birden dirilir.", rol: dayanak}
+      - {olgu: sinekler, metin_id: sozler/10/parca-03/mesele-03/c001, ozellik: "Bir sinek kabilesinin bir senede neşrolan efrâdı Âdem'den beri gelen bütün insanlardan fazladır; her baharda birkaç gün içinde inşâ ve ihyâ edilir.", rol: dayanak}
 
   - id: mevt-i-dunya
     ad: Dördüncü Mes'ele · dünyanın ölümü
@@ -109,7 +109,7 @@ vecheler:
         esleme:
           - {temsilde: "on senede yapılan saray", hakikatte: "küremiz, misâfirhânemiz", metin_id: sozler/10/parca-03/mesele-04/c001}
     olgular:
-      - {olgu: kuyruklu-yildiz, metin_id: sozler/10/parca-03/mesele-04/c001, ozellik: "Bir seyyâre ya da kuyruklu yıldız emr-i Rabbânî ile yere çarparsa bu hânemizi bir ânda harâb edebilir.", rol: dayanak, esma: [{isimler: [rabb], ifade: "emr‑i Rabbânî ile", metin_id: sozler/10/parca-03/mesele-04/c001}]}
+      - {olgu: kuyruklu-yildiz, metin_id: sozler/10/parca-03/mesele-04/c001, ozellik: "Bir seyyâre ya da kuyruklu yıldız emr-i Rabbânî ile yere çarparsa bu hânemizi bir ânda harâb edebilir.", rol: dayanak}
 
 yer:
   eser: Sözler
@@ -132,8 +132,8 @@ dogrulama_notlari:
   - >-
     Parça bir suâlin cevabıdır: Kur'an'daki "illâ sayhaten vâhideten" ve Nahl 77, Haşr‑i A'zam'ın bir ânda olacağını
     gösteriyor; dar akıl meşhûd bir misâl ister (c002–c003). Hakikat Üçüncü Mes'ele'nin dâru'l-hikmet / dâru'l-kudret
-    cümlelerinden; Nahl 77 için ayet kartı açıldı (`ayet.nahl.77`). "اِنْ كَانَتْ اِلَّا صَيْحَةً وَاحِدَةً" eklentide
-    Yâsîn 29 diye kayıtlı; aynı söz Yâsîn 53'te de geçer ("mükerreren").
+    cümlelerinden. Nahl 77 suâlin içinde geçtiği için atıfta kaldı (K-070). "İllâ sayhaten vâhideten" eklentide Yâsîn 29
+    diye kayıtlı; aynı söz Yâsîn 53'te de geçer ("mükerreren").
   - >-
     Metin bu olguları "misâl" diye anıyor; elektrik "Mâdem ... elbette" diye hükme dayanak olduğu, bahar ve sinekler de
     aynı inşâ ve ihyânın küçük ölçekte gerçekleşmesi olduğu için dayanak okundu (`risale.bahar-hasri` ile aynı

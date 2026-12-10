@@ -428,14 +428,63 @@ def hadis_atiflari(kart: "Kart") -> list[str]:
 
 
 
+def esma_kalit(atif: dict, hakikat: dict | None) -> dict:
+    """Risale kartında olgu atfının Esmâ'sı (K-070): atıf kendi ismini ('esma') ya da notunu ('esma_notu')
+    yazmamışsa, aynı düzeyin (kartın ya da veçhenin) hakikatinin isimleri ya da notu kalıtılır. Dönen kopya
+    'esma_kalitim: True' taşır; kart dosyası değişmez. Ayet ve hadiste kalıtım yoktur (K-057)."""
+    if atif.get("esma") or atif.get("esma_notu") or not isinstance(hakikat, dict):
+        return atif
+    if hakikat.get("esma"):
+        return {**atif, "esma": hakikat["esma"], "esma_kalitim": True}
+    if hakikat.get("esma_notu"):
+        return {**atif, "esma_notu": hakikat["esma_notu"], "esma_kalitim": True}
+    return atif
+
+
 def kart_olgu_atiflari(veri: dict) -> list[tuple[dict, dict | None]]:
     """Kartın olgu atıfları (K-049): (atıf, veçhe) çiftleri; kart düzeyindekilerde veçhe None.
-    Hadis tema kartında ve derleme ayet kartında atıf veçhede de durabilir (yeri veçhenin yeridir)."""
-    sonuc = [(x, None) for x in veri.get("olgular") or [] if isinstance(x, dict)]
+    Hadis tema kartında ve derleme ayet kartında atıf veçhede de durabilir (yeri veçhenin yeridir).
+    Risale kartında Esmâ'sı yazılmamış atıf, düzeyinin hakikatinden ismi kalıtır (K-070, esma_kalit)."""
+    risale = veri.get("tur") == "risale"
+    kok = veri.get("hakikat") if risale else None
+    sonuc = [(esma_kalit(x, kok) if risale else x, None) for x in veri.get("olgular") or [] if isinstance(x, dict)]
     for vc in veri.get("vecheler") or []:
         if isinstance(vc, dict):
-            sonuc += [(x, vc) for x in vc.get("olgular") or [] if isinstance(x, dict)]
+            h = vc.get("hakikat") if risale else None
+            sonuc += [(esma_kalit(x, h) if risale else x, vc) for x in vc.get("olgular") or [] if isinstance(x, dict)]
     return sonuc
+
+
+_ARALIK = re.compile(r"^(?P<yol>.+)/c(?P<ilk>\d+)(?:\.\.(?:(?P<yol2>.+)/)?c(?P<son>\d+))?$")
+
+
+def metin_araligi(metin_id: str) -> tuple[str, int, int] | None:
+    """e-Risale cümle kimliği ya da aralığı (K-043) → (bölüm yolu, ilk, son); ör. 'sozler/10/parca-04/c002..c009'
+    → ('sozler/10/parca-04', 2, 9). Hâşiye cümleleri kendi yollarıyla ('…/c001/h1') ayrı bölüm sayılır."""
+    m = _ARALIK.match(metin_id or "")
+    if not m:
+        return None
+    ilk = int(m.group("ilk"))
+    son = int(m.group("son")) if m.group("son") else ilk
+    return m.group("yol"), ilk, max(ilk, son)
+
+
+def araliklar_ortusur(a: str, b: str) -> bool:
+    """İki cümle kimliği ya da aralığı aynı bölümde örtüşüyor mu."""
+    x, y = metin_araligi(a), metin_araligi(b)
+    return bool(x and y and x[0] == y[0] and x[1] <= y[2] and y[1] <= x[2])
+
+
+def risale_metin_idleri(veri: dict) -> list[str]:
+    """Risale kartının andığı bütün cümle kimlikleri: yer, öteki yerler, hakikat, temsil, çözüm, olgu ve ayet atıfları."""
+    ids = [(veri.get("yer") or {}).get("metin_id")] + [y.get("metin_id") for y in veri.get("yerler") or []]
+    ids += [a.get("metin_id") for a in veri.get("kuran_atiflari") or []]
+    for _, hakikat, temsiller, olgular in risale_katmanlari(veri):
+        ids.append(hakikat.get("metin_id"))
+        for t in temsiller:
+            ids += [t.get("metin_id"), t.get("cozum_id")]
+        ids += [x.get("metin_id") for x in olgular if isinstance(x, dict)]
+    return [i for i in ids if isinstance(i, str)]
 
 def risale_yeni_mi(veri: dict) -> bool:
     """Köprü düzenindeki Risale kartı mı (K-065): hakikat metnin kendi sözüyle ('metin'), temsiller ayrı.

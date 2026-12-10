@@ -94,8 +94,8 @@ vecheler:
       metin_id: sozler/10/parca-02/remiz-04/c032
       esma: [{isimler: [hay, kayyum], ifade: "Zât-ı Hayy-ı Kayyûm’un", metin_id: sozler/10/parca-02/remiz-04/c031}]
     olgular:
-      - {olgu: canli-turleri, metin_id: sozler/10/parca-02/remiz-04/c034, ozellik: "Küre-i arz bu kadar zîhayatın envâ'ıyla dolmuştur; zîhayat envâ'ı tecdîd ve teksir hikmetiyle her vakit dolar boşanır.", rol: dayanak, esma: [{isimler: [hay, kayyum], ifade: "Zât-ı Hayy-ı Kayyûm’un", metin_id: sozler/10/parca-02/remiz-04/c031}]}
-      - {olgu: curuyen-maddede-canlilar, metin_id: sozler/10/parca-02/remiz-04/c034, ozellik: "En hasîs ve çürümüş maddelerde bile kesretle zîhayatlar yaratılıp yer bir mahşer-i huveynât olur; yerden daha latîf ve nurânî gök cisimleri de hayatsız kalamaz.", rol: dayanak, esma: [{isimler: [hay, kayyum], ifade: "Zât-ı Hayy-ı Kayyûm’un", metin_id: sozler/10/parca-02/remiz-04/c031}]}
+      - {olgu: canli-turleri, metin_id: sozler/10/parca-02/remiz-04/c034, ozellik: "Küre-i arz bu kadar zîhayatın envâ'ıyla dolmuştur; zîhayat envâ'ı tecdîd ve teksir hikmetiyle her vakit dolar boşanır.", rol: dayanak}
+      - {olgu: curuyen-maddede-canlilar, metin_id: sozler/10/parca-02/remiz-04/c034, ozellik: "En hasîs ve çürümüş maddelerde bile kesretle zîhayatlar yaratılıp yer bir mahşer-i huveynât olur; yerden daha latîf ve nurânî gök cisimleri de hayatsız kalamaz.", rol: dayanak}
 
   - id: risalet
     ad: Peygamberlere ve kitaplara îmân
