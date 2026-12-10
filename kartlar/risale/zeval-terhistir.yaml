@@ -54,6 +54,7 @@ yer:
   metin_id: sozler/10/on-iki-hakikat/hakikat-06/esas-07/c001
 
 yerler:
+  - {bolum: "İkinci Söz", metin_id: sozler/2/c044}
   - {bolum: "Yedinci Söz", metin_id: sozler/7/c073}
 
 kuran_atiflari: []
@@ -67,4 +68,5 @@ dogrulama_notlari:
   - >-
     Yedinci Esâs'taki "îkazât‑ı Sübhâniye" (c003) isim olarak alınmadı (danışman kararı, K-064); isim, mevsimlerin
     değişmesini Rubûbiyet'e bağlayan Altıncı Hakikat girişinden (c002) okundu. Yedinci Söz yeri (c073) "zevâl
-    tazelenmedir" hakikatidir; birleştirme ekip okumasıdır. Eşlemeleri hâşiye kuruyor (h1/c004–c007).
+    tazelenmedir" hakikatidir; birleştirme ekip okumasıdır. İkinci Söz yeri (c044: "Bütün vefiyât ... terhisâttır") K-066 ile
+    eklendi; o yerin kartı `risale.iman-nazarinda-dunya`. Eşlemeleri hâşiye kuruyor (h1/c004–c007).

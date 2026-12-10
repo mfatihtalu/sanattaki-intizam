@@ -1,0 +1,137 @@
+id: risale.iki-tilsim-iki-ilac
+tur: risale
+
+ad:
+  tr: İki tılsım, iki ilâç
+  en: Two talismans, two remedies
+
+oz:
+  tr: >-
+    Allah'a ve âhirete îmân ölümü ve zevâli seyre vesile kılar; tevekkül ve şükür, acz ile fakrı lezzete çevirir.
+  en: >-
+    Faith in God and the Hereafter turns death and passing into a means of contemplation; trust and
+    thankfulness turn impotence and poverty into delight.
+
+kategori: iman_hakikati
+
+# Köprü düzeni (K-065): Hakikat ve Esmâ ← temsiller → olgular. Bütün 'metin', 'cozum' ve 'ifade'ler
+# Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi); eşlemeleri metnin kendisi kuruyor.
+# Kart K-066 okumasıyla açıldı: temsilin arslanını ve darağacını metin ecele, ölüme ve gece-gündüzün
+# dönmesindeki zevâle eşliyor; ilâçlar yeryüzü sofrasına ve annelerin şefkatine dayanıyor.
+hakikat:
+  metin: Ve o iki tılsım ise; Cenâb‑ı Hakk’a îmân ve Âhiret’e îmândır.
+  metin_id: sozler/7/c068
+  esma: [{isimler: [hak], ifade: "Cenâb‑ı Hakk’a", metin_id: sozler/7/c068}]
+
+temsiller:
+  - id: yarali-asker
+    ad: Yaralı asker, arslan ve darağacı
+    tur: beseri
+    metin: >-
+      Sağ ve sol iki tarafından dehşetli derin iki yara ile yaralı ve arkasında cesîm bir arslan, ona saldırmak
+      için bekliyor gibi duruyor. Ve gözü önünde bir darağacı dikilmiş, bütün sevdiklerini asıp mahvediyor. Onu
+      da bekliyor. Hem bu hâli ile beraber uzun bir yolculuğu var, nefyediliyor.
+    metin_id: sozler/7/c004..c007
+    cozum: >-
+      O bîçâre asker ise; sensin ve insandır. Ve o arslan ise; eceldir.
+    cozum_id: sozler/7/c063..c068
+    esleme:
+      - {temsilde: "bîçâre asker", hakikatte: "sen ve insan", metin_id: sozler/7/c063}
+      - {temsilde: arslan, hakikatte: ecel, metin_id: sozler/7/c064}
+      - {temsilde: darağacı, hakikatte: "ölüm ve zevâl ve firâk", metin_id: sozler/7/c065}
+      - {temsilde: "iki yara", hakikatte: "acz-i beşerî ve fakr-ı insanî", metin_id: sozler/7/c066}
+      - {temsilde: "nefy ve yolculuk", hakikatte: "uzun sefer-i imtihan", metin_id: sozler/7/c067}
+      - {temsilde: "iki tılsım", hakikatte: "Cenâb‑ı Hakk’a îmân ve Âhiret’e îmân", metin_id: sozler/7/c068}
+      - {temsilde: "birinci ilâç", hakikatte: "sabır ile tevekkül", metin_id: sozler/7/c074}
+      - {temsilde: "diğer ilâç", hakikatte: "şükür ve kanâat ile taleb ve duâ", metin_id: sozler/7/c086}
+      - {temsilde: "bilet, sened", hakikatte: "başta namaz olarak, edâ‑i ferâiz ve terk-i kebâir", metin_id: sozler/7/c095}
+    olgular: [olum, degisip-gecme]
+
+olgular:
+  - {olgu: olum, metin_id: sozler/7/c069, ozellik: "Ölüm, îmân tılsımıyla mü'mini dünya zindanından huzur-u Rahmân'a götüren musahhar bir at ve burâk olur.", rol: dayanak, esma: [{isimler: [rahman], ifade: "huzur-u Rahmân’a", metin_id: sozler/7/c069}]}
+  - {olgu: degisip-gecme, metin_id: sozler/7/c065, ozellik: "Gece ile gündüzün dönüşüyle zaman geçer, her sevilen ayrılır; îmânla bu geçiş Sâni'-i Zülcelâl'in nakışlarını seyre vesile olur.", rol: dayanak, esma: [{isimler: [sani, celil], ifade: "Sâni'-i Zülcelâl’in", metin_id: sozler/7/c072}]}
+
+vecheler:
+  - id: zevalin-seyri
+    ad: "Îmân tılsımı · zevâl seyre vesile"
+    hakikat:
+      metin: >-
+        Hem zevâl ve firâk, memât ve vefât ve darağacı olan mürûr-u zaman, o îmân tılsımı ile, Sâni'-i
+        Zülcelâl’in taze taze, renk renk, çeşit çeşit mu'cizât-ı nakşını, havârık-ı kudretini, tecelliyât-ı
+        rahmetini, kemâl-i lezzetle seyr ve temâşâya vâsıta sûretini alır.
+      metin_id: sozler/7/c072
+      esma: [{isimler: [sani, celil], ifade: "Sâni'-i Zülcelâl’in", metin_id: sozler/7/c072}]
+    temsiller:
+      - id: aynalar-ve-perdeler
+        ad: Renkleri gösteren aynalar ve sinema perdeleri
+        tur: fiziksel
+        metin: >-
+          Evet, Güneş’in nurundaki renkleri gösteren âyinelerin tebeddül edip tazelenmesi ve sinema perdelerinin
+          değişmesi, daha hoş, daha güzel manzaralar teşkil eder.
+        metin_id: sozler/7/c073
+        olgular: [goruntunun-yenilenmesi]
+    olgular:
+      - {olgu: goruntunun-yenilenmesi, metin_id: sozler/7/c073, ozellik: "Güneş'in renklerini gösteren aynalar ve sinema perdeleri değiştikçe manzara tazelenir; zevâl, Sâni'-i Zülcelâl'in taze nakışlarını seyre vesile olur.", rol: ornek, esma: [{isimler: [sani, celil], ifade: "Sâni'-i Zülcelâl’in", metin_id: sozler/7/c072}]}
+  - id: tevekkul
+    ad: "Birinci ilâç · sabır ve tevekkül"
+    hakikat:
+      metin: >-
+        Ve o iki ilâç ise; biri, sabır ile tevekküldür. Hàlık’ının kudretine istinâd, hikmetine i'timâddır.
+      metin_id: sozler/7/c074..c075
+      esma: [{isimler: [halik], ifade: "Hàlık’ının kudretine", metin_id: sozler/7/c075}]
+    temsiller:
+      - id: annesine-siginan-cocuk
+        ad: Annesinin şefkatine sığınan çocuk
+        tur: fiziksel
+        metin: >-
+          Eğer, bir yaşındaki bir çocuğun aklı bulunsa ve ondan suâl edilse: “En lezîz ve en tatlı hâletin
+          nedir?” Belki diyecek: “Aczimi, zaafımı anlayıp, vâlidemin tatlı tokadından korkarak, yine vâlidemin
+          şefkatli sînesine sığındığım hâlettir.”
+        metin_id: sozler/7/c081..c082
+        cozum: >-
+          Hâlbuki; bütün vâlidelerin şefkatleri, ancak bir lem'a-i tecellî-i Rahmet’tir. Onun içindir ki: Kâmil
+          insanlar, aczde ve havfullâhta öyle bir lezzet bulmuşlar ki; kendi havl ve kuvvetlerinden şiddetle
+          teberrî edip, Allah’a acz ile sığınmışlar.
+        cozum_id: sozler/7/c083..c085
+        esleme:
+          - {temsilde: "vâlidelerin şefkatleri", hakikatte: "bir lem'a-i tecellî-i Rahmet", metin_id: sozler/7/c083}
+        esma: [{isimler: [allah], ifade: "Allah’a acz ile sığınmışlar", metin_id: sozler/7/c084}]
+        olgular: [annelerin-sefkati]
+    olgular:
+      - {olgu: annelerin-sefkati, metin_id: sozler/7/c081..c083, ozellik: "Bütün annelerin şefkati Rahmet'in bir parıltısıdır; çocuk aczini anlayıp annesinin şefkatli sînesine sığınmaktan lezzet alır.", rol: ornek, esma: [{isimler: [rabb, rahim], ifade: "Rabb-i Rahîm’ine", metin_id: sozler/7/c078}]}
+  - id: sukur
+    ad: "Diğer ilâç · şükür ve duâ"
+    hakikat:
+      metin: >-
+        Diğer ilâç ise; şükür ve kanâat ile taleb ve duâ ve Rezzâk‑ı Rahîm’in rahmetine i'timâddır.
+      metin_id: sozler/7/c086
+      esma: [{isimler: [rezzak, rahim], ifade: "Rezzâk‑ı Rahîm’in", metin_id: sozler/7/c086}]
+    olgular:
+      - {olgu: yer, metin_id: sozler/7/c088, ozellik: "Bütün yeryüzü, Cevvâd-ı Kerîm'in misafirine kurulmuş bir nimet sofrasıdır; o misafire fakr ve ihtiyaç ağır gelmez.", rol: dayanak, esma: [{isimler: [cevvad, kerim], ifade: "Cevvâd-ı Kerîm’in", metin_id: sozler/7/c088}]}
+      - {olgu: baharda-canlanma, metin_id: sozler/7/c088, ozellik: "Yeryüzü bir nimet sofrası, bahar bu sofraya serpilmiş bir çiçek destesidir; sofranın sahibi Cevvâd-ı Kerîm'dir.", rol: dayanak, esma: [{isimler: [cevvad, kerim], ifade: "Cevvâd-ı Kerîm’in", metin_id: sozler/7/c088}]}
+      - {olgu: istah, metin_id: sozler/7/c089..c090, ozellik: "İhtiyaç iştaha dönüşür, iştah nimeti lezzetli kılar; Cevvâd-ı Kerîm'in misafirine fakr ağır gelmez.", rol: ornek, esma: [{isimler: [cevvad, kerim], ifade: "Cevvâd-ı Kerîm’in", metin_id: sozler/7/c088}, {isimler: [rezzak, rahim], ifade: "Rezzâk‑ı Rahîm’in", metin_id: sozler/7/c086}]}
+
+yer:
+  eser: Sözler
+  bolum: Yedinci Söz
+  metin_id: sozler/7/c068
+
+yerler: []
+
+kuran_atiflari:
+  - {sure: 2, ayet: '117', metin_id: sozler/7/c077}
+  - {sure: 2, ayet: '156', metin_id: sozler/7/c078}
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-10'
+dogrulama_notlari:
+  - >-
+    Kart K-066 okumasıyla açıldı (önceki taramada K-051 ile kartsızdı; olgu yerleri karta taşındı). Eşlemeleri
+    metin kuruyor (c063–c095). Zevâlin tazelenme olduğu hakikati `risale.zeval-terhistir` kartında da var; Yedinci
+    Söz yeri (c073) orada yer olarak kalıyor; danışman gözden geçirecek.
+  - >-
+    Annelerin şefkati olgusu çocuk ve anne örneği için genişletildi (önce yalnız hayvan anneleri); çocuk temsili
+    benzetme olduğu için olgusu örnek, yeryüzü sofrası "Öyle mi? Evet" diye gerekçe olduğu için dayanak okundu.

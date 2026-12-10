@@ -55,6 +55,14 @@ olgular:
     cevsen:   # isim danışmanın okuması (K-059)
       - {isimler: [bedi], bab: 83, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c190, ifade: "يَا مَنْ جَعَلَ فِى السَّمَٓاءِ بُرُوجًا"}
 
+  - id: kuyruklu-yildiz
+    ad: {tr: "Kuyruklu yıldız", en: "Comets"}
+    tanim: Gökte parlak bir kuyrukla görünüp bir süre sonra kaybolan gök cisimleri.
+    alan: [yer_uzay]
+    durum: taslak
+    yerler:
+      - {bolum: "Sözler › Üçüncü Söz", metin_id: sozler/3/c045..c048, ozellik: "Gökte görünen kuyruklu yıldız îmânsız feylesofu arza çarpar korkusuyla titretir; tam îmânlı âbid, yerküre patlasa da Kudret-i Samedâniye'yi hayretle seyreder.", esma: [{isimler: [samed], ifade: "Kudret-i Samedâniye’yi", metin_id: sozler/3/c044}]}
+
   - id: gezegenler
     ad: {tr: "Gezegenlerin görünür hareketi", en: "The apparent motion of the planets"}
     tanim: Gezegenlerin gündüz görünmeyip gece sabit yıldızlar arasında yer değiştirerek görünmesi.
@@ -91,6 +99,7 @@ olgular:
     durum: taslak
     yerler:
       - {bolum: "Sözler › Sekizinci Söz", metin_id: sozler/8/c155, ozellik: "Gece ve gündüz, ömür ağacının köklerini kesen siyah ve beyaz iki hayvan gibi ömrü azar azar tüketir; mü'min için îkaz-ı İlâhî ve iltifat-ı Rahmânî olur.", esma: [{isimler: [allah, rahman], ifade: "îkazât-ı İlâhiye ve iltifatât-ı Rahmâniye", metin_id: sozler/8/c159}]}
+      - {bolum: "Sözler › Dördüncü Söz", metin_id: sozler/4/c028, ozellik: "Günün yirmi dört saati, insana her gün verilen ömür sermâyesidir.", esma: [{isimler: [rabb, halik], ifade: "Rabbimiz, Hàlık’ımızdır", metin_id: sozler/4/c025}]}
     cevsen:
       - {isimler: [mukallib], bab: 61, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c140, ifade: "يَا مَنْ يُقَلِّبُ الَّيْلَ وَ النَّهَارَ"}
       - {isimler: [rabb], bab: 53, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c122, ifade: "يَا رَبَّ الَّيْلِ وَ النَّهَارِ"}
@@ -202,8 +211,6 @@ olgular:
     durum: taslak
     cevsen:
       - {isimler: [muhyi], bab: 93, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c213, ifade: "يَا مُحْيِىَ كُلِّ شَىْءٍ"}
-    yerler:
-      - {bolum: "Sözler › Yedinci Söz", metin_id: sozler/7/c088, ozellik: "Yeryüzü bir nimet sofrası, bahar bu sofraya serpilmiş bir çiçek destesidir; sofranın sahibi Cevvâd-ı Kerîm'dir.", esma: [{isimler: [cevvad, kerim], ifade: "Cevvâd-ı Kerîm’in", metin_id: sozler/7/c088}]}
 
   # --- Madde, ışık ve hareket --------------------------------------------------
 
@@ -228,8 +235,6 @@ olgular:
     tanim: Aynalardaki ya da perdedeki görüntünün art arda değişerek her an yeni bir manzara oluşturması.
     alan: [optik_dalgalar, bilgi_sinyal]
     durum: taslak
-    yerler:
-      - {bolum: "Sözler › Yedinci Söz", metin_id: sozler/7/c073, ozellik: "Güneş'in renklerini gösteren aynalar ve sinema perdeleri değiştikçe manzara tazelenir; zevâl, Sâni'-i Zülcelâl'in taze nakışlarını seyre vesile olur.", esma: [{isimler: [sani, celil], ifade: "Sâni'-i Zülcelâl’in", metin_id: sozler/7/c072}]}
 
   - id: isigin-renkleri
     ad: {tr: "Işığın yedi rengi", en: "The seven colours of light"}
@@ -320,9 +325,6 @@ olgular:
     cevsen:
       - {isimler: [baki], bab: 16, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c038, ifade: "يَا مَنْ هُوَ يَبْقٰى وَ يَفْنٰى كُلُّ شَىْءٍ"}
       - {isimler: [mukevvir, muhavvil], bab: 93, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c213, ifade: "يَا مُكَوِّرَ كُلِّ شَىْءٍ وَ مُحَوِّلَهُ"}
-    yerler:
-      - {bolum: "Sözler › Altıncı Söz", metin_id: sozler/6/c050, ozellik: "Dünya yüzü durmadan döner ve bozulur; fânî olan, Kayyûm-u Bâkî'ye verilince bâkîye döner.", esma: [{isimler: [kayyum, baki, celil], ifade: "Kayyûm‑u Bâkî olan Zât-ı Zülcelâl’e", metin_id: sozler/6/kar-01/c002}]}
-      - {bolum: "Sözler › Yedinci Söz", metin_id: sozler/7/c065, ozellik: "Gece ile gündüzün dönüşüyle zaman geçer, her sevilen ayrılır; îmânla bu geçiş Sâni'-i Zülcelâl'in nakışlarını seyre vesile olur.", esma: [{isimler: [sani, celil], ifade: "Sâni'-i Zülcelâl’in", metin_id: sozler/7/c072}]}
 
   # --- Canlılar ----------------------------------------------------------------
 
@@ -347,8 +349,6 @@ olgular:
     durum: taslak
     cevsen:
       - {isimler: [falik], bab: 20, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c046, ifade: "يَا فَالِقَ الْحَبِّ"}
-    yerler:
-      - {bolum: "Sözler › Altıncı Söz › Birinci Kâr", metin_id: sozler/6/kar-01/c004..c005, ozellik: "Tohum görünüşte çürür, sonra çiçek açıp başak verir; Bâkî'ye verilen fânî ömür bâkî meyve verir.", esma: [{isimler: [kayyum, baki, celil], ifade: "Kayyûm‑u Bâkî olan Zât-ı Zülcelâl’e", metin_id: sozler/6/kar-01/c002}]}
 
   - id: topraktan-bitkiler
     ad: {tr: "Topraktan bitkilerin bitmesi", en: "Plants growing from soil"}
@@ -429,8 +429,8 @@ olgular:
       - {isimler: [rezzak], bab: 78, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c179, ifade: "يَا رَازِقَ الطِّفْلِ الصَّغ۪يرِ"}
 
   - id: annelerin-sefkati
-    ad: {tr: "Hayvan annelerinin şefkati", en: "The compassion of animal mothers"}
-    tanim: Hayvan annelerinin yavrularını kendilerini feda edercesine koruması.
+    ad: {tr: "Annelerin şefkati", en: "The compassion of mothers"}
+    tanim: İnsan ve hayvan annelerinin yavrularını kendilerini feda edercesine koruması.
     alan: [biyoloji]
     durum: taslak
     cevsen:
@@ -522,21 +522,25 @@ olgular:
     alan: [biyoloji]
     durum: taslak
 
+  - id: olum
+    ad: {tr: "Canlıların ölümü", en: "The death of living beings"}
+    tanim: Canlıların hayatının sona erip yeryüzünden ayrılması.
+    alan: [biyoloji]
+    durum: taslak
+    cevsen:
+      - {isimler: [halik], bab: 61, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c140, ifade: "يَا مَنْ خَلَقَ الْمَوْتَ وَ الْحَيٰوةَ"}
+
   - id: gorme
     ad: {tr: "Görme", en: "Sight"}
     tanim: Cisimlerin, ışığın göze ulaşmasıyla görülmesi.
     alan: [optik_dalgalar, biyoloji]
     durum: taslak
-    yerler:
-      - {bolum: "Sözler › Altıncı Söz › Üçüncü Kâr", metin_id: sozler/6/kar-03/c007, ozellik: "Göz, rûhun âlemi seyrettiği penceredir; Sâni'-i Basîr'e satılınca kâinat kitabını okur, Rabbânî sanatı seyreder.", esma: [{isimler: [sani, basir], ifade: "gözün Sâni'-i Basîr’ine", metin_id: sozler/6/kar-03/c009}, {isimler: [rabb], ifade: "san'at-ı Rabbâniye’nin", metin_id: sozler/6/kar-03/c009}]}
 
   - id: tat-alma
     ad: {tr: "Tat alma", en: "Taste"}
     tanim: Dildeki tat alma duyusunun yiyecekleri tadıp birbirinden ayırt etmesi.
     alan: [biyoloji, kimya]
     durum: taslak
-    yerler:
-      - {bolum: "Sözler › Altıncı Söz › Üçüncü Kâr", metin_id: sozler/6/kar-03/c010..c011, ozellik: "Dildeki tat alma yiyecekleri yoklayan bir denetçidir; Rezzâk-ı Kerîm'e satılınca rahmet hazinelerinin nâzırı olur.", esma: [{isimler: [fatir, hakim], ifade: "Fâtır-ı Hakîm’ine", metin_id: sozler/6/kar-03/c010}, {isimler: [rezzak, kerim], ifade: "Rezzâk-ı Kerîm’e", metin_id: sozler/6/kar-03/c011}]}
 
   - id: hafiza
     ad: {tr: "Hafızanın sûretleri saklaması", en: "Memory keeping images"}
@@ -549,8 +553,6 @@ olgular:
     tanim: Bedenin besine ihtiyacının iştah olarak duyulması ve yemeğin iştahla lezzet vermesi.
     alan: [biyoloji]
     durum: taslak
-    yerler:
-      - {bolum: "Sözler › Yedinci Söz", metin_id: sozler/7/c089..c090, ozellik: "İhtiyaç iştaha dönüşür, iştah nimeti lezzetli kılar; Cevvâd-ı Kerîm'in misafirine fakr ağır gelmez.", esma: [{isimler: [cevvad, kerim], ifade: "Cevvâd-ı Kerîm’in", metin_id: sozler/7/c088}, {isimler: [rezzak, rahim], ifade: "Rezzâk‑ı Rahîm’in", metin_id: sozler/7/c086}]}
 
   - id: besinin-bedene-donusmesi
     ad: {tr: "Besinin bedene dönüşmesi", en: "Food turning into the body"}

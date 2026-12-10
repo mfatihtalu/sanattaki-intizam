@@ -1,0 +1,107 @@
+id: risale.emanetin-satisi
+tur: risale
+
+ad:
+  tr: Emânetin satışı
+  en: Selling the trust
+
+oz:
+  tr: >-
+    Ömür, beden ve duygular Hâlık'ın emânetidir; O'na satılıp O'nun nâmına kullanılınca fânî olan bâkî olur,
+    her duygunun kıymeti birden bine çıkar.
+  en: >-
+    Life, body and senses are the Creator's trust; sold to Him and used in His name, the transient becomes
+    lasting and each sense's worth rises a thousandfold.
+
+kategori: iman_hakikati
+
+# Köprü düzeni (K-065): Hakikat ve Esmâ ← temsiller → olgular. Bütün 'metin', 'cozum' ve 'ifade'ler
+# Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi); eşlemeleri metnin kendisi kuruyor.
+# Kart K-066 okumasıyla açıldı: temsilin makine ve âletlerini metin göz ve dil gibi duygulara, muharebe
+# meydanını durmadan dönüp bozulan dünya yüzüne eşliyor.
+hakikat:
+  metin: Emâneti sâhib‑i hakîkisine satmak.
+  metin_id: sozler/6/c054
+  esma: [{isimler: [rabb, halik], ifade: "Rabbin, Hàlık’ındır", metin_id: sozler/6/c046}]
+
+temsiller:
+  - id: padisahin-ciftlikleri
+    ad: Pâdişahın emânet çiftlikleri
+    tur: beseri
+    metin: >-
+      Bir zaman bir pâdişah, raiyetinden iki adama, herbirisine emâneten birer çiftlik verir ki; içinde fabrika,
+      makine, at, silâh gibi herşey var. Fakat fırtınalı bir muhârebe zamanı olduğundan, hiçbir şey kararında
+      kalmaz. Ya mahvolur veya tebeddül eder gider.
+    metin_id: sozler/6/c004..c006
+    cozum: >-
+      Şu misâlin dûrbîni ile hakikatin yüzüne bak. Amma O Pâdişah ise; ezel-ebed Sultan’ı olan Rabbin,
+      Hàlık’ındır.
+    cozum_id: sozler/6/c045..c050
+    esleme:
+      - {temsilde: pâdişah, hakikatte: "ezel-ebed Sultan’ı olan Rabb, Hàlık", metin_id: sozler/6/c046}
+      - {temsilde: "çiftlikler, makineler, âletler, mîzanlar", hakikatte: "mâmelek; cisim, rûh ve kalb; göz ve dil, akıl ve hayâl gibi hâsseler", metin_id: sozler/6/c047}
+      - {temsilde: "Yâver-i Ekrem", hakikatte: "Resûl-i Kerîm", metin_id: sozler/6/c048}
+      - {temsilde: "fermân-ı ahkem", hakikatte: "Kur'ân-ı Hakîm", metin_id: sozler/6/c049}
+      - {temsilde: "dalgalı muhârebe meydânı", hakikatte: "fırtınalı dünya yüzü", metin_id: sozler/6/c050}
+    esma: [{isimler: [rabb, halik], ifade: "Rabbin, Hàlık’ındır", metin_id: sozler/6/c046}]
+    olgular: [degisip-gecme]
+
+olgular:
+  - {olgu: degisip-gecme, metin_id: sozler/6/c050, ozellik: "Dünya yüzü durmadan döner ve bozulur; fânî olan, Kayyûm-u Bâkî'ye verilince bâkîye döner.", rol: dayanak, esma: [{isimler: [kayyum, baki, celil], ifade: "Kayyûm‑u Bâkî olan Zât-ı Zülcelâl’e", metin_id: sozler/6/kar-01/c002}]}
+
+vecheler:
+  - id: kar-01
+    ad: "Birinci Kâr · fânî mal bekâ bulur"
+    hakikat:
+      metin: >-
+        Fânî mal bekà bulur. Çünkü: Kayyûm‑u Bâkî olan Zât-ı Zülcelâl’e verilen ve O’nun yolunda sarfedilen şu
+        ömr-ü zâil, bâkîye inkılâb eder.
+      metin_id: sozler/6/kar-01/c001..c002
+      esma: [{isimler: [kayyum, baki, celil], ifade: "Kayyûm‑u Bâkî olan Zât-ı Zülcelâl’e", metin_id: sozler/6/kar-01/c002}]
+    temsiller:
+      - id: tohumlar
+        ad: Çürüyüp sünbüllenen tohumlar
+        tur: fiziksel
+        metin: >-
+          O vakit ömür dakikaları; âdeta tohumlar, çekirdekler hükmünde zâhiren fenâ bulur, çürür. Fakat, Âlem-i
+          Bekà’da saâdet çiçekleri açarlar ve sünbüllenirler.
+        metin_id: sozler/6/kar-01/c004..c005
+        esleme:
+          - {temsilde: "tohumlar, çekirdekler", hakikatte: "ömür dakikaları", metin_id: sozler/6/kar-01/c004}
+        olgular: [tohumun-curuyup-filizlenmesi]
+    olgular:
+      - {olgu: tohumun-curuyup-filizlenmesi, metin_id: sozler/6/kar-01/c004..c005, ozellik: "Tohum görünüşte çürür, sonra çiçek açıp başak verir; Bâkî'ye verilen fânî ömür bâkî meyve verir.", rol: ornek, esma: [{isimler: [kayyum, baki, celil], ifade: "Kayyûm‑u Bâkî olan Zât-ı Zülcelâl’e", metin_id: sozler/6/kar-01/c002}]}
+  - id: kar-03
+    ad: "Üçüncü Kâr · duyguların kıymeti birden bine"
+    hakikat:
+      metin: >-
+        Ve onların herbiri öyle bir kıymet almalarının sebebi; mü'min, îmânıyla Hàlık’ının emânetini, O’nun
+        nâmına ve izni dâiresinde isti'mâl etmesidir.
+      metin_id: sozler/6/kar-03/c022
+      esma: [{isimler: [halik], ifade: "Hàlık’ının emânetini", metin_id: sozler/6/kar-03/c022}]
+    olgular:
+      - {olgu: gorme, metin_id: sozler/6/kar-03/c007, ozellik: "Göz, rûhun âlemi seyrettiği penceredir; Sâni'-i Basîr'e satılınca kâinat kitabını okur, Rabbânî sanatı seyreder.", rol: dayanak, esma: [{isimler: [sani, basir], ifade: "gözün Sâni'-i Basîr’ine", metin_id: sozler/6/kar-03/c009}, {isimler: [rabb], ifade: "san'at-ı Rabbâniye’nin", metin_id: sozler/6/kar-03/c009}]}
+      - {olgu: tat-alma, metin_id: sozler/6/kar-03/c010..c011, ozellik: "Dildeki tat alma yiyecekleri yoklayan bir denetçidir; Rezzâk-ı Kerîm'e satılınca rahmet hazinelerinin nâzırı olur.", rol: dayanak, esma: [{isimler: [fatir, hakim], ifade: "Fâtır-ı Hakîm’ine", metin_id: sozler/6/kar-03/c010}, {isimler: [rezzak, kerim], ifade: "Rezzâk-ı Kerîm’e", metin_id: sozler/6/kar-03/c011}]}
+
+yer:
+  eser: Sözler
+  bolum: Altıncı Söz
+  metin_id: sozler/6/c054
+
+yerler: []
+
+kuran_atiflari:
+  - {sure: 9, ayet: '111', metin_id: sozler/6/c049}
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-10'
+dogrulama_notlari:
+  - >-
+    Kart K-066 okumasıyla açıldı (önceki taramada K-051 ile kartsızdı; olgu yerleri karta taşındı). Dünya yüzünün
+    dönüp bozulması "Mâdem herşey elimizden çıkacak" diye hakikatin gerekçesi olduğu için dayanak; göz ve dil
+    "Meselâ" ile anılsa da benzetme değil, hakikatin kendi konusu (duyguların kıymeti) olduğu için dayanak okundu;
+    danışman gözden geçirecek.
+  - İkinci, Dördüncü ve Beşinci Kâr'ın maddi dayanağı olmadığı için veçhe yapılmadı (K-048).
