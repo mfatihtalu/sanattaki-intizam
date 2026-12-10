@@ -91,7 +91,8 @@ yer:
   bolum: Yirminci Söz › Birinci Makam
   metin_id: sozler/20/makam-01/nukte-01/c001
 
-yerler: []
+yerler:
+  - {bolum: "Yirminci Söz › Birinci Makam › İkinci Nükte", metin_id: sozler/20/makam-01/nukte-02/c005..c006}
 
 kuran_atiflari:
   - {sure: 2, ayet: '34', metin_id: sozler/20/makam-01/c002}

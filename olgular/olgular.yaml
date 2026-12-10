@@ -265,6 +265,12 @@ olgular:
     alan: [optik_dalgalar, bilgi_sinyal]
     durum: taslak
 
+  - id: aynanin-rengi
+    ad: {tr: "Aynanın görüntüyü kendi rengine boyaması", en: "A mirror colouring the image with its own tint"}
+    tanim: Aynada görünen görüntünün aynanın rengine ve yüzeyinin düzgünlüğüne göre değişmesi.
+    alan: [optik_dalgalar]
+    durum: taslak
+
   - id: isigin-renkleri
     ad: {tr: "Işığın yedi rengi", en: "The seven colours of light"}
     tanim: Beyaz ışığın yedi renkten oluşması.
@@ -508,6 +514,12 @@ olgular:
     durum: taslak
     cevsen:
       - {isimler: [rabb], bab: 53, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c122, ifade: "يَا رَبَّ الصِّغَارِ وَ الْكِبَارِ"}
+
+  - id: gunluk-ihtiyaclar
+    ad: {tr: "Yeme, içme ve solumanın her gün tekrarı", en: "The daily repetition of eating, drinking and breathing"}
+    tanim: Canlının yiyecek, su ve hava ihtiyacının her gün yeniden doğması ve karşılanması.
+    alan: [biyoloji]
+    durum: taslak
 
   - id: zayif-canlilarin-beslenmesi
     ad: {tr: "Zayıf canlıların kolay beslenmesi", en: "The weak being well fed"}

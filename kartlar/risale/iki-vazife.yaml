@@ -70,7 +70,8 @@ yer:
   bolum: Beşinci Söz
   metin_id: sozler/5/c040..c042
 
-yerler: []
+yerler:
+  - {bolum: "Yirmibirinci Söz › Birinci Makam › Beşinci Îkaz", metin_id: sozler/21/makam-01/ikaz-05/c005..c006}
 
 kuran_atiflari:
   - {sure: 16, ayet: '128', metin_id: sozler/5/c002}
@@ -79,6 +80,6 @@ kaynaklar: [nursi_kulliyat, erisale]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-10'
+son_guncelleme: '2026-12-11'
 dogrulama_notlari:
   - Temsil-hakikat eşlemesini metin kuruyor (c033–c040); veçhe ve olgu adları ekip okumasıdır (K-045, K-065); gözden geçirilecek.

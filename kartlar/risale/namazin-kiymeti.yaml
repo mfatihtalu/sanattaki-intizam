@@ -61,7 +61,9 @@ yer:
   bolum: Dördüncü Söz
   metin_id: sozler/4/c042..c044
 
-yerler: []
+yerler:
+  - {bolum: "Yirmibirinci Söz › Birinci Makam › Beşinci Îkaz", metin_id: sozler/21/makam-01/ikaz-05/c013..c018}
+  - {bolum: "Yirmibirinci Söz › Birinci Makam › Beşinci Îkaz › İkinci Mâden", metin_id: sozler/21/makam-01/ikaz-05/maden-02/c001..c005}
 
 kuran_atiflari: []
 
@@ -69,7 +71,7 @@ kaynaklar: [nursi_kulliyat, erisale]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-10'
+son_guncelleme: '2026-12-11'
 dogrulama_notlari:
   - >-
     Kart K-067 ölçütüyle açıldı (önceki taramada K-048 ile kartsızdı). Yirmi dört altının yirmi dört saate
