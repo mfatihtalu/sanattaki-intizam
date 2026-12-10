@@ -257,7 +257,7 @@ esmalar:
   - id: hafiz
     ad: {tr: "Hafîz", en: "al-Ḥafīẓ (the Preserver)"}
     cevsen: {bab: 72, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c166, ifade: "يَا حَف۪يظُ"}
-    durum: taslak
+    durum: onayli   # danışman onayı, 2026-12-10 (K-064)
 
   - id: hakem
     ad: {tr: "Hakem", en: "al-Ḥakam (the Judge)"}

@@ -513,7 +513,9 @@ def main() -> int:
         if t == "ayet":  # gruplara ayrılır, her grupta mushaf sırası
             satirlar += ayet_bolumu(grup, ctx)
             continue
-        for kart in sorted(grup, key=lambda k: tr_anahtar(k.ad)):
+        sira = ((lambda k: ortak.risale_kart_sirasi(k.veri)) if t == "risale"   # Külliyat sırası
+                else (lambda k: tr_anahtar(k.ad)))
+        for kart in sorted(grup, key=sira):
             satirlar += URETICI[t](kart, ctx) + [""]
     satirlar += baglanti_tablosu(baglantilar, kimlikler, rapor.baglanti_onay)
 

@@ -318,4 +318,14 @@ Tema kartlarında (K-038, K-047) sunnah.com kimliği misâl yerine yazılır: `v
 Gerekçe: Danışmanın isteği ("Kimlikler anahtarı beklemesin"); misâl başına kimlik, hangi rivayetin hangi misâli taşıdığını gösterir.
 Kim: danışman
 
+**K-063 · 2026-12-10 · Risale kartları Külliyat sırasıyla dizilir**
+Risale-i Nur kartları sitede (Manevi) ve slaytlarda Külliyat'taki yerlerine göre dizilir: önce eser (Sözler, Mektubat, Lem'alar, Şualar, Mesnevî-i Nuriye, İşaratü'l-İ'caz, Lâhikalar, Tarihçe…), sonra kartın `yer.metin_id`'sindeki bölümler kitap sırasıyla (`ortak.risale_kart_sirasi`). Manevi sayfasında Risale kartları eser başlıkları altında toplanır. Olgular sayfasında bir olguyu anan Risale kartları da bu sırayla listelenir.
+Gerekçe: Danışmanın isteği ("Risale-i Nur kartlarını risonurdaki sıraya uygun olarak diz"); taramanın sırası kartların sırası olur.
+Kim: danışman
+
+**K-064 · 2026-12-10 · Risale-i Nur merkezde: ayet ve hadiste Esmâ ve olgu Risale'den okunur**
+Ayet ve hadis kartlarında olgu atıflarının ismi ve özelliği, Risale'nin o ayeti ya da hadisi anlattığı yerden okunur (`find_ayah` → bağlamında okuma → `cite`): isim Risale'deki birebir ifade ve cümle kimliğiyle yazılır (`{isimler, ifade, metin_id}`); ayetin meal sözünden okunan isimler bunlarla değiştirilir. Risale'nin ayeti anlattığı yer tefsir notu olarak da yazılır (K-044). Risale ayeti yalnız anıyor ve bir isim anmıyorsa bağlam kuralı (cümle → paragraf → bölüm) uygulanır; Risale ayete hiç değinmiyorsa not bunu söyler ve `esma_notu` kalır. Aynı gün: Hafîz (Onuncu Söz, Cevşen bab 72) onaylandı; "îkazât-ı Sübhâniye"deki "Sübhâniye" isim olarak alınmaz.
+Gerekçe: Danışmanın isteği ("Risale-i Nur'u merkeze almalısın; buna göre manevi esmaları ve maddi olguları belirlemelisin"; "Hafîz ok. Sübhâniye no.").
+Kim: danışman
+
 <!-- Yeni kayıtları buraya ekleyin -->

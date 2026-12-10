@@ -328,6 +328,12 @@ def kart_bagları(veri: Veri, kid: str) -> str:
     return f'<ul class="baglar">{"".join(satirlar)}</ul>' if satirlar else ""
 
 
+def kart_sirasi(veri: Veri, dugum: str) -> tuple:
+    """Kart listelerinde sıra: Risale kartları Külliyat sırasıyla, ötekiler kimlikle."""
+    d = veri.dugum[dugum]
+    return ortak.risale_kart_sirasi(d["v"]) if d["tur"] == "risale" else ((), dugum)
+
+
 def kart_html(veri: Veri, d: dict) -> str:
     v, kid, tur = d["v"], d["id"], d["tur"]
     kavramlar = sorted({b["kavram"] for b in veri.kavram_bag if b["dugum"] == kid})
@@ -480,6 +486,12 @@ def katalog(veri: Veri) -> str:
                 elif gruplar.get(g):
                     sirali = sorted(gruplar[g], key=lambda d: (d["v"]["sure"]["numara"], d["v"]["ayetler"]["baslangic"]))
                     ic += f'<h3 class="grup">{e(g)} ({len(sirali)})</h3>' + "".join(kart_html(veri, d) for d in sirali)
+        elif tur == "risale":   # Külliyat sırası: eser, sonra kitaptaki yer (ortak.risale_kart_sirasi)
+            eserler = defaultdict(list)
+            for d in sorted(kartlar, key=lambda d: ortak.risale_kart_sirasi(d["v"])):
+                eserler[str((d["v"].get("yer") or {}).get("metin_id") or "").split("/")[0]].append(d)
+            ic = "".join(f'<h3 class="grup">{e(ortak.ESER_ADI.get(eser, eser or "Yeri yazılmamış"))} ({len(liste)})</h3>'
+                         + "".join(kart_html(veri, d) for d in liste) for eser, liste in eserler.items())
         else:
             ic = "".join(kart_html(veri, d) for d in sorted(kartlar, key=lambda d: d["ad_tr"] or ""))
         bolumler.append(f'<section data-bolum="{tur}"><h2>{e(TUR_ADI[tur])} ({len(kartlar)})</h2>{ic}</section>')
@@ -758,7 +770,7 @@ def olgular_sayfasi(veri: Veri) -> str:
         kartlar = []
         for d in sorted(gruplar[alan], key=lambda d: (d["ad_tr"] or "").casefold()):
             satir, gorulen = [], set()
-            for b in sorted(kaynak[d["id"]], key=lambda b: (TUR_SIRASI.index(veri.dugum[b["dugum"]]["tur"]), b["dugum"])):
+            for b in sorted(kaynak[d["id"]], key=lambda b: (TUR_SIRASI.index(veri.dugum[b["dugum"]]["tur"]), kart_sirasi(veri, b["dugum"]))):
                 k = veri.dugum[b["dugum"]]
                 vech = next((x["ad"] for x in k["v"].get("vecheler") or [] if x.get("id") == b["vech"]), None) if b["vech"] else None
                 anahtar = (b["dugum"], vech, b["ozellik"])

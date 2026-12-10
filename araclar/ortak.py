@@ -487,3 +487,49 @@ def yer_ozeti(bolumler: list[str]) -> str:
                 bas = x
         parca.append(f"{s} {', '.join(araliklar)}")
     return ", ".join(parca)
+
+
+# --- Risale-i Nur sırası -------------------------------------------------------------------------
+# Risale kartları Külliyat'taki yerlerine göre dizilir: önce eser, sonra kartın yer.metin_id'sindeki
+# bölümler kitap sırasıyla. Eser sırası Külliyat'ın ana ciltleri; ötekiler sonra, adlarına göre.
+ESER_SIRASI = ["sozler", "mektubat", "lemalar", "sualar", "mesnevi-i-nuriye", "isaratul-icaz",
+               "barla-lahikasi", "kastamonu-lahikasi", "emirdag-lahikasi", "tarihce-i-hayat",
+               "asa-yi-musa", "sikke-i-tasdik-i-gaybi", "zulfikar", "tilsimlar", "siracun-nur"]
+ESER_ADI = {"sozler": "Sözler", "mektubat": "Mektubat", "lemalar": "Lem'alar", "sualar": "Şualar",
+            "mesnevi-i-nuriye": "Mesnevî-i Nuriye", "isaratul-icaz": "İşaratü'l-İ'caz",
+            "barla-lahikasi": "Barla Lâhikası", "kastamonu-lahikasi": "Kastamonu Lâhikası",
+            "emirdag-lahikasi": "Emirdağ Lâhikası", "tarihce-i-hayat": "Tarihçe-i Hayat",
+            "asa-yi-musa": "Asâ-yı Mûsâ", "sikke-i-tasdik-i-gaybi": "Sikke-i Tasdik-i Gaybî"}
+# Sayısız bölüm adlarının kardeşleri arasındaki yeri: mukaddime başta, hâtime/netice ve zeyl sonda.
+# Onuncu Söz'de On iki Sûret Mukaddime'den önce gelir (eklentinin bölüm ağacı).
+_BOLUM_ONCELIGI = {"on-iki-suret": -1, "mukaddime": 0, "ihtar": 0, "hatime": 90, "zeyl": 95, "parca": 95}
+_SIRA_KELIME = {k: i for i, k in enumerate(
+    ["birinci", "ikinci", "ucuncu", "dorduncu", "besinci", "altinci", "yedinci", "sekizinci", "dokuzuncu",
+     "onuncu", "onbirinci", "onikinci", "onucuncu", "ondorduncu", "onbesinci", "onaltinci", "onyedinci",
+     "onsekizinci", "ondokuzuncu", "yirminci"], 1)}
+
+
+def _bolum_anahtari(parca: str) -> tuple:
+    m = re.fullmatch(r"c(\d+)(?:\.\.c?\d+)?", parca)
+    if m:                                    # cümle: bölümün kendi cümleleri alt bölümlerinden önce gelir
+        return (0, 0, int(m.group(1)), "")
+    kelimeler = parca.split("-")
+    oncelik = next((v for k, v in _BOLUM_ONCELIGI.items() if parca == k or parca.startswith(k + "-")), 50)
+    if any(k in ("netice", "hulasasi", "hatimesi") for k in kelimeler):
+        oncelik = 90
+    sayi = int(kelimeler[-1]) if kelimeler[-1].isdigit() else _SIRA_KELIME.get(kelimeler[0], 0)
+    return (1, oncelik, sayi, parca)
+
+
+def risale_sirasi(metin_id: str | None) -> tuple:
+    """Bir e-Risale cümle kimliğinin Külliyat'taki sıra anahtarı (ör. sozler/10/on-iki-hakikat/hakikat-09/c007)."""
+    if not metin_id:
+        return (len(ESER_SIRASI) + 1, "", ())
+    eser, *bolumler = str(metin_id).split("/")
+    sira = ESER_SIRASI.index(eser) if eser in ESER_SIRASI else len(ESER_SIRASI)
+    return (sira, eser, tuple(_bolum_anahtari(p) for p in bolumler))
+
+
+def risale_kart_sirasi(veri: dict) -> tuple:
+    """Risale kartının sıra anahtarı: yer.metin_id'ye göre Külliyat sırası, eşitlikte kart kimliği."""
+    return (risale_sirasi((veri.get("yer") or {}).get("metin_id")), veri.get("id", ""))
