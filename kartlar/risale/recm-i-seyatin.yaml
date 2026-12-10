@@ -1,0 +1,172 @@
+id: risale.recm-i-seyatin
+tur: risale
+
+ad:
+  tr: Kanun-u mübâreze ve şeytanların recmi
+  en: The law of contest and the stoning of devils
+
+oz:
+  tr: >-
+    Esmâ-i Hüsnâ'nın bir kısmı tenâsül, müsâbaka ve teâvün kanunları gibi bir kanun-u mübârezeyi de ister; o kanun
+    kalpteki vesveseden semâdaki melek-şeytan mübârezesine kadar uzanır ve yıldızların küçük bir nev'i şeytanların
+    recmine âlet edilmiştir.
+  en: >-
+    Certain Divine Names require, like the laws of procreation, competition and mutual aid, a law of contest too; it
+    extends from whisperings in the heart to the contest of angels and devils in the heavens, and a small kind of
+    star is made a missile against devils.
+
+kategori: kainat_kanunu
+
+maksad:
+  - {maksadlar: [adalet-ibadet], ifade: "şu vüs'atli ubûdiyete karşı milyondan birisini ancak yapabilir", metin_id: sozler/15/basamak-01/c009}
+  - {maksadlar: [hasir], ifade: "pek geniş âhiret âlemlerindeki masnûâtın küçük mikyâsta nümûnegâhı", metin_id: sozler/15/basamak-03/c012}
+
+# Köprü düzeni (K-065, K-070): Onbeşinci Söz tek kart; yedi basamaktan kendi olgusu ya da temsili olanlar veçhe.
+# Zeyl (Yirmialtıncı Mektûb'un Birinci Mebhası) ayrı kartta: risale.kuran-kelamullahtir. Bütün 'metin', 'cozum'
+# ve 'ifade'ler Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi).
+hakikat:
+  metin: >-
+    Nur ve zulmet, yaz ve kış, Cennet ve Cehennem’in vücûdunu iktiza eden isim ve ünvân ve şe'ni ise; kanun-u tenâsül,
+    kanun-u müsâbaka, kanun-u teâvün gibi pek çok umumî kanunlar misillû, kanun-u mübârezenin dahi bir derece
+    ta'mîmini isterler.
+  metin_id: sozler/15/basamak-04/c025
+  parcalar:
+    - "kanun-u tenâsül"
+    - "kanun-u müsâbaka"
+    - "kanun-u teâvün"
+    - "kanun-u mübârezenin"
+  esma: [{isimler: [hakim, mudebbir], ifade: "Hakîm ve Müdebbir ismiyle", metin_id: sozler/15/basamak-04/c004}]
+
+temsiller:
+  - id: padisahin-unvanlari
+    ad: Âsîyi mahkemeye, sâdık memuru müsâbakaya gönderen pâdişah
+    tur: beseri
+    metin: >-
+      İşte bazı vakit oluyor ki, bütün ahâli O’nun elinde olan O Pâdişah‑ı Àlî; âciz, zelîl bir âsîyi bir emir ile
+      i'dâm etmiyor. Belki Hâkim-i Âdil ismiyle onu mahkemeye gönderir. Hem muktedir, hem sâdık bir memurunu taltife
+      liyâkatini biliyor. Fakat hususî ilmiyle, hususî telefonuyla onu taltif etmiyor. Belki haşmet-i saltanat ve
+      tedbir-i hükûmet ünvânıyla mükâfâta istihkakını teşhîr etmek için bir meydân-ı müsâbaka açar.
+    metin_id: sozler/15/basamak-04/c013..c017
+    cozum: >-
+      Tecelliyât-ı Celâliye ve Tezâhürat-ı Cemâliye ile pek çok şuûnâtı ve ünvânları vardır. Nur ve zulmet, yaz ve kış,
+      Cennet ve Cehennem’in vücûdunu iktiza eden isim ve ünvân ve şe'ni ise; kanun-u tenâsül, kanun-u müsâbaka, kanun-u
+      teâvün gibi pek çok umumî kanunlar misillû, kanun-u mübârezenin dahi bir derece ta'mîmini isterler.
+    cozum_id: sozler/15/basamak-04/c024..c025
+    esleme:
+      - {temsilde: "pâdişahın dâire dâire ayrı ünvânları", hakikatte: "Ezel, Ebed Sultanı’nın pek çok Esmâ‑i Hüsnâ’sı", metin_id: sozler/15/basamak-04/c023}
+      - {temsilde: "âsîyi bir emir ile i'dâm etmeyip mahkemeye göndermesi", hakikatte: "küffarı bir emir ile, bir sayha ile mahvetmeyip meydân-ı imtihan açması", metin_id: sozler/15/basamak-04/c003..c004}
+      - {temsilde: "meydân-ı müsâbaka", hakikatte: "kanun-u mübâreze", metin_id: sozler/15/basamak-04/c025}
+
+olgular: []
+
+vecheler:
+  - id: semavat-sekeneleri
+    ad: Semâvâtın da sekeneleri vardır
+    hakikat:
+      metin: Hakikat ve hikmet ister ki; zemin gibi, semâvâtın da kendine münâsib sekeneleri bulunsun.
+      metin_id: sozler/15/basamak-01/c001
+      esma: [{isimler: [halik], ifade: "letâfetli hayatı ve nurâniyetli zevi'l‑idraki halkeden Hàlık’ın", metin_id: sozler/15/basamak-01/c015}]
+    olgular:
+      - {olgu: canli-turleri, metin_id: sozler/15/basamak-01/c004, ozellik: "Küçük ve hakir zemin zîhayat ve zîşuur mahluklarla doldurulur, ara sıra boşaltılıp yeniden şenlendirilir; bu, göklerin de zîşuurlarla dolu olduğuna işaret eder.", rol: dayanak}
+      - {olgu: sudan-canlilar, metin_id: sozler/15/basamak-01/c015, ozellik: "Kesafetli topraktan ve küdûretli sudan mütemadiyen letafetli hayat ve nurâniyetli zevi'l-idrak yaratılır.", rol: dayanak}
+
+  - id: arz-ve-sema
+    ad: Zemin ile gök bir hükûmetin iki memleketidir
+    hakikat:
+      metin: Zemin ile gökler, bir hükûmetin iki memleketi gibi birbirine alâkadardırlar.
+      metin_id: sozler/15/basamak-02/c001
+      esma: [{isimler: [allah], ifade: "İzn-i İlâhî ile oraya giderler", metin_id: sozler/15/basamak-02/c006}]
+    olgular:
+      - {olgu: gunes, metin_id: sozler/15/basamak-02/c003, ozellik: "Zemine lazım olan ziya ve hararet semadan gelir.", rol: dayanak}
+      - {olgu: bulut-ve-yagmur, metin_id: sozler/15/basamak-02/c003, ozellik: "Zemine lazım olan bereket ve rahmet semadan gönderilir.", rol: dayanak}
+
+  - id: arz-semere
+    ad: Küçük arz, semere olarak bütün semâvâta denktir
+    hakikat:
+      metin: >-
+        İşte arzın bu azamet‑i maneviyesinden ve ehemmiyet-i san'aviyesindendir ki; Kur'ân-ı Hakîm, semâvâta nisbeten
+        büyük bir ağacın küçük bir meyvesi hükmünde olan arzı, bütün semâvâta denk tutuyor.
+      metin_id: sozler/15/basamak-03/c013
+      esma: [{isimler: [rabb], ifade: "nihâyetsiz fa'âliyet-i Rabbâniye’nin", metin_id: sozler/15/basamak-03/c012}]
+    temsiller:
+      - id: cesme-ve-olcek
+        ad: Dâimî çeşme ile vâridâtsız göl, ölçek ile dağ
+        tur: fiziksel
+        metin: >-
+          Çünkü; nasıl ki “Dâimî bir çeşme, vâridâtsız büyük bir gölden daha büyük” denilebilir. Hem, bir ölçek ile bir
+          şey ölçerek başka yere nakledilen ve onun elinden geçmiş ve ona girmiş çıkmış bir mahsulâtla, zâhiren binler
+          defa ölçekten büyük ve dağ gibi bir cisimle o ölçek muvâzeneye çıkabilir.
+        metin_id: sozler/15/basamak-03/c013/h1/c002..c003
+        cozum: >-
+          Aynen öyle de; küre‑i arz, Cenâb-ı Hak onu san'atına bir meşher ve icâdına bir mahşer ve hikmetine medâr ve
+          kudretine mazhar ve rahmetine mezher ve Cennet’ine mezraa ve hadsiz kâinâta ve mahlûkat âlemlerine ölçek ve
+          mâzi denizlerine ve gayb âlemine akacak bir çeşme hükmünde icâd etmiş.
+        cozum_id: sozler/15/basamak-03/c013/h1/c004
+        esleme:
+          - {temsilde: "dâimî çeşme", hakikatte: "mâzi denizlerine ve gayb âlemine akacak bir çeşme hükmünde küre-i arz", metin_id: sozler/15/basamak-03/c013/h1/c004}
+          - {temsilde: "ölçek", hakikatte: "hadsiz kâinâta ve mahlûkat âlemlerine ölçek", metin_id: sozler/15/basamak-03/c013/h1/c004}
+        olgular: [pinar]
+    olgular:
+      - {olgu: pinar, metin_id: sozler/15/basamak-03/c013/h1/c002, ozellik: "Daimî bir çeşme, varidatsız büyük bir gölden daha büyük denilebilir; akışıyla toplamda gölü aşar.", rol: ornek}
+      - {olgu: agacin-meyveye-yonelmesi, metin_id: sozler/15/basamak-03/c011, ozellik: "Bir şeyin semeresi en uzak, en cemiyetli, en nazik ve en ehemmiyetli cüzüdür.", rol: ornek}
+      - {olgu: degisip-gecme, metin_id: sozler/15/basamak-03/c013/h1/c005, ozellik: "Küre-i arz her sene yüz bin tarzda masnuattan dokunmuş gömleklerini değiştirir, çok defa dolup mâziye boşalır.", rol: ornek}
+
+  - id: sahaplar
+    ad: Şahaplar, kale burçlarından atılan işaret fişekleri
+    hakikat:
+      metin: Ve yıldızların küçük bir nev'ini de, şeyâtînin recmine âlet etmiş.
+      metin_id: sozler/15/basamak-07/c005
+      esma: [{isimler: [fatir, celil, sani, cemil], ifade: "Fâtır‑ı Zülcelâl, Sâni'-i Zülcemâl", metin_id: sozler/15/basamak-07/c004}]
+    temsiller:
+      - id: kale-burclari
+        ad: Nöbetçileri dizilmiş, burçları süslü bir kale
+        tur: beseri
+        metin: >-
+          Yani o koca semâvâtı, etrafında nöbetdarlar dizilmiş, burçları tezyîn edilmiş bir kale hükmünde, bir şehir
+          sûretinde gösterip haşmet-i Rubûbiyet’ini tefekkür ettirsin.
+        metin_id: sozler/15/basamak-05/c012
+        cozum: >-
+          Zîra yüksek kalelerin muhkem burçlarından atılan mancınıklar ve işâret fişeklerine benzeyen şu hâdise-i
+          necmiye, bu recm-i şeytana ne kadar enseb düştüğü bedâheten anlaşılır.
+        cozum_id: sozler/15/basamak-05/c016
+        esleme:
+          - {temsilde: "kale burçlarından atılan mancınıklar ve işâret fişekleri", hakikatte: "şu hâdise-i necmiye", metin_id: sozler/15/basamak-05/c016}
+          - {temsilde: "nöbetdarlar", hakikatte: "Semâvâtta hüşyâr nöbetdarlar, mutî' sekeneler", metin_id: sozler/15/basamak-07/c008}
+        olgular: [sahaplar]
+    olgular:
+      - {olgu: sahaplar, metin_id: sozler/15/basamak-05/c013..c017, ozellik: "Gökte birden parlayıp kayan, kale burçlarından atılan mancınık ve işaret fişeklerine benzeyen yıldız hadisesi; göğün ve havanın hadiseleri içinde mübarezenin ilanına en münasip olanıdır.", rol: dayanak}
+      - {olgu: yildizlar, metin_id: sozler/15/basamak-07/c001..c003, ozellik: "Yıldızların gayet muhtelif fertleri vardır: bir kısmı nihayet küçük, bir kısmı gayet büyüktür; gökyüzünde her parlayana yıldız denir.", rol: dayanak}
+      - {olgu: bulut-ve-yagmur, metin_id: sozler/15/basamak-05/c010, ozellik: "Bahar mucizelerine yağmur işaret, harika sanatlara zâhirî sebepler alamet konmuştur.", rol: ornek}
+
+yer:
+  eser: Sözler
+  bolum: Onbeşinci Söz
+  metin_id: sozler/15/basamak-04/c025
+
+yerler: []
+
+kuran_atiflari:
+  - {sure: 67, ayet: '5', metin_id: sozler/15/c002}
+  - {sure: 13, ayet: '16', metin_id: sozler/15/basamak-03/c015}
+  - {sure: 16, ayet: '60', metin_id: sozler/15/basamak-04/c023}
+  - {sure: 55, ayet: '33-35', metin_id: sozler/15/basamak-06/c004}
+  - {sure: 67, ayet: '5', metin_id: sozler/15/basamak-06/c007}
+  - {sure: 66, ayet: '4', metin_id: sozler/15/basamak-06/c017}
+  - {sure: 23, ayet: '97', metin_id: sozler/15/basamak-07/c015}
+  - {sure: 2, ayet: '32', metin_id: sozler/15/basamak-07/c017}
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-10'
+dogrulama_notlari:
+  - >-
+    Bölüm başına bir kart (K-070). Söz Mülk 5'i yedi basamakla tefsir eder; özlü hakikat Dördüncü Basamak'ın kanun-u
+    mübârezesi (c025), Risale'nin adını andığı bir kanun. Birinci, İkinci, Üçüncü ve Beşinci-Yedinci basamaklar kendi
+    olgusu ya da temsiliyle veçhe; Üçüncü Basamak'ın başı (göğün sükûtu ve ahalisinin itaati) `risale.goklerin-sukuneti`
+    kartının yerlerinde. Altıncı Basamak Rahmân 33-35'i açıklar (ayet kartı).
+  - >-
+    Maksatlar bölümde geçen anışlardan: meleklerin ubûdiyeti (c009) ve arzın âhiret âlemlerine nümûnegâh oluşu (c012);
+    danışman gözden geçirsin. Birinci Basamak meleklerin varlığı için Nokta'ya ve Yirmidokuzuncu Söz'e gönderir;
+    tarama oralara gelince okunacak. Yeni olgu `sahaplar`.

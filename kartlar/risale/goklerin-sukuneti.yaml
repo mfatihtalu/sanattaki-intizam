@@ -124,6 +124,10 @@ yer:
 
 kavramlar: []
 
+# Aynı hakikati anlatan öteki yerler (K-070).
+yerler:
+  - {bolum: "Onbeşinci Söz › Üçüncü Basamak", metin_id: sozler/15/basamak-03/c001..c004}
+
 kaynaklar: [nursi_kulliyat, erisale]
 
 durum: taslak

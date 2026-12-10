@@ -61,6 +61,12 @@ olgular:
     alan: [yer_uzay]
     durum: taslak
 
+  - id: sahaplar
+    ad: {tr: "Kayan yıldızlar (şahaplar)", en: "Shooting stars (meteors)"}
+    tanim: Gökte bir anda parlayıp bir ışık çizgisi bırakarak kaybolan kayan yıldızlar.
+    alan: [yer_uzay]
+    durum: taslak
+
   - id: gunes-lekeleri
     ad: {tr: "Güneş lekeleri", en: "Sunspots"}
     tanim: Güneş'in yüzeyinde zaman zaman görülen, büyüyüp küçülen koyu lekeler.
@@ -232,6 +238,12 @@ olgular:
     durum: taslak
     cevsen:
       - {isimler: [munevvir], bab: 47, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c108, ifade: "يَا مُنَوِّرَ النُّورِ"}
+
+  - id: uzakligin-kucultmesi
+    ad: {tr: "Uzaktaki şeyin küçük görünmesi", en: "Distant things appear small"}
+    tanim: Uzak mesafeden bakılan büyük bir cismin küçük görünmesi.
+    alan: [optik_dalgalar]
+    durum: taslak
 
   - id: goruntunun-yenilenmesi
     ad: {tr: "Görüntünün yenilenmesi", en: "The renewal of images"}

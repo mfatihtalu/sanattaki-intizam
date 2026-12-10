@@ -1,0 +1,119 @@
+id: risale.kuran-kelamullahtir
+tur: risale
+
+ad:
+  tr: Kur'ân Kelâmullah'tır, ortası yoktur
+  en: The Qur'an is the Word of God; there is no middle ground
+
+oz:
+  tr: >-
+    Beşer kelâmı ile Allah'ın kelâmı birbirinden hadsiz uzak olduğu için Kur'ân ortada bırakılamaz; sâhibü'l-yed taraf-ı
+    İlâhîdir ve onu beşer düzmesi saymak sayısız muhâli kabul etmektir, öyleyse Kur'ân Hâlık-ı Kâinat'ın kelâmıdır.
+  en: >-
+    Because human speech and God's speech are infinitely far apart, the Qur'an cannot be left in the middle; it is held
+    by the Divine side, and taking it for a human fabrication means accepting countless impossibilities, so the Qur'an
+    is the Word of the Creator of the universe.
+
+kategori: iman_hakikati
+
+maksad:
+  - {maksadlar: [nubuvvet], ifade: "Muhammed-i Arabî Aleyhissalâtü Vesselâm Resûlullâh’tır ve bütün resûllerin ekmelidir", metin_id: sozler/15/zeyl/huccetul-kurani-ales-seytani-ve-hizbihi/c142}
+
+# Köprü düzeni (K-065, K-070): Onbeşinci Söz'ün Zeyli (Yirmialtıncı Mektûb'un Birinci Mebhası, şeytanla münâzara)
+# ayrı bir hakikat ve kendi temsilleriyle ayrı kart. Bütün 'metin', 'cozum' ve 'ifade'ler Risale-i Nur eklentisinden
+# birebir (e-Risale; cite ile denetlendi). Olgu atıflarında isim yazılmamışsa hakikatten kalıtılır (K-070).
+hakikat:
+  metin: Öyle ise, bizzarûre ve bilâ-şübhe, Kur'ân, Hàlık-ı Kâinâtın kelâmıdır.
+  metin_id: sozler/15/zeyl/huccetul-kurani-ales-seytani-ve-hizbihi/c135
+  esma: [{isimler: [halik], ifade: "Hàlık-ı Kâinâtın kelâmıdır", metin_id: sozler/15/zeyl/huccetul-kurani-ales-seytani-ve-hizbihi/c135}]
+
+temsiller:
+  - id: sahibul-yed
+    ad: Birbirinden gayet uzak iki müddeînin mal davası ve sâhibü'l-yed
+    tur: beseri
+    metin: >-
+      Çünkü: Münâzaun fîh bir mal bulunsa, eğer iki müddeî birbirine yakın ise ve kurbiyet‑i mekân varsa; o vakit o
+      mal, ikisinden başka birinin elinde veya ikisinin elleri yetişecek bir sûrette bir yere bırakılacak. Hangisi
+      isbât etse, o alır. Eğer o iki müddeî birbirinden gayet uzak, biri maşrıkta, biri mağribde ise; o vakit kaideten
+      ‘Sâhibü'l-yed’ kim ise, onun elinde bırakılacaktır. Çünkü, ortada bırakmak kàbil değildir.
+    metin_id: sozler/15/zeyl/huccetul-kurani-ales-seytani-ve-hizbihi/c026..c029
+    cozum: >-
+      İşte Kur'ân kıymetdâr bir maldır. Beşer kelâmı Cenâb‑ı Hakk’ın kelâmından ne kadar uzaksa; o iki taraf o kadar,
+      belki hadsiz birbirinden uzaktır. İşte, serâdan süreyyâya kadar birbirinden uzak o iki taraf ortasında bırakmak
+      mümkün değildir. Hem ortası yoktur. Çünkü, vücûd ve adem gibi ve nakızeyn gibi iki zıttırlar, ortası olamaz. Öyle
+      ise, Kur'ân için Sâhibü'l‑yed, taraf-ı İlâhî’dir.
+    cozum_id: sozler/15/zeyl/huccetul-kurani-ales-seytani-ve-hizbihi/c030..c035
+    esleme:
+      - {temsilde: "münâzaun fîh kıymetli mal", hakikatte: "Kur'ân", metin_id: sozler/15/zeyl/huccetul-kurani-ales-seytani-ve-hizbihi/c030}
+      - {temsilde: "biri maşrıkta, biri mağribde iki müddeî", hakikatte: "beşer kelâmı ve Cenâb‑ı Hakk’ın kelâmı", metin_id: sozler/15/zeyl/huccetul-kurani-ales-seytani-ve-hizbihi/c031}
+      - {temsilde: "Sâhibü'l-yed", hakikatte: "taraf-ı İlâhî", metin_id: sozler/15/zeyl/huccetul-kurani-ales-seytani-ve-hizbihi/c035}
+
+  - id: yildiz-bocegi
+    ad: Bin sene hakiki yıldız görünemeyen yıldız böceği
+    tur: fiziksel
+    metin: >-
+      İşte – hâşâ, yüz bin defa hâşâ! – Kur'ân, beşer kelâmı farzedildiği vakit; nasıl, bir yıldız böceği bin sene
+      tekellüfsüz hakîki bir yıldız olarak rasat ehline görünsün? Hem bir sinek, bir sene tamamen tavus sûretini
+      tasannu'suz temâşâ ehline göstersin?
+    metin_id: sozler/15/zeyl/huccetul-kurani-ales-seytani-ve-hizbihi/c074..c075
+    cozum: >-
+      Aynen öyle de; Kur'ân’ı, kelâm‑ı beşer farzetmek, lâzım gelir ki: Âlem-i İslâm’ın semâsında bilmüşâhede pek parlak
+      ve dâima envâr-ı hakàikı neşreden bir yıldız-ı hakikat, belki bir şems-i kemâlât telâkki edilen Kitab-ı Mübîn’in
+      mâhiyeti – hâşâ – bir yıldız böceği hükmünde tasannu'cu bir beşerin hurâfâtlı bir düzmesi olsun.
+    cozum_id: sozler/15/zeyl/huccetul-kurani-ales-seytani-ve-hizbihi/c079
+    esleme:
+      - {temsilde: "hakîki yıldız", hakikatte: "yıldız-ı hakikat, şems-i kemâlât telâkki edilen Kitab-ı Mübîn", metin_id: sozler/15/zeyl/huccetul-kurani-ales-seytani-ve-hizbihi/c079}
+      - {temsilde: "yıldız böceği", hakikatte: "tasannu'cu bir beşerin hurâfâtlı bir düzmesi", metin_id: sozler/15/zeyl/huccetul-kurani-ales-seytani-ve-hizbihi/c079}
+    olgular: [isik-kaynagi]
+
+  - id: uzaktan-bakmak
+    ad: Uzaktan bakılınca küçük görünen yıldız
+    tur: fiziksel
+    metin: >-
+      Evvelâ: Gayet uzak mesâfeden bakılsa; en büyük şey, en küçük şey gibi görünebilir. Bir yıldız, bir mum kadar
+      denilebilir.
+    metin_id: sozler/15/zeyl/huccetul-kurani-ales-seytani-ve-hizbihi/c107..c108
+    cozum: Yalnız ma'nen pek uzaktan baktırmakla aldatıyorsun; yıldızı, yıldız böceği gibi küçük gösteriyorsun.
+    cozum_id: sozler/15/zeyl/huccetul-kurani-ales-seytani-ve-hizbihi/c084
+    esleme:
+      - {temsilde: "gayet uzak mesâfeden bakmak", hakikatte: "ma'nen pek uzaktan baktırmak", metin_id: sozler/15/zeyl/huccetul-kurani-ales-seytani-ve-hizbihi/c084}
+    olgular: [uzakligin-kucultmesi]
+
+olgular:
+  - {olgu: isik-kaynagi, metin_id: sozler/15/zeyl/huccetul-kurani-ales-seytani-ve-hizbihi/c074, ozellik: "Yıldız böceği ışık saçar, ama bin sene tekellüfsüz hakiki bir yıldız olarak rasat ehline görünemez.", rol: ornek}
+  - {olgu: uzakligin-kucultmesi, metin_id: sozler/15/zeyl/huccetul-kurani-ales-seytani-ve-hizbihi/c107..c108, ozellik: "Gayet uzak mesafeden bakılan en büyük şey en küçük şey gibi görünür; bir yıldız bir mum kadar denilebilir.", rol: ornek}
+  - {olgu: gorme, metin_id: sozler/15/zeyl/huccetul-kurani-ales-seytani-ve-hizbihi/c110..c114, ozellik: "Hilali görmek için göğe bakan ihtiyarın gözüne inen beyaz kıl hilal sanılır; kasden bakılan şeyin yanında tebeî görünen şey muhali mümkün gösterir.", rol: ornek}
+
+yer:
+  eser: Sözler
+  bolum: Onbeşinci Söz › Zeyl (Yirmialtıncı Mektûb, Birinci Mebhas)
+  metin_id: sozler/15/zeyl/huccetul-kurani-ales-seytani-ve-hizbihi/c135
+
+yerler: []
+
+kuran_atiflari:
+  - {sure: 17, ayet: '44', metin_id: sozler/15/zeyl/c003}
+  - {sure: 41, ayet: '36', metin_id: sozler/15/zeyl/c005}
+  - {sure: 39, ayet: '32', metin_id: sozler/15/zeyl/huccetul-kurani-ales-seytani-ve-hizbihi/c067}
+  - {sure: 50, ayet: '1', metin_id: sozler/15/zeyl/seytanin-ikinci-kucuk-bir-itirazi/c001}
+  - {sure: 50, ayet: '18-24', metin_id: sozler/15/zeyl/seytanin-ikinci-kucuk-bir-itirazi/c002}
+  - {sure: 11, ayet: '44', metin_id: sozler/15/zeyl/seytanin-ikinci-kucuk-bir-itirazi/c013}
+  - {sure: 91, ayet: '11-15', metin_id: sozler/15/zeyl/seytanin-ikinci-kucuk-bir-itirazi/c015}
+  - {sure: 21, ayet: '87', metin_id: sozler/15/zeyl/seytanin-ikinci-kucuk-bir-itirazi/c017}
+  - {sure: 12, ayet: '46', metin_id: sozler/15/zeyl/seytanin-ikinci-kucuk-bir-itirazi/c021}
+  - {sure: 7, ayet: '204', metin_id: sozler/15/zeyl/seytanin-ikinci-kucuk-bir-itirazi/c031}
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-10'
+dogrulama_notlari:
+  - >-
+    Zeyl Yirmialtıncı Mektûb'un Birinci Mebhasıdır; tarama Mektubat'a gelince bu kart orada `yerler`e yazılır, yeni
+    kart açılmaz. Hakikatin iki şıkkı (Kur'ân Kelâmullah'tır; Muhammed Aleyhissalâtü Vesselâm Resûlullah'tır,
+    c135, c142) aynı "sebr ve taksim" hücceti. Şeytanın ikinci itirazına cevap (îcâz) Kâf 18-24'ü açıklar (ayet kartı).
+    c002 aynı vâkıanın Lemeât'ta yazıldığını söyler; tarama oraya gelince okunacak.
+  - >-
+    Yeni olgu `uzakligin-kucultmesi`. Sinek ile tavus temsili (c075, c094) yıldız böceği temsiliyle birlikte yazıldı;
+    sinek için ayrı olgu atfı yapılmadı.
