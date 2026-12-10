@@ -414,6 +414,35 @@ def kart_olgu_atiflari(veri: dict) -> list[tuple[dict, dict | None]]:
             sonuc += [(x, vc) for x in vc.get("olgular") or [] if isinstance(x, dict)]
     return sonuc
 
+def risale_yeni_mi(veri: dict) -> bool:
+    """Yeni yapıdaki Risale kartı mı (K-065): hakikat metnin kendi sözüyle ('metin'), temsiller ayrı."""
+    return isinstance(veri.get("hakikat"), dict) and "metin" in veri["hakikat"]
+
+
+def risale_katmanlari(veri: dict) -> list[tuple[dict | None, dict, list, list]]:
+    """Yeni yapıdaki Risale kartının katmanları (K-065): (veçhe ya da None, hakikat, temsiller, olgu atıfları);
+    önce kartın kendisi, sonra veçheler metindeki sırayla. Eski yapıdaki kartta boş."""
+    if not risale_yeni_mi(veri):
+        return []
+    sonuc = [(None, veri["hakikat"], veri.get("temsiller") or [], veri.get("olgular") or [])]
+    for vc in veri.get("vecheler") or []:
+        if isinstance(vc, dict) and isinstance(vc.get("hakikat"), dict):
+            sonuc.append((vc, vc["hakikat"], vc.get("temsiller") or [], vc.get("olgular") or []))
+    return sonuc
+
+
+def kart_esma_kaynaklari(veri: dict) -> list[tuple[str, str | None, str | None, dict]]:
+    """Risale kartının olgu dışındaki Esmâ atıfları (K-065): (yer: 'hakikat' | 'temsil', veçhe kimliği,
+    temsil kimliği, esma öğesi). Olgu atıflarının Esmâ'sı kart_olgu_atiflari'ndadır (K-053)."""
+    sonuc = []
+    for vc, hakikat, temsiller, _ in risale_katmanlari(veri):
+        vid = vc["id"] if vc else None
+        sonuc += [("hakikat", vid, None, e) for e in hakikat.get("esma") or []]
+        for t in temsiller:
+            sonuc += [("temsil", vid, t.get("id"), e) for e in t.get("esma") or []]
+    return sonuc
+
+
 def derleme_mi(veri: dict) -> bool:
     """Derleme ayet kartı mı (K-047, ör. ayet.mucizeler): ayetler veçhelerde, kartın kendi aralığı yok."""
     return bool(veri.get("vecheler")) and not veri.get("sure")

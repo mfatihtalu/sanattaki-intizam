@@ -457,6 +457,9 @@ def kartlari_denetle(rapor: Rapor, registry, bib: set[str] | None, kuran) -> dic
             for parca in ortak.ayet_parcalari(v):
                 _ayet_parcasini_denetle(rapor, konum, parca, kuran, v.get("durum"))
 
+        elif kart.tur == "risale" and ortak.risale_yeni_mi(v):
+            _risale_yeni_denetle(rapor, konum, v)
+
         elif kart.tur == "risale":
             if onayli and not v.get("orijinal_ifade"):
                 rapor.hata(f"{konum}: 'onayli' Risale kartında orijinal ifade boş olamaz")
@@ -516,6 +519,43 @@ def kartlari_denetle(rapor: Rapor, registry, bib: set[str] | None, kuran) -> dic
                     rapor.hata(f"{konum}: 'onayli' hadis kartında veçhe '{x['id']}' yerlerinin cümle kimliği zorunlu")
 
     return kimlikler
+
+
+def _risale_yeni_denetle(rapor: Rapor, konum: str, v: dict) -> None:
+    """Yeni yapıdaki Risale kartı (K-065): hakikat ve Esmâ ← temsiller → olgular; veçheler aynı üçlüyle.
+    Veçhe ve temsil kimlikleri kart içinde tekil; isimler sözlükte; temsilin andığı olgu aynı düzeyin olgu
+    atıflarında; fiziksel temsil en az bir olgu anar. Eski yapının alanları yeni yapıyla birlikte yazılmaz."""
+    for alan in ("orijinal_ifade", "temsil"):
+        if v.get(alan):
+            rapor.hata(f"{konum}: yeni yapıdaki kartta eski '{alan}' alanı kalmış (K-065); hakikat ve temsiller'e taşıyın")
+    for vc in v.get("vecheler") or []:
+        if "hakikat" not in vc:
+            rapor.hata(f"{konum}: veçhe '{vc.get('id')}' eski yapıda; yeni yapıdaki kartta her veçhenin hakikati olmalı (K-065)")
+    vech_id, temsil_id = set(), set()
+    for vc, hakikat, temsiller, olgular in ortak.risale_katmanlari(v):
+        yer = f"{konum}" + (f": veçhe '{vc['id']}'" if vc else "")
+        if vc:
+            if vc["id"] in vech_id:
+                rapor.hata(f"{konum}: veçhe kimliği '{vc['id']}' tekrarlanmış")
+            vech_id.add(vc["id"])
+        olgu_idleri = {x.get("olgu") for x in olgular}
+        for e in hakikat.get("esma") or []:
+            for isim in e.get("isimler") or []:
+                if isim not in rapor.esmalar:
+                    rapor.hata(f"{yer}: hakikat: isim '{isim}' Esmâ sözlüğünde yok (esmalar/*.yaml)")
+        for t in temsiller:
+            if t["id"] in temsil_id:
+                rapor.hata(f"{konum}: temsil kimliği '{t['id']}' tekrarlanmış")
+            temsil_id.add(t["id"])
+            for e in t.get("esma") or []:
+                for isim in e.get("isimler") or []:
+                    if isim not in rapor.esmalar:
+                        rapor.hata(f"{yer}: temsil '{t['id']}': isim '{isim}' Esmâ sözlüğünde yok (esmalar/*.yaml)")
+            for o in t.get("olgular") or []:
+                if o not in olgu_idleri:
+                    rapor.hata(f"{yer}: temsil '{t['id']}': '{o}' bu düzeyin olgu atıflarında yok; önce 'olgular'a yazın")
+            if t["tur"] == "fiziksel" and not t.get("olgular"):
+                rapor.hata(f"{yer}: fiziksel temsil '{t['id']}' bir olgu anmalı; fiziksel temsil aynı zamanda olgudur (K-065)")
 
 
 # --- Bağlantı denetimleri ---------------------------------------------------
@@ -715,9 +755,11 @@ def dogrula() -> Rapor:
                     for e in y.get("esma") or [] for i in e.get("isimler") or []}
     anilan_isim |= {i for o in rapor.olgular.values() for c in o.get("cevsen") or [] for i in c["isimler"]}
     anilan_isim |= {i for f in rapor.fenler.values() for y in f["yerler"] for i in y["isimler"]}
+    anilan_isim |= {i for k in rapor.kartlar for *_, e in ortak.kart_esma_kaynaklari(k.veri)
+                    for i in e.get("isimler") or []}   # hakikat ve temsil (K-065)
     for kid, x in rapor.esmalar.items():
         if kid not in anilan_isim:
-            rapor.uyari(f"{goreli(rapor.esma_dosyasi[kid])}: isim '{kid}' hiçbir olguda anılmıyor")
+            rapor.uyari(f"{goreli(rapor.esma_dosyasi[kid])}: isim '{kid}' hiçbir olguda, hakikatte ya da temsilde anılmıyor")
     baglantilari_denetle(rapor, registry, kimlikler)
     aday_kararlarini_denetle(rapor, registry, kimlikler)
     canli_gorselleri_denetle(rapor, kimlikler)

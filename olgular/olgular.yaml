@@ -328,6 +328,12 @@ olgular:
     cevsen:
       - {isimler: [rabb], bab: 53, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c122, ifade: "يَا رَبَّ الْحُبُوبِ وَ الْاَثْمَارِ"}
 
+  - id: agacin-meyveye-yonelmesi
+    ad: {tr: "Ağacın meyvesine yönelmesi", en: "The tree directed towards its fruit"}
+    tanim: Ağacın kök, gövde, dal ve yapraklarıyla bütün yapısının meyvesini yetiştirmeye yönelmesi.
+    alan: [biyoloji]
+    durum: taslak
+
   - id: tohumun-curuyup-filizlenmesi
     ad: {tr: "Tohumun çürüyüp filizlenmesi", en: "The seed decaying and sprouting"}
     tanim: Toprağa giren tohum ve çekirdeğin görünüşte çürüyüp filizlenerek çiçek ve başak vermesi.
@@ -385,6 +391,12 @@ olgular:
     durum: taslak
     cevsen:
       - {isimler: [rabb], bab: 53, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c122, ifade: "يَا رَبَّ الْحُبُوبِ وَ الْاَثْمَارِ"}
+
+  - id: kainatin-yardimlasmasi
+    ad: {tr: "Kâinatın yardımlaşması", en: "Mutual aid in the universe"}
+    tanim: Kâinatın parçalarının birbirine yardım etmesi, dayanışması ve birbirinin ihtiyacına cevap vermesi.
+    alan: [biyoloji, yer_uzay]
+    durum: taslak
 
   - id: canli-turleri
     ad: {tr: "Canlı türlerinin çeşitliliği", en: "The diversity of living species"}

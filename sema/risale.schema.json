@@ -1,7 +1,226 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "Risale-i Nur hakikat/sır/düstur/kanun kartı",
-  "description": "Risale'de anlatılan bir hakikat, sır, düstur veya kanun. Kart birimi hakikattir: aynı hakikati anlatan yerler tek kartta toplanır (K-045). Temsil (fiziksel örnek) ile hakikat (anlatılan mana) ayrı alanlardadır.",
+  "description": "Risale'de anlatılan bir hakikat, sır, düstur veya kanun. Kart birimi hakikattir: aynı hakikati anlatan yerler tek kartta toplanır (K-045). Temsil (fiziksel örnek) ile hakikat (anlatılan mana) ayrı alanlardadır. Yeni yapı (K-065): kart köprünün kendisidir: hakikat ve Esmâ (sol) ← temsiller (orta) → olgular (sağ); veçheler aynı üçlüyle. Eski yapı (orijinal_ifade, temsil, hakikat.aciklama) geçiş süresince tanınır.",
+  "$defs": {
+    "hakikat_eski": {
+      "type": "object",
+      "properties": {
+        "aciklama": {
+          "type": "string",
+          "minLength": 1
+        },
+        "dayanak": {
+          "$ref": "ortak.schema.json#/$defs/dayanak"
+        },
+        "metin_id": {
+          "$ref": "ortak.schema.json#/$defs/metin_id"
+        }
+      },
+      "required": [
+        "aciklama",
+        "dayanak"
+      ],
+      "additionalProperties": false
+    },
+    "hakikat_yeni": {
+      "type": "object",
+      "description": "Yeni yapı (K-065), köprünün sol ucu: hakikat metnin kendi sözüyle (birebir) ve onun dayandığı isimler. İsim bağlamdan okunur: önce cümle, sonra paragraf, sonra bölüm (K-053).",
+      "properties": {
+        "metin": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Hakikati söyleyen metin parçası, birebir (cite ile denetlenir)."
+        },
+        "metin_id": {
+          "$ref": "ortak.schema.json#/$defs/metin_id"
+        },
+        "esma": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "ortak.schema.json#/$defs/esma_atfi"
+          }
+        },
+        "esma_notu": {
+          "$ref": "ortak.schema.json#/$defs/esma_notu"
+        }
+      },
+      "required": [
+        "metin",
+        "metin_id"
+      ],
+      "oneOf": [
+        {
+          "required": [
+            "esma"
+          ]
+        },
+        {
+          "required": [
+            "esma_notu"
+          ]
+        }
+      ],
+      "additionalProperties": false
+    },
+    "esleme": {
+      "type": "object",
+      "description": "Temsildeki bir unsurun hakikatteki karşılığı; yalnız metnin kendisi kuruyorsa yazılır (\"Sen o seyyahsın\", \"Nasıl ki ... Öyle de ...\"; K-065).",
+      "properties": {
+        "temsilde": {
+          "type": "string",
+          "minLength": 1
+        },
+        "hakikatte": {
+          "type": "string",
+          "minLength": 1
+        },
+        "metin_id": {
+          "$ref": "ortak.schema.json#/$defs/metin_id"
+        }
+      },
+      "required": [
+        "temsilde",
+        "hakikatte",
+        "metin_id"
+      ],
+      "additionalProperties": false
+    },
+    "temsil": {
+      "type": "object",
+      "description": "Hakikati akla yaklaştıran temsil (K-065), köprünün ortası. beseri: insan ve toplum hayatından (reis, asker, pâdişah); fiziksel: fizik âleminden (güneş ve ayna); fiziksel temsil aynı zamanda olgudur ve 'olgular'da anılır.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9-]+$",
+          "description": "Kart içinde tekil kısa kimlik."
+        },
+        "ad": {
+          "type": "string",
+          "minLength": 1
+        },
+        "tur": {
+          "enum": [
+            "beseri",
+            "fiziksel"
+          ]
+        },
+        "metin": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Temsilin kendisi, birebir parça."
+        },
+        "metin_id": {
+          "$ref": "ortak.schema.json#/$defs/metin_id"
+        },
+        "cozum": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Metnin temsili hakikate uyguladığı yer (\"İşte\", \"Öyle de\"), birebir parça."
+        },
+        "cozum_id": {
+          "$ref": "ortak.schema.json#/$defs/metin_id"
+        },
+        "esleme": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/esleme"
+          }
+        },
+        "esma": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "ortak.schema.json#/$defs/esma_atfi"
+          }
+        },
+        "olgular": {
+          "type": "array",
+          "uniqueItems": true,
+          "description": "Temsilin dayandığı ya da çözümünün vardığı olgular: aynı düzeyin (kartın ya da veçhenin) 'olgular' atıflarındaki kimlikler.",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          }
+        }
+      },
+      "required": [
+        "id",
+        "ad",
+        "tur",
+        "metin",
+        "metin_id"
+      ],
+      "dependentRequired": {
+        "cozum": [
+          "cozum_id"
+        ]
+      },
+      "additionalProperties": false
+    },
+    "vech_eski": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9-]+$",
+          "description": "Kart içinde tekil kısa kimlik; bağlantılarda kart-kimliği#id olarak anılabilir."
+        },
+        "ad": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Kısa ad, metnin kendi kelimesiyle (ör. mîzan)."
+        },
+        "metin": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Orijinal ifadeden birebir parça."
+        },
+        "metin_id": {
+          "$ref": "ortak.schema.json#/$defs/metin_id"
+        }
+      },
+      "required": [
+        "id",
+        "ad",
+        "metin"
+      ],
+      "additionalProperties": false
+    },
+    "vech_yeni": {
+      "type": "object",
+      "description": "Yeni yapıda veçhe (K-065): hakikatin bir yüzü (ör. Besmele'nin bir sırrı), kendi hakikati, temsilleri ve olgularıyla.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9-]+$"
+        },
+        "ad": {
+          "type": "string",
+          "minLength": 1
+        },
+        "hakikat": {
+          "$ref": "#/$defs/hakikat_yeni"
+        },
+        "temsiller": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/temsil"
+          }
+        },
+        "olgular": {
+          "$ref": "ortak.schema.json#/$defs/olgu_atiflari"
+        }
+      },
+      "required": [
+        "id",
+        "ad",
+        "hakikat"
+      ],
+      "additionalProperties": false
+    }
+  },
   "type": "object",
   "properties": {
     "id": {
@@ -36,35 +255,16 @@
     },
     "vecheler": {
       "type": "array",
-      "description": "Metnin saydığı veçheler (ör. Onbeşinci Şuâ'daki 'on beş dil'), metindeki sırayla; her biri ayrı öğe olarak bağlantı kurulabilsin diye (K-032). 'metin' orijinal ifadeden birebir bir parçadır.",
+      "description": "Metnin saydığı veçheler (ör. Onbeşinci Şuâ'daki 'on beş dil'), metindeki sırayla; her biri ayrı öğe olarak bağlantı kurulabilsin diye (K-032). 'metin' orijinal ifadeden birebir bir parçadır. Yeni yapıda (K-065) her veçhe kendi hakikati, temsilleri ve olgularıyla.",
       "items": {
-        "type": "object",
-        "properties": {
-          "id": {
-            "type": "string",
-            "pattern": "^[a-z0-9-]+$",
-            "description": "Kart içinde tekil kısa kimlik; bağlantılarda kart-kimliği#id olarak anılabilir."
+        "oneOf": [
+          {
+            "$ref": "#/$defs/vech_eski"
           },
-          "ad": {
-            "type": "string",
-            "minLength": 1,
-            "description": "Kısa ad, metnin kendi kelimesiyle (ör. mîzan)."
-          },
-          "metin": {
-            "type": "string",
-            "minLength": 1,
-            "description": "Orijinal ifadeden birebir parça."
-          },
-          "metin_id": {
-            "$ref": "ortak.schema.json#/$defs/metin_id"
+          {
+            "$ref": "#/$defs/vech_yeni"
           }
-        },
-        "required": [
-          "id",
-          "ad",
-          "metin"
-        ],
-        "additionalProperties": false
+        ]
       }
     },
     "yer": {
@@ -172,28 +372,25 @@
       ],
       "additionalProperties": false
     },
+    "temsiller": {
+      "type": "array",
+      "description": "Hakikati akla yaklaştıran temsiller (K-065), metindeki sırayla.",
+      "items": {
+        "$ref": "#/$defs/temsil"
+      }
+    },
     "olgular": {
       "$ref": "ortak.schema.json#/$defs/olgu_atiflari"
     },
     "hakikat": {
-      "type": "object",
-      "properties": {
-        "aciklama": {
-          "type": "string",
-          "minLength": 1
+      "oneOf": [
+        {
+          "$ref": "#/$defs/hakikat_eski"
         },
-        "dayanak": {
-          "$ref": "ortak.schema.json#/$defs/dayanak"
-        },
-        "metin_id": {
-          "$ref": "ortak.schema.json#/$defs/metin_id"
+        {
+          "$ref": "#/$defs/hakikat_yeni"
         }
-      },
-      "required": [
-        "aciklama",
-        "dayanak"
-      ],
-      "additionalProperties": false
+      ]
     },
     "kaynaklar": {
       "$ref": "ortak.schema.json#/$defs/kaynak_listesi"
@@ -224,7 +421,6 @@
     "ad",
     "oz",
     "kategori",
-    "orijinal_ifade",
     "yer",
     "hakikat",
     "kaynaklar",

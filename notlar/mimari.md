@@ -92,6 +92,10 @@ Her şeyin değişmeyen bir kimliği vardır; bağlantılar ve kararlar bu kimli
 | `esma_fen` | Risale'nin bir fenni bir isme dayandırdığı ya da fennin bir ismi tanıttırdığı yerler (K-053, K-061): isim, fen, ifade, cümle kimliği |
 | `fen_alan` | Fen ile bilim alanı (K-061; ekip okuması): fen adı, alan |
 | `esma_cevsen` | Cevşenü'l-Kebîr (K-054): ismin Cevşen'deki yeri (olgu boş) ve Cevşen'in bir olguyu andığı ifade; isim, olgu, bab, cümle kimliği, Arapça ifade |
+| `esma_hakikat` | Risale kartının hakikatinde ve temsillerinde anılan isimler (K-065): isim, kart, veçhe, yer (hakikat, temsil), temsil, birebir ifade, cümle kimliği |
+| `temsil` | Risale temsilleri (K-065): kart, veçhe, kimlik, ad, tür (beseri, fiziksel), temsilin metni ve çözümü cümle kimlikleriyle |
+| `temsil_esleme` | Metnin kurduğu eşleme: temsildeki unsur → hakikatteki karşılığı (tezde analoji kenarları) |
+| `temsil_olgu` | Temsilin dayandığı ya da çözümünün vardığı olgular |
 | `dugum_ayet` | Kartın andığı ayetler (ayet kartının kapsadığı, Risale ve hadis kartlarının atıfları) |
 | `kenar`, `baglanti_turu` | İncelenmiş bağlantılar ve türleri |
 | `aday`, `yontem_basarisi` | Keşif adayları ve yöntem başına isabet |

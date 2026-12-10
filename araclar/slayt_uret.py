@@ -221,8 +221,43 @@ def slayt_yasa(kart: Kart, ctx) -> list[str]:
     return s
 
 
+def slayt_risale_kopru(kart: Kart, ctx) -> list[str]:
+    """Yeni yapıdaki Risale kartı (K-065): hakikat ve isimler, temsiller (metin, çözüm, eşleme), olgular notta."""
+    v = kart.veri
+    yer = v.get("yer") or {}
+    s = [f"## {md(kart.ad)} {{.kart .kart-risale}}", "", *_rozet(kart)]
+    s += ["::: {.oz}", md(v["oz"]["tr"]), ":::", ""]
+    kunye = ", ".join(x for x in (yer.get("eser"), yer.get("bolum")) if x)
+    isimler = lambda esma: ", ".join(dict.fromkeys(i for x in esma or [] for i in x.get("isimler") or []))  # noqa: E731
+    h = v["hakikat"]
+    s += ["::: {.alinti}", f"“{md(' '.join(h['metin'].split()))}”" + (f" — {md(kunye)}" if kunye else ""), ":::", ""]
+    for t in v.get("temsiller") or []:
+        s += ["::: {.bant .temsil}", f"**Temsil · {md(t['ad'])}** ({e(TEMSIL_TURU.get(t['tur'], t['tur']))}): “{md(' '.join(t['metin'].split()))}”"
+              + (f" → “{md(' '.join(t['cozum'].split()))}”" if t.get("cozum") else ""), ":::", ""]
+    s += _mana(kart, ctx["mana"])
+    s += _baglanti_satirlari(kart, ctx["baglantilar"], ctx["kimlikler"], ctx["onay"])
+    s += _notlar([
+        ("İsimler (hakikat)", isimler(h.get("esma")) or None),
+        ("Eşlemeler", [f"{x['temsilde']} → {x['hakikatte']}" for t in v.get("temsiller") or [] for x in t.get("esleme") or []] or None),
+        ("Veçheler", [f"{vc['ad']}: {' '.join(vc['hakikat']['metin'].split())}"
+                      + "".join(f" · temsil: {t['ad']}" for t in vc.get("temsiller") or [])
+                      for vc in v.get("vecheler") or [] if "hakikat" in vc] or None),
+        ("Olgular", _olgu_adlari(v, ctx)),
+        ("Öteki yerleri", ortak.yer_ozeti([y["bolum"] for y in v.get("yerler") or []]) or None),
+        ("Andığı ayetler", ", ".join(f"{a['sure']}:{a['ayet']}" for a in v.get("kuran_atiflari") or []) or None),
+        ("Kaynaklar", ", ".join(v.get("kaynaklar", []))),
+        ("Açık doğrulama notları", v.get("dogrulama_notlari")),
+    ])
+    return s
+
+
+TEMSIL_TURU = {"beseri": "beşerî", "fiziksel": "fiziksel"}
+
+
 def slayt_risale(kart: Kart, ctx) -> list[str]:
     v = kart.veri
+    if ortak.risale_yeni_mi(v):
+        return slayt_risale_kopru(kart, ctx)
     s = [f"## {md(kart.ad)} {{.kart .kart-risale}}", "", *_rozet(kart)]
     s += ["::: {.oz}", md(v["oz"]["tr"]), ":::", ""]
     yer = v.get("yer") or {}

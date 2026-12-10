@@ -260,6 +260,20 @@ def cizgeyi_yukle(db: sqlite3.Connection, rapor, c: cizge_mod.Cizge) -> None:
                         for o, vc, x in liste])
         for o, vc, x in liste:
             esma_yaz(o, kid, vc, x.get("metin_id"), x)
+    for kid, k in c.kartlar.items():   # Risale yeni yapı (K-065): hakikat ve temsillerin isimleri, temsiller, eşlemeler
+        v = k.veri
+        db.executemany("INSERT INTO esma_hakikat VALUES (?,?,?,?,?,?,?)",
+                       [(f"esma.{i}", kid, vid, yer, tid, e["ifade"], e["metin_id"])
+                        for yer, vid, tid, e in ortak.kart_esma_kaynaklari(v) for i in e["isimler"] if i in c.esmalar])
+        for vc, _, temsiller, _ in ortak.risale_katmanlari(v):
+            for t in temsiller:
+                db.execute("INSERT INTO temsil VALUES (?,?,?,?,?,?,?,?,?)",
+                           (kid, vc["id"] if vc else None, t["id"], t["ad"], t["tur"], " ".join(t["metin"].split()),
+                            t["metin_id"], " ".join(t["cozum"].split()) if t.get("cozum") else None, t.get("cozum_id")))
+                db.executemany("INSERT INTO temsil_esleme VALUES (?,?,?,?,?)",
+                               [(kid, t["id"], x["temsilde"], x["hakikatte"], x["metin_id"]) for x in t.get("esleme") or []])
+                db.executemany("INSERT INTO temsil_olgu VALUES (?,?,?)",
+                               [(kid, t["id"], f"olgu.{o}") for o in t.get("olgular") or [] if o in c.olgular])
     for oid, o in c.olgular.items():   # kart açılmayan Risale yerleri (K-051)
         db.executemany("INSERT INTO olgu_yer VALUES (?,?,?,?,?)",
                        [(f"olgu.{oid}", y["bolum"], y["metin_id"], y["ozellik"], y.get("esma_notu"))

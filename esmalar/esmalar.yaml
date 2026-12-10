@@ -260,6 +260,26 @@ esmalar:
     not: "Cevşen'de isim kalıbıyla değil, fiille anılır: tedbiriyle hükmeden (81. bab). Risale her fennin bu ismin bir cilvesini tarif ettiğini söyler (Otuzuncu Lem'a, Üçüncü Nükte)."
     durum: onayli   # danışman onayı, 2026-12-09 (K-061)
 
+# --- Risale kartlarının temsil ve hakikatlerinde anılan isimler (K-065) ----------------------------
+
+  - id: malik
+    ad: {tr: "Mâlik", en: "al-Mālik (the Owner)"}
+    cevsen: {bab: 10, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c023, ifade: "يَا مَالِكَ كُلِّ مَمْلُوكٍ"}
+    not: "Birinci Söz: çöldeki yolcu temsilinde kabile reisinin karşılığı, şu sahrânın Mâlik-i Ebedî'si."
+    durum: taslak
+
+  - id: haakim
+    ad: {tr: "Hâkim", en: "al-Ḥākim (the Ruler)"}
+    cevsen: {bab: 29, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c066, ifade: "يَا حَاكِمُ"}
+    not: "Kimlik 'haakim': 'hakim' Hakîm'indir. Birinci Söz: şu sahrânın Hâkim-i Ezelî'si."
+    durum: taslak
+
+  - id: gani
+    ad: {tr: "Ganî", en: "al-Ghanī (the Self-Sufficient)"}
+    cevsen: {bab: 21, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c048, ifade: "يَا غَنِىُّ"}
+    not: "Türevle anılır: Müstağnî-i Ale'l-Itlâk, Ganiyy-i Ale'l-Itlâk (Birinci Söz, Altıncı Sır)."
+    durum: taslak
+
 # --- Fenler (K-061) -------------------------------------------------------------------------------
 fenler:
 

@@ -13,6 +13,7 @@ from yardimci import KOK, gecici_depo, ozetsiz_kayit, sentetik_tanzil
 
 import dogrula
 import ortak
+import yaml
 
 
 def _ekle(yol: Path, metin: str) -> None:
@@ -186,6 +187,31 @@ class DogrulaTesti(unittest.TestCase):
         rolsuz = lambda k: kart(k, ", rol: dayanak", "")  # noqa: E731
         with gecici_depo(rolsuz):   # K-057: özellik ve rol zorunlu
             self.assertTrue(any("yasin.38" in h and "'rol'" in h for h in dogrula.dogrula().hatalar))
+
+    def test_risale_kopru(self):
+        # K-065: Risale kartı köprü düzeninde: hakikat ve Esmâ ← temsiller → olgular; veçheler aynı üçlüyle
+        r = dogrula.dogrula()
+        self.assertEqual(r.hatalar, [])
+        def kart(k, eski, yeni):
+            p = k / "kartlar/risale/besmele-sirlari.yaml"
+            t = p.read_text(encoding="utf-8")
+            assert eski in t, eski
+            p.write_text(t.replace(eski, yeni, 1), encoding="utf-8")
+        olgusuz = lambda k: kart(k, "        olgular: [gunesin-aksi]\n", "")  # noqa: E731
+        yanlis_olgu = lambda k: kart(k, "olgular: [agacin-meyveye-yonelmesi]", "olgular: [deniz]")  # noqa: E731
+        bilinmeyen = lambda k: kart(k, "isimler: [malik, haakim]", "isimler: [malik, yokisim]")  # noqa: E731
+        eski_alan = lambda k: kart(k, "kategori: iman_hakikati", "kategori: iman_hakikati\norijinal_ifade: eski")  # noqa: E731
+        ikiz = lambda k: kart(k, "  - id: devlet-namina-asker", "  - id: yolcu-ve-reis")  # noqa: E731
+        for bozuk, beklenen in ((olgusuz, "fiziksel temsil 'gunese-yetisemeyiz'"), (yanlis_olgu, "'deniz' bu düzeyin"),
+                                (bilinmeyen, "yokisim"), (eski_alan, "eski 'orijinal_ifade'"),
+                                (ikiz, "temsil kimliği 'yolcu-ve-reis' tekrarlanmış")):
+            with gecici_depo(bozuk):
+                hatalar = dogrula.dogrula().hatalar
+            self.assertTrue(any(beklenen in h for h in hatalar), (bozuk.__name__, hatalar))
+        v = yaml.safe_load((KOK / "kartlar/risale/besmele-sirlari.yaml").read_text(encoding="utf-8"))
+        self.assertTrue(ortak.risale_yeni_mi(v))
+        kaynak = ortak.kart_esma_kaynaklari(v)
+        self.assertIn(("temsil", None, "yolcu-ve-reis"), {t[:3] for t in kaynak})
 
     def test_cevsen(self):
         # K-054: Cevşen yerinde bab cümle kimliğiyle uyuşmalı; olgunun Cevşen ifadesindeki isim sözlükte olmalı

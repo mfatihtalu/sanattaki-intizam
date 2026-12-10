@@ -208,6 +208,46 @@ CREATE TABLE esma_fen (
     metin_id TEXT NOT NULL
 );
 
+-- Risale kartının hakikatinde ve temsillerinde anılan isimler (K-065): olgu atıflarının Esmâ'sı esma_atif'tedir
+CREATE TABLE esma_hakikat (
+    esma     TEXT NOT NULL REFERENCES dugum(id),
+    dugum    TEXT NOT NULL REFERENCES dugum(id),
+    vech     TEXT,                       -- veçhe kimliği; kartın kendisi için boş
+    yer      TEXT NOT NULL,              -- 'hakikat' | 'temsil'
+    temsil   TEXT,                       -- temsil kimliği (yer 'temsil' ise)
+    ifade    TEXT NOT NULL,
+    metin_id TEXT NOT NULL
+);
+CREATE INDEX esma_hakikat_esma ON esma_hakikat(esma);
+
+-- Risale temsilleri (K-065): hakikati akla yaklaştıran temsil; beseri | fiziksel
+CREATE TABLE temsil (
+    dugum    TEXT NOT NULL REFERENCES dugum(id),
+    vech     TEXT,
+    id       TEXT NOT NULL,
+    ad       TEXT NOT NULL,
+    tur      TEXT NOT NULL,
+    metin    TEXT NOT NULL,
+    metin_id TEXT NOT NULL,
+    cozum    TEXT,
+    cozum_id TEXT,
+    PRIMARY KEY (dugum, id)
+);
+-- Metnin kurduğu eşleme: temsildeki unsur → hakikatteki karşılığı (tezde analoji kenarları)
+CREATE TABLE temsil_esleme (
+    dugum     TEXT NOT NULL REFERENCES dugum(id),
+    temsil    TEXT NOT NULL,
+    temsilde  TEXT NOT NULL,
+    hakikatte TEXT NOT NULL,
+    metin_id  TEXT NOT NULL
+);
+-- Temsilin dayandığı ya da çözümünün vardığı olgular
+CREATE TABLE temsil_olgu (
+    dugum  TEXT NOT NULL REFERENCES dugum(id),
+    temsil TEXT NOT NULL,
+    olgu   TEXT NOT NULL REFERENCES dugum(id)
+);
+
 -- Cevşenü'l-Kebîr (K-054): ismin Cevşen'deki yeri (olgu boş) ve Cevşen'in bir olguyu andığı ifade ile çağırdığı isim
 CREATE TABLE esma_cevsen (
     esma     TEXT NOT NULL REFERENCES dugum(id),
