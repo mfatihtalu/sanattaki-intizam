@@ -189,16 +189,6 @@ olgular:
     cevsen:   # isim danışmanın okuması (K-056)
       - {isimler: [halik], bab: 16, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c037, ifade: "يَا مَنْ هُوَ خَالِقُ كُلِّ شَىْءٍ"}
 
-  - id: su-ile-canlanma
-    ad: {tr: "Kuru toprağın suyla canlanması", en: "Dry land revived by water"}
-    tanim: Kuru toprağa ulaşan suyun ekin ve bitki bitirmesi.
-    alan: [biyoloji, yer_uzay]
-    durum: taslak
-    cevsen:
-      - {isimler: [munzil], bab: 90, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c206, ifade: "يَا مَنْ لَا يُنَزِّلُ الْغَيْثَ اِلَّا هُوَ"}
-      - {isimler: [muhyi], bab: 90, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c207, ifade: "يَا مَنْ لَا يُحْيِى الْمَوْتٰى اِلَّا هُوَ"}
-      - {isimler: [hay, muhyi], bab: 69, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c159, ifade: "يَا حَىُّ الَّذ۪ى يُحْيِى الْمَوْتٰى"}
-
   - id: baharda-canlanma
     ad: {tr: "Baharda canlanma", en: "The revival of spring"}
     tanim: Baharda yeryüzündeki bitki ve canlıların topluca yeniden canlanması.
@@ -252,12 +242,6 @@ olgular:
     ad: {tr: "Sıcaklığın dereceleri", en: "Degrees of heat"}
     tanim: Sıcaklığın, içine giren soğuklukla derece derece azalıp artması.
     alan: [termodinamik]
-    durum: taslak
-
-  - id: kivilcim
-    ad: {tr: "Kıvılcım saçılması", en: "Striking sparks"}
-    tanim: Sert cisimlerin birbirine çarpmasıyla kıvılcım çıkması.
-    alan: [mekanik, termodinamik]
     durum: taslak
 
   - id: yanma
