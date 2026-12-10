@@ -195,6 +195,10 @@ a.sayi b { color:var(--vurgu); }
   padding:1rem 1.2rem; margin:1rem 0; scroll-margin-top:110px; }
 .kart.t-ayet { border-left-color:var(--ayet); } .kart.t-hadis { border-left-color:var(--hadis); }
 .kart.t-risale { border-left-color:var(--risale); } .kart.t-yasa { border-left-color:var(--yasa); }
+details.kisim { margin:.35rem 0; } details.kisim > summary { cursor:pointer; font-weight:600; color:#3b3428; padding:.45rem .7rem;
+  background:var(--kagit); border:1px solid var(--cizgi); border-left:5px solid var(--risale); border-radius:8px; }
+details.kisim > summary span { color:var(--soluk); font-weight:400; font-size:.85rem; margin-left:.3rem; }
+details.kisim[open] > summary { margin-bottom:.2rem; } details.kisim > .kart { margin-left:1rem; }
 .kart h3 { margin:0 0 .2rem; font-size:1.15rem; } .kart .kunye { color:var(--soluk); font-size:.85rem; margin-bottom:.5rem; }
 .rozet { display:inline-block; font-size:.75rem; padding:.05rem .5rem; border-radius:999px; background:#efe7d4; color:#5b4f36; margin-right:.3rem; }
 .arapca { font-family:"Amiri","Scheherazade New","Traditional Arabic",serif; font-size:1.65rem; line-height:2.1; direction:rtl; text-align:right; margin:.3rem 0 .6rem; }
@@ -486,12 +490,19 @@ def katalog(veri: Veri) -> str:
                 elif gruplar.get(g):
                     sirali = sorted(gruplar[g], key=lambda d: (d["v"]["sure"]["numara"], d["v"]["ayetler"]["baslangic"]))
                     ic += f'<h3 class="grup">{e(g)} ({len(sirali)})</h3>' + "".join(kart_html(veri, d) for d in sirali)
-        elif tur == "risale":   # Külliyat sırası: eser, sonra kitaptaki yer (ortak.risale_kart_sirasi)
-            eserler = defaultdict(list)
+        elif tur == "risale":   # Külliyat sırası: eser, Söz/Mektûb/Lem'a/Şuâ, kitaptaki yer (K-063)
+            eserler: dict = defaultdict(dict)
             for d in sorted(kartlar, key=lambda d: ortak.risale_kart_sirasi(d["v"])):
-                eserler[str((d["v"].get("yer") or {}).get("metin_id") or "").split("/")[0]].append(d)
-            ic = "".join(f'<h3 class="grup">{e(ortak.ESER_ADI.get(eser, eser or "Yeri yazılmamış"))} ({len(liste)})</h3>'
-                         + "".join(kart_html(veri, d) for d in liste) for eser, liste in eserler.items())
+                yer = d["v"].get("yer") or {}
+                parca = str(yer.get("metin_id") or "").split("/")
+                ad = str(yer.get("bolum") or "").split(" › ")[0].strip() or "/".join(parca[:2]) or "Yeri yazılmamış"
+                eserler[parca[0]].setdefault(("/".join(parca[:2]), ad), []).append(d)
+            ic = ""
+            for eser, kisimlar in eserler.items():   # kısım kapalı gelir; tıklayınca kartları açılır
+                ic += f'<h3 class="grup">{e(ortak.ESER_ADI.get(eser, eser or "Yeri yazılmamış"))} ({sum(map(len, kisimlar.values()))})</h3>'
+                ic += "".join(f'<details class="kisim"><summary>{e(ad)} <span>{len(liste)}</span></summary>'
+                              + "".join(kart_html(veri, d) for d in liste) + "</details>"
+                              for (_, ad), liste in kisimlar.items())
         else:
             ic = "".join(kart_html(veri, d) for d in sorted(kartlar, key=lambda d: d["ad_tr"] or ""))
         bolumler.append(f'<section data-bolum="{tur}"><h2>{e(TUR_ADI[tur])} ({len(kartlar)})</h2>{ic}</section>')
@@ -505,13 +516,17 @@ function suz(){var q=ara.value.toLowerCase().trim();
 document.querySelectorAll('article.kart').forEach(function(k){
 var g=(!tur||k.dataset.tur===tur)&&(!q||k.dataset.ara.indexOf(q)>=0);k.style.display=g?'':'none';});
 document.querySelectorAll('section[data-bolum]').forEach(function(s){
-s.style.display=s.querySelector('article.kart:not([style*="none"])')?'':'none';});}
+s.style.display=s.querySelector('article.kart:not([style*="none"])')?'':'none';});
+document.querySelectorAll('details.kisim').forEach(function(x){
+var g=x.querySelector('article.kart:not([style*="none"])');x.style.display=g?'':'none';
+if(q){x.open=!!g;}else if(x.dataset.aranan){x.open=false;}x.dataset.aranan=q?'1':'';});}
 ara.addEventListener('input',suz);
 document.querySelectorAll('.suzgec button').forEach(function(b){b.addEventListener('click',function(){
 document.querySelectorAll('.suzgec button').forEach(function(x){x.classList.remove('secili');});
 b.classList.add('secili');tur=b.dataset.tur;suz();});});
-function adres(){var h=location.hash.slice(1),b=document.querySelector('.suzgec button[data-tur="'+h+'"]');
-if(b){b.click();}}
+function adres(){var h=decodeURIComponent(location.hash.slice(1)),b=document.querySelector('.suzgec button[data-tur="'+h+'"]');
+if(b){b.click();return;}var k=h&&document.getElementById(h);
+if(k){for(var x=k.parentElement;x;x=x.parentElement){if(x.tagName==='DETAILS'){x.open=true;}}k.scrollIntoView();}}
 window.addEventListener('hashchange',adres);adres();})();
 </script>"""
     mathjax = '\n<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>'
