@@ -67,6 +67,13 @@ tefsir_notlari:
       hayvanatı icâd etmek bir sinek kadar kolaydır. Her şeyin dizgini elinde olan, gece ve gündüzü, kış ve yazı kitap
       sahifeleri gibi çeviren Kadîr-i Zülcelâl dünya ve âhireti de iki menzil gibi kapayıp açar.
     metin_id: sozler/10/parca-04/c022..c029
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Ondördüncü Söz, Dördüncü Mes'ele: 82. ayet ve benzerlerinin ifade ettiği hakikat şudur: Kâdir-i Mutlak eşyayı
+      öyle sühûlet ve süratle, külfetsiz yaratır ki yalnız bir emirle icad eder gibi görünür; O eşyaya nihayetsiz
+      yakın, eşya O'ndan nihayetsiz uzaktır. Güneş'in şeffaf şeylere yakınlığı ve zerre ile seyyareye eşit işlemesi
+      bunun nazîresidir.
+    metin_id: sozler/14/bes-mesele/c016..c018
 
 # Maddi olgular (K-049, K-070): bu ayeti anlatan yer Risale kartında; olgular orada (site kartı bağlar).
 olgular: []

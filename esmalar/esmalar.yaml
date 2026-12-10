@@ -303,6 +303,14 @@ esmalar:
     cevsen: {bab: 13, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c031, ifade: "يَا لَط۪يفُ"}
     durum: taslak
 
+# --- Ondördüncü Söz'de anılan isimler -----------------------------------------------------------
+
+  - id: nur
+    ad: {tr: "Nûr", en: "an-Nūr (the Light)"}
+    cevsen: {bab: 47, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c108, ifade: "يَا نُورَ النُّورِ"}
+    not: "Ondördüncü Söz, Dördüncü Mes'ele: güneş, Sâni'-i Zülcelâl'in Esmâ-i Hüsnâ'sından Nur isminin bir kesif âyinesidir."
+    durum: taslak
+
 # --- Fenler (K-061) -------------------------------------------------------------------------------
 fenler:
 

@@ -67,6 +67,12 @@ olgular:
     alan: [yer_uzay]
     durum: taslak
 
+  - id: gunes-firtinasi
+    ad: {tr: "Güneş fırtınası ve kızaran gök", en: "Solar storm and the reddened sky"}
+    tanim: Güneş kaynaklı bir hâdisenin yeryüzünde elektrikli makineleri durdurması ve gökyüzünü kızıl ışıklarla aydınlatması.
+    alan: [elektromanyetizma, yer_uzay]
+    durum: taslak
+
   - id: gezegenler
     ad: {tr: "Gezegenlerin görünür hareketi", en: "The apparent motion of the planets"}
     tanim: Gezegenlerin gündüz görünmeyip gece sabit yıldızlar arasında yer değiştirerek görünmesi.
@@ -262,6 +268,12 @@ olgular:
     ad: {tr: "Telefon, telgraf ve radyoyla haberleşme", en: "Communication by telephone, telegraph and radio"}
     tanim: Telefon, telgraf ve radyoyla seslerin ve sözlerin uzaklara, aynı anda ve birbirine karışmadan iletilmesi.
     alan: [elektromanyetizma, bilgi_sinyal]
+    durum: taslak
+
+  - id: bozmanin-kolayligi
+    ad: {tr: "Bozmanın yapmaktan kolaylığı", en: "Destruction is easier than construction"}
+    tanim: Bir şeyin var olmasının bütün şartlarına bağlı olması, yok olmasının ise tek bir şartın kalkmasıyla gerçekleşmesi.
+    alan: [termodinamik, istatistiksel_fizik]
     durum: taslak
 
   - id: sicaklik-dereceleri

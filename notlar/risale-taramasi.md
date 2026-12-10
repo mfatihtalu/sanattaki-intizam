@@ -53,6 +53,7 @@ de kart olur. Bilim kanadı aynı toplamayı yasalar için yapar; iki düğüm b
 | Onbirinci Söz | `risale.alem-sarayi` (K-070: tek kart; âlem sarayı temsili, "hayatın gayesi" veçhesi) | — (Şems 1-10'a iki not; olguları Risale kartına geçti) | — | — | — | Fâtiha 5, Bakara 285 |
 | Onikinci Söz | `risale.iki-hikmet` (Birinci Esâs: murassa' Kur'ân temsili; İkinci–Üçüncü Esâs temsilsiz, veçhe olmadı), `risale.kuranin-ulviyeti` (Dördüncü Esâs: sultanın iki hitabı, âyine ve pencere) | `ayet.bakara.269` (Söz onunla açılır) | — | — | — | Lokmân 27 (Türkçe anış), Âyetü'l-Kürsî, En'âm 59, Âl-i İmrân 26, A'râf 54, Hûd 44, İsrâ 44, Lokmân 28, Ahzâb 72, Enbiyâ 104, Zümer 67, Haşr 21, Kâf 16 |
 | Onüçüncü Söz | `risale.ilm-i-muhitin-kelami` (Birinci Makam: gaybî ağaç temsili; veçheler âdet perdesi, şiirden istiğnâ), `risale.imandaki-lezzet` (İkinci Makam ve Hâşiye: darağacı ve piyango; veçheler hapis ibâdeti, zevâl-i lezzet; Zeyl ve "sulh" mektubu temsilsiz), `risale.fenler-haliki-tanittirir` (Meyve'den Altıncı Mes'ele: altı fen, altı temsil; fenn-i iâşe, askerî, elektrik fen sözlüğüne), `risale.hava-sahifesi` (Hüve Nüktesi; yeni olgular `uzuvlarin-tenasubu`, `uzaktan-haberlesme`) | `ayet.isra.82`, `ayet.yasin.69` (Birinci Makam onlarla açılır), `ayet.ihlas.1` ("Hû" nüktesi) | — | `risale.imandaki-lezzet` (Hâşiye c034, Altıncı Mes'ele c028–c029) | — | İsrâ 44, Enbiyâ 104, A'râf 54, Yâsîn 53, Cum'a 1, Nahl 60, Enfâl 24, En'âm 95, Âl-i İmrân 6 ve 18, Zümer 67, Ra'd 2 ve 16, Kehf 1, Hadîd 4, Bakara 32, Tevbe 129, Hûd 14 |
+| Ondördüncü Söz | `risale.hakaikin-nazireleri` (beş mes'ele ve Hâtime veçhe: altı gün, kitâb-ı mübîn, küllî tesbih ve çınar, güneş nazîresi, şikâyetin hikmeti, iki köylü), `risale.zelzele-emir-tahtinda` (Zeyl: tüfek ve barut; yeni olgu `gunes-firtinasi`) | `ayet.hud.1`, `ayet.araf.54`, `ayet.enam.59`, `ayet.zilzal.1-5` (Yâsîn 77-83'e not) | — (meleklerle ilgili hadis Türkçe anılıyor, dipnot yok) | `risale.zelzele-emir-tahtinda` (Hâtime c043–c049) | — | Yâsîn 12, Sebe 3, İsrâ 44, Sâd 18, Ahzâb 72, Bakara 117 ve 77, Nahl 77 ve 60, Kâf 16, Meâric 4, Zümer 67 ve 62, Enfâl 24 ve 25, Hadîd 4, Sâffât 96, Kehf 39, İnsân 30, Âl-i İmrân 185, Bakara 32 |
 
 Not (K-051): "zevâl tazelenmedir" hakikati (Yedinci Söz'de aynaların ve sinema perdelerinin tazelenmesiyle) Risale'de
 tekrar ediyor; metin onu bir olgunun işleyişine dayandırdığı yere gelince kart açılır, bu yer de o karta eklenir.
@@ -104,4 +105,4 @@ hayatın peygamberlere işâreti). Dördüncü Parça Yâsîn 77-83 ile Tekvîr 
 taslak): Mürettib, Müdebbir, Mürebbî, Latîf. Elektrik, bahar ve sinekler metinde "misâl" diye anılıyor; dayanak okundu
 (danışman gözden geçirecek).
 
-Sıradaki: Ondördüncü Söz.
+Sıradaki: Onbeşinci Söz.

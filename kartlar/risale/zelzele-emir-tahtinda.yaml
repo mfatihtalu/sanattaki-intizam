@@ -1,0 +1,83 @@
+id: risale.zelzele-emir-tahtinda
+tur: risale
+
+ad:
+  tr: Zelzele emir tahtındadır
+  en: The earthquake happens under command
+
+oz:
+  tr: >-
+    Küre-i arz hareket ve zelzelesinde emir tahtında depreşir; maden patlaması gibi zâhir sebepler kudretin
+    tasarrufuna perdedir ve sinek kanadından koca küreye kadar hiçbir şey kasd ve hikmet dışında değildir.
+  en: >-
+    The earth quakes under command; outward causes such as a mineral explosion are veils over the disposal of power,
+    and nothing, from a fly's wing to the whole globe, lies outside intention and wisdom.
+
+kategori: kainat_kanunu
+
+maksad:
+  - {maksadlar: [hasir], ifade: "Mahkeme-i Kübrâ-yı Haşre te'hir edilerek", metin_id: sozler/14/zeyl/sual-02/c002}
+  - {maksadlar: [adalet-ibadet], ifade: "ayn‑ı hikmettir ve adâlettir ve mazlumlara ayn-ı rahmettir", metin_id: sozler/14/zeyl/sual-05/c009}
+
+# Köprü düzeni (K-065, K-070): Ondördüncü Söz'ün Zeyli (1933, zelzele hakkında suâller) ayrı bir hakikat ve kendi
+# temsiliyle ayrı kart. Bütün 'metin', 'cozum' ve 'ifade'ler Risale-i Nur eklentisinden birebir (e-Risale; cite ile
+# denetlendi). Olgu atıflarında isim yazılmamışsa hakikatten kalıtılır (K-070).
+hakikat:
+  metin: >-
+    Şu sûre, kat'iyyen ifâde ediyor ki: Küre‑i arz, hareket ve zelzelesinde vahy ve ilhâma mazhar olarak emir tahtında
+    depreniyor.
+  metin_id: sozler/14/zeyl/c003
+  esma: [{isimler: [kadir, celil], ifade: "Kadîr‑i Zülcelâl’in musahhar bir memuru", metin_id: sozler/14/zeyl/sual-06/c011}]
+
+temsiller:
+  - id: tufek-ve-barut
+    ad: Tüfekle vuran adam ve fişekteki barut
+    tur: beseri
+    metin: >-
+      Meselâ: Bir adam bir tüfek ile birisini vurdu. Vuran adama hiç bakılmasa, yalnız fişekteki barutun ateş alması
+      noktasına hasr‑ı nazar edip, bîçâre maktûlün büsbütün hukukunu zâyi' etmek; ne derece belâhet ve dîvâneliktir.
+    metin_id: sozler/14/zeyl/sual-06/c009..c010
+    cozum: >-
+      Aynen öyle de; Kadîr‑i Zülcelâl’in musahhar bir memuru, belki bir gemisi, bir tayyaresi olan Küre-i arzın içinde
+      bulunan ve hikmet ve irâde ile iddihar edilen bir bombayı, “Ehl-i gaflet ve tuğyanı uyandırmak için ateşlendir!”
+      diye olan emr-i Rabbânî’yi unutmak ve tabiata sapmak, hamâkatin en eşne'idir.
+    cozum_id: sozler/14/zeyl/sual-06/c011
+    esleme:
+      - {temsilde: "fişekteki barutun ateş alması", hakikatte: "Küre-i arzın içinde ... iddihar edilen bir bombanın ateşlenmesi", metin_id: sozler/14/zeyl/sual-06/c011}
+      - {temsilde: "tüfekle vuran adam", hakikatte: "emr-i Rabbânî", metin_id: sozler/14/zeyl/sual-06/c011}
+    olgular: [yerin-ici-ates, sarsinti]
+
+olgular:
+  - {olgu: sarsinti, metin_id: sozler/14/zeyl/c003..c004, ozellik: "Küre-i arz hareket ve zelzelesinde emir altında depreşir, bazen de titrer.", rol: dayanak}
+  - {olgu: yerin-ici-ates, metin_id: sozler/14/zeyl/sual-06/c006..c008, ozellik: "Zelzele irade edildiğinde bazen bir maden harekete geçirilip ateşlendirilir; madenî inkılaplar da emir ve hikmetle olur.", rol: dayanak}
+  - {olgu: sinekler, metin_id: sozler/14/zeyl/sual-06/c005, ozellik: "Sinek taifesinin sayısız ferdinden birinin yüzlerce uzvundan bir kanadı bile kasd, irade ve hikmet cilvesine mazhardır; öyleyse koca küre-i arzın işleri de kasd dışında olamaz.", rol: dayanak}
+  - {olgu: gunes-firtinasi, metin_id: sozler/14/zeyl/sual-06/c013..c014, ozellik: "Güneş kaynaklı bir hâdise Amerika'da beş saat makineleri durdurdu ve Kastamonu semasını yangın gibi kızarttı; metin bu küllî âfetlerle hikmet, kudret ve adaletin gösterildiğini söyler.", rol: dayanak}
+  - {olgu: tohumun-agaci-tasimasi, metin_id: sozler/14/zeyl/sual-06/c016, ozellik: "Dağ gibi bir çam ağacının cihazatını dokumak için bir köy kadar fabrika yerine küçücük bir çekirdek gösterilir; zâhirî sebep perdedir.", rol: ornek}
+
+yer:
+  eser: Sözler
+  bolum: Ondördüncü Söz › Zeyl
+  metin_id: sozler/14/zeyl/c003
+
+yerler:
+  - {bolum: "Ondördüncü Söz › Hâtime", metin_id: sozler/14/hatime/c043..c049}
+
+kuran_atiflari:
+  - {sure: 99, ayet: '1-5', metin_id: sozler/14/zeyl/c002}
+  - {sure: 8, ayet: '25', metin_id: sozler/14/zeyl/sual-04/c004}
+  - {sure: 2, ayet: '32', metin_id: sozler/14/zeyl/sual-07/c007}
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-10'
+dogrulama_notlari:
+  - >-
+    Zeyl (1933) Zilzâl sûresiyle açılır ve onu açıklar (c003); Söz'ün Hâtimesindeki zelzele kısmı aynı hakikati anlatır
+    (`yerler`). Altıncı Suâl'deki çekirdek ve odun parçası temsilleri (c016, c027–c029) aynı hakikati açar; çekirdek olgu
+    atfı oldu, odun parçasının çözümü metinde yazılmadığı için ("Aynen öyle de…") temsil yazılmadı.
+  - >-
+    Yeni olgu `gunes-firtinasi`: c014 ehl-i gafletin açıklamasını aktarır (güneşin harareti, elektrikle çarpması);
+    olgu tanımı tarafsız yazıldı. Hâdisenin tarihi metinde yok. Dördüncü Suâl'in kader sırrı için Risale-i Kader'e
+    gönderir (c004); tarama oraya gelince okunacak.
