@@ -15,6 +15,9 @@ oz:
 
 kategori: iman_hakikati
 
+maksad:
+  - {maksadlar: [adalet-ibadet], ifade: "Ve o ta'lim ve ta'limât ise – başta namaz – ibâdettir.", metin_id: sozler/5/c038}
+
 # Köprü düzeni (K-065): Hakikat ve Esmâ ← temsiller → olgular. Bütün 'metin', 'cozum' ve 'ifade'ler
 # Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi); eşlemeleri metnin kendisi kuruyor.
 hakikat:

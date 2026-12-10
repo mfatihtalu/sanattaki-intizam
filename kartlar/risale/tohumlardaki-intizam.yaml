@@ -25,6 +25,9 @@ oz:
 
 kategori: kainat_kanunu
 
+maksad:
+  - {maksadlar: [adalet-ibadet], ifade: "Mâdem hadîsçe namaz, mü'minin mi'râcıdır", metin_id: sualar/15/makam-02/dort-kudsi-kelime-i-miraciye/ikinci-kudsi-kelime-i-miraciye/c002}
+
 # Köprü düzeni (K-065): Hakikat ve Esmâ ← temsiller → olgular. Bütün 'metin', 'cozum' ve 'ifade'ler
 # Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi); eşlemeleri metnin kendisi kuruyor.
 hakikat:

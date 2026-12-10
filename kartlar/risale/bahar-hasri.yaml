@@ -15,6 +15,9 @@ oz:
 
 kategori: iman_hakikati
 
+maksad:
+  - {maksadlar: [hasir], ifade: "İnsanı bir sayha ile haşredemesin!", metin_id: sozler/10/on-iki-hakikat/hakikat-09/c014}
+
 # Köprü düzeni (K-065): Hakikat ve Esmâ ← temsiller → olgular. Bütün 'metin', 'cozum' ve 'ifade'ler
 # Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi); eşlemeleri metnin kendisi kuruyor.
 hakikat:

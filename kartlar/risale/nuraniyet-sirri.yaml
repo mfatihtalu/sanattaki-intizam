@@ -15,6 +15,9 @@ oz:
 
 kategori: kudret_sirri
 
+maksad:
+  - {maksadlar: [hasir], ifade: "bütün insanları bir tek insan gibi bir sayha ile Haşr’e getirebilir", metin_id: sozler/10/hatime/c019}
+
 # Köprü düzeni (K-065): Hakikat ve Esmâ ← temsiller → olgular. Bütün 'metin', 'cozum' ve 'ifade'ler
 # Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi); eşlemeleri metnin kendisi kuruyor.
 hakikat:

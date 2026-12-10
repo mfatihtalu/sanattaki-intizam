@@ -17,6 +17,9 @@ oz:
 
 kategori: kainat_kanunu
 
+maksad:
+  - {maksadlar: [tevhid], ifade: "vahdâniyet-i Rabbâniye’yi gösterir", metin_id: sozler/33/pencere-21/c003}
+
 # Köprü düzeni (K-065): Hakikat ve Esmâ ← temsiller → olgular. Bütün 'metin', 'cozum' ve 'ifade'ler
 # Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi); eşlemeleri metnin kendisi kuruyor.
 hakikat:

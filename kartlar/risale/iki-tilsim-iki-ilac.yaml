@@ -14,6 +14,9 @@ oz:
 
 kategori: iman_hakikati
 
+maksad:
+  - {maksadlar: [hasir], ifade: "Âhiret’e îmândır", metin_id: sozler/7/c068}
+
 # Köprü düzeni (K-065): Hakikat ve Esmâ ← temsiller → olgular. Bütün 'metin', 'cozum' ve 'ifade'ler
 # Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi); eşlemeleri metnin kendisi kuruyor.
 # Kart K-066 okumasıyla açıldı: temsilin arslanını ve darağacını metin ecele, ölüme ve gece-gündüzün

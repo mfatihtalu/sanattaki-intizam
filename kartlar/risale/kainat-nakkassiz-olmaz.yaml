@@ -15,6 +15,9 @@ oz:
 
 kategori: iman_hakikati
 
+maksad:
+  - {maksadlar: [tevhid], ifade: "Vâhid‑i Ehad’i kabûl etmemek", metin_id: sozler/10/mukaddime/isaret-01/c052}
+
 # Köprü düzeni (K-065): Hakikat ve Esmâ ← temsiller → olgular. Bütün 'metin', 'cozum' ve 'ifade'ler
 # Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi); eşlemeleri metnin kendisi kuruyor.
 hakikat:

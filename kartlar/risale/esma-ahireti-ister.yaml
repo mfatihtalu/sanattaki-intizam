@@ -15,6 +15,9 @@ oz:
 
 kategori: iman_hakikati
 
+maksad:
+  - {maksadlar: [hasir], ifade: "bütün Esmâ-i İlâhiye, Âhiret’i iktiza eder", metin_id: sozler/10/on-iki-hakikat/hakikat-12/c009}
+
 # Köprü düzeni (K-065): Hakikat ve Esmâ ← temsiller → olgular. Bütün 'metin', 'cozum' ve 'ifade'ler
 # Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi); eşlemeleri metnin kendisi kuruyor.
 hakikat:

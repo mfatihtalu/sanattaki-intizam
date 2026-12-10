@@ -17,6 +17,9 @@ oz:
 
 kategori: kainat_kanunu
 
+maksad:
+  - {maksadlar: [tevhid], ifade: "Ehl-i fikri, îmâna ve tevhide dâvet eder.", metin_id: sozler/32/mevkif-01/zeyl/c022}
+
 # Köprü düzeni (K-065): Hakikat ve Esmâ ← temsiller → olgular. Bütün 'metin', 'cozum' ve 'ifade'ler
 # Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi); eşlemeleri metnin kendisi kuruyor.
 hakikat:

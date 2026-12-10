@@ -16,6 +16,9 @@ oz:
 
 kategori: kudret_sirri
 
+maksad:
+  - {maksadlar: [hasir], ifade: "haşirde bütün zevi'l‑ervâhın ihyâsı", metin_id: sozler/29/maksad-02/esas-03/ucuncu-esasin-netice-ve-hulasasi/c008}
+
 # Köprü düzeni (K-065): Hakikat ve Esmâ ← temsiller → olgular. Bütün 'metin', 'cozum' ve 'ifade'ler
 # Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi); eşlemeleri metnin kendisi kuruyor.
 hakikat:

@@ -48,7 +48,8 @@ def _sema_hatasi_metni(h, liste: bool = False) -> str:
         return f"{yol}: zorunlu alan eksik: '{alan}'"
     if v == "oneOf" and all(set(s) == {"required"} and len(s["required"]) == 1 for s in h.validator_value):
         secenek = " ya da ".join(f"'{s['required'][0]}'" for s in h.validator_value)
-        return f"{yol}: {secenek} alanlarından tam olarak biri yazılmalı (K-057)"
+        karar = "K-067" if "maksad" in secenek else "K-057"
+        return f"{yol}: {secenek} alanlarından tam olarak biri yazılmalı ({karar})"
     if v == "additionalProperties":
         m = re.findall(r"'([^']+)'", h.message)
         return f"{yol}: tanımsız alan: {', '.join(m) or h.message} (yazım hatası olabilir)"
@@ -96,6 +97,8 @@ class Rapor:
     fenler: dict = field(default_factory=dict)   # kimlik -> fen (esmalar/*.yaml 'fenler', K-061)
     fen_dosyasi: dict = field(default_factory=dict)  # kimlik -> isim (esmalar/*.yaml, K-053)
     esma_dosyasi: dict = field(default_factory=dict)  # kimlik -> dosya yolu
+    maksadlar: dict = field(default_factory=dict)  # kimlik -> maksat (maksadlar/*.yaml, K-067)
+    maksad_dosyasi: dict = field(default_factory=dict)  # kimlik -> dosya yolu
     aday_kararlari: list = field(default_factory=list)  # adaylar/kararlar.yaml kayıtları
     meal: dict | None = None  # (sure, ayet) -> Diyanet meali (kaynaklar/meal-diyanet.yaml, K-025)
     meal_eksik: list = field(default_factory=list)
@@ -211,6 +214,51 @@ def esmalari_denetle(rapor: Rapor, registry) -> None:
             for isim in y["isimler"]:
                 if isim not in rapor.esmalar:
                     rapor.hata(f"{goreli(rapor.fen_dosyasi[fid])}: fen '{fid}': isim '{isim}' Esmâ sözlüğünde yok")
+
+
+def maksadlari_denetle(rapor: Rapor, registry) -> None:
+    """Maksad sözlüğü (K-067): şema, kimliklerin tekilliği, iki kattan fazla olmaması."""
+    dogrulayici = Draft202012Validator(ortak.sema_oku("maksad.schema.json"), registry=registry)
+    dosyalar, yukleme_hatalari = ortak.maksad_dosyalarini_yukle()
+    for h in yukleme_hatalari:
+        rapor.hata(h)
+    for yol, icerik in dosyalar:
+        konum = goreli(yol)
+        hatalar = list(dogrulayici.iter_errors(icerik))
+        for h in hatalar:
+            rapor.hata(f"{konum}: {_sema_hatasi_metni(h)}")
+        if hatalar or not isinstance(icerik, dict):
+            continue
+        for x in icerik.get("maksadlar") or []:
+            if x["id"] in rapor.maksadlar:
+                rapor.hata(f"{konum}: maksat '{x['id']}' zaten tanımlı")
+                continue
+            rapor.maksadlar[x["id"]] = x
+            rapor.maksad_dosyasi[x["id"]] = yol
+    for mid, x in rapor.maksadlar.items():
+        ust = x.get("ust")
+        if ust is None:
+            continue
+        konum = f"{goreli(rapor.maksad_dosyasi[mid])}: maksat '{mid}'"
+        if ust not in rapor.maksadlar:
+            rapor.hata(f"{konum}: üst maksat '{ust}' sözlükte yok")
+        elif rapor.maksadlar[ust].get("ust"):
+            rapor.hata(f"{konum}: üst maksat '{ust}' de ikinci katta; sözlük iki kattan fazla olmaz (K-067)")
+
+
+def maksad_atfini_denetle(rapor: Rapor, konum: str, v: dict) -> None:
+    """Kartın maksatları (K-067): sözlükte; ifade maksadın anış sözlerinden birini içerir; kartta en fazla iki."""
+    farkli = set()
+    for e in v.get("maksad") or []:
+        for m in e["maksadlar"]:
+            farkli.add(m)
+            if m not in rapor.maksadlar:
+                rapor.hata(f"{konum}: maksat '{m}' sözlükte yok (maksadlar/*.yaml)")
+            elif not ortak.anis_var_mi(e["ifade"], rapor.maksadlar[m]["anis"]):
+                rapor.hata(f"{konum}: maksat '{m}': '{e['ifade']}' ifadesi maksadın anış sözlerinden birini içermiyor "
+                           f"({', '.join(rapor.maksadlar[m]['anis'])})")
+    if len(farkli) > 2:
+        rapor.hata(f"{konum}: kartta {len(farkli)} farklı maksat var; en fazla iki (K-067)")
 
 
 def cevsen_yerini_denetle(rapor: Rapor, konum: str, y: dict) -> None:
@@ -399,11 +447,8 @@ def kartlari_denetle(rapor: Rapor, registry, bib: set[str] | None, kuran) -> dic
             else:
                 esma_atfini_denetle(rapor, konum, x["olgu"], x)
 
-        # Risale kartı yalnız dayanak olgusu olan hakikate açılır (K-051)
-        roller = [x.get("rol") for x, _ in ortak.kart_olgu_atiflari(v)]
-        if kart.tur == "risale" and roller and all(r == "ornek" for r in roller):
-            rapor.uyari(f"{konum}: bütün olgular örnek (rol: ornek); hakikat bir olgunun işleyişine dayanmıyorsa "
-                        "kart yerine olgu sözlüğünde 'yerler' kullanın (K-051)")
+        # K-067: Risale kartının ölçütü özlü hakikat ve temsildir; olgu şart değil, köprüdür (K-051'in
+        # "bütün olgular örnekse kart açma" uyarısı kalktı)
 
         # 3b) Kavramlar (K-023)
         for kavram in v.get("kavramlar") or []:
@@ -459,6 +504,7 @@ def kartlari_denetle(rapor: Rapor, registry, bib: set[str] | None, kuran) -> dic
 
         elif kart.tur == "risale":
             _risale_denetle(rapor, konum, v)
+            maksad_atfini_denetle(rapor, konum, v)
 
         elif kart.tur == "hadis":
             # Risale'de yer: bölüm ve e-Risale cümle kimliği (K-043, K-046)
@@ -708,6 +754,7 @@ def dogrula() -> Rapor:
     kavramlari_denetle(rapor, registry)
     olgulari_denetle(rapor, registry)
     esmalari_denetle(rapor, registry)
+    maksadlari_denetle(rapor, registry)
     kimlikler = kartlari_denetle(rapor, registry, bib, kuran)
     olgu_yerlerini_denetle(rapor)
     olgu_cevsenini_denetle(rapor)
@@ -727,6 +774,11 @@ def dogrula() -> Rapor:
     for kid, x in rapor.esmalar.items():
         if kid not in anilan_isim:
             rapor.uyari(f"{goreli(rapor.esma_dosyasi[kid])}: isim '{kid}' hiçbir olguda, hakikatte ya da temsilde anılmıyor")
+    anilan_maksad = {m for k in rapor.kartlar for e in k.veri.get("maksad") or [] for m in e["maksadlar"]}
+    anilan_maksad |= {x["ust"] for x in rapor.maksadlar.values() if x.get("ust")}
+    for mid in rapor.maksadlar:
+        if mid not in anilan_maksad:
+            rapor.uyari(f"{goreli(rapor.maksad_dosyasi[mid])}: maksat '{mid}' hiçbir kartta anılmıyor")
     baglantilari_denetle(rapor, registry, kimlikler)
     aday_kararlarini_denetle(rapor, registry, kimlikler)
     canli_gorselleri_denetle(rapor, kimlikler)
@@ -771,6 +823,9 @@ def raporu_yazdir(rapor: Rapor) -> None:
     print(f"Esmâ         : {len(rapor.esmalar)}  (ismi yazılı atıf: {esmali}, 'isim bağlamda anılmıyor': {notlu}; "
           f"Cevşen yeri yazılı isim: {sum(1 for x in rapor.esmalar.values() if x.get('cevsen'))}, "
           f"Cevşen'de ismi yazılı olgu: {sum(1 for o in rapor.olgular.values() if o.get('cevsen'))})")
+    maksadli = sum(1 for k in rapor.kartlar if k.veri.get("maksad"))
+    maksadsiz = sum(1 for k in rapor.kartlar if k.veri.get("maksad_notu"))
+    print(f"Maksatlar    : {len(rapor.maksadlar)}  (maksadı yazılı kart: {maksadli}, 'maksat bağlamda anılmıyor': {maksadsiz})")
     alanli = sorted({a for f in rapor.fenler.values() for a in f["alanlar"]})
     print(f"Fenler       : {len(rapor.fenler)}  (bilim alanına eşlenen alan: {len(alanli)}: {', '.join(alanli)})")
     print(f"Aday kararı  : {len(rapor.aday_kararlari)}")

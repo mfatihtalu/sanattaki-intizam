@@ -237,6 +237,8 @@ def slayt_risale_kopru(kart: Kart, ctx) -> list[str]:
     s += _mana(kart, ctx["mana"])
     s += _baglanti_satirlari(kart, ctx["baglantilar"], ctx["kimlikler"], ctx["onay"])
     s += _notlar([
+        ("Maksat", ", ".join(dict.fromkeys(f"{m} (“{x['ifade']}”)" for x in v.get("maksad") or [] for m in x["maksadlar"]))
+         or v.get("maksad_notu")),
         ("İsimler (hakikat)", isimler(h.get("esma")) or None),
         ("Eşlemeler", [f"{x['temsilde']} → {x['hakikatte']}" for t in v.get("temsiller") or [] for x in t.get("esleme") or []] or None),
         ("Veçheler", [f"{vc['ad']}: {' '.join(vc['hakikat']['metin'].split())}"

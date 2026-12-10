@@ -17,6 +17,9 @@ oz:
 
 kategori: kainat_kanunu
 
+maksad:
+  - {maksadlar: [adalet-ibadet], ifade: "kâinâttaki adâlet-i tâmme", metin_id: lemalar/30/nukte-02/c031}
+
 # Köprü düzeni (K-065): Hakikat ve Esmâ ← temsiller → olgular. Bütün 'metin', 'cozum' ve 'ifade'ler
 # Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi); eşlemeleri metnin kendisi kuruyor.
 hakikat:

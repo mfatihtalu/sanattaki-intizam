@@ -285,6 +285,39 @@
         "muhendislik"
       ],
       "description": "Bilim kanadının alanları (yasa etiketleriyle aynı)."
+    },
+    "maksad_atfi": {
+      "type": "object",
+      "description": "Kartın dayandığı manevi çekirdek (K-067): metnin o bağlamda andığı maksat, birebir ifade ve cümle kimliğiyle. Bağlam: önce cümle, sonra paragraf, sonra bölüm. İfade, maksadın 'anis' sözlerinden biriyle başlayan bir kelime içermeli.",
+      "properties": {
+        "maksadlar": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 2,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          }
+        },
+        "ifade": {
+          "type": "string",
+          "minLength": 1
+        },
+        "metin_id": {
+          "$ref": "#/$defs/metin_id"
+        }
+      },
+      "required": [
+        "maksadlar",
+        "ifade",
+        "metin_id"
+      ],
+      "additionalProperties": false
+    },
+    "maksad_notu": {
+      "const": "maksat bağlamda anılmıyor",
+      "description": "Metin bağlamda (cümle, paragraf, bölüm) bir maksat anmıyorsa; maksat tahminle yazılmaz (K-067)."
     }
   }
 }

@@ -132,6 +132,18 @@ C6, teknoloji ufku ve ona bağlı bağlantı türü kaldırıldığı için çı
 | D7 | Hooke ~ Arşimet | `ayni_kalip` | orta | dengeye geri çağırma; keşif adayı |
 | D8 | Boltzmann ~ termodinamiğin ikinci yasası | `ayni_kalip` | orta | istatistiksel; keşif adayı |
 
+## E. Akli (riyazî) köprüler (K-067; Faz 2'de, `ekip_yorumu`)
+
+Bazı beşerî temsiller fiziksel bir olguya değil, matematik bir akıl yürütmeye dayanıyor; bilime köprüleri olgu
+sözlüğünden değil, yasa (kuram) kartından geçer:
+
+- Üçüncü Söz (`risale.ibadetin-ticareti`, c054–c056): zararsız yol, on ihtimalde bir ihtimalle bile olsa zararlı
+  yola tercih edilir → karar kuramı (beklenen fayda), olasılık.
+- Dördüncü Söz (`risale.namazin-kiymeti`, c039–c040): kazanma ihtimali binde bir olan piyangoya yarım malı vermek
+  ile yüzde doksan dokuz ihtimalli hazineye yirmi dörtte birini vermemek → beklenen değer karşılaştırması.
+
+Tür adı ve kurulma biçimi Faz 2'de kararlaştırılır; yasa kartları (olasılık, karar kuramı) öğrenciyle açılır.
+
 ## Köprü kavramlar (kavram sözlüğüne önerilenler)
 
 Alanlar arası keşfin çalışması için gereken ortak düğümler. Kartlara bağlamak ekip yorumudur;

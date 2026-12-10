@@ -14,6 +14,9 @@ oz:
 
 kategori: kainat_kanunu
 
+maksad:
+  - {maksadlar: [hasir], ifade: "meyveleri âhiret pazarına gönderilen", metin_id: sozler/10/on-iki-hakikat/hakikat-06/esas-07/c001/h1/c007}
+
 # Köprü düzeni (K-065): Hakikat ve Esmâ ← temsiller → olgular. Bütün 'metin', 'cozum' ve 'ifade'ler
 # Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi); eşlemeleri metnin kendisi kuruyor.
 hakikat:

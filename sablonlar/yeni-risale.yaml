@@ -1,6 +1,6 @@
 # Yeni Risale hakikat/sır/düstur/kanun kartı şablonu (köprü düzeni, K-065)
 # Kopyalayın: kartlar/risale/<ad>.yaml
-# Kart birimi hakikattir (K-045): aynı hakikati anlatan yerler tek kartta toplanır; yeni yer bulununca
+# Kart birimi hakikattir (K-045); her Söz'ün özlü hakikati ve temsili kart olur, olgu şart değil köprüdür (K-067): aynı hakikati anlatan yerler tek kartta toplanır; yeni yer bulununca
 # yeni kart açmak yerine 'yerler'e eklenir. Öz tek ve kısa cümle.
 # Kart köprünün kendisidir: Hakikat ve Esmâ (sol, manevi) ← Temsiller (orta) → Olgular (sağ, maddi; Faz 2'de yasaya).
 # Bütün 'metin', 'cozum' ve 'ifade'ler Risale-i Nur eklentisinden birebir; her biri cite ile denetlenir (K-014).
@@ -15,6 +15,11 @@ oz:
   en: ''
 
 kategori: ''            # iman_hakikati, kainat_kanunu, kudret_sirri, ictimai_dustur, diger
+
+maksad: []              # manevi çekirdek (K-067; maksadlar/maksadlar.yaml): metnin bağlamda (cümle → paragraf → bölüm)
+                        # andığı maksat, birebir ifade ve cümle kimliğiyle; kartta en fazla iki farklı maksat:
+                        #   - {maksadlar: [hasir], ifade: 'haşir', metin_id: ...}
+                        # metin bir maksat anmıyorsa 'maksad' yerine: maksad_notu: maksat bağlamda anılmıyor
 
 hakikat:                # sol: hakikat metnin kendi sözüyle ve dayandığı isimler
   metin: ''             # birebir parça
@@ -42,8 +47,8 @@ olgular: []            # sağ: metnin vurguladığı maddi olgular (K-049): olgu
                        # özellik: metnin olguda vurguladığı özellik; rol: dayanak | ornek (K-051; fiziksel temsilin
                        # olgusu benzetmedir: ornek). Zorunlu (K-057): ozellik, rol ve Esmâ (isim ya da not, yalnız biri).
                        #   - {olgu: koklerin-tasi-delmesi, metin_id: ..., ozellik: '...', rol: dayanak, esma: [...]}
-                       # Kart yalnız dayanak olgusu olan hakikate açılır; olgu yalnız örnekse kart açma,
-                       # yeri olgu sözlüğünde 'yerler'e yaz (sözlükte yoksa önce oraya ekle).
+                       # Olgu kartın şartı değil, bilime köprüsüdür (K-067): temsili ve özlü hakikati olan bölüm kart
+                       # olur; olgusu yoksa liste boş kalır. Sözlükte olmayan olgu önce oraya eklenir.
 
 vecheler: []           # isteğe bağlı: hakikatin veçheleri (ör. Besmele'nin altı sırrı), aynı üçlüyle; her biri
                        #   - id: sir-01

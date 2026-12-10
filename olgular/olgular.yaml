@@ -60,8 +60,6 @@ olgular:
     tanim: Gökte parlak bir kuyrukla görünüp bir süre sonra kaybolan gök cisimleri.
     alan: [yer_uzay]
     durum: taslak
-    yerler:
-      - {bolum: "Sözler › Üçüncü Söz", metin_id: sozler/3/c045..c048, ozellik: "Gökte görünen kuyruklu yıldız îmânsız feylesofu arza çarpar korkusuyla titretir; tam îmânlı âbid, yerküre patlasa da Kudret-i Samedâniye'yi hayretle seyreder.", esma: [{isimler: [samed], ifade: "Kudret-i Samedâniye’yi", metin_id: sozler/3/c044}]}
 
   - id: gezegenler
     ad: {tr: "Gezegenlerin görünür hareketi", en: "The apparent motion of the planets"}
@@ -97,9 +95,6 @@ olgular:
     tanim: Gece ile gündüzün birbiri ardınca gelip birbirini örtmesi.
     alan: [yer_uzay]
     durum: taslak
-    yerler:
-      - {bolum: "Sözler › Sekizinci Söz", metin_id: sozler/8/c155, ozellik: "Gece ve gündüz, ömür ağacının köklerini kesen siyah ve beyaz iki hayvan gibi ömrü azar azar tüketir; mü'min için îkaz-ı İlâhî ve iltifat-ı Rahmânî olur.", esma: [{isimler: [allah, rahman], ifade: "îkazât-ı İlâhiye ve iltifatât-ı Rahmâniye", metin_id: sozler/8/c159}]}
-      - {bolum: "Sözler › Dördüncü Söz", metin_id: sozler/4/c028, ozellik: "Günün yirmi dört saati, insana her gün verilen ömür sermâyesidir.", esma: [{isimler: [rabb, halik], ifade: "Rabbimiz, Hàlık’ımızdır", metin_id: sozler/4/c025}]}
     cevsen:
       - {isimler: [mukallib], bab: 61, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c140, ifade: "يَا مَنْ يُقَلِّبُ الَّيْلَ وَ النَّهَارَ"}
       - {isimler: [rabb], bab: 53, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c122, ifade: "يَا رَبَّ الَّيْلِ وَ النَّهَارِ"}

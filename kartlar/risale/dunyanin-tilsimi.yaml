@@ -1,0 +1,93 @@
+id: risale.dunyanin-tilsimi
+tur: risale
+
+ad:
+  tr: Dünyanın tılsımı
+  en: The talisman of the world
+
+oz:
+  tr: >-
+    Dinsiz dünya bir zindan, ölüm bir ejderhadır; îmânla açılan tılsımla kabir bahçeye kapı, ölüm vazife-i
+    hayattan terhis olur.
+  en: >-
+    Without religion the world is a prison and death a dragon; with the talisman opened by faith the grave becomes
+    a door to a garden and death a discharge from life's duties.
+
+kategori: iman_hakikati
+
+maksad:
+  - {maksadlar: [adalet-ibadet], ifade: "ubûdiyet ve imtihanın ta'lim ve ta'limâtından bir paydostur", metin_id: sozler/8/c173}
+  - {maksadlar: [hasir], ifade: "Âhiret ni'metlerine bir liste", metin_id: sozler/8/c160}
+
+# Köprü düzeni (K-065): Hakikat ve Esmâ ← temsiller → olgular. Bütün 'metin', 'cozum' ve 'ifade'ler
+# Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi); eşlemeleri metnin kendisi kuruyor.
+# Kart K-067 ölçütüyle açıldı: Söz'ün özlü hakikati ve temsili; ağaçtaki meyvelerin hakikati (c161–c163)
+# ayrı kartta: risale.birden-her-sey.
+hakikat:
+  metin: Ve o tılsım ise; sırr‑ı îmân ile açılan sırr-ı hikmet-i hilkattir.
+  metin_id: sozler/8/c164
+  esma: [{isimler: [allah], ifade: "يَا اَللّٰهُ", metin_id: sozler/8/c165}]
+
+temsiller:
+  - id: kuyudaki-yolcu
+    ad: Kuyudaki yolcu, ağaç, arslan ve ejderha
+    tur: beseri
+    metin: >-
+      Tâ altmış arşın derinliğinde susuz bir kuyuya rast geldi. Korkusundan kendini içine attı. Yarısına kadar
+      düşüp, elleri bir ağaca rast geldi, yapıştı. Kuyunun duvarında göğermiş olan o ağacın iki kökü var. İki fare;
+      biri beyaz, biri siyah, o iki köke musallat olup kesiyorlar. Yukarıya baktı gördü ki; arslan, nöbetçi gibi
+      kuyunun başında bekliyor. Aşağıya baktı gördü ki; dehşetli bir ejderha içindedir.
+    metin_id: sozler/8/c021..c027
+    cozum: >-
+      O iki kardeş ise; biri, rûh‑u mü'min ve kalb-i sâlihtir. Diğeri, rûh-u kâfir ve kalb-i fâsıktır.
+    cozum_id: sozler/8/c143..c150
+    esleme:
+      - {temsilde: "iki kardeş", hakikatte: "rûh‑u mü'min ve kalb-i sâlih; rûh-u kâfir ve kalb-i fâsık", metin_id: sozler/8/c144..c145}
+      - {temsilde: "sağ yol", hakikatte: "tarîk-ı Kur'ân ve îmân", metin_id: sozler/8/c146}
+      - {temsilde: "sol yol", hakikatte: "tarîk-ı isyan ve küfran", metin_id: sozler/8/c147}
+      - {temsilde: "yoldaki bahçe", hakikatte: "muvakkat hayat-ı ictimâiye", metin_id: sozler/8/c148}
+      - {temsilde: sahrâ, hakikatte: "arz ve dünya", metin_id: sozler/8/c150}
+      - {temsilde: arslan, hakikatte: "ölüm ve ecel", metin_id: sozler/8/c151}
+      - {temsilde: kuyu, hakikatte: "beden-i insan ve zaman-ı hayat", metin_id: sozler/8/c152}
+      - {temsilde: "altmış arşın derinlik", hakikatte: "ömr-ü vasatî olan altmış sene", metin_id: sozler/8/c153}
+      - {temsilde: ağaç, hakikatte: "müddet-i ömür ve madde-i hayat", metin_id: sozler/8/c154}
+      - {temsilde: "siyah ve beyaz iki hayvan", hakikatte: "gece ve gündüz", metin_id: sozler/8/c155}
+      - {temsilde: ejderha, hakikatte: "ağzı kabir olan tarîk-ı berzahiye ve revâk-ı uhreviye", metin_id: sozler/8/c156}
+      - {temsilde: "haşerât-ı muzırra", hakikatte: "musîbât-ı dünyeviye", metin_id: sozler/8/c158}
+      - {temsilde: "ağaçtaki yemişler", hakikatte: "Âhiret ni'metlerinin nümûnesi olan dünyevî ni'metler", metin_id: sozler/8/c160}
+      - {temsilde: tılsım, hakikatte: "sırr‑ı îmân ile açılan sırr-ı hikmet-i hilkat", metin_id: sozler/8/c164}
+      - {temsilde: "ejderha ağzının bahçe kapısına dönmesi", hakikatte: "ehl-i îmân için kabrin Rahmet-i Rahmân’a açılan kapı olması", metin_id: sozler/8/c166}
+      - {temsilde: "arslanın musahhar bir at olması", hakikatte: "ehl-i hidayet için mevtin dostlara kavuşmaya vesile olması", metin_id: sozler/8/c167..c168}
+    esma: [{isimler: [rahman], ifade: "Rahmet-i Rahmân’a", metin_id: sozler/8/c166}]
+    olgular: [olum, gece-gunduz, omrun-evreleri]
+
+olgular:
+  - {olgu: olum, metin_id: sozler/8/c167..c172, ozellik: "Ölüm ehl-i dalâlet için ebedî bir ayrılık; ehl-i îmân için dostlara kavuşma, hizmetin ücretini alma ve vazife-i hayattan terhistir.", rol: dayanak, esma: [{isimler: [rahman, rahim], ifade: "Rahmân-ı Rahîm’in", metin_id: sozler/8/c171}]}
+  - {olgu: gece-gunduz, metin_id: sozler/8/c155, ozellik: "Gece ve gündüz, ömür ağacının köklerini kesen siyah ve beyaz iki hayvan gibi ömrü azar azar tüketir; mü'min için îkaz-ı İlâhî ve iltifat-ı Rahmânî olur.", rol: dayanak, esma: [{isimler: [allah, rahman], ifade: "îkazât-ı İlâhiye ve iltifatât-ı Rahmâniye", metin_id: sozler/8/c159}]}
+  - {olgu: omrun-evreleri, metin_id: sozler/8/c153, ozellik: "Kuyunun altmış arşın derinliği, ortalama ve çoğunlukla görülen insan ömrü olan altmış seneye işarettir.", rol: dayanak, esma: [{isimler: [allah, rahman], ifade: "îkazât-ı İlâhiye ve iltifatât-ı Rahmâniye", metin_id: sozler/8/c159}]}
+
+yer:
+  eser: Sözler
+  bolum: Sekizinci Söz
+  metin_id: sozler/8/c164
+
+yerler: []
+
+kuran_atiflari:
+  - {sure: 2, ayet: '255', metin_id: sozler/8/c165}
+  - {sure: 3, ayet: '19', metin_id: sozler/8/c002}
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-10'
+dogrulama_notlari:
+  - >-
+    Kart K-067 ölçütüyle açıldı (önceki taramada yalnız temsilin çözümündeki "bir şeyden her şey" hakikati kart
+    olmuştu). Eşlemeleri metin kuruyor (c144–c168); arslan, altmış arşın ve iki hayvan ölüme, ortalama ömre ve
+    gece ile gündüze eşlendiği için bu olgular dayanak (K-066). Gece ile gündüz yeri karta taşındı.
+  - >-
+    Maksat bağlamdan: hakikatin paragrafı ölümü "ubûdiyet ... ta'limâtından bir paydos" diye anıyor (c173);
+    haşir maksadı bölümden (c160 "Âhiret ni'metlerine"). Miftâhtaki ism-i Celâl (c165) Arapça ifadesiyle isim
+    olarak yazıldı.

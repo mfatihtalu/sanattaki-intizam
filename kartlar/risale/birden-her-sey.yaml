@@ -14,6 +14,9 @@ oz:
 
 kategori: iman_hakikati
 
+maksad:
+  - {maksadlar: [tevhid], ifade: "Zât-ı Ehad-i Samed olan Sultan-ı Ezel ve Ebed’in sikke-i hàssasıdır", metin_id: sozler/8/c162}
+
 # Köprü düzeni (K-065): Hakikat ve Esmâ ← temsiller → olgular. Bütün 'metin', 'cozum' ve 'ifade'ler
 # Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi); eşlemeleri metnin kendisi kuruyor.
 hakikat:

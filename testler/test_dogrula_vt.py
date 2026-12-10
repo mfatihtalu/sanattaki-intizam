@@ -124,7 +124,7 @@ class DogrulaTesti(unittest.TestCase):
 
     def test_olgu_yerleri_ve_rol(self):
         # K-051: kartsız Risale yeri olguyu "kullanılmış" yapar; yer bölüm, cümle kimliği ve özellik ister;
-        # aynı yer iki kez yazılmaz; bütün olguları örnek olan Risale kartı uyarı alır
+        # aynı yer iki kez yazılmaz; bütün olguları örnek olan Risale kartı uyarı almaz (K-067)
         yer = ('    yerler:\n      - {bolum: "Sözler › Deneme", metin_id: sozler/7/c073, ozellik: "Görüntü yenilenir.",'
                ' esma_notu: isim bağlamda anılmıyor}\n')
         def yerli(k):
@@ -159,7 +159,8 @@ class DogrulaTesti(unittest.TestCase):
         with gecici_depo(yalniz_ornek):
             r = dogrula.dogrula()
             self.assertEqual(r.hatalar, [])
-            self.assertTrue(any("iki-vazife" in u and "K-051" in u for u in r.uyarilar), r.uyarilar)
+            # K-067: olgu kartın şartı değil köprüdür; bütün olguları örnek olan kart uyarı almaz
+            self.assertFalse(any("iki-vazife" in u and "örnek" in u for u in r.uyarilar), r.uyarilar)
         with gecici_depo(yanlis_rol):
             self.assertTrue(any("benzetme" in h for h in dogrula.dogrula().hatalar))
 
@@ -187,6 +188,48 @@ class DogrulaTesti(unittest.TestCase):
         rolsuz = lambda k: kart(k, ", rol: dayanak", "")  # noqa: E731
         with gecici_depo(rolsuz):   # K-057: özellik ve rol zorunlu
             self.assertTrue(any("yasin.38" in h and "'rol'" in h for h in dogrula.dogrula().hatalar))
+
+    def test_maksad(self):
+        # K-067: Risale kartı metnin andığı maksada bağlanır (ya da not düşer); maksat sözlükte, ifade anış sözü
+        # içerir, kartta en fazla iki farklı maksat; sözlük iki kattan fazla olmaz
+        satir = """  - {maksadlar: [adalet-ibadet], ifade: "Ve o ta'lim ve ta'limât ise – başta namaz – ibâdettir.", metin_id: sozler/5/c038}"""
+        def kart(k, yeni):
+            p = k / "kartlar/risale/iki-vazife.yaml"
+            t = p.read_text(encoding="utf-8")
+            assert satir in t
+            p.write_text(t.replace(satir, yeni), encoding="utf-8")
+        bilinmeyen = lambda k: kart(k, satir.replace("[adalet-ibadet]", "[yokmaksat]"))  # noqa: E731
+        anissiz = lambda k: kart(k, satir.replace("[adalet-ibadet]", "[tevhid]"))  # noqa: E731
+        uc = lambda k: kart(k, satir.replace("[adalet-ibadet]", "[adalet-ibadet, hasir]")  # noqa: E731
+                            + '\n  - {maksadlar: [tevhid], ifade: "tevhid", metin_id: sozler/5/c038}')
+        def eksik(k):
+            p = k / "kartlar/risale/iki-vazife.yaml"
+            t = p.read_text(encoding="utf-8")
+            p.write_text(t.replace("maksad:\n" + satir + "\n", ""), encoding="utf-8")
+        def iki_kat(k):
+            p = k / "maksadlar/maksadlar.yaml"
+            p.write_text(p.read_text(encoding="utf-8") + """
+  - id: namaz
+    ad: {tr: Namaz, en: Prayer}
+    ust: adalet-ibadet
+    kaynak: {ifade: "namaz", metin_id: sozler/5/c038}
+    anis: [namaz]
+    durum: taslak
+
+  - id: sabah-namazi
+    ad: {tr: Sabah namazı, en: Dawn prayer}
+    ust: namaz
+    kaynak: {ifade: "namaz", metin_id: sozler/5/c038}
+    anis: [namaz]
+    durum: taslak
+""", encoding="utf-8")
+        for degistir, beklenen in ((bilinmeyen, "sözlükte yok"), (anissiz, "anış"), (uc, "en fazla iki"),
+                                   (eksik, "K-067"), (iki_kat, "iki kattan fazla")):
+            with gecici_depo(degistir):
+                hatalar = dogrula.dogrula().hatalar
+            self.assertTrue(any(beklenen in h for h in hatalar), (beklenen, hatalar))
+        with gecici_depo():
+            self.assertEqual(dogrula.dogrula().hatalar, [])
 
     def test_risale_kopru(self):
         # K-065: Risale kartı köprü düzeninde: hakikat ve Esmâ ← temsiller → olgular; veçheler aynı üçlüyle
@@ -369,7 +412,7 @@ class VeritabaniTesti(unittest.TestCase):
             self.assertEqual(q("SELECT COUNT(*) FROM ayet WHERE korpus = 'tanzil-uthmani'"), [(6236,)])
             self.assertEqual(q("SELECT COUNT(*) FROM ayet WHERE besmele_ofset > 0"), [(112,)])
             kart_sayisi = len(dogrula.dogrula().kartlar)
-            self.assertEqual(q("SELECT COUNT(*) FROM dugum WHERE tur NOT IN ('kavram', 'olgu', 'esma')"), [(kart_sayisi,)])
+            self.assertEqual(q("SELECT COUNT(*) FROM dugum WHERE tur NOT IN ('kavram', 'olgu', 'esma', 'maksad')"), [(kart_sayisi,)])
             # K-053: her isim bir düğüm; bağlamda yazılan her isim esma_atif'e bir satır
             esma_sayisi = sum(len(v["esmalar"]) for _, v in ortak.esma_dosyalarini_yukle()[0])
             self.assertEqual(q("SELECT COUNT(*) FROM dugum WHERE tur = 'esma'"), [(esma_sayisi,)])

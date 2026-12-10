@@ -15,6 +15,9 @@ oz:
 
 kategori: iman_hakikati
 
+maksad:
+  - {maksadlar: [tevhid], ifade: "vâhidiyetteki Sikke-i Ehadiyet’i nazara veriyor", metin_id: sozler/1/makam-02/sir-02/c007}
+
 # Yeni yapı (K-065): kart köprünün kendisidir. Hakikat ve Esmâ (sol) ← temsiller (orta) → olgular (sağ);
 # Ondördüncü Lem'a'nın İkinci Makamı'ndaki altı sır veçhe olarak aynı üçlüyle. Bütün 'metin', 'cozum'
 # ve 'ifade'ler Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi). Eşlemeyi metnin

@@ -23,6 +23,7 @@ BAGLANTI_TURLERI = SEMA_DIZINI / "baglanti_turleri.yaml"
 KAVRAM_DIZINI = KOK / "kavramlar"
 OLGU_DIZINI = KOK / "olgular"         # olgu sözlüğü: manevi hakikat ile yasa arasında köprü (K-049)
 ESMA_DIZINI = KOK / "esmalar"         # Esmâ sözlüğü: olguların dayandığı isimler, temel katman (K-053)
+MAKSAD_DIZINI = KOK / "maksadlar"     # maksad sözlüğü: manevi çekirdekler (K-067)
 ADAY_KARARLARI = KOK / "adaylar" / "kararlar.yaml"
 CANLI_DIZINI = KOK / "gorseller" / "canli"   # yasa sayfalarının canlı görselleri (K-030)
 
@@ -164,6 +165,28 @@ def cevsen_babi(metin_id: str) -> int | None:
 def esma_dosyalarini_yukle() -> tuple[list[tuple[Path, object]], list[str]]:
     """esmalar/*.yaml dosyalarını (Esmâ sözlüğü, K-053) ham hâliyle döndürür."""
     return sozluk_dosyalarini_yukle(ESMA_DIZINI)
+
+
+def maksad_dosyalarini_yukle() -> tuple[list[tuple[Path, object]], list[str]]:
+    """maksadlar/*.yaml dosyalarını (manevi çekirdekler, K-067) ham hâliyle döndürür."""
+    return sozluk_dosyalarini_yukle(MAKSAD_DIZINI)
+
+
+_BUYUK = str.maketrans({"İ": "i", "I": "ı"})
+_SAPKA = str.maketrans({"â": "a", "à": "a", "î": "i", "ì": "i", "û": "u", "ù": "u", "ê": "e", "ô": "o",
+                        "\u2011": "-", "’": "'"})
+
+
+def sade_kucuk(metin: str) -> str:
+    """Karşılaştırma için: Türkçe küçük harf, şapka ve vurgu işaretleri atılmış (ş, ç, ğ, ı, ö, ü korunur)."""
+    return metin.translate(_BUYUK).lower().translate(_SAPKA)
+
+
+def anis_var_mi(ifade: str, anislar: list[str]) -> bool:
+    """İfadede, anış sözlerinden biriyle başlayan bir kelime var mı (K-067)."""
+    import re
+    s = sade_kucuk(ifade)
+    return any(re.search(r"(?:^|[^a-zçğıöşü])" + re.escape(sade_kucuk(a)), s) for a in anislar)
 
 
 def sozluk_dosyalarini_yukle(dizin: Path) -> tuple[list[tuple[Path, object]], list[str]]:

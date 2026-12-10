@@ -36,12 +36,12 @@ de kart olur. Bilim kanadı aynı toplamayı yasalar için yapar; iki düğüm b
 |---|---|---|---|---|---|---|
 | Birinci Söz (ve Ondördüncü Lem'a'nın İkinci Makamı) | `risale.besmele-sirlari` (onaylı) | Fâtiha 1 (onaylı), Rûm 22 | — (Rahmân sûreti hadisi: maddi dayanak yok, K-048) | `risale.dort-yuz-bin-taife` (Üçüncü Sır) | — | Bakara 60, Enbiyâ 69, Neml 29-30, Nahl 60, Şûrâ 11, Rûm 27 |
 | İkinci Söz | `risale.iman-nazarinda-dunya` (K-066: ölüm terhis, doğum askere alınma, sesler zikir; c042–c053) | — | — | `risale.zeval-terhistir` (c044) | — | Bakara 3 |
-| Üçüncü Söz | — (ibâdetin saâdeti; temsilin çözümü maddi olguya varmıyor, K-048, K-066) | — | — | — | kuyruklu yıldız (c045–c048) | Bakara 21 |
-| Dördüncü Söz | — (namaz; maddi dayanak yok, K-048, K-066) | — | — ("Namaz dinin direğidir"; K-048) | — | gece ile gündüz (yirmi dört saat, c028) | Nisâ 103 (Fihrist) |
+| Üçüncü Söz | `risale.ibadetin-ticareti` (K-067: iki asker ve iki yol; maksat adâlet ile ibâdet, haşir) | — | — | — | — (kuyruklu yıldız karta taşındı, K-067) | Bakara 21 |
+| Dördüncü Söz | `risale.namazin-kiymeti` (K-067: iki hizmetkâr ve yirmi dört altın; maksat adâlet ile ibâdet, haşir) | — | — ("Namaz dinin direğidir"; K-048) | — | — (yirmi dört saat karta taşındı, K-067) | Nisâ 103 (Fihrist) |
 | Beşinci Söz | `risale.iki-vazife` | — | — | — | — | Nahl 128 |
 | Altıncı Söz | `risale.emanetin-satisi` (K-066: Birinci ve Üçüncü Kâr veçhe) | — (Tevbe 111: maddi dayanak yok, K-048) | — | — | — (dört yer karta taşındı, K-066) | Tevbe 111 |
 | Yedinci Söz | `risale.iki-tilsim-iki-ilac` (K-066: zevâlin seyri, tevekkül, şükür veçhe) | — | — | `risale.zeval-terhistir` (c073) | — (dört yer karta taşındı, K-066) | Bakara 117, Bakara 156; Âl-i İmrân 114, Lokmân 33 (Fihrist) |
-| Sekizinci Söz | `risale.birden-her-sey` (bir şeyden her şey, her şeyden bir şey; c161–c163) | — (Bakara 255, Âl-i İmrân 19: maddi dayanak yok, K-048) | — ("Ene inde zanni abdî bî": maddi dayanak yok, K-048) | — | gece ile gündüzün ardışması, ses (havanın dalgalarında kelimelerin temessülü) | Bakara 255, Âl-i İmrân 19, Hûd 56 |
+| Sekizinci Söz | `risale.dunyanin-tilsimi` (K-067: iki kardeş, kuyu, ağaç, arslan, ejderha; c143–c173); `risale.birden-her-sey` (bir şeyden her şey, her şeyden bir şey; c161–c163) | — (Bakara 255, Âl-i İmrân 19: maddi dayanak yok, K-048) | — ("Ene inde zanni abdî bî": maddi dayanak yok, K-048) | — | ses (havanın dalgalarında kelimelerin temessülü; gece ile gündüz yeri K-067 ile karta taşındı) | Bakara 255, Âl-i İmrân 19, Hûd 56 |
 | Dokuzuncu Söz | `risale.kainat-saati` (gece-gündüz, yıl, insan ömrü ve dünyanın ömrü büyük saatin milleri; Dördüncü Nükte, Beşinci Nükte c028–c031) | Rûm 17-18 | — ("Sübhâne Rabbiye'l-azîm / a'lâ": maddi dayanak yok, K-048) | — | Güneş (ikindide batışa meyli), yıldızlar (misafirhanenin lambaları) | Fâtiha 5, Fâtiha 6, En'âm 76, Bakara 117, Bakara 32 |
 | Onuncu Söz (Sûretler, Mukaddime, On iki Hakikat, Hâtime; Zeyl ayrı) | `risale.kainat-nakkassiz-olmaz` (Mukaddime, Birinci İşâret); `risale.esma-ahireti-ister` (On iki Hakikat'in kapıları); `risale.bahar-hasri` (Dokuzuncu Hakikat); `risale.hafiziyet` (Yedinci Hakikat); `risale.zeval-terhistir` (Altıncı Hakikat, Yedinci Esâs) | Rûm 50 | — ("Levlâke", "Dünya âhiretin mezraasıdır": maddi dayanak yok, K-048) | `risale.birden-her-sey` (Mukaddime c050), `risale.kainattaki-mizan` (Üçüncü Hakikat c016), `risale.kudrete-nisbeten-musavat` (Hâtime c027–c033); Hâtime'deki kudret sırları kartlarda zaten vardı | güneşin ziyâsı (Mukaddime, İkinci İşâret), bitkilerin dikenleri (Altıncı Sûret hâşiyesi) | İsrâ 44, Bakara 117, Lokmân 13, Lokmân 28, Nahl 60, En'âm 149, Yâsîn 78-79, Hac 1-2, Nisâ 87, İnfitâr 13-14, Zilzâl 1-8, Kâria 1-11, Nahl 77 |
 
@@ -76,5 +76,13 @@ Söz'ün çözümleri maddi olguya varmıyor (hayat yolu, çanta ve silâh; çif
 kuyruklu yıldız ve yirmi dört saat kartsız yer oldu. Dördüncü Söz'deki "berk gibi" (c033) yalnız hız benzetmesi
 olduğu için olgu yapılmadı. Yeni olgular: canlıların ölümü (Cevşen: "yâ men halaka'l-mevte ve'l-hayâh", Hâlık),
 kuyruklu yıldız; annelerin şefkati insan annelerini de kapsayacak biçimde genişletildi.
+
+Not (K-067, Birinci–Onuncu Söz pilotu): kart ölçütü özlü hakikat ve temsildir; olgu kartın şartı değil, bilime
+köprüsüdür. Her Söz'ün özlü hakikati kartta: Üçüncü, Dördüncü ve Sekizinci Söz'ün kartları açıldı; Dokuzuncu
+Söz'ün özlü hakikati (beş vaktin her biri bir inkılâb başı) zaten `risale.kainat-saati` kartında. Her Risale kartı
+metnin andığı maksada bağlandı (maksadlar/maksadlar.yaml): tevhid 6, haşir 16, adâlet ile ibâdet 9 atıf; nübüvvet
+henüz hiçbir kartta yok. İkinci Söz dört maksadın anış sözlerinden hiçbirini anmıyor ("îmân" bir maksat değil):
+`maksad_notu`. Maksat bağlamdan okundu; hakikatin cümlesinde ya da paragrafında yoksa bölümden (Altıncı Söz Beşinci
+Kâr, Yirmidokuzuncu Söz'ün Üçüncü Esâs netice paragrafı, Otuzikinci Söz Zeyli, Onbeşinci Şuâ İkinci Kudsî Kelime).
 
 Sıradaki: Onuncu Söz'ün Zeyli (Birinci–Beşinci Parça), sonra Onbirinci Söz.

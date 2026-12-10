@@ -96,6 +96,8 @@ Her şeyin değişmeyen bir kimliği vardır; bağlantılar ve kararlar bu kimli
 | `temsil` | Risale temsilleri (K-065): kart, veçhe, kimlik, ad, tür (beseri, fiziksel), temsilin metni ve çözümü cümle kimlikleriyle |
 | `temsil_esleme` | Metnin kurduğu eşleme: temsildeki unsur → hakikatteki karşılığı (tezde analoji kenarları) |
 | `temsil_olgu` | Temsilin dayandığı ya da çözümünün vardığı olgular |
+| `maksad_atif` | Kartın dayandığı manevi çekirdek (K-067): maksat (`maksad.<kimlik>` düğümü), kart, metnin maksadı andığı birebir ifade, cümle kimliği |
+| `maksad_ust` | Maksad sözlüğünün ikinci katı: düğüm ve bağlı olduğu maksat (K-067; şimdilik boş) |
 | `dugum_ayet` | Kartın andığı ayetler (ayet kartının kapsadığı, Risale ve hadis kartlarının atıfları) |
 | `kenar`, `baglanti_turu` | İncelenmiş bağlantılar ve türleri |
 | `aday`, `yontem_basarisi` | Keşif adayları ve yöntem başına isabet |

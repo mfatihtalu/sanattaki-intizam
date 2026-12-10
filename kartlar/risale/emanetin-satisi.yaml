@@ -15,6 +15,9 @@ oz:
 
 kategori: iman_hakikati
 
+maksad:
+  - {maksadlar: [adalet-ibadet], ifade: "Bütün o a'zâ ve âletlerin ibâdeti ve tesbihâtı", metin_id: sozler/6/kar-05/c001}
+
 # Köprü düzeni (K-065): Hakikat ve Esmâ ← temsiller → olgular. Bütün 'metin', 'cozum' ve 'ifade'ler
 # Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi); eşlemeleri metnin kendisi kuruyor.
 # Kart K-066 okumasıyla açıldı: temsilin makine ve âletlerini metin göz ve dil gibi duygulara, muharebe
