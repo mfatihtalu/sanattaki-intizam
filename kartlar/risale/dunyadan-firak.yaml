@@ -1,0 +1,177 @@
+id: risale.dunyadan-firak
+tur: risale
+
+ad:
+  tr: Dünyadan ayrılığı rahmet kolaylaştırır
+  en: Mercy eases the parting from this world
+
+oz:
+  tr: >-
+    Dünyaya meftun insana rahmet eseri olarak dünyadan usanç ve âlem-i bekâya iştiyak verilir; ihtiyarlık, dostların
+    gidişi ve dünyanın mâhiyetini bilmek ayrılığı hafifletir, fânî her şeyde bâkîye giden yol bulunur.
+  en: >-
+    As a work of mercy, man who is infatuated with the world is given a weariness of it and a longing for the abode of
+    permanence; old age, the departure of friends and knowing the world's true nature lighten the parting, and in every
+    transient thing there is a way to the Permanent.
+
+kategori: iman_hakikati
+
+maksad:
+  - {maksadlar: [hasir], ifade: "Dünya ise, bütün şa'şaasıyla Âhiret’e nisbeten bir zindân hükmündedir.", metin_id: sozler/17/makam-01/c022}
+  - {maksadlar: [tevhid], ifade: "vahdâniyete şehâdet eder", metin_id: sozler/17/zeyl/ibrahim-aleyhisselamin-kainatin-zeval-ve/c089}
+
+# Köprü düzeni (K-065, K-070): Onyedinci Söz'ün Birinci Makamı kart; beş vecihten olgusu ya da temsili olanlar ve
+# Zeyl'deki İbrahim Aleyhisselâm'ın Na'yi (En'âm 76'nın tefsiri) veçhe. Zeyl'in Fârisî Münâcâtı ayrı kartta
+# (risale.cuz-i-ihtiyari-ve-tevekkul). Bütün 'metin', 'cozum' ve 'ifade'ler Risale-i Nur eklentisinden birebir
+# (e-Risale; cite ile denetlendi).
+hakikat:
+  metin: >-
+    insan, dünyaya pek çok meftûn ve mübtelâ olduğu hâlde, dünyadan nefret ve âlem‑i bekàya geçmek için eser-i rahmet
+    olarak iştiyak-engîz bir hâlet verir.
+  metin_id: sozler/17/makam-01/c013
+  esma: [{isimler: [sani, kerim, fatir, rahim], ifade: "Sâni'‑i Kerîm, Fâtır-ı Rahîm", metin_id: sozler/17/makam-01/c008}]
+
+temsiller:
+  - id: sehid-nefer-ve-kurban
+    ad: Şehid nefer ve kurban koyun
+    tur: beseri
+    metin: >-
+      nasıl vazife uğrunda, mücâhede işinde telef olan bir nefere şehâdet rütbesini veriyor ve kurban olarak kesilen bir
+      koyuna, âhirette cismânî bir vücûd‑u bâkî vererek, Sırat üstünde, sâhibine Burâk gibi bir bineklik mertebesini
+      vermekle mükâfâtlandırıyor…
+    metin_id: sozler/17/makam-01/c009
+    cozum: >-
+      Öyle de, sâir zîrûh ve hayvanatın dahi, kendilerine mahsûs vazife‑i fıtriye-i Rabbâniye’lerinde ve evâmir-i
+      Sübhâniye’nin itâatlerinde telef olan ve şiddetli meşakkat çeken zîrûhların, onlara göre bir çeşit mükâfât-ı
+      rûhâniye ve onların isti'dâdlarına göre bir nev'i ücret-i maneviye, o tükenmez hazine-i rahmetinden baîd değil ki,
+      bulunmasın.
+    cozum_id: sozler/17/makam-01/c010
+    esleme:
+      - {temsilde: "vazife uğrunda, mücâhede işinde telef olan bir nefer", hakikatte: "vazife‑i fıtriye-i Rabbâniye’lerinde ve evâmir-i Sübhâniye’nin itâatlerinde telef olan ve şiddetli meşakkat çeken zîrûhlar", metin_id: sozler/17/makam-01/c010}
+      - {temsilde: "şehâdet rütbesi", hakikatte: "bir çeşit mükâfât-ı rûhâniye", metin_id: sozler/17/makam-01/c010}
+    esma: [{isimler: [rahman], ifade: "O Rahmân’ın nihâyetsiz rahmetinden", metin_id: sozler/17/makam-01/c009}]
+    olgular: [olum]
+
+olgular:
+  - {olgu: olum, metin_id: sozler/17/makam-01/c010, ozellik: "Hayvanlar fıtrî vazifelerinde ve emirlere itaatte telef olur, şiddetli meşakkat çeker; rahmetten onlara göre bir mükâfat uzak değildir.", rol: dayanak}
+  - {olgu: baharda-canlanma, metin_id: sozler/17/makam-01/c002..c003, ozellik: "Bahar ve yazda yeryüzü küçük masnûların tâifelerine birbiri arkasında şaşaalı bayramlar ve resm-i geçitler olur.", rol: ornek}
+
+vecheler:
+  - id: ihtiyarlik
+    ad: İhtiyarlık zevâlin damgasını gösterir
+    hakikat:
+      metin: >-
+        İhtiyarlık mevsimiyle; dünyevî, güzel ve câzibedâr şeyler üstünde fenâ ve zevâlin damgasını ve acı mânâsını
+        göstererek, o insanı dünyadan ürkütüp, o fânîye bedel, bir bâkî matlûbu arattırıyor.
+      metin_id: sozler/17/makam-01/c017
+      esma: [{isimler: [sani, kerim, fatir, rahim], ifade: "Sâni'‑i Kerîm, Fâtır-ı Rahîm", metin_id: sozler/17/makam-01/c008}]
+    olgular:
+      - {olgu: yaslanma, metin_id: sozler/17/makam-01/c017, ozellik: "İhtiyarlık güzel ve câzibedar dünyevî şeyler üstünde fenâ ve zevâlin damgasını gösterir; insanı dünyadan ürkütüp bâkî bir matlûb arattırır.", rol: dayanak}
+
+  - id: ahbabin-gocu
+    ad: Dostların gittiği yere iştiyak
+    hakikat:
+      metin: >-
+        İnsanın alâka peydâ ettiği bütün ahbablardan yüzde doksan dokuzu, dünyadan gidip diğer bir âleme yerleştikleri
+        için, o ciddi muhabbet sâikasıyla, o ahbabın gittiği yere bir iştiyak ihsân edip, mevt ve eceli mesrûrâne
+        karşılattırıyor.
+      metin_id: sozler/17/makam-01/c018
+      esma: [{isimler: [sani, kerim, fatir, rahim], ifade: "Sâni'‑i Kerîm, Fâtır-ı Rahîm", metin_id: sozler/17/makam-01/c008}]
+    olgular:
+      - {olgu: olum, metin_id: sozler/17/makam-01/c018, ozellik: "Sevilen dostların yüzde doksan dokuzu dünyadan gidip başka bir âleme yerleşir; onların gittiği yere bir iştiyak doğar.", rol: dayanak}
+
+  - id: dunyanin-mahiyeti
+    ad: Dünyanın mâhiyeti, ona alâkanın mânâsızlığı
+    hakikat:
+      metin: >-
+        Kur'ân’ı dinleyen insana, Kur'ân’daki ilm‑i hakikati ve nur-u hakikatle dünyanın mâhiyetini bildirmekliği ile
+        dünyaya aşk ve alâka pek mânâsız olduğunu anlatmaktır.
+      metin_id: sozler/17/makam-01/c024
+      esma: [{isimler: [cemil, baki], ifade: "Cemîl-i Bâkî’ye", metin_id: sozler/17/makam-01/c037}]
+    temsiller:
+      - id: ayineler-mecmuasi
+        ad: Gelip geçen âyineler mecmuası
+        tur: fiziksel
+        metin: Hem birbiri arkasında dâim gelen geçen âyineler mecmuasıdır.
+        metin_id: sozler/17/makam-01/c031
+        cozum: >-
+          Öyle ise, onlarda tecellî edeni bil, envârını gör ve onlarda tezâhür eden esmânın tecelliyâtını anla ve
+          müsemmâlarını sev ve zevâle ve kırılmaya mahkûm olan o cam parçalarından alâkanı kes!‥
+        cozum_id: sozler/17/makam-01/c032
+        esleme:
+          - {temsilde: "âyinelerde tecellî eden", hakikatte: "onlarda tezâhür eden esmâ", metin_id: sozler/17/makam-01/c032}
+        olgular: [goruntunun-yenilenmesi]
+      - id: misafirhane
+        ad: Misâfirhâne
+        tur: beseri
+        metin: Hem bir misâfirhânedir.
+        metin_id: sozler/17/makam-01/c039
+        cozum: >-
+          Öyle ise, onu yapan Mihmandâr‑ı Kerîm’in izni dâiresinde ye, iç, şükret. Kanunu dâiresinde işle, hareket et.
+        cozum_id: sozler/17/makam-01/c040..c041
+        esma: [{isimler: [kerim], ifade: "Mihmandâr‑ı Kerîm’in", metin_id: sozler/17/makam-01/c040}]
+        olgular: []
+    olgular:
+      - {olgu: goruntunun-yenilenmesi, metin_id: sozler/17/makam-01/c031..c032, ozellik: "Dünya birbiri arkasında daima gelip geçen âyineler mecmuasıdır; onlarda tecelli eden bilinir, kırılmaya mahkûm cam parçalarından alaka kesilir.", rol: ornek}
+
+  - id: fanide-baki-iki-yol
+    ad: Her fânîde bâkîye giden iki yol
+    hakikat:
+      metin: >-
+        Çendan dünya ve mevcûdât fânîdir; fakat, her fânî şeyde, bâkîye îsâl eden iki yol bulabilirsin ve can ve cânân
+        olan Mahbûb‑u Lâyezâl’in tecellî-i Cemâl’inden iki lem'ayı, iki sırrı görebilirsin.
+      metin_id: sozler/17/zeyl/ibrahim-aleyhisselamin-kainatin-zeval-ve/c054
+      esma: [{isimler: [cemil], ifade: "tecellî-i Cemâl’inden", metin_id: sozler/17/zeyl/ibrahim-aleyhisselamin-kainatin-zeval-ve/c054}]
+    temsiller:
+      - id: lafz-i-mucessem
+        ad: Masnûât, çok mânâlı mücessem lafızlar
+        tur: beseri
+        metin: >-
+          Evet, masnûâtta hiçbir eser yok ki, çok mânâlı bir lafz‑ı mücessem olmasın, Sâni'-i Zülcelâl’in çok esmâsını
+          okutturmasın.
+        metin_id: sozler/17/zeyl/ibrahim-aleyhisselamin-kainatin-zeval-ve/c063
+        cozum: >-
+          Mâdem şu masnûât elfâzdır, kelimât-ı kudrettir; mânâlarını oku, kalbine koy. Mânâsız kalan elfâzı, bilâ-pervâ
+          zevâlin havasına at.
+        cozum_id: sozler/17/zeyl/ibrahim-aleyhisselamin-kainatin-zeval-ve/c064..c065
+        esleme:
+          - {temsilde: "nakıştan mânâya geçmek", hakikatte: "esmâ yoluyla müsemmâyı bulmak", metin_id: sozler/17/zeyl/ibrahim-aleyhisselamin-kainatin-zeval-ve/c060}
+        esma: [{isimler: [sani, celil], ifade: "Sâni'-i Zülcelâl’in", metin_id: sozler/17/zeyl/ibrahim-aleyhisselamin-kainatin-zeval-ve/c063}]
+        olgular: []
+    olgular:
+      - {olgu: degisip-gecme, metin_id: sozler/17/zeyl/ibrahim-aleyhisselamin-kainatin-zeval-ve/c013..c015, ozellik: "Batmakla gâib olan güzel değildir; zevâle mahkûm olan hakikî güzel olamaz, ebedî aşk için yaratılan kalple sevilmez.", rol: dayanak}
+
+yer:
+  eser: Sözler
+  bolum: Onyedinci Söz › Birinci Makam
+  metin_id: sozler/17/makam-01/c013
+
+yerler:
+  - {bolum: "Onyedinci Söz › İkinci Makam › Siyah Dutun Bir Meyvesi", metin_id: sozler/17/makam-02/siyah-dutun-bir-meyvesi/c017..c022}
+  - {bolum: "Onyedinci Söz › Zeyl › Esmâ-i Hüsnâ ile Bir Münâcât", metin_id: sozler/17/zeyl/esma-i-husna-ile-bir-munacat/c021}
+
+kuran_atiflari:
+  - {sure: 18, ayet: '7-8', metin_id: sozler/17/c002}
+  - {sure: 6, ayet: '32', metin_id: sozler/17/c002}
+  - {sure: 6, ayet: '76', metin_id: sozler/17/zeyl/ibrahim-aleyhisselamin-kainatin-zeval-ve/c002}
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+dogrulama_notlari:
+  - >-
+    Bölüm başına kart (K-070): Birinci Makam'ın saydığı beş vecihten ihtiyarlık ve dostların gidişi olgusuyla,
+    dünyanın mâhiyeti temsilleriyle veçhe; olgusu ve temsili olmayan Üçüncü (acz ve zaaf) ve Dördüncü (mevt tebdil-i
+    mekândır, c020–c023) vecih kartta ayrı yer almadı. Dünyanın mâhiyetindeki altı vasıftan (kitap, mezraa, âyineler,
+    ticâretgâh, seyrangâh, misâfirhâne) ikisi temsil olarak alındı; danışman gözden geçirsin.
+  - >-
+    İbrahim Aleyhisselâm'ın Na'yi En'âm 76'yı tefsir eder (c011); Na'yin hakikati Birinci Makam'la aynı kökte
+    olduğu için ayrı kart değil, veçhe oldu. İkinci Makam'daki Siyah Dut parçası (ölüme dost bakmak) ve Esmâ
+    Münâcâtı'nın sonu (fânî olanı istemem) yerlerde. Bırak Bîçâre Feryâdı tevekkül kartında, ticâret beyti
+    `risale.emanetin-satisi` yerlerinde; İkinci Levha `risale.iman-nazarinda-dunya`, Yıldıznâme
+    `risale.goklerin-sukuneti` yerlerinde; Barla Yaylası rüzgâr olgusunun kartsız yeri.
+  - >-
+    c005'teki "وَسِعَتْ رَحْمَت۪ي كُلَّ شَيْءٍ" A'râf 156'nın sözüne benziyor ama eklenti onu ayet olarak işaretlemiyor;
+    atıfa yazılmadı.

@@ -91,7 +91,8 @@ yer:
   bolum: İkinci Söz
   metin_id: sozler/2/c042..c043
 
-yerler: []
+yerler:
+  - {bolum: "Onyedinci Söz › Zeyl › İki Levha › İkinci Levha", metin_id: sozler/17/zeyl/kalbime-bu-iki-levha-hutur/levha-02/c001..c008}
 
 kuran_atiflari:
   - {sure: 2, ayet: '3', metin_id: sozler/2/c002}

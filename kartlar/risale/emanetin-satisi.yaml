@@ -91,7 +91,9 @@ yer:
   bolum: Altıncı Söz
   metin_id: sozler/6/c054
 
-yerler: []
+yerler:
+  - {bolum: "Onyedinci Söz › İkinci Makam › Bırak Bîçâre Feryâdı", metin_id: sozler/17/makam-02/birak-bicare-feryadi/c013..c014}
+  - {bolum: "Onyedinci Söz › Zeyl › Kalbe Fârisî Olarak Tahattur Eden Bir Münâcât", metin_id: sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c110..c114}
 
 kuran_atiflari:
   - {sure: 9, ayet: '111', metin_id: sozler/6/c049}

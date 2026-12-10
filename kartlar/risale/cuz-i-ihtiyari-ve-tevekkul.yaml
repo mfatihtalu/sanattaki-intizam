@@ -1,0 +1,90 @@
+id: risale.cuz-i-ihtiyari-ve-tevekkul
+tur: risale
+
+ad:
+  tr: Cüz'-i ihtiyarî ve tevekkül
+  en: Partial will and reliance on God
+
+oz:
+  tr: >-
+    Altı cihetten dehşet gelen, ihtiyacı dünya kadar olan insanın elindeki cüz'-i ihtiyarî âciz ve kısadır; çare onu da
+    İlâhî iradeye bırakıp Hakk'ın havl ve kuvvetine dayanarak tevekküle yapışmaktır.
+  en: >-
+    Man, whom dread assails from six directions and whose needs are as wide as the world, holds only a weak and short
+    partial will; the remedy is to leave even that to the Divine will and hold fast to reliance on God's power and
+    strength.
+
+kategori: iman_hakikati
+
+maksad_notu: maksat bağlamda anılmıyor
+
+# Köprü düzeni (K-065, K-070): Onyedinci Söz'ün Zeyli'ndeki Fârisî Münâcât; kendi temsilleriyle yeni bir hakikat
+# olduğu için ayrı kart. Bütün 'metin', 'cozum' ve 'ifade'ler Risale-i Nur eklentisinden birebir (e-Risale; cite ile
+# denetlendi).
+hakikat:
+  metin: >-
+    O çare ise şudur ki: O cüz'‑i ihtiyarîden dahi vazgeçip, irâde-i İlâhiye’ye işini bırakıp, kendi havl ve
+    kuvvetinden teberrî edip, Cenâb-ı Hakk’ın havl ve kuvvetine ilticâ ederek, hakikat-i tevekküle yapışmaktır.
+  metin_id: sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c072
+  esma:
+    - {isimler: [allah], ifade: "irâde-i İlâhiye’ye", metin_id: sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c072}
+    - {isimler: [hak], ifade: "Cenâb-ı Hakk’ın havl ve kuvvetine", metin_id: sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c072}
+
+temsiller:
+  - id: asker-ve-devlet
+    ad: Cüz'î kuvvetini devlet hesabına kullanan asker
+    tur: beseri
+    metin: >-
+      Bir askerin cüz'î kuvvetini, devlet hesabına isti'mâl ettiği vakit, binler kuvvetinden fazla işler görmesi gibi…
+    metin_id: sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c040/h1/c002
+    cozum: Îmân; o cüz'‑i ihtiyarîyi, Allah nâmına isti'mâl ettirip herşeye karşı kâfî getirir.
+    cozum_id: sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c040/h1/c001
+    esleme:
+      - {temsilde: "askerin cüz'î kuvveti", hakikatte: "cüz'‑i ihtiyarî", metin_id: sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c040/h1/c001}
+      - {temsilde: "devlet hesabına", hakikatte: "Allah nâmına", metin_id: sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c040/h1/c001}
+    esma: [{isimler: [allah], ifade: "Allah nâmına", metin_id: sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c040/h1/c001}]
+    olgular: []
+  - id: yildiz-bocegi-ve-bal-arisi
+    ad: Kendi ışığına güvenen yıldız böceği, güneşi bulan bal arısı
+    tur: fiziksel
+    metin: >-
+      Nasıl ki yıldız böceği, kendi ışıkçığına i'timâd eder, gecenin hadsiz zulümâtında kalır. Bal arısı kendine
+      güvenmediği için gündüzün güneşini bulur. Bütün dostları olan çiçekleri, güneşin ziyâsıyla yaldızlanmış müşâhede
+      eder.
+    metin_id: sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c095..c097
+    cozum: >-
+      Öyle de: Kendine, vücûduna ve enâniyetine dayansan, yıldız böceği gibi olursun. Eğer sen fânî vücûdunu, o vücûdu
+      sana veren Hàlık’ın yolunda fedâ etsen bal arısı gibi olursun. Hadsiz bir nur‑u vücûd bulursun.
+    cozum_id: sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c098..c100
+    esleme:
+      - {temsilde: "yıldız böceğinin kendi ışıkçığı", hakikatte: "vücûdu ve enâniyeti", metin_id: sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c098}
+      - {temsilde: "gündüzün güneşi", hakikatte: "hadsiz bir nur‑u vücûd", metin_id: sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c100}
+    esma: [{isimler: [halik], ifade: "Hàlık’ın yolunda", metin_id: sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c099}]
+    olgular: [isik-kaynagi, gunes]
+
+olgular:
+  - {olgu: degisip-gecme, metin_id: sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c088..c091, ozellik: "Kendini ebedî zanneden insan zevâle mahkûmdur, süratle gider; insanın hânesi olan dünya adem karanlığına düşer.", rol: dayanak}
+  - {olgu: isik-kaynagi, metin_id: sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c095, ozellik: "Yıldız böceği kendi ışıkçığına güvenir, gecenin hadsiz karanlığında kalır.", rol: ornek}
+  - {olgu: gunes, metin_id: sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c096..c097, ozellik: "Bal arısı gündüzün güneşini bulur; dostları olan çiçekleri güneşin ziyasıyla yaldızlanmış görür.", rol: ornek}
+
+yer:
+  eser: Sözler
+  bolum: Onyedinci Söz › Zeyl › Kalbe Fârisî Olarak Tahattur Eden Bir Münâcât
+  metin_id: sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c072
+
+yerler:
+  - {bolum: "Onyedinci Söz › İkinci Makam › Bırak Bîçâre Feryâdı", metin_id: sozler/17/makam-02/birak-bicare-feryadi/c001..c008}
+
+kuran_atiflari: []
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+dogrulama_notlari:
+  - >-
+    Münâcât'ın altı cihet taraması (geçmiş: pederin kabri; gelecek: kendi kabri; bugün: tabut; ömür ağacının meyvesi:
+    cenaze; ayak altı: kemiklerin toprağı; arka: fânî dünya; ön: kabir kapısı) ve her birine îmânın hâşiyedeki cevabı
+    kartta ayrı yer almadı. Olgu dayanak: "Mâdem hakikat böyledir" (c093) hükmü insanın ve dünyanın zevâlinden
+    (c088–c091) çıkarıyor. Hàlık-ı Kerîm'in mülkünü satın alması (c110–c114) `risale.emanetin-satisi` yerlerinde.

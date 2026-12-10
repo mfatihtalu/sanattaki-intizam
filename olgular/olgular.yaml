@@ -177,6 +177,8 @@ olgular:
     tanim: Havanın yer değiştirerek esmesi ve yük taşıması.
     alan: [yer_uzay, mekanik]
     durum: taslak
+    yerler:
+      - {bolum: "Sözler › Onyedinci Söz › Zeyl › Barla Yaylası", metin_id: sozler/17/zeyl/barla-yaylasi-cam-katran-ardic/c062..c065, ozellik: "Rüzgâr dağ başındaki ağaçları sallar; binlerce yaprak havanın dokunmasıyla dil olup Hû zikrini tekrar eder, hayatlarıyla Sâni'lerini ilan eder.", esma: [{isimler: [hay, kayyum], ifade: "Hayy‑ı Kayyûm", metin_id: sozler/17/zeyl/barla-yaylasi-cam-katran-ardic/c065}]}
     cevsen:
       - {isimler: [mursil], bab: 66, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c152, ifade: "يَا مَنْ يُرْسِلُ الرِّيَاحَ بُشْرًا بَيْنَ يَدَىْ رَحْمَتِه۪"}
 
