@@ -1,0 +1,389 @@
+id: risale.tevhid-i-hakiki
+tur: risale
+
+ad:
+  tr: Tevhid-i hakîkî
+  en: True affirmation of divine unity
+
+oz:
+  tr: >-
+    Tevhid-i hakîkî, her şey üstünde sikke-i kudreti ve hâtem-i Rubûbiyeti görüp her şeyin O'nun dest-i kudretinden
+    çıktığına ve O'nun hiçbir ortağı olmadığına şühûda yakın bir yakînle îmândır.
+  en: >-
+    True affirmation of unity is to see on everything the stamp of His power and the seal of His Lordship, and to believe
+    with a certainty close to witnessing that all comes from His hand and that He has no partner.
+
+kategori: iman_hakikati
+
+maksad:
+  - {maksadlar: [tevhid], ifade: "Tevhid‑i hakîkidir", metin_id: sozler/22/makam-02/lema-01/c010}
+
+# Köprü düzeni (K-065, K-070): Yirmiikinci Söz tek kart. Birinci Makam'ın hikâye-i temsîliyesi (iki adam ve saray
+# gibi âlem; on iki bürhân) kartın temsili, eşlemeleri metnin kendi hâşiyelerinden. İkinci Makam'ın kendi temsili ya
+# da olgusu olan lem'aları veçhe; öteki lem'alar başka kartların yerlerinde: İkinci `risale.birden-her-sey`,
+# Dördüncü ve Beşinci `risale.kainat-nakkassiz-olmaz`, Altıncı `risale.dort-yuz-bin-taife` ve `risale.bahar-hasri`,
+# Onbirinci ve Onikinci `risale.risalet-i-ahmediye`. Bütün 'metin', 'cozum' ve 'ifade'ler Risale-i Nur eklentisinden
+# birebir (e-Risale; cite ile denetlendi).
+hakikat:
+  metin: >-
+    İkincisi: Tevhid‑i hakîkidir ki; herşey üstünde sikke-i kudretini ve hâtem-i Rubûbiyet’ini ve nakş-ı kalemini
+    görmekle doğrudan doğruya herşeyden O’nun nuruna karşı bir pencere açıp O’nun birliğine ve herşey O’nun dest-i
+    kudretinden çıktığına ve Ulûhiyet’inde ve Rubûbiyet’inde ve mülkünde hiçbir vecihle, hiçbir şerîki ve muîni
+    olmadığına, şühûda yakın bir yakìn ile tasdik edip îmân getirmektir ve bir nev'i huzur-u dâimî elde etmektir.
+  metin_id: sozler/22/makam-02/lema-01/c010
+  esma: [{isimler: [rabb], ifade: "hâtem-i Rubûbiyet’ini", metin_id: sozler/22/makam-02/lema-01/c010}]
+
+temsiller:
+  - id: carsidaki-mallar
+    ad: Çarşıya gelen malların sâhibini iki türlü bilmek
+    tur: beseri
+    metin: >-
+      Meselâ, nasıl ki bir çarşıya ve bir şehre büyük bir zâtın mütenevvi' malları gelse, iki çeşitle onun malı olduğu
+      bilinir. Biri; icmâlî, âmiyânedir ki: “Bu kadar azîm mal, ondan başka kimsenin haddi değil ki, sâhib olabilsin.”
+      Fakat böyle âmî bir adamın nezâretinde çok hırsızlık olabilir. Parçalarına çok adamlar sâhib çıkabilir. İkinci
+      çeşit odur ki; her denk üzerinde yazıyı okur, herbir top üstünde tuğrâyı tanır, herbir ilân üstünde mührünü bilir
+      bir sûrette “Herşey o zâtındır.” der. İşte şu hâlde herbir şey o zâtı ma'nen gösterir.
+    metin_id: sozler/22/makam-02/lema-01/c002..c007
+    cozum: >-
+      Aynen öyle de; tevhid dahi iki çeşittir. Biri: Tevhid‑i âmî ve zâhirîdir ki; “Cenâb-ı Hak birdir, şerîki, nazîri
+      yoktur, bu kâinât O’nundur.”
+    cozum_id: sozler/22/makam-02/lema-01/c008..c009
+    esleme:
+      - {temsilde: "icmâlî, âmiyânedir", hakikatte: "Tevhid‑i âmî ve zâhirîdir", metin_id: sozler/22/makam-02/lema-01/c009}
+      - {temsilde: "her denk üzerinde yazıyı okur, herbir top üstünde tuğrâyı tanır, herbir ilân üstünde mührünü bilir", hakikatte: "herşey üstünde sikke-i kudretini ve hâtem-i Rubûbiyet’ini ve nakş-ı kalemini görmekle", metin_id: sozler/22/makam-02/lema-01/c010}
+    olgular: []
+  - id: saray-alem
+    ad: Saray gibi acîb bir âleme götürülen iki adam
+    tur: beseri
+    metin: >-
+      Bir zaman iki adam, bir havuzda yıkandılar. Fevkalâde bir te'sir altında kendilerinden geçtiler. Gözlerini
+      açtıkları vakit gördüler ki: Acîb bir âleme götürülmüşler. Öyle bir âlem ki; kemâl‑i intizamından bir memleket
+      hükmünde, belki bir şehir hükmünde, belki bir saray hükmündedir. Kemâl-i hayretlerinden etraflarına baktılar,
+      gördüler ki: Bir cihette bakılsa azîm bir âlem görünüyor. Bir cihette bakılsa muntazam bir memleket… Bir cihette
+      bakılsa mükemmel bir şehir… Diğer bir cihette bakılsa, gayet muhteşem bir âlemi içine almış bir saraydır.
+    metin_id: sozler/22/makam-01/c004..c011
+    cozum: >-
+      Tevhidin hakikat‑i uzmâsına ve “Âmentü Billâh” îmânına işâret eden hikâye‑i temsîliye tamam oldu.
+    cozum_id: sozler/22/makam-01/burhan-12/c018
+    esleme:
+      - {temsilde: "bir çekirdek küçüklüğünde bir şey, binler batman yükü kaldırıyor", hakikatte: "Ağaçları, başlarında taşıyan çekirdeklere", metin_id: sozler/22/makam-01/burhan-01/c003/h1/c001}
+      - {temsilde: "müteharrik antika san'atlarına", hakikatte: "Hayvanlara ve insanlara", metin_id: sozler/22/makam-01/burhan-03/c001/h1/c001}
+      - {temsilde: "bu makineye", hakikatte: "meyvedâr ağaçlara", metin_id: sozler/22/makam-01/burhan-04/c007/h1/c001}
+      - {temsilde: "o azîm elektrik lambası", hakikatte: "Güneş’e", metin_id: sozler/22/makam-01/burhan-07/c012/h1/c001}
+      - {temsilde: "iki tulumbacık", hakikatte: "vâlidelerin memelerine", metin_id: sozler/22/makam-01/burhan-07/c014/h1/c001}
+      - {temsilde: "On beş gündür", hakikatte: "sinn‑i teklif olan on beş seneye", metin_id: sozler/22/makam-01/burhan-10/c002/h1/c001}
+      - {temsilde: "bir gemiye", hakikatte: "tarihe", metin_id: sozler/22/makam-01/burhan-11/c003/h1/c001}
+      - {temsilde: "bir cezîre", hakikatte: "Asr‑ı Saâdet’e", metin_id: sozler/22/makam-01/burhan-11/c003/h1/c001}
+      - {temsilde: "binden ziyâde nişanları", hakikatte: "Mu'cizât-ı Ahmediye’dir", metin_id: sozler/22/makam-01/burhan-11/c015/h1/c001}
+      - {temsilde: "mühim lamba", hakikatte: "Kamer’dir", metin_id: sozler/22/makam-01/burhan-11/c029/h1/c001}
+      - {temsilde: "şu nurânî fermâna", hakikatte: "Kur'ân’a", metin_id: sozler/22/makam-01/burhan-12/c004/h1/c001}
+    olgular: [tohumun-agaci-tasimasi, agacin-meyveye-yonelmesi]
+
+olgular:
+  - olgu: tohumun-agaci-tasimasi
+    metin_id: sozler/22/makam-01/burhan-01/c003..c006
+    ozellik: >-
+      Bir dirhem kuvveti olmayan çekirdek başında koca ağacı taşır; şuursuz olduğu hâlde hikmetli işler görür, demek
+      onu gizli bir kudret işletir.
+    rol: dayanak
+  - olgu: agacin-meyveye-yonelmesi
+    metin_id: sozler/22/makam-01/burhan-04/c007/h1/c001..c003
+    ozellik: >-
+      Meyvedâr ağaç incecik dallarında yüzlerce tezgâh taşır gibi yaprak, çiçek ve meyveleri dokur, pişirir; çam ve
+      katran kuru bir taşta tezgâhını kurar.
+    rol: dayanak
+
+vecheler:
+  - id: esbab-perdedir
+    ad: Esbâb perdedir
+    hakikat:
+      metin: Esbâb, bir perdedir. Çünkü, izzet ve azamet öyle ister. Fakat iş gören, kudret-i Samedâniye’dir.
+      metin_id: sozler/22/makam-02/lema-01/c013..c015
+      esma: [{isimler: [samed], ifade: "kudret-i Samedâniye’dir", metin_id: sozler/22/makam-02/lema-01/c015}]
+    temsiller:
+      - id: ayinenin-iki-yuzu
+        ad: Âyinenin mülevven ve parlak iki yüzü
+        tur: fiziksel
+        metin: >-
+          Zîra âyinenin iki vechi gibi, herşeyin bir “mülk” ciheti var ki; âyinenin mülevven yüzüne benzer, muhtelif
+          renklere ve hâlâta medâr olabilir. Biri “melekût”dur ki; âyinenin parlak yüzüne benzer.
+        metin_id: sozler/22/makam-02/lema-01/c023..c024
+        cozum: >-
+          Mülk ve zâhir vechinde, kudret‑i Samedâniye’nin izzetine ve kemâline münâfî hâlât vardır. Esbâb, o hâlâta hem
+          merci', hem medâr olmak için vaz'edilmişler. Fakat melekûtiyet ve hakikat cânibinde, herşey şeffâftır,
+          güzeldir.
+        cozum_id: sozler/22/makam-02/lema-01/c025..c027
+        esleme:
+          - {temsilde: "âyinenin mülevven yüzüne", hakikatte: "herşeyin bir “mülk” ciheti", metin_id: sozler/22/makam-02/lema-01/c023}
+          - {temsilde: "âyinenin parlak yüzüne", hakikatte: "“melekût”dur", metin_id: sozler/22/makam-02/lema-01/c024}
+        olgular: [aynanin-rengi]
+      - id: azrail-ve-hastaliklar
+        ad: Azrâil ile ibâdın arasındaki hastalık perdesi
+        tur: beseri
+        metin: >-
+          Hazret‑i Azrâil Aleyhisselâm, Cenâb-ı Hakk’a demiş ki: “Kabz-ı ervâh vazifesinde Senin ibâdın benden şekvâ
+          edecekler, benden küsecekler.” Cenâb-ı Hak lisân-ı hikmetle O’na demiş ki: “Seninle ibâdımın ortasında
+          musîbetler, hastalıklar perdesini bırakacağım; tâ şekvâları onlara gidip senden küsmesinler.”
+        metin_id: sozler/22/makam-02/lema-01/c034..c035
+        cozum: >-
+          İşte bak, nasıl hastalıklar perdedir, ecelde tevehhüm olunan fenâlıklara merci'dirler ve kabz‑ı ervâhta
+          hakikat olarak olan hikmet ve güzellik, Azrâil Aleyhisselâm’ın vazifesine mütealliktir; öyle de, Hazret-i
+          Azrâil dahi bir perdedir.
+        cozum_id: sozler/22/makam-02/lema-01/c036
+        esleme:
+          - {temsilde: "musîbetler, hastalıklar perdesini", hakikatte: "hastalıklar perdedir", metin_id: sozler/22/makam-02/lema-01/c036}
+        olgular: [olum]
+    olgular:
+      - olgu: aynanin-rengi
+        metin_id: sozler/22/makam-02/lema-01/c023..c024
+        ozellik: "Aynanın bir yüzü boyalıdır, renklere ve hâllere medâr olur; öbür yüzü parlaktır."
+        rol: ornek
+      - olgu: olum
+        metin_id: sozler/22/makam-02/lema-01/c036..c037
+        ozellik: >-
+          Hastalıklar ecelde vehmedilen fenalıklara merci olan bir perdedir; ruhların kabzında zâhiren merhametsiz
+          görünen hâller de bir perdeye bakar.
+        rol: dayanak
+
+  - id: zihayattaki-ehadiyet
+    ad: Her zîhayatta Ehadiyet sikkesi ve Samediyet tuğrâsı
+    hakikat:
+      metin: Demek herbir zîhayatta, bir Sikke‑i Ehadiyet, bir Tuğrâ-i Samediyet vardır.
+      metin_id: sozler/22/makam-02/lema-04/pencere-03/c024
+      esma: [{isimler: [ehad, samed], ifade: "bir Sikke‑i Ehadiyet, bir Tuğrâ-i Samediyet", metin_id: sozler/22/makam-02/lema-04/pencere-03/c024}]
+    olgular:
+      - olgu: tohumun-agaci-tasimasi
+        metin_id: sozler/22/makam-02/lema-03/c007
+        ozellik: "Küçücük incir çekirdeğinde koca incir ağacının programı yazılıdır."
+        rol: dayanak
+        esma: [{isimler: [halik, rabb, celil], ifade: "Hàlık-ı Külli Şey’e hàs ve bu kâinâtın Rabb-i Zülcelâl’ine", metin_id: sozler/22/makam-02/lema-03/c007}]
+      - olgu: hafiza
+        metin_id: sozler/22/makam-02/lema-03/c007
+        ozellik: "Mercimek kadar yer tutan insan hafızasına bir kütüphane kadar yazı yazdırılır."
+        rol: dayanak
+        esma: [{isimler: [halik, rabb, celil], ifade: "Hàlık-ı Külli Şey’e hàs ve bu kâinâtın Rabb-i Zülcelâl’ine", metin_id: sozler/22/makam-02/lema-03/c007}]
+
+  - id: mutlak-icraat
+    ad: Mutlak genişlik, sürat ve bollukla mutlak intizam
+    hakikat:
+      metin: >-
+        Çünkü; şu icraat, bir vüs'at-i mutlaka içinde ve o vüs'atle beraber bir sür'at-i mutlaka ile ve o sür'at ile
+        beraber bir sehàvet-i mutlaka içinde görünen intizam-ı mutlak ve kemâl-i hüsn-ü san'at ve mükemmeliyet-i hilkat;
+        öyle bir hâtemdir ki, gayr-ı mütenâhî bir ilim ve nihâyetsiz bir kudret sâhibi ona sâhib olabilir.
+      metin_id: sozler/22/makam-02/lema-06/c015
+      parcalar:
+        - "vüs'at-i mutlaka"
+        - "sür'at-i mutlaka"
+        - "sehàvet-i mutlaka"
+        - "intizam-ı mutlak"
+      esma: [{isimler: [halik, celil], ifade: "Hàlık‑ı Zülcelâl’in", metin_id: sozler/22/makam-02/lema-06/c001}]
+    olgular:
+      - olgu: baharda-canlanma
+        metin_id: sozler/22/makam-02/lema-06/c016..c020
+        ozellik: >-
+          Baharda bütün yeryüzünde geniş bir sahada, büyük bir süratle, kolaylık ve bollukla icat olur; her türde ve her
+          fertte yine tam bir intizam ve san'at görünür.
+        rol: dayanak
+      - olgu: asmanin-salkimlari
+        metin_id: sozler/22/makam-02/lema-06/c024..c028
+        ozellik: >-
+          İki parmak kalınlığındaki bir asma çubuğu yüz elli beş salkımı, her birinde yüz yirmi kadar taneyi az bir
+          rutubetle besler.
+        rol: dayanak
+        esma: [{isimler: [rahim, cemil], ifade: "O Rahîm‑i Zülcemâl’in bağistan-ı kereminden", metin_id: sozler/22/makam-02/lema-06/c024}]
+
+  - id: teavun-ve-iase
+    ad: Kâinattaki yardımlaşma ve umumî rızık
+    hakikat:
+      metin: >-
+        Evet; Güneş ve Ay’dan, gece ve gündüzden, kış ve yazdan tut, tâ nebâtâtın, muhtaç ve aç hayvanların imdâdına
+        gelmelerinde ve hayvanların, zaîf, şerîf insanların imdâdına koşmalarında, hattâ mevâdd‑ı gıdâiyenin latîf, nahîf
+        yavruların ve meyvelerin imdâdına uçmalarında, tâ zerrât-ı taamiyenin hüceyrât-ı beden imdâdına geçmelerinde
+        cârî olan bir düstur-u teâvünle hareketleri, bütün bütün kör olmayana gösteriyorlar ki; gayet Kerîm bir tek
+        Mürebbî’nin kuvvetiyle, gayet Hakîm bir tek Müdebbir’in emriyle hareket ediyorlar.
+      metin_id: sozler/22/makam-02/lema-07/c008
+      esma: [{isimler: [kerim, murebbi, hakim, mudebbir], ifade: "gayet Kerîm bir tek Mürebbî’nin kuvvetiyle, gayet Hakîm bir tek Müdebbir’in emriyle", metin_id: sozler/22/makam-02/lema-07/c008}]
+    olgular:
+      - olgu: kainatin-yardimlasmasi
+        metin_id: sozler/22/makam-02/lema-07/c008
+        ozellik: >-
+          Güneş ve Ay'dan gece-gündüz ve mevsimlere, bitkilerden hayvanlara, gıda zerrelerinden beden hücrelerine kadar
+          her şey birbirinin imdadına koşar.
+        rol: dayanak
+      - olgu: gunes
+        metin_id: sozler/22/makam-01/burhan-07/c012
+        ozellik: "Güneş ışık verdiği gibi ince dallara takılı meyveleri de pişirir (hâşiyede lamba Güneş'e eşlenir)."
+        rol: dayanak
+      - olgu: sut
+        metin_id: sozler/22/makam-01/burhan-07/c014
+        ozellik: >-
+          Zayıf ve kuvvetsiz yavruların önüne latif gıda dolu iki çeşme gibi anne memeleri takılmıştır; ağzını
+          yapıştırması kâfidir (hâşiyede vâlidelerin memeleri).
+        rol: dayanak
+
+  - id: en-edna-mahluka-rububiyet
+    ad: En küçük bir mahlûka Rab olmak bütün unsurlara mâlik olanındır
+    hakikat:
+      metin: >-
+        Demek en ednâ bir mahlûka rubûbiyet, bütün anâsırı kabza‑i tasarrufunda tutana mahsûstur ve en basit bir hayvanı
+        tedbir ve tedvîr etmek, bütün hayvanatı, nebâtâtı, masnûâtı kabza-i Rubûbiyet’inde terbiye edene hàs olduğunu kör
+        olmayan görür.
+      metin_id: sozler/22/makam-02/lema-08/c006
+      esma: [{isimler: [rabb], ifade: "kabza-i Rubûbiyet’inde", metin_id: sozler/22/makam-02/lema-08/c006}]
+    temsiller:
+      - id: tarla-ve-tohum
+        ad: Tarlaya ekilen tohum ve sâhibi
+        tur: beseri
+        metin: >-
+          Nasıl ki bir tarlada ekilen bir nev'‑i tohum delâlet eder ki; o tarla, herhalde tohum sâhibinin taht-ı
+          tasarrufâtında olduğunu, hem o tohum dahi, tarla mutasarrıfının taht-ı tasarrufunda olduğunu gösterir.
+        metin_id: sozler/22/makam-02/lema-08/c001
+        cozum: >-
+          Öyle de, şu anâsır denilen mezraa-i masnûât, vâhidiyet ve besâtet ile beraber, külliyet ve ihâtaları ve şu
+          mahlûkat denilen semerât-ı rahmet ve mu'cizât-ı kudret ve kelâmât-ı hikmet olan nebâtât ve hayvanat, mümâselet
+          ve müşâbehetleriyle beraber çok yerlerde intişarı, her tarafta bulunup tavattunları, tek bir Sâni'-i
+          Mu'ciz-nümâ’nın taht-ı tasarrufunda olduklarını öyle bir tarzda gösteriyor ki; güyâ herbir çiçek, herbir semere,
+          herbir hayvan, O Sâni'in birer sikkesidir, birer hâtemidir, birer tuğrâsıdır.
+        cozum_id: sozler/22/makam-02/lema-08/c002
+        esleme:
+          - {temsilde: "bir tarlada", hakikatte: "anâsır denilen mezraa-i masnûât", metin_id: sozler/22/makam-02/lema-08/c002}
+          - {temsilde: "ekilen bir nev'‑i tohum", hakikatte: "mahlûkat denilen semerât-ı rahmet", metin_id: sozler/22/makam-02/lema-08/c002}
+        olgular: [canli-turleri]
+    olgular:
+      - olgu: canli-turleri
+        metin_id: sozler/22/makam-02/lema-08/c002
+        ozellik: >-
+          Birbirine benzeyen bitki ve hayvan türleri yeryüzünün her yerine yayılıp yerleşmiştir; her biri tek bir Sâni'in
+          sikkesidir.
+        rol: dayanak
+
+  - id: vahdette-suhulet
+    ad: Vahdette kolaylık, kesrette güçlük
+    hakikat:
+      metin: >-
+        Velhâsıl: Cenâb‑ı Hakk’a isnâd edilse, bütün eşya, bir tek şey gibi bir sühûlet peydâ eder. Eğer esbâba isnâd
+        edilse, herbir şey, bütün eşya kadar suûbet peydâ eder.
+      metin_id: sozler/22/makam-02/lema-09/c013..c014
+      esma: [{isimler: [hak], ifade: "Cenâb‑ı Hakk’a isnâd edilse", metin_id: sozler/22/makam-02/lema-09/c013}]
+    temsiller:
+      - id: meyvedar-agac
+        ad: Tek merkezden idare edilen ağacın meyveleri
+        tur: fiziksel
+        metin: >-
+          Evet, nasıl ki meyvedâr bir ağacın hesabsız semereleri, bir terbiye‑i vâhide, bir kanun-u vahdetle, bir tek
+          merkezden idare edildiklerinden külfet ve meşakkat ve masraf, o kadar sühûlet peydâ eder ki; kesretle terbiye
+          edilen tek bir semereye müsâvî olurlar. Demek kesret ve taaddüd-ü merkez, her semere için, kemiyetçe bütün ağaç
+          kadar külfet ve masraf ve cihâzât ister. Fark yalnız keyfiyetçedir.
+        metin_id: sozler/22/makam-02/lema-09/c003..c005
+        cozum: >-
+          Demek iş, vahdetten kesrete geçse, efrâd adedince – kemiyet cihetiyle – külfet ziyâdeleşir. İşte, her nev'ide
+          bilmüşâhede görünen sühûlet‑i fevkalâde, elbette vahdetten, tevhidden gelen bir yüsr ve sühûlet eseridir.
+        cozum_id: sozler/22/makam-02/lema-09/c007..c008
+        esleme:
+          - {temsilde: "bir tek merkezden idare edildiklerinden", hakikatte: "vahdetten, tevhidden gelen bir yüsr ve sühûlet", metin_id: sozler/22/makam-02/lema-09/c008}
+          - {temsilde: "kesret ve taaddüd-ü merkez", hakikatte: "iş, vahdetten kesrete geçse", metin_id: sozler/22/makam-02/lema-09/c007}
+        olgular: [agacin-meyveye-yonelmesi]
+      - id: ordu-techizati
+        ad: Bir nefer için bütün ordunun fabrikaları
+        tur: beseri
+        metin: >-
+          Nasıl ki bir tek nefere lâzım techizât-ı askeriyeyi yapmak için, orduya lâzım bütün fabrikalar kadar fabrikalar
+          lâzımdır‥
+        metin_id: sozler/22/makam-02/lema-09/c006
+        cozum: >-
+          Demek iş, vahdetten kesrete geçse, efrâd adedince – kemiyet cihetiyle – külfet ziyâdeleşir.
+        cozum_id: sozler/22/makam-02/lema-09/c007
+        esleme: []
+        olgular: []
+    olgular:
+      - olgu: agacin-meyveye-yonelmesi
+        metin_id: sozler/22/makam-02/lema-09/c003
+        ozellik: "Bir ağacın sayısız meyvesi tek merkezden, tek kanunla idare edildiğinden bir meyve kadar kolay yetişir."
+        rol: ornek
+
+  - id: zeval-bekaya-sehadet
+    ad: Zevâl ve ölüm bekâya şehâdet eder
+    hakikat:
+      metin: >-
+        Aynen öyle de: Şu mevcûdât‑ı seyyâle, vücûdlarıyla ve hayatlarıyla Vâcibü'l-Vücûd’un vücûb-u vücûduna ve
+        ehadiyetine şehâdet ettikleri gibi; zevâlleriyle, ölümleriyle O Vâcibü'l-Vücûd’un ezeliyetine, sermediyetine ve
+        ehadiyetine şehâdet ederler.
+      metin_id: sozler/22/makam-02/lema-10/c004
+      esma: [{isimler: [ehad], ifade: "ehadiyetine şehâdet ederler", metin_id: sozler/22/makam-02/lema-10/c004}]
+    temsiller:
+      - id: irmak-kabarciklari
+        ad: Irmak kabarcıklarında güneşin cilvesi
+        tur: fiziksel
+        metin: >-
+          Nasıl ki, güneşe karşı parlayan ve akan büyük bir ırmağın kabarcıkları ve zemin yüzünün mütelemmi şeffâfatı,
+          Güneş’in aksini ve ışığını göstermek sûretiyle Güneş’e şehâdet ettikleri gibi, o katarâtın ve şeffâfatın
+          gurûbuyla, gitmeleriyle beraber, arkalarından yeni gelen katarât tâifeleri ve şeffâfat kabileleri üstünde yine
+          güneşin cilveleri haşmetle devamı ve ışığının tecellîsi ve noksansız istimrarı kat'iyyen şehâdet eder ki; sönüp
+          yanan, değişip tazelenen, gelip parlayan misâlî güneşçikler ve ışıklar ve nurlar, bir bâkî, dâimî, àlî, tecellîsi
+          zevâlsiz bir tek güneşin cilveleridir.
+        metin_id: sozler/22/makam-02/lema-10/c002
+        cozum: >-
+          Aynen öyle de: Şu mevcûdât‑ı seyyâle, vücûdlarıyla ve hayatlarıyla Vâcibü'l-Vücûd’un vücûb-u vücûduna ve
+          ehadiyetine şehâdet ettikleri gibi; zevâlleriyle, ölümleriyle O Vâcibü'l-Vücûd’un ezeliyetine, sermediyetine ve
+          ehadiyetine şehâdet ederler.
+        cozum_id: sozler/22/makam-02/lema-10/c004
+        esleme:
+          - {temsilde: "büyük bir ırmağın kabarcıkları", hakikatte: "mevcûdât‑ı seyyâle", metin_id: sozler/22/makam-02/lema-10/c004}
+          - {temsilde: "o katarâtın ve şeffâfatın gurûbuyla, gitmeleriyle", hakikatte: "zevâlleriyle, ölümleriyle", metin_id: sozler/22/makam-02/lema-10/c004}
+        olgular: [gunesin-aksi]
+    olgular:
+      - olgu: gunesin-aksi
+        metin_id: sozler/22/makam-02/lema-10/c002..c003
+        ozellik: >-
+          Irmak kabarcıkları gidip yenileri geldikçe güneşin aksi onlarda kesintisiz sürer; gidenler güneşin bekâsını ve
+          birliğini gösterir.
+        rol: ornek
+      - olgu: degisip-gecme
+        metin_id: sozler/22/makam-02/lema-10/c005
+        ozellik: >-
+          Gece-gündüz, kış-yaz ve asırlarla tazelenen güzel masnûlar zâhirî sebepleriyle birlikte zevâl bulup ölür; bu,
+          sebeplerin hiçliğini ve perde olduğunu gösterir.
+        rol: dayanak
+        esma: [{isimler: [cemil, celil], ifade: "Zât-ı Cemîl-i Zülcelâl’in", metin_id: sozler/22/makam-02/lema-10/c006}]
+
+yer:
+  eser: Sözler
+  bolum: Yirmiikinci Söz › İkinci Makam › Birinci Lem'a
+  metin_id: sozler/22/makam-02/lema-01/c010
+
+yerler: []
+
+kuran_atiflari:
+  - {sure: 14, ayet: '25', metin_id: sozler/22/makam-01/c002}
+  - {sure: 59, ayet: '21', metin_id: sozler/22/makam-01/c003}
+  - {sure: 39, ayet: '62', metin_id: sozler/22/makam-02/c002}
+  - {sure: 39, ayet: '63', metin_id: sozler/22/makam-02/c002}
+  - {sure: 36, ayet: '83', metin_id: sozler/22/makam-02/c003}
+  - {sure: 15, ayet: '21', metin_id: sozler/22/makam-02/c004}
+  - {sure: 11, ayet: '56', metin_id: sozler/22/makam-02/c005}
+  - {sure: 30, ayet: '50', metin_id: sozler/22/makam-02/lema-06/c006}
+  - {sure: 65, ayet: '3', metin_id: sozler/22/makam-02/lema-07/c016}
+  - {sure: 16, ayet: '60', metin_id: sozler/22/makam-02/lema-10/c002}
+  - {sure: 67, ayet: '3', metin_id: sozler/22/makam-02/lema-10/c013}
+  - {sure: 112, ayet: '1', metin_id: sozler/22/makam-02/lema-04/pencere-03/c025}
+  - {sure: 112, ayet: '2', metin_id: sozler/22/makam-02/lema-04/pencere-03/c025}
+  - {sure: 3, ayet: '18', metin_id: sozler/22/makam-02/lema-12/c003}
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+dogrulama_notlari:
+  - >-
+    Birinci Makam'ın on iki bürhânı İkinci Makam'ın on iki lem'asına mukabildir (burhan-12/c019); hikâyenin eşlemeleri
+    metnin hâşiyelerinden. Hâşiyelerin eşlediği öteki olgular (pamuk → tohum, sofralar → yazın yeryüzü, ırmak
+    kabarcıkları, kavun-karpuz) lem'a veçhelerinde ya da başka kartlarda karşılanıyor; ayrıca yazılmadı.
+  - >-
+    Teâvün veçhesinde Güneş ve süt atıfları Birinci Makam'ın Yedinci Bürhânı'ndan (lamba ve tulumbacıklar; hâşiyeler
+    Güneş'e ve vâlidelerin memelerine eşler); K-066 ile dayanak okundu. Danışman gözden geçirsin.
+  - >-
+    Dördüncü Lem'a'nın zerre pencereleri ve toprak kâsesi kartsız olgu yeri olarak sözlükte (havanın zerreleri,
+    topraktan bitkiler); güneşçikler temsili ile "zerrât adedince ilâhlar" hükmü `risale.kainat-nakkassiz-olmaz` yerinde.
+  - >-
+    Hâtime ve Onbirinci Lem'a'daki salavat ile iktibaslar geçerken anılıyor; hadis kartı açılmadı (K-069).

@@ -89,7 +89,9 @@ yer:
   bolum: Onuncu Söz › Mukaddime › Birinci İşâret
   metin_id: sozler/10/mukaddime/isaret-01/c011
 
-yerler: []
+yerler:
+  - {bolum: "Yirmiikinci Söz › İkinci Makam › Dördüncü Lem'a", metin_id: sozler/22/makam-02/lema-04/c014..c016}
+  - {bolum: "Yirmiikinci Söz › İkinci Makam › Beşinci Lem'a", metin_id: sozler/22/makam-02/lema-05/c004..c009}
 
 kuran_atiflari:
   - {sure: 17, ayet: '44', metin_id: sozler/10/mukaddime/isaret-01/c051}
@@ -98,7 +100,7 @@ kaynaklar: [nursi_kulliyat, erisale]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-10'
+son_guncelleme: '2026-12-11'
 dogrulama_notlari:
   - >-
     Eşlemeleri metin kuruyor (c012–c017, c029, c038–c040). Hava ve toprak olgularının ismi cümlede ve paragrafta

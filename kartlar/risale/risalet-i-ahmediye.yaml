@@ -117,7 +117,9 @@ yer:
   bolum: Ondokuzuncu Söz › Birinci Reşha
   metin_id: sozler/19/resha-01/c001..c004
 
-yerler: []
+yerler:
+  - {bolum: "Yirmiikinci Söz › İkinci Makam › Onbirinci Lem'a", metin_id: sozler/22/makam-02/lema-11/c001..c002}
+  - {bolum: "Yirmiikinci Söz › İkinci Makam › Onikinci Lem'a", metin_id: sozler/22/makam-02/lema-12/c007..c010}
 
 kuran_atiflari:
   - {sure: 53, ayet: '4', metin_id: sozler/19/resha-09/c004}

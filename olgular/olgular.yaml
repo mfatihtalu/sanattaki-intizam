@@ -405,6 +405,12 @@ olgular:
     alan: [biyoloji]
     durum: taslak
 
+  - id: asmanin-salkimlari
+    ad: {tr: "Asmanın salkımlarını beslemesi", en: "The vine feeding its clusters"}
+    tanim: İnce bir asma çubuğunun az bir suyla çok sayıda üzüm salkımını ve tanesini beslemesi.
+    alan: [biyoloji]
+    durum: taslak
+
   - id: agacin-meyveye-yonelmesi
     ad: {tr: "Ağacın meyvesine yönelmesi", en: "The tree directed towards its fruit"}
     tanim: Ağacın kök, gövde, dal ve yapraklarıyla bütün yapısının meyvesini yetiştirmeye yönelmesi.
@@ -430,12 +436,16 @@ olgular:
     tanim: Bitkilerin aynı topraktan beslenerek birbirinden farklı gövde, yaprak ve meyveler oluşturması.
     alan: [biyoloji, kimya]
     durum: taslak
+    yerler:
+      - {bolum: "Sözler › Yirmiikinci Söz › İkinci Makam › Dördüncü Lem'a › Üçüncü Pencere", metin_id: sozler/22/makam-02/lema-04/pencere-03/c001..c003, ozellik: "Bir kâse toprak, sırayla konan bütün çiçekli ve meyveli bitkilerin tohumlarına menşe olabilir; zerreler memur olmasa her zerrede bütün bitkilerin fabrikası bulunması gerekirdi.", esma: [{isimler: [hak], ifade: "Cenâb‑ı Hak’tan nisbet kesilse", metin_id: sozler/22/makam-02/lema-04/pencere-03/c004}]}
 
   - id: havanin-zerreleri
     ad: {tr: "Hava zerrelerinin canlılarda işlemesi", en: "Air particles at work in living things"}
     tanim: Havanın zerrelerinin çiçek, meyve ve yaprakların içine girip yapılarına katılması.
     alan: [biyoloji, kimya]
     durum: taslak
+    yerler:
+      - {bolum: "Sözler › Yirmiikinci Söz › İkinci Makam › Dördüncü Lem'a › İkinci Pencere", metin_id: sozler/22/makam-02/lema-04/pencere-02/c001..c004, ozellik: "Havadaki her zerre her çiçeğe ve meyveye girip işleyebilir; bir Kadîr-i Mutlak'ın memuru olmasa bütün meyve ve çiçeklerin san'atını bilmesi gerekirdi.", esma: [{isimler: [kadir], ifade: "Kadîr‑i Mutlak’ın memur-u musahharı", metin_id: sozler/22/makam-02/lema-04/pencere-02/c003}]}
 
   - id: koklerin-tasi-delmesi
     ad: {tr: "Yumuşak köklerin taşı delmesi", en: "Soft roots piercing stone"}

@@ -108,6 +108,7 @@ yerler:
   - {bolum: "Onuncu Söz › Zeylin Üçüncü Parçası › Üçüncü Mes'ele", metin_id: sozler/10/parca-03/mesele-03/c001}
   - {bolum: "Onuncu Söz › Zeylin Dördüncü Parçası", metin_id: sozler/10/parca-04/c004..c009}
   - {bolum: "Onuncu Söz › Zeylin Beşinci Parçası", metin_id: sozler/10/parca-05/c001}
+  - {bolum: "Yirmiikinci Söz › İkinci Makam › Altıncı Lem'a", metin_id: sozler/22/makam-02/lema-06/c006..c011}
 
 kuran_atiflari:
   - {sure: 30, ayet: '50', metin_id: sozler/10/on-iki-hakikat/hakikat-09/c041}
@@ -116,7 +117,7 @@ kaynaklar: [nursi_kulliyat, erisale]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-10'
+son_guncelleme: '2026-12-11'
 dogrulama_notlari:
   - >-
     Dokuzuncu Hakikat'in üç temsili (c016–c026) ve çözümleri (c027–c036) metnin kendi sırasıyla eşlendi ("İşte şu
