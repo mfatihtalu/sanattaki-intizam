@@ -182,6 +182,12 @@ olgular:
     cevsen:
       - {isimler: [mursil], bab: 66, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c152, ifade: "يَا مَنْ يُرْسِلُ الرِّيَاحَ بُشْرًا بَيْنَ يَدَىْ رَحْمَتِه۪"}
 
+  - id: kar
+    ad: {tr: "Kar", en: "Snow"}
+    tanim: Soğuk havada suyun donarak kar taneleri hâlinde yağması ve yeri örtmesi.
+    alan: [yer_uzay]
+    durum: taslak
+
   - id: bulut-ve-yagmur
     ad: {tr: "Bulut ve yağmur", en: "Clouds and rain"}
     tanim: Su yüklü bulutların toplanıp yağmur yağdırması.
@@ -447,6 +453,12 @@ olgular:
     alan: [biyoloji, yer_uzay]
     durum: taslak
 
+  - id: canlilarin-guzelligi
+    ad: {tr: "Canlıların süslü ve güzel yaratılması", en: "The adornment and beauty of living things"}
+    tanim: Bitki ve hayvanların renk, desen ve biçimce süslü ve güzel olması.
+    alan: [biyoloji]
+    durum: taslak
+
   - id: canli-turleri
     ad: {tr: "Canlı türlerinin çeşitliliği", en: "The diversity of living species"}
     tanim: Yeryüzündeki yüz binlerce bitki ve hayvan türünün her birinin ayrı rızık, sûret ve donanımla yaşaması.
@@ -492,6 +504,12 @@ olgular:
     durum: taslak
     cevsen:
       - {isimler: [sefik], bab: 58, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c133, ifade: "يَا شَف۪يقَ مَنْ لَا شَف۪يقَ لَهُ"}
+
+  - id: avci-ve-av
+    ad: {tr: "Yırtıcının avına musallat olması", en: "Predators set upon prey"}
+    tanim: Yırtıcı hayvanların başka hayvanları avlaması.
+    alan: [biyoloji]
+    durum: taslak
 
   - id: hayvan-davranisi
     ad: {tr: "Hayvanların davranışı", en: "Animal behaviour"}

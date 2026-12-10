@@ -1,0 +1,77 @@
+id: risale.husn-u-sanat-ve-risalet
+tur: risale
+
+ad:
+  tr: Hüsn-ü san'at risaleti ister
+  en: The beauty of art requires messengership
+
+oz:
+  tr: >-
+    Kâinatta hüsn-ü san'at müşahedeyle kat'î olduğu gibi Risalet-i Ahmediye de o kat'iyyetle sabittir; çünkü
+    san'atındaki tezyin San'atkârın kudsî muhabbetini gösterir ve o muhabbet hilkat ağacının şuurlu meyvesi insana,
+    onun içinde de ubûdiyet dâiresinin reisine yönelir.
+  en: >-
+    Just as the beauty of art in the universe is certain by observation, the messengership of Ahmad is established
+    with the same certainty, for the adornment of His art shows the Artist's sacred love, and that love turns to man,
+    the conscious fruit of the tree of creation, and within mankind to the leader of the circle of worship.
+
+kategori: iman_hakikati
+
+maksad:
+  - {maksadlar: [nubuvvet], ifade: "elbette Risalet-i Ahmediye (asm), şühûd derecesinde bir kat'iyyetle sübûtu lâzım gelir", metin_id: sozler/18/makam-01/nokta-03/c002}
+
+# Köprü düzeni (K-065, K-070): Onsekizinci Söz'ün Üçüncü Noktası, Âl-i İmrân 31 ile açılır. Bütün 'metin', 'cozum'
+# ve 'ifade'ler Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi).
+hakikat:
+  metin: >-
+    Mâdem kâinâtta hüsn‑ü san'at, bilmüşâhede vardır ve kat'îdir; elbette Risalet-i Ahmediye (asm), şühûd derecesinde
+    bir kat'iyyetle sübûtu lâzım gelir.
+  metin_id: sozler/18/makam-01/nokta-03/c002
+  esma: [{isimler: [sani], ifade: "O Sâni'de, ulvî bir muhabbet", metin_id: sozler/18/makam-01/nokta-03/c003}]
+
+temsiller:
+  - id: hilkat-agacinin-meyvesi
+    ad: Hilkat ağacının şuurlu meyvesi
+    tur: fiziksel
+    metin: >-
+      İnsan ise, şecere‑i hilkatin zîşuûr meyvesidir. Meyve ise; en cem'iyetli ve en uzak ve en ziyâde nazarı âmm ve
+      şuûru küllî bir cüz'îdir.
+    metin_id: sozler/18/makam-01/nokta-03/c005..c006
+    cozum: >-
+      Nazarı âmm ve şuûru küllî zât ise; O San'atkâr-ı Zülcemâl’e muhâtab olup görüşen ve küllî şuûrunu ve âmm nazarını
+      tamamen Sâni'inin perestişliğine ve san'atının istihsânına ve ni'metinin şükrüne sarfeden en yüksek, en parlak bir
+      ferd olabilir.
+    cozum_id: sozler/18/makam-01/nokta-03/c007
+    esleme:
+      - {temsilde: "şecere-i hilkatin meyvesi", hakikatte: "insan", metin_id: sozler/18/makam-01/nokta-03/c005}
+    esma: [{isimler: [cemil], ifade: "O San'atkâr-ı Zülcemâl’e", metin_id: sozler/18/makam-01/nokta-03/c007}]
+    olgular: [agacin-meyveye-yonelmesi]
+
+olgular:
+  - {olgu: canlilarin-guzelligi, metin_id: sozler/18/makam-01/nokta-03/c002..c003, ozellik: "Güzel masnûattaki hüsn-ü san'at ve zînet-i suret, san'atkârında kuvvetli bir tezyin isteği ve san'atına karşı kudsî bir muhabbet bulunduğunu gösterir.", rol: dayanak}
+  - {olgu: tat-alma, metin_id: sozler/18/makam-01/nokta-03/c012, ozellik: "San'atkâr ağzın her çeşit tadını nazara alarak nimet verir; bu in'am-perverlik en güzel masnûuna lâkayd kalmamasını gerektirir.", rol: dayanak}
+  - {olgu: agacin-meyveye-yonelmesi, metin_id: sozler/18/makam-01/nokta-03/c005..c006, ozellik: "Meyve ağacın en cemiyetli, en uzak ve nazarı en âmm cüz'üdür; insan hilkat ağacının şuurlu meyvesidir.", rol: ornek}
+
+yer:
+  eser: Sözler
+  bolum: Onsekizinci Söz › Birinci Makam › Üçüncü Nokta
+  metin_id: sozler/18/makam-01/nokta-03/c002
+
+yerler: []
+
+kuran_atiflari:
+  - {sure: 3, ayet: '31', metin_id: sozler/18/makam-01/nokta-03/c001}
+  - {sure: 3, ayet: '19', metin_id: sozler/18/makam-01/nokta-03/c015}
+  - {sure: 48, ayet: '29', metin_id: sozler/18/makam-01/nokta-03/c015}
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+dogrulama_notlari:
+  - >-
+    Olgular dayanak: metin "Mâdem kâinâtta hüsn-ü san'at ... vardır ... elbette Risalet" diye hükmü masnûâtın
+    güzelliğinden ve ağzın her tadının gözetilmesinden çıkarıyor (c002, c012). Rubûbiyet ve ubûdiyet dâireleri ile
+    ubûdiyet dâiresinin reisi (c008–c011) kartta ayrı yer almadı. Yeni olgu `canlilarin-guzelligi`. Söz'ün sonundaki
+    Fârisî münâcâtta kart yok.

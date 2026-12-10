@@ -1,0 +1,72 @@
+id: risale.nimette-fahir-yok
+tur: risale
+
+ad:
+  tr: Nimette fahir değil şükür
+  en: Not pride but thanks for blessings
+
+oz:
+  tr: >-
+    Binler meyvenin menşei olan çekirdek o meyveleri kendi hüneri sayamadığı gibi, nefis de kendine yüklenen nimetlerle
+    övünemez; onun vazifesi fahir değil şükür, kemâli hodbinlik değil hudâbinliktir.
+  en: >-
+    Just as the seed from which thousands of fruits come cannot count them as its own skill, the soul cannot boast of
+    the blessings loaded upon it; its duty is not pride but thanks, its perfection not self-regard but regard for God.
+
+kategori: iman_hakikati
+
+maksad_notu: maksat bağlamda anılmıyor
+
+# Köprü düzeni (K-065, K-070): Onsekizinci Söz'ün Birinci Makamı üç nokta; her nokta kendi temsili ya da olgusuyla
+# ayrı bir hakikat olduğu için ayrı kart (bu kart Birinci Nokta; İkinci Nokta risale.her-seyde-husun, Üçüncü Nokta
+# risale.husn-u-sanat-ve-risalet). Bütün 'metin', 'cozum' ve 'ifade'ler Risale-i Nur eklentisinden birebir
+# (e-Risale; cite ile denetlendi).
+hakikat:
+  metin: >-
+    Senin vazifen fahir değil, şükürdür. Sana lâyık olan şöhret değil, tevâzu'dur, hacâlettir. Senin hakkın medih değil
+    istiğfardır, nedâmettir. Senin kemâlin hodbînlik değil, hudâbînliktedir.
+  metin_id: sozler/18/makam-01/nokta-01/c009..c012
+  esma: [{isimler: [allah], ifade: "Zât‑ı Mukaddese-i İlâhiye’nin tenzîhine", metin_id: sozler/18/makam-01/nokta-01/c018}]
+
+temsiller:
+  - id: cekirdek-ve-cubuk
+    ad: Meyveleri kendi hüneri sayan çekirdek ve çubuk
+    tur: fiziksel
+    metin: >-
+      Eğer binler meyve veren incirin menşe'i olan küçücük bir çekirdeği ve yüz salkım ona takılan üzümün siyah kurucuk
+      çubuğu; bütün o meyveleri, o salkımları kendi hünerleri olduğu ve onlardan istifade edenler o çubuğa, o çekirdeğe
+      medih ve hürmet etmek lâzım olduğu, hak bir da'vâ ise; senin dahi sana yüklenen ni'metler için fahre, gurura belki
+      bir hakkın var.
+    metin_id: sozler/18/makam-01/nokta-01/c005
+    cozum: >-
+      Hâlbuki sen, dâim zemme müstehaksın. Zîra o çekirdek ve o çubuk gibi değilsin. Senin bir cüz'‑i ihtiyarın
+      bulunmakla, o ni'metlerin kıymetlerini fahrin ile tenkìs ediyorsun, gururunla tahrib ediyorsun ve küfranınla
+      ibtal ediyorsun ve temellükle gasbediyorsun.
+    cozum_id: sozler/18/makam-01/nokta-01/c006..c008
+    esleme:
+      - {temsilde: "o meyveler, o salkımlar", hakikatte: "sana yüklenen ni'metler", metin_id: sozler/18/makam-01/nokta-01/c005}
+    olgular: [tohumun-agaci-tasimasi]
+
+olgular:
+  - {olgu: tohumun-agaci-tasimasi, metin_id: sozler/18/makam-01/nokta-01/c005, ozellik: "Küçücük incir çekirdeği binler meyvenin menşei, kuru üzüm çubuğu yüz salkımın taşıyıcısıdır; o meyveler onların hüneri değildir.", rol: ornek}
+
+yer:
+  eser: Sözler
+  bolum: Onsekizinci Söz › Birinci Makam › Birinci Nokta
+  metin_id: sozler/18/makam-01/nokta-01/c009..c012
+
+yerler: []
+
+kuran_atiflari:
+  - {sure: 3, ayet: '188', metin_id: sozler/18/makam-01/nokta-01/c002}
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+dogrulama_notlari:
+  - >-
+    Olgu örnek: metin çekirdek ve çubuğu "Eğer ... hak bir da'vâ ise" diye benzetir, hükmü olgunun işleyişinden
+    çıkarmaz. Nefsin tabiata benzeyip fâil değil münfail ve mahal oluşu, zâhirî çirkinliklerin isnad edildiği bir perde
+    oluşu (c013–c021) kartta ayrı yer almadı. İsim bölümden (c018); danışman gözden geçirsin.
