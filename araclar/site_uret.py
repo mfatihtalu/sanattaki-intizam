@@ -187,7 +187,7 @@ a.sayi b { color:var(--vurgu); }
 p.maksadlar { margin:.2rem 0 .6rem; } p.maksadlar .k-baslik { display:inline; margin-right:.4rem; }
 a.maksad { display:inline-block; color:var(--maksad); border:1px solid #b8c6d8; background:#f4f7fb; border-radius:999px;
   padding:0 .55rem; margin:0 .25rem .2rem 0; font-size:.85rem; text-decoration:none; }
-.kart.t-maksad { border-left-color:var(--maksad); }
+.kart.t-maksad { border-left-color:var(--maksad); } .kart.t-maksad.alt-kat { margin-left:1.6rem; }
 @media (max-width: 700px) { .ust-katman { grid-template-columns:1fr; } }
 .esma-ok { text-align:center; font-size:1.6rem; color:var(--esma); line-height:1; margin:.1rem 0 -.6rem; }
 .isimler a, a.isim { color:var(--esma); } .kart.t-esma { border-left-color:var(--esma); }
@@ -635,6 +635,10 @@ def harita(veri: Veri) -> str:
               | {(c["esma"], c["olgu"]) for c in veri.esma_cevsen if c["olgu"]}):   # isim → olgu (K-053, K-054)
         kenarlar.append({"from": b[0], "to": b[1], "katman": "esma", "width": 1,
                          "color": {"color": "#d48aa3"}, "title": "Esmâ"})
+    for d in veri.maksadlar():   # ikinci kat → bağlı olduğu maksat (K-067)
+        if d["v"].get("ust"):
+            kenarlar.append({"from": d["id"], "to": f'maksad.{d["v"]["ust"]}', "katman": "maksad", "width": 2,
+                             "color": {"color": "#1e3a5f"}, "title": "ikinci kat"})
     for b in {(a["dugum"], a["maksad"]) for a in veri.maksad_atif}:   # kart → maksat (K-067)
         kenarlar.append({"from": b[0], "to": b[1], "katman": "maksad", "width": 1.2,
                          "color": {"color": "#8aa1bd"}, "title": "maksat"})
@@ -935,7 +939,12 @@ def maksad_sayfasi(veri: Veri) -> str:
     bolumler = []
     sira = {"maksad.tevhid": 0, "maksad.nubuvvet": 1, "maksad.hasir": 2, "maksad.adalet-ibadet": 3}
     ustler = [d for d in veri.maksadlar() if not d["v"].get("ust")]
+    sirali = []
     for d in sorted(ustler, key=lambda d: (sira.get(d["id"], 9), d["ad_tr"] or "")):
+        sirali.append(d)   # ikinci kat, bağlı olduğu maksadın hemen ardından
+        sirali += sorted((x for x in veri.maksadlar() if x["v"].get("ust") == d["id"].split(".", 1)[1]),
+                         key=lambda x: x["ad_tr"] or "")
+    for d in sirali:
         kartlar = defaultdict(list)
         for a in atif[d["id"]]:
             kartlar[a["dugum"]].append(a)
@@ -954,10 +963,14 @@ def maksad_sayfasi(veri: Veri) -> str:
                          + (f'<br><span class="soluk">İsimler:</span> {isimler}' if isimler else "") + "</li>")
         altlar = [x for x in veri.maksadlar() if x["v"].get("ust") == d["id"].split(".", 1)[1]]
         alt_html = ("<p><b>İkinci kat:</b> " + ", ".join(f'<a href="#{e(x["id"])}">{e(x["ad_tr"])}</a>' for x in altlar) + "</p>") if altlar else ""
+        ust = d["v"].get("ust")
+        if ust:
+            alt_html += f'<p><b>Bağlı olduğu maksat:</b> <a href="#maksad.{e(ust)}">{e(veri.ad("maksad." + ust))}</a> (ikinci kat)</p>'
+
         kaynak = d["v"].get("kaynak") or {}
         not_html = f'<p class="soluk">{e(d["v"]["not"])}</p>' if d["v"].get("not") else ""
         bolumler.append(
-            f'<article class="kart t-maksad" id="{e(d["id"])}"><h3>{e(d["ad_tr"])}</h3>'
+            f'<article class="kart t-maksad{" alt-kat" if d["v"].get("ust") else ""}" id="{e(d["id"])}"><h3>{e(d["ad_tr"])}</h3>'
             f'<div class="kunye"><span class="rozet">{e(d["ad_en"] or "")}</span>'
             f'<span class="rozet">{e(DURUM_ADI.get(d["durum"], d["durum"] or ""))}</span>'
             f'<a href="{DOSYA_URL}{e(d["dosya"])}">sözlük dosyası</a></div>'

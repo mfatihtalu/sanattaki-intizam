@@ -42,3 +42,12 @@ maksadlar:
     anis: [adâlet, ibâdet, ubûdiyet, namaz, kulluk]
     not: "Mesnevî-i Nûriye'de (Onuncu Risale) sayış 'ubûdiyet ile tevhid, risalet, haşir, adâlet' biçimindedir; projede İşârâtü'l-İ'câz'ın sayışı esas alındı."
     durum: taslak
+
+  # --- İkinci kat (danışman kararı, 2026-12-10, K-068) ---
+
+  - id: namaz
+    ad: {tr: "Namaz", en: "The prescribed prayer"}
+    ust: adalet-ibadet
+    kaynak: {ifade: "Namaz dahi bütün ibâdâtın envâ'ını şâmil bir fihriste-i nurâniyedir.", metin_id: sozler/9/nukte-03/c003}
+    anis: [namaz]
+    durum: taslak

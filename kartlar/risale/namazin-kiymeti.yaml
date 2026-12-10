@@ -16,7 +16,7 @@ oz:
 kategori: iman_hakikati
 
 maksad:
-  - {maksadlar: [adalet-ibadet], ifade: "namaz kılanın diğer mübâh dünyevî amelleri, güzel bir niyet ile ibâdet hükmünü alır", metin_id: sozler/4/c042}
+  - {maksadlar: [namaz], ifade: "namaz kılanın diğer mübâh dünyevî amelleri, güzel bir niyet ile ibâdet hükmünü alır", metin_id: sozler/4/c042}
   - {maksadlar: [hasir], ifade: "âhirete mal edebilir", metin_id: sozler/4/c043}
 
 # Köprü düzeni (K-065): Hakikat ve Esmâ ← temsiller → olgular. Bütün 'metin', 'cozum' ve 'ifade'ler

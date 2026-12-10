@@ -15,7 +15,7 @@ oz:
 kategori: kainat_kanunu
 
 maksad:
-  - {maksadlar: [adalet-ibadet], ifade: "esâs-ı ubûdiyet ve kat'î borç olan farz namaz", metin_id: sozler/9/nukte-04/c018}
+  - {maksadlar: [namaz], ifade: "esâs-ı ubûdiyet ve kat'î borç olan farz namaz", metin_id: sozler/9/nukte-04/c018}
 
 # Köprü düzeni (K-065): Hakikat ve Esmâ ← temsiller → olgular. Bütün 'metin', 'cozum' ve 'ifade'ler
 # Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi); eşlemeleri metnin kendisi kuruyor.

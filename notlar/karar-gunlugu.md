@@ -344,4 +344,9 @@ Risale kartı için "maddi dayanak" ölçütü (K-048, K-051) daraltıldı: her 
 Gerekçe: Danışmanın gözlemi: saf maddi olgu aranırsa esere haksızlık edilir; asıl kıymetli çıkarımlar manevidir, ama her manevi bilgi düğüm olursa çizge yönetilemez. Kur'an eserlerden ve fiillerden Esmâ'yı çıkarır ya da haşir ve tevhid gibi bir maksad-ı asliyeyi ispat eder (Sözler, Yirmibeşinci Söz, İkinci Şu'le, İkinci Nur); proje bu iki çıkışı Esmâ katmanı ve maksad sözlüğüyle kurar. Çekirdekleri metnin kendi sayışından almak yapıyı keyfî büyümeye kapatır; olgu → yasa köprüsü değişmez, Faz 2'de "yasa ← olgu ← kart → maksat" yolları sorgulanabilir.
 Kim: danışman (ölçüt, çekirdekler, pilot onayı), uygulama Claude; anış sözleri ve bölüm düzeyinde okunan maksatlar danışman incelemesini bekliyor
 
+**K-068 · 2026-12-10 · Maksad sözlüğünün ikinci katı: namaz**
+"Adâlet ile İbâdet" maksadının altına ikinci kat düğümü olarak namaz açıldı (`maksadlar/maksadlar.yaml`, `ust: adalet-ibadet`, anış sözü "namaz"). Dayanak: Dokuzuncu Söz, Üçüncü Nükte (namaz bütün ibadet çeşitlerini içine alan nurlu bir fihristtir). İfadesi namazı anan dört kartın maksadı namaza taşındı: `iki-vazife`, `namazin-kiymeti`, `kainat-saati`, `tohumlardaki-intizam`; ibâdet, ubûdiyet ya da adâleti anan kartlar üst maksatta kaldı. Sitede ikinci kat, bağlı olduğu maksadın ardından içeri girintili gösterilir; ilişki haritasında üst maksada bağlanır.
+Gerekçe: Pilotta namaz dört ayrı kartta (Beşinci, Dördüncü, Dokuzuncu Söz ve Onbeşinci Şuâ) maksat olarak anıldı; K-067'nin ikinci kat şartı (birkaç kartın ihtiyacı ve danışman kararı) sağlandı.
+Kim: danışman (karar), uygulama Claude
+
 <!-- Yeni kayıtları buraya ekleyin -->

@@ -192,15 +192,15 @@ class DogrulaTesti(unittest.TestCase):
     def test_maksad(self):
         # K-067: Risale kartı metnin andığı maksada bağlanır (ya da not düşer); maksat sözlükte, ifade anış sözü
         # içerir, kartta en fazla iki farklı maksat; sözlük iki kattan fazla olmaz
-        satir = """  - {maksadlar: [adalet-ibadet], ifade: "Ve o ta'lim ve ta'limât ise – başta namaz – ibâdettir.", metin_id: sozler/5/c038}"""
+        satir = """  - {maksadlar: [namaz], ifade: "Ve o ta'lim ve ta'limât ise – başta namaz – ibâdettir.", metin_id: sozler/5/c038}"""
         def kart(k, yeni):
             p = k / "kartlar/risale/iki-vazife.yaml"
             t = p.read_text(encoding="utf-8")
             assert satir in t
             p.write_text(t.replace(satir, yeni), encoding="utf-8")
-        bilinmeyen = lambda k: kart(k, satir.replace("[adalet-ibadet]", "[yokmaksat]"))  # noqa: E731
-        anissiz = lambda k: kart(k, satir.replace("[adalet-ibadet]", "[tevhid]"))  # noqa: E731
-        uc = lambda k: kart(k, satir.replace("[adalet-ibadet]", "[adalet-ibadet, hasir]")  # noqa: E731
+        bilinmeyen = lambda k: kart(k, satir.replace("[namaz]", "[yokmaksat]"))  # noqa: E731
+        anissiz = lambda k: kart(k, satir.replace("[namaz]", "[tevhid]"))  # noqa: E731
+        uc = lambda k: kart(k, satir.replace("[namaz]", "[namaz, hasir]")  # noqa: E731
                             + '\n  - {maksadlar: [tevhid], ifade: "tevhid", metin_id: sozler/5/c038}')
         def eksik(k):
             p = k / "kartlar/risale/iki-vazife.yaml"
@@ -209,13 +209,6 @@ class DogrulaTesti(unittest.TestCase):
         def iki_kat(k):
             p = k / "maksadlar/maksadlar.yaml"
             p.write_text(p.read_text(encoding="utf-8") + """
-  - id: namaz
-    ad: {tr: Namaz, en: Prayer}
-    ust: adalet-ibadet
-    kaynak: {ifade: "namaz", metin_id: sozler/5/c038}
-    anis: [namaz]
-    durum: taslak
-
   - id: sabah-namazi
     ad: {tr: Sabah namazı, en: Dawn prayer}
     ust: namaz
