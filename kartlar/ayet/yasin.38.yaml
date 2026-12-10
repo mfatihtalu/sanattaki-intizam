@@ -62,6 +62,12 @@ tefsir_notlari:
     not: >-
       Yirmibeşinci Söz: 'li-müstekarr'daki Lâm üç mana ifade eder; avâm onu 'ilâ' manasında anlayıp Güneş'in seyrinin bir gün biteceğini düşünür ve Hàlık-ı Zülcelâl'in Güneş'e bağladığı nimetler için hamd eder.
     metin_id: sozler/25/sule-01/sua-02/lema-01/c020..c022
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Ondokuzuncu Söz, Ondördüncü Reşha: Kur'ân Güneş'ten Güneş için değil, intizamın zembereği ve nizamın merkezi olduğu
+      için bahseder; 'Güneş döner' tâbiriyle kış-yaz ve gece-gündüzün devrindeki muntazam tasarrufları hatırlatıp Sâni'in
+      azametini anlatır; dönmenin hakikati ne olursa olsun maksud olan intizama tesir etmez.
+    metin_id: sozler/19/resha-14/c048..c053
 
 # Risale-i Nur bu ayeti câzibe kanunuyla açıklar (Yirmibeşinci Söz, Otuzüçüncü Söz Yirmibirinci
 # Pencere): tefsir notuna ve bağlantı aşamasında (K-040)
@@ -76,7 +82,7 @@ kaynaklar: [quran_ai, diyanet_meali, erisale]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-10'
+son_guncelleme: '2026-12-11'
 
 dogrulama_notlari:
   - >-

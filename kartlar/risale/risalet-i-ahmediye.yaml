@@ -1,0 +1,142 @@
+id: risale.risalet-i-ahmediye
+tur: risale
+
+ad:
+  tr: Rabbimizi tarif eden üç muarrif ve Risalet-i Ahmediye
+  en: The three who make our Lord known, and the messengership of Ahmad
+
+oz:
+  tr: >-
+    Rabbimizi bize kâinat kitabı, Hâtemü'l-Enbiyâ ve Kur'ân tarif eder; büyük âdetleri az zamanda kaldıran, en büyük
+    davada hilesiz konuşan, en merak edilen haberleri veren o Zât'ın risaleti kat'îdir ve duâsı saâdet-i ebediyeye
+    vesiledir.
+  en: >-
+    Our Lord is made known to us by the book of the universe, the Seal of the Prophets and the Qur'an; the
+    messengership of that Being, who uprooted great customs in a short time, spoke without guile in the greatest cause
+    and brought the most longed-for news, is certain, and his prayer is a means to eternal happiness.
+
+kategori: iman_hakikati
+
+maksad:
+  - {maksadlar: [nubuvvet], ifade: "o bürhân-ı bâhir olan Peygamberimiz Aleyhissalâtü Vesselâm", metin_id: sozler/19/resha-01/c006}
+  - {maksadlar: [hasir], ifade: "Haşr’in ve saâdet-i ebediyenin dahi bir bürhân-ı kàtı'ı", metin_id: sozler/19/resha-12/c001}
+
+# Köprü düzeni (K-065, K-070): Ondokuzuncu Söz (Ondördüncü Lem'a'nın on dört reşhası) tek kart; reşhaların kendi
+# temsilleri kartta, duâ ve saâdet-i ebediye (Onikinci–Onüçüncü Reşha) veçhe. Dördüncü Reşha (nur ile mâtemhânenin
+# zikirhâneye dönmesi) `risale.iman-nazarinda-dunya`, Ondördüncü Reşha (Kur'ân'ın mevcûdâta Sâni' için bakması)
+# `risale.iki-hikmet` yerlerinde. Bütün 'metin', 'cozum' ve 'ifade'ler Risale-i Nur eklentisinden birebir (e-Risale;
+# cite ile denetlendi).
+hakikat:
+  metin: >-
+    Rabbimizi bize ta'rif eden üç büyük, küllî muarrif var. Birisi; şu kitab‑ı kâinâttır ki, bir nebze şehâdetini on üç
+    lem'a ile Arabî Nur Risalesi’nden Onüçüncü Ders’ten işittik. Birisi; şu kitab‑ı kebîrin âyet-i kübrâsı olan
+    Hâtemü'l-Enbiyâ Aleyhissalâtü Vesselâm’dır. Birisi de; Kur'ân‑ı Azîmü'ş-Şân’dır.
+  metin_id: sozler/19/resha-01/c001..c004
+  parcalar:
+    - "şu kitab‑ı kâinâttır"
+    - "Hâtemü'l-Enbiyâ Aleyhissalâtü Vesselâm’dır"
+    - "Kur'ân‑ı Azîmü'ş-Şân’dır"
+  esma: [{isimler: [rabb], ifade: "Rabbimizi bize ta'rif eden", metin_id: sozler/19/resha-01/c001}]
+
+temsiller:
+  - id: kucuk-adet
+    ad: Küçük bir âdeti ancak büyük bir hâkimin kaldırabilmesi
+    tur: beseri
+    metin: >-
+      Bilirsin ki; sigara gibi küçük bir âdeti, küçük bir kavimde büyük bir hâkim, büyük bir himmetle ancak dâimî
+      kaldırabilir.
+    metin_id: sozler/19/resha-08/c001
+    cozum: >-
+      Bu Zât, büyük ve çok âdetleri, hem inâdcı, müteassıb büyük kavimlerden, zâhirî küçük bir kuvvetle, küçük bir
+      himmetle, az bir zamanda ref'edip yerlerine öyle secâya‑yı àliyeyi ki; dem ve damarlarına karışmış derecede sâbit
+      olarak vaz' ve tesbit eyliyor.
+    cozum_id: sozler/19/resha-08/c003
+    esleme:
+      - {temsilde: "sigara gibi küçük bir âdet", hakikatte: "büyük ve çok âdetler", metin_id: sozler/19/resha-08/c003}
+      - {temsilde: "küçük bir kavim", hakikatte: "inâdcı, müteassıb büyük kavimler", metin_id: sozler/19/resha-08/c003}
+      - {temsilde: "büyük bir hâkim, büyük bir himmetle", hakikatte: "zâhirî küçük bir kuvvetle, küçük bir himmetle", metin_id: sozler/19/resha-08/c003}
+    olgular: []
+  - id: kucuk-yalan
+    ad: Küçük bir davada küçük bir yalanı telaşsız söyleyemeyen adam
+    tur: beseri
+    metin: >-
+      Hem bilirsin; küçük bir adam, küçük bir haysiyetle, küçük bir cemâatte, küçük bir mes'elede, münâzaralı bir da'vâda
+      hicâbsız, pervâsız; küçük, fakat hacâlet‑âver bir yalanı; düşmanları yanında hilesini hissettirmeyecek derecede
+      teessür ve telâş göstermeden söyleyemez.
+    metin_id: sozler/19/resha-09/c001
+    cozum: >-
+      Şimdi bak bu Zât’a; pek büyük bir vazifede, pek büyük bir vazifedâr, pek büyük bir haysiyetle, pek büyük emniyete
+      muhtaç bir hâlde, pek büyük bir cemâatte, pek büyük husûmet karşısında, pek büyük mes'elelerde, pek büyük da'vâda;
+      pek büyük bir serbestiyetle, bilâ-pervâ, bilâ-tereddüd, bilâ-hicâb, telâşsız, samîmî bir safvetle, büyük bir
+      ciddiyetle; hasımlarının damarlarına dokunduracak şedîd, ulvî bir sûrette söylediği sözlerinde hiç hilâf
+      bulunabilir mi?
+    cozum_id: sozler/19/resha-09/c002
+    esleme:
+      - {temsilde: "küçük bir adam, küçük bir haysiyetle, küçük bir cemâatte", hakikatte: "pek büyük bir vazifedâr, pek büyük bir haysiyetle, pek büyük bir cemâatte", metin_id: sozler/19/resha-09/c002}
+    olgular: []
+  - id: merak-ve-haber
+    ad: Kamer'den ve Müşteri'den haber için yarı ömrünü veren meraklı
+    tur: beseri
+    metin: >-
+      Hattâ, eğer sana denilse: “Yarı ömrünü, yarı malını versen; Kamer’den ve Müşteri’den biri gelir, Kamer’de ve
+      Müşteri’de ne var, ne yok, ahvâlini sana haber verecek. Hem, doğru olarak senin istikbâlini ve başına ne geleceğini
+      doğru olarak haber verecek.” Merakın varsa vereceksin.
+    metin_id: sozler/19/resha-10/c004..c006
+    cozum: >-
+      Hâlbuki şu Zât, öyle bir Sultan’ın ahbârını söylüyor ki; memleketinde Kamer bir sinek gibi bir pervâne etrafında
+      döner. O Arz olan o pervâne ise, bir lamba etrafında pervâz eder ve o Güneş olan lamba ise, O Sultan’ın binler
+      menzillerinden bir misâfirhânesinde binler misbâhlar içinde bir lambasıdır.
+    cozum_id: sozler/19/resha-10/c007..c008
+    esleme:
+      - {temsilde: "Kamer’den ve Müşteri’den haber", hakikatte: "öyle bir Sultan’ın ahbârı", metin_id: sozler/19/resha-10/c007}
+    olgular: [ay, yerkurenin-hareketi]
+
+olgular:
+  - {olgu: ay, metin_id: sozler/19/resha-10/c007, ozellik: "Ay bir sinek gibi bir pervânenin, Arz'ın etrafında döner.", rol: ornek}
+  - {olgu: yerkurenin-hareketi, metin_id: sozler/19/resha-10/c008, ozellik: "Arz bir pervâne gibi Güneş lambasının etrafında döner; Güneş ise Sultan'ın misafirhanelerinden birindeki binler lambadan bir lambadır.", rol: ornek}
+
+vecheler:
+  - id: dua-ve-saadet
+    ad: Ubûdiyeti ve duâsı öteki dârın açılmasına sebeb
+    hakikat:
+      metin: >-
+        Evet, nasıl ki O’nun risaleti şu dâr-ı imtihanın açılmasına sebebiyet verdi‥ öyle de, O’nun ubûdiyeti dahi öteki
+        dârın açılmasına sebebdir.
+      metin_id: sozler/19/resha-13/c006
+      esma: [{isimler: [allah], ifade: "esmâ-i kudsiye-i İlâhiye ile beraber istiyor", metin_id: sozler/19/resha-13/c004}]
+    olgular:
+      - olgu: zayif-canlilarin-beslenmesi
+        metin_id: sozler/19/resha-12/c016..c017
+        ozellik: "En hafî bir canlının en hafî ihtiyacı, lisân-ı hâl ile de olsa, görülür, işitilir ve verilir."
+        rol: dayanak
+        esma: [{isimler: [kerim, kadir, basir, rahim, alim], ifade: "Kerîm bir Kadîr’den, öyle Basîr, Rahîm bir Alîm’den", metin_id: sozler/19/resha-12/c016}]
+      - {olgu: baharda-canlanma, metin_id: sozler/19/resha-13/c005, ozellik: "Baharın icâdı kudrete hafif gelir; Cennet'in binası da öyle hafiftir.", rol: ornek}
+
+yer:
+  eser: Sözler
+  bolum: Ondokuzuncu Söz › Birinci Reşha
+  metin_id: sozler/19/resha-01/c001..c004
+
+yerler: []
+
+kuran_atiflari:
+  - {sure: 53, ayet: '4', metin_id: sozler/19/resha-09/c004}
+  - {sure: 81, ayet: '1', metin_id: sozler/19/resha-10/c011}
+  - {sure: 82, ayet: '1', metin_id: sozler/19/resha-10/c011}
+  - {sure: 101, ayet: '1', metin_id: sozler/19/resha-10/c011}
+  - {sure: 36, ayet: '38', metin_id: sozler/19/resha-14/c051}
+  - {sure: 71, ayet: '16', metin_id: sozler/19/resha-14/c054}
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+dogrulama_notlari:
+  - >-
+    Bölüm başına bir kart (K-070): hakikat üç muarrif (Birinci Reşha), temsiller Sekizinci, Dokuzuncu ve Onuncu
+    Reşha'nın kendi kıyasları; duâ (Onikinci–Onüçüncü Reşha) Onuncu Söz'ün haşir sırrının tekrarı olduğu için veçhe,
+    dayanak olgusu: en hafî canlının hâcetinin verilmesinden "hiç kabûl eder mi ki ... en ehemmiyetli arzuları
+    işitmesin" hükmü (c007). Semî' ismi sözlükte yok. Onüçüncü Reşha'da hadis olarak işaretlenen "Leyse fi'l-imkân"
+    sözü geçerken anılıyor, hadis kartı açılmadı. Ondördüncü Reşha'daki Kur'ân'ın tekrarının hikmeti kartta ayrı yer
+    almadı; danışman gözden geçirsin.

@@ -50,14 +50,23 @@ temsiller:
     esma: [{isimler: [hakim], ifade: "O hâkim ise, Hakîm‑i Ezelî’dir.", metin_id: sozler/12/esas-01/c037}]
 
 # Çözüm temsili bütün kâinâta eşliyor, belirli bir maddi olguya varmıyor; olgu yazılmadı (K-067: olgu şart değil).
-olgular: []
+olgular:
+  - olgu: gunes
+    metin_id: sozler/19/resha-14/c048..c054
+    ozellik: >-
+      Kur'ân Güneş'e 'döner' der, kış-yaz ve gece-gündüzün devrindeki muntazam tasarrufları hatırlatır; 'sirâc' der,
+      âlemin bir saray, Güneş'in musahhar bir mumdar olduğunu ihtar eder.
+    rol: ornek
+    esma: [{isimler: [sani], ifade: "azamet-i Sâni'i ifhâm eder", metin_id: sozler/19/resha-14/c052}]
 
 yer:
   eser: Sözler
   bolum: Onikinci Söz › Birinci Esâs
   metin_id: sozler/12/esas-01/c040
 
-yerler: []
+yerler:
+  - {bolum: "Ondokuzuncu Söz › Ondördüncü Reşha", metin_id: sozler/19/resha-14/c038..c043}
+  - {bolum: "Ondokuzuncu Söz › Ondördüncü Reşha", metin_id: sozler/19/resha-14/c047..c054}
 
 kuran_atiflari:
   - {sure: 2, ayet: '269', metin_id: sozler/12/c002}
@@ -66,7 +75,7 @@ kaynaklar: [nursi_kulliyat, erisale]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-10'
+son_guncelleme: '2026-12-11'
 dogrulama_notlari:
   - >-
     Bölüm başına bir kart (K-070). Hakikat Birinci Esâs'ın çözümünden (c040): Kur'ân-ı Hakîm kâinâtın müfessiridir;
