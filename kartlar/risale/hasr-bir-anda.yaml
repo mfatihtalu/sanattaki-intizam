@@ -1,0 +1,143 @@
+id: risale.hasr-bir-anda
+tur: risale
+
+ad:
+  tr: Haşr-i A'zam bir ânda olur
+  en: The Great Resurrection comes in an instant
+
+oz:
+  tr: >-
+    Dünya dâru'l-hikmet olduğu için eşya tedrîcen, âhiret dâru'l-kudret olduğu için bir ânda inşâ edilir; ordu
+    borusu, bir merkezden yanan elektrik lambaları ve bahar bunun meşhûd misâlleridir.
+  en: >-
+    This world is the abode of wisdom, so things come to be gradually; the hereafter is the abode of power, so they
+    are made in an instant, as an army's bugle, lamps lit from one centre and the spring visibly show.
+
+kategori: iman_hakikati
+
+maksad:
+  - {maksadlar: [hasir], ifade: "Haşr‑i A'zam bir ânda zamansız vücûda geliyor", metin_id: sozler/10/parca-03/c002}
+
+# Köprü düzeni (K-065): Hakikat ve Esmâ ← temsiller → olgular. Bütün 'metin', 'cozum' ve 'ifade'ler
+# Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi). Mes'eleler metnin kendi sayışıyla veçhedir.
+hakikat:
+  metin: >-
+    dünya dâru'l‑hikmet ve Âhiret dâru'l-kudret olduğundan; dünyada Hakîm, Mürettib, Müdebbir, Mürebbî gibi çok
+    isimlerin iktizasıyla, dünyada icâd-ı eşya bir derece tedrîcî ve zaman ile olması; Hikmet-i Rabbâniye’nin
+    muktezâsı olmuş. Âhiret’te ise; hikmetten ziyâde kudret ve rahmetin tezâhürleri için maddeye ve müddete ve
+    zamana ve beklemeye ihtiyaç bırakmadan birden eşya inşâ ediliyor.
+  metin_id: sozler/10/parca-03/mesele-03/c002..c003
+  esma: [{isimler: [hakim, murettib, mudebbir, murebbi], ifade: "Hakîm, Mürettib, Müdebbir, Mürebbî", metin_id: sozler/10/parca-03/mesele-03/c002}]
+
+vecheler:
+  - id: ruhlarin-gelmesi
+    ad: Birinci Mes'ele · rûhların cesedlere gelmesi
+    hakikat:
+      metin: Haşir’de, rûhların cesedlere gelmesi var.
+      metin_id: sozler/10/parca-03/c004
+      esma: [{isimler: [rabb], ifade: "اَلَسْتُ بِرَبِّكُمْ", metin_id: sozler/10/parca-03/mesele-01/c002}]
+    temsiller:
+      - id: ordu-borusu
+        ad: Boru sesiyle toplanan ordu
+        tur: beseri
+        metin: >-
+          Gayet muntazam bir ordunun efrâdı, istirahat için her tarafa dağılmış iken, yüksek sadâlı bir boru sesiyle
+          toplanmalarıdır.
+        metin_id: sozler/10/parca-03/mesele-01/c001
+        cozum: >-
+          İsrâfil’in borusu olan “Sûr”u, ordunun borazanından geri olmadığı gibi, ebedler tarafında ve zerreler âleminde
+          iken Ezel cânibinden gelen اَلَسْتُ بِرَبِّكُمْ hitâbını işiten ve قَالُوا بَلٰى ile cevab veren ervâhlar,
+          elbette ordunun neferâtından binler derece daha musahhar ve muntazam ve mutî'dirler.
+        cozum_id: sozler/10/parca-03/mesele-01/c002
+        esleme:
+          - {temsilde: "ordunun borazanı", hakikatte: "İsrâfil’in borusu olan “Sûr”", metin_id: sozler/10/parca-03/mesele-01/c002}
+          - {temsilde: "ordunun neferâtı", hakikatte: ervâhlar, metin_id: sozler/10/parca-03/mesele-01/c002}
+        esma: [{isimler: [rabb], ifade: "اَلَسْتُ بِرَبِّكُمْ", metin_id: sozler/10/parca-03/mesele-01/c002}]
+
+  - id: cesedlerin-ihyasi
+    ad: İkinci Mes'ele · cesedlerin ihyâsı
+    hakikat:
+      metin: Hem, cesedlerin ihyâsı var.
+      metin_id: sozler/10/parca-03/c005
+      esma: [{isimler: [hak], ifade: "Cenâb-ı Hakk’ın", metin_id: sozler/10/parca-03/mesele-02/c002}]
+    temsiller:
+      - id: elektrik-lambalari
+        ad: Bir merkezden bir ânda yanan lambalar
+        tur: fiziksel
+        metin: >-
+          Çok büyük bir şehirde, şenlik bir gecede, bir tek merkezden, yüz bin elektrik lambaları, âdeta zamansız, bir
+          ânda canlanmaları ve ışıklanmaları gibi, bütün küre‑i arz yüzünde dahi, bir tek merkezden yüz milyon
+          lambalara nur vermek mümkündür.
+        metin_id: sozler/10/parca-03/mesele-02/c001
+        cozum: >-
+          Mâdem, Cenâb-ı Hakk’ın elektrik gibi bir mahlûku ve bir misâfirhânesinde bir hizmetkârı ve bir mumdârı,
+          Hàlık’ından aldığı terbiye ve intizam dersiyle bu keyfiyete mazhar oluyor; elbette, elektrik gibi binler
+          nurânî hizmetkârlarının temsîl ettikleri Hikmet-i İlâhiye’nin muntazam kanunları dâiresinde Haşr-i A'zam
+          tarfetü'l-aynda vücûda gelebilir.
+        cozum_id: sozler/10/parca-03/mesele-02/c002
+        esleme:
+          - {temsilde: "yüz bin elektrik lambalarının bir ânda canlanmaları ve ışıklanmaları", hakikatte: "Haşr-i A'zam tarfetü'l-aynda vücûda gelebilir", metin_id: sozler/10/parca-03/mesele-02/c002}
+        esma: [{isimler: [halik], ifade: "Hàlık’ından aldığı terbiye ve intizam dersiyle", metin_id: sozler/10/parca-03/mesele-02/c002}]
+        olgular: [elektrik-lambalari]
+    olgular:
+      - {olgu: elektrik-lambalari, metin_id: sozler/10/parca-03/mesele-02/c002, ozellik: "Bir tek merkezden yüz bin lamba âdeta zamansız, bir ânda yanar; elektrik bu keyfiyeti Hâlık'ından aldığı terbiye ve intizam dersiyle gösterir.", rol: dayanak, esma: [{isimler: [halik], ifade: "Hàlık’ından aldığı terbiye ve intizam dersiyle", metin_id: sozler/10/parca-03/mesele-02/c002}]}
+
+  - id: ecsadin-insasi
+    ad: Üçüncü Mes'ele · cesedlerin inşâsı
+    hakikat:
+      metin: Hem, cesedlerin inşâsı var.
+      metin_id: sozler/10/parca-03/c006
+      esma: [{isimler: [hakim, murettib, mudebbir, murebbi], ifade: "Hakîm, Mürettib, Müdebbir, Mürebbî", metin_id: sozler/10/parca-03/mesele-03/c002}]
+    olgular:
+      - {olgu: baharda-canlanma, metin_id: sozler/10/parca-03/mesele-03/c001, ozellik: "Birkaç gün içinde bütün ağaçların yaprak, çiçek ve meyveleri geçen baharınkiler gibi berk sür'atiyle inşâ edilir; tohumlar, kökler ve ölmüş ağaçlar birden dirilir.", rol: dayanak, esma: [{isimler: [hakim, murettib, mudebbir, murebbi], ifade: "Hakîm, Mürettib, Müdebbir, Mürebbî", metin_id: sozler/10/parca-03/mesele-03/c002}]}
+      - {olgu: sinekler, metin_id: sozler/10/parca-03/mesele-03/c001, ozellik: "Bir sinek kabilesinin bir senede neşrolan efrâdı Âdem'den beri gelen bütün insanlardan fazladır; her baharda birkaç gün içinde inşâ ve ihyâ edilir.", rol: dayanak, esma: [{isimler: [hakim, murettib, mudebbir, murebbi], ifade: "Hakîm, Mürettib, Müdebbir, Mürebbî", metin_id: sozler/10/parca-03/mesele-03/c002}]}
+
+  - id: mevt-i-dunya
+    ad: Dördüncü Mes'ele · dünyanın ölümü
+    hakikat:
+      metin: >-
+        Bir ânda bir seyyâre veya bir kuyruklu yıldızın emr‑i Rabbânî ile küremize, misâfirhânemize çarpması; bu
+        hânemizi harâb edebilir.
+      metin_id: sozler/10/parca-03/mesele-04/c001
+      esma: [{isimler: [rabb], ifade: "emr‑i Rabbânî ile", metin_id: sozler/10/parca-03/mesele-04/c001}]
+    temsiller:
+      - id: saray
+        ad: On senede yapılıp bir dakikada yıkılan saray
+        tur: beseri
+        metin: On senede yapılan bir sarayın, bir dakikada harâb olması gibi
+        metin_id: sozler/10/parca-03/mesele-04/c002
+        esleme:
+          - {temsilde: "on senede yapılan saray", hakikatte: "küremiz, misâfirhânemiz", metin_id: sozler/10/parca-03/mesele-04/c001}
+    olgular:
+      - {olgu: kuyruklu-yildiz, metin_id: sozler/10/parca-03/mesele-04/c001, ozellik: "Bir seyyâre ya da kuyruklu yıldız emr-i Rabbânî ile yere çarparsa bu hânemizi bir ânda harâb edebilir.", rol: dayanak, esma: [{isimler: [rabb], ifade: "emr‑i Rabbânî ile", metin_id: sozler/10/parca-03/mesele-04/c001}]}
+
+yer:
+  eser: Sözler
+  bolum: Onuncu Söz › Zeylin Üçüncü Parçası › Üçüncü Mes'ele
+  metin_id: sozler/10/parca-03/mesele-03/c002..c003
+
+yerler: []
+
+kuran_atiflari:
+  - {sure: 36, ayet: '29', metin_id: sozler/10/parca-03/c002}
+  - {sure: 16, ayet: '77', metin_id: sozler/10/parca-03/c002}
+  - {sure: 7, ayet: '172', metin_id: sozler/10/parca-03/mesele-01/c002}
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-10'
+dogrulama_notlari:
+  - >-
+    Parça bir suâlin cevabıdır: Kur'an'daki "illâ sayhaten vâhideten" ve Nahl 77, Haşr‑i A'zam'ın bir ânda olacağını
+    gösteriyor; dar akıl meşhûd bir misâl ister (c002–c003). Hakikat Üçüncü Mes'ele'nin dâru'l-hikmet / dâru'l-kudret
+    cümlelerinden; Nahl 77 için ayet kartı açıldı (`ayet.nahl.77`). "اِنْ كَانَتْ اِلَّا صَيْحَةً وَاحِدَةً" eklentide
+    Yâsîn 29 diye kayıtlı; aynı söz Yâsîn 53'te de geçer ("mükerreren").
+  - >-
+    Metin bu olguları "misâl" diye anıyor; elektrik "Mâdem ... elbette" diye hükme dayanak olduğu, bahar ve sinekler de
+    aynı inşâ ve ihyânın küçük ölçekte gerçekleşmesi olduğu için dayanak okundu (`risale.bahar-hasri` ile aynı
+    okuma). Danışman gözden geçirecek.
+  - >-
+    Yeni isimler Mürettib, Müdebbir, Mürebbî sözlüğe Cevşen yerleriyle taslak olarak eklendi. Ordu borusu temsili
+    `risale.bahar-hasri`'nin Dokuzuncu Hakikat'teki üçüncü temsilidir.

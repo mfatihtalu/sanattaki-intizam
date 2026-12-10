@@ -1,0 +1,76 @@
+id: risale.ahiret-dunya-kadar-kati
+tur: risale
+
+ad:
+  tr: Âhiretin varlığı dünyanın varlığı kadar kat'îdir
+  en: The hereafter is as certain as this world
+
+oz:
+  tr: >-
+    Enbiyânın icmâı, evliyânın şühûdu, esmânın cilveleri, baharda haşrin nümûneleri, rızıklandıran rahmet ve insandaki
+    bekà aşkı, âhiretin varlığını dünyanın varlığı kadar kat'î isbât eder.
+  en: >-
+    The consensus of the prophets, the witnessing of the saints, the manifestations of the Names, the models of
+    resurrection in spring, the mercy that feeds all and man's longing for permanence prove the hereafter as surely as
+    this world exists.
+
+kategori: iman_hakikati
+
+maksad:
+  - {maksadlar: [hasir], ifade: "dünyanın vücûdu kadar, bilbedâhe âhiretin vücûdunu kabûl etmeyi istilzam ederler", metin_id: sozler/10/parca-05/c001}
+
+# Köprü düzeni (K-065): Hakikat ve Esmâ ← temsiller → olgular. Bütün 'metin', 'cozum' ve 'ifade'ler
+# Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi).
+hakikat:
+  metin: >-
+    bu âlem-i fânîden sonra bir âlem-i bâkî ve bir dâr-ı âhiret ve bir dâr-ı saâdet bulunduğunu o derece kat'î bir
+    sûrette isbât ederler ki; dünyanın vücûdu kadar, bilbedâhe âhiretin vücûdunu kabûl etmeyi istilzam ederler.
+  metin_id: sozler/10/parca-05/c001
+  esma: [{isimler: [sani, hakim], ifade: "bu kâinâtın Sâni'-i Hakîm’inin bütün esmâsı", metin_id: sozler/10/parca-05/c001}]
+
+temsiller:
+  - id: sut-bahcesi
+    ad: Meyveleri süt konserveleri olan bahçe
+    tur: beseri
+    metin: >-
+      biri dese: “Meyveleri süt konserveleri olan gayet hàrika bir bahçe, küre‑i arz üzerinde vardır.” Diğeri dese:
+      “Yoktur.” İsbât eden, yalnız onun yerini veyâhut bazı meyvelerini göstermekle kolayca da'vâsını isbât eder.
+      İnkâr eden adam, nefyini isbât etmek için küre-i arzı bütün görmek ve göstermekle da'vâsını isbât edebilir.
+    metin_id: sozler/10/parca-05/c001/h1/c002..c005
+    cozum: >-
+      Cennet’i ihbar edenler yüz binler tereşşuhâtını, meyvelerini, âsârını gösterdiklerinden kat'-ı nazar, iki
+      şâhid-i sâdıkın sübûtuna şehâdetleri kâfî gelirken; onu inkâr eden, hadsiz bir kâinâtı ve hadsiz ebedî zamanı
+      temâşâ etmek ve görmek ve eledikten sonra inkârını isbât edebilir, ademini gösterebilir.
+    cozum_id: sozler/10/parca-05/c001/h1/c006
+    esleme:
+      - {temsilde: "meyveleri süt konserveleri olan bahçe", hakikatte: Cennet, metin_id: sozler/10/parca-05/c001/h1/c006}
+      - {temsilde: "bazı meyvelerini göstermek", hakikatte: "tereşşuhâtını, meyvelerini, âsârını göstermek", metin_id: sozler/10/parca-05/c001/h1/c006}
+      - {temsilde: "küre-i arzı bütün görmek", hakikatte: "hadsiz bir kâinâtı ve hadsiz ebedî zamanı temâşâ etmek", metin_id: sozler/10/parca-05/c001/h1/c006}
+
+olgular:
+  - {olgu: baharda-canlanma, metin_id: sozler/10/parca-05/c001, ozellik: "Her sene baharda ayakta duran sayısız ölmüş ağacın cenazesi diriltilir; bitki ve hayvanlardan üç yüz bin nev' haşir ve neşrin nümûnesi olarak haşredilir.", rol: dayanak, esma: [{isimler: [kadir, hakim], ifade: "hadsiz bir kudret‑i ezeliye ve hesabsız ve isrâfsız bir hikmet-i ebediye", metin_id: sozler/10/parca-05/c001}]}
+  - {olgu: canli-turleri, metin_id: sozler/10/parca-05/c001, ozellik: "Rızka muhtaç bütün zîrûhlar kemâl-i şefkatle hârika bir tarzda iâşe ettirilir; bu bâkî rahmet âhireti istilzam eder.", rol: dayanak, esma: [{isimler: [sani, hakim], ifade: "bu kâinâtın Sâni'-i Hakîm’inin bütün esmâsı", metin_id: sozler/10/parca-05/c001}]}
+
+yer:
+  eser: Sözler
+  bolum: Onuncu Söz › Zeylin Beşinci Parçası
+  metin_id: sozler/10/parca-05/c001
+
+yerler: []
+
+kuran_atiflari:
+  - {sure: 2, ayet: '117', metin_id: sozler/10/parca-05/c001}
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-10'
+dogrulama_notlari:
+  - >-
+    Parça tek uzun cümledir: enbiyâ, evliyâ, esmâ, kudret (bahar), rahmet (iâşe) ve insandaki "aşk-ı bekà" âhireti
+    isbât eder. Esmâ ve bahar kısımları `risale.esma-ahireti-ister` ve `risale.bahar-hasri` kartlarının yerlerine de
+    eklendi. Temsil cümlenin hâşiyesinden: sübûtî bir emri ihbar etmek kolay, nefyetmek gayet müşküldür (c001/h1/c001).
+  - >-
+    Bahar olgusunun ismi "kudret‑i ezeliye ... hikmet-i ebediye"den kökle okundu (Kudret → Kadîr, Hikmet → Hakîm).
+    "Enbiyâ" sözü nübüvvet maksadının anış sözlerinde yok; kart yalnız haşre bağlandı. Danışman gözden geçirecek.

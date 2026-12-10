@@ -1,0 +1,145 @@
+id: risale.erkan-hasre-sehadet
+tur: risale
+
+ad:
+  tr: Îmânın rükünleri haşre şehâdet eder
+  en: The pillars of faith testify to the resurrection
+
+oz:
+  tr: >-
+    Peygamberlere, kitaplara, Allah'a, meleklere ve kadere îmânı isbât eden bütün deliller, dolayısıyla haşrin
+    vukûuna ve âhiretin açılmasına da şehâdet eder.
+  en: >-
+    All the proofs of belief in the prophets, the books, God, the angels and destiny also bear witness to the
+    coming of the resurrection and the opening of the hereafter.
+
+kategori: iman_hakikati
+
+maksad:
+  - {maksadlar: [hasir], ifade: "haşir ve neşrin vukû'una", metin_id: sozler/10/parca-01/nokta-02/c099}
+  - {maksadlar: [nubuvvet], ifade: "risaletine delâlet eden bütün mu'cizeleri ve bütün delâil-i nübüvveti", metin_id: sozler/10/parca-01/nokta-02/c003}
+
+# Köprü düzeni (K-065): Hakikat ve Esmâ ← temsiller → olgular. Bütün 'metin', 'cozum' ve 'ifade'ler
+# Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi). Beş rükün metnin kendi sayışıyla veçhedir.
+hakikat:
+  metin: >-
+    Îmânın beş rüknü bütün delilleriyle, haşir ve neşrin vukû'una ve vücûduna ve dâr‑ı âhiretin vücûduna ve
+    açılmasına delâlet edip isterler ve şehâdet edip taleb ederler.
+  metin_id: sozler/10/parca-01/nokta-02/c099
+  esma: [{isimler: [allah], ifade: "Mâdem Allah var", metin_id: sozler/10/parca-01/nokta-02/c083}]
+
+vecheler:
+  - id: risalet
+    ad: Peygamberlere îmân
+    hakikat:
+      metin: >-
+        Hazret‑i Muhammed Aleyhissalâtü Vesselâm’ın risaletine delâlet eden bütün mu'cizeleri ve bütün delâil-i
+        nübüvveti ve hakkâniyetinin bütün bürhânları, birden hakikat-i haşriyenin tahakkukuna şehâdet ederek isbât
+        ederler.
+      metin_id: sozler/10/parca-01/nokta-02/c003
+      esma: [{isimler: [rabb, rahim], ifade: "Ey Rabb‑i Rahîm’im!", metin_id: sozler/10/parca-01/nokta-02/c022}]
+
+  - id: kutub
+    ad: Kitaplara îmân
+    hakikat:
+      metin: >-
+        Başta Kur'ân‑ı Mu'cizü'l-Beyân’ın hakkâniyetini isbât eden bütün mu'cizeleri, hüccetleri ve hakikatleri,
+        birden hakikat-i haşriyenin tahakkukuna ve vukû'una şehâdet edip isbât ederler.
+      metin_id: sozler/10/parca-01/nokta-02/c008
+      esma: [{isimler: [rabb, rahim], ifade: "Ey Rabb‑i Rahîm’im!", metin_id: sozler/10/parca-01/nokta-02/c022}]
+    temsiller:
+      - id: sultanin-isareti
+        ad: Sultanın tek işâreti ve binler sözü
+        tur: beseri
+        metin: >-
+          bir sultanın bir tek işâreti yalan olmamak için bazen bir ordu hareket edip çarpıştığı hâlde, o pek ciddi
+          ve izzetli sultanın binler sözleri ve va'dleri ve tehdidlerini yalan çıkarmak, hiçbir cihette kàbil midir?
+        metin_id: sozler/10/parca-01/nokta-02/c015
+        cozum: >-
+          bu manevî Sultan‑ı Zîşan’ın bir tek işâreti böyle bir hakikati isbât etmeğe kâfî iken, binler tasrîhât
+          ile bu hakikat-i Haşriyeyi gösterip isbât ettikten sonra, o hakikati tanımayan bir echel ahmak için
+          Cehennem azâbı lâzım gelmez mi?
+        cozum_id: sozler/10/parca-01/nokta-02/c017
+        esleme:
+          - {temsilde: sultan, hakikatte: "manevî Sultan‑ı Zîşan", metin_id: sozler/10/parca-01/nokta-02/c017}
+          - {temsilde: "binler sözleri ve va'dleri ve tehdidleri", hakikatte: "binler tasrîhât", metin_id: sozler/10/parca-01/nokta-02/c017}
+
+  - id: allah
+    ad: Allah'a îmân · Sekiz Mâdem
+    hakikat:
+      metin: Mâdem Allah var. Elbette Âhiret vardır.
+      metin_id: sozler/10/parca-01/nokta-02/c083..c084
+      esma: [{isimler: [allah], ifade: "Mâdem Allah var", metin_id: sozler/10/parca-01/nokta-02/c083}]
+    olgular:
+      - {olgu: baharda-canlanma, metin_id: sozler/10/parca-01/nokta-02/c050, ozellik: "Bahar faslında zeminin dar sahifesinde yüz bin kitap birbiri içinde hatâsız yazılır; o kalem sahibi daha geniş bir yerde lâyemût bir kitabı da yazacaktır.", rol: dayanak, esma: [{isimler: [kadir], ifade: "bir kalem‑i kudret", metin_id: sozler/10/parca-01/nokta-02/c050}]}
+
+  - id: melaike
+    ad: Meleklere îmân
+    hakikat:
+      metin: >-
+        Melâikenin vücûdunu ve vazife‑i ubûdiyetlerini isbât eden bütün deliller ve hadsiz müşâhedeler, mükâlemeler;
+        dolayısıyla âlem-i ervâhın ve âlem-i gaybın ve âlem-i bekànın ve âlem-i âhiretin ve ileride cin ve ins ile
+        şenlendirilecek olan dâr-ı saâdetin, Cennet ve Cehennem’in vücûdlarına delâlet ederler.
+      metin_id: sozler/10/parca-01/nokta-02/c088
+      esma: [{isimler: [allah], ifade: "İzn-i İlâhî ile", metin_id: sozler/10/parca-01/nokta-02/c089}]
+    temsiller:
+      - id: amerika
+        ad: Görülmeyen Amerika kıt'ası
+        tur: beseri
+        metin: Görmediğimiz Amerika kıt'asının vücûdunu, ondan gelenlerin ihbarıyla bedîhî bildiğimiz gibi
+        metin_id: sozler/10/parca-01/nokta-02/c091
+        cozum: >-
+          yüz tevâtür kuvvetinde bulunan melâike ihbarâtıyla âlem-i bekànın ve dâr-ı âhiretin ve Cennet ve
+          Cehennem’in vücûdlarına, o kat'iyyette îmân etmek gerektir.
+        cozum_id: sozler/10/parca-01/nokta-02/c091
+        esleme:
+          - {temsilde: "Amerika kıt'asından gelenlerin ihbarı", hakikatte: "melâike ihbarâtı", metin_id: sozler/10/parca-01/nokta-02/c091}
+          - {temsilde: "Amerika kıt'asının vücûdu", hakikatte: "âlem-i bekànın ve dâr-ı âhiretin ve Cennet ve Cehennem’in vücûdları", metin_id: sozler/10/parca-01/nokta-02/c091}
+
+  - id: kader
+    ad: Kadere îmân
+    hakikat:
+      metin: >-
+        Îmân‑ı Bilkader rüknünü isbât eden bütün deliller; dolayısıyla haşre ve neşr-i suhufa ve mîzan-ı ekberdeki
+        muvâzene-i a'mâle delâlet ederler.
+      metin_id: sozler/10/parca-01/nokta-02/c093
+      esma: [{isimler: [hakim, hafiz], ifade: "hakîmâne bir takdir ve müdakkikàne bir kayıt ve hafîzâne bir kitabet", metin_id: sozler/10/parca-01/nokta-02/c094}]
+    olgular:
+      - {olgu: hafiza, metin_id: sozler/10/parca-01/nokta-02/c094, ozellik: "Her zîhayatın hayat sergüzeşti kuvve-i hâfızalarında yazılır; bu ihâtalı kayıt ancak Mahkeme-i Kübrâ'daki umumî muhâkeme için olabilir.", rol: dayanak, esma: [{isimler: [hakim, hafiz], ifade: "hakîmâne bir takdir ve müdakkikàne bir kayıt ve hafîzâne bir kitabet", metin_id: sozler/10/parca-01/nokta-02/c094}]}
+      - {olgu: tohumun-agaci-tasimasi, metin_id: sozler/10/parca-01/nokta-02/c094, ozellik: "Her zîhayatın hayat sergüzeşti çekirdeklerinde yazılır; bu hafîzâne kitabet ancak dâimî mükâfat ve mücâzât için olabilir.", rol: dayanak, esma: [{isimler: [hakim, hafiz], ifade: "hakîmâne bir takdir ve müdakkikàne bir kayıt ve hafîzâne bir kitabet", metin_id: sozler/10/parca-01/nokta-02/c094}]}
+
+yer:
+  eser: Sözler
+  bolum: Onuncu Söz › Zeylin Birinci Parçası › İkinci Nokta
+  metin_id: sozler/10/parca-01/nokta-02/c099
+
+yerler:
+  - {bolum: "Şualar › Dokuzuncu Şuâ › Mukaddime › İkinci Nokta", metin_id: sualar/9/mukaddime/nokta-02/c096}
+
+kuran_atiflari:
+  - {sure: 81, ayet: '1', metin_id: sozler/10/parca-01/nokta-02/c012}
+  - {sure: 22, ayet: '1', metin_id: sozler/10/parca-01/nokta-02/c012}
+  - {sure: 99, ayet: '1', metin_id: sozler/10/parca-01/nokta-02/c012}
+  - {sure: 82, ayet: '1', metin_id: sozler/10/parca-01/nokta-02/c012}
+  - {sure: 84, ayet: '1', metin_id: sozler/10/parca-01/nokta-02/c012}
+  - {sure: 78, ayet: '1', metin_id: sozler/10/parca-01/nokta-02/c012}
+  - {sure: 88, ayet: '1', metin_id: sozler/10/parca-01/nokta-02/c012}
+  - {sure: 13, ayet: '16', metin_id: sozler/10/parca-01/nokta-02/c055}
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-10'
+dogrulama_notlari:
+  - >-
+    Metin tevhidi de anıyor ("vahdetine", c043; "Vahdet’ini ve Ehadiyet’ini", c074); kartta en fazla iki maksat
+    olduğu için haşir ile Nokta'nın açtığı nübüvvet seçildi. Danışman tevhidi tercih ederse değiştirilir.
+  - >-
+    Peygamberlere ve kitaplara îmân veçhelerinin ismi bu iki rüknün şehâdetini anlatan Münâcât'tan (c022); Allah'a
+    îmân veçhesi "Sekiz Mâdem"in yalnız elhâsılını (c083..c084) taşır. Sekiz Mâdem'in isimlerin âhireti iktiza
+    ettiğini söyleyen girişi (c044) `risale.esma-ahireti-ister`, bahar kitabı (c050) `risale.bahar-hasri`, kader
+    rüknündeki hâfıza ve çekirdeklerde yazılış (c094) `risale.hafiziyet` kartlarının yerlerine de eklendi.
+  - >-
+    Bahar olgusunun ismi "kalem‑i kudret"ten kökle okundu (Kudret → Kadîr); "Ra'd 16" eklentinin kaydıdır, ifade
+    Kur'an'da birçok yerde geçer.

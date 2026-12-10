@@ -1,0 +1,66 @@
+id: ayet.tekvir.1
+tur: ayet
+
+ad:
+  tr: Güneş dürüldüğü zaman
+  en: When the sun is wrapped up
+
+oz:
+  tr: >-
+    Kıyamette Güneş'in dürülüp ışığının kalmayacağı bildirilir.
+  en: >-
+    It is announced that at the Hour the sun will be wrapped up and its light will be gone.
+
+sure:
+  numara: 81
+  ad: Tekvîr
+
+ayetler:
+  baslangic: 1
+  bitis: 1
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [diger]
+
+# Vurgu: Risale'nin temsil ve nazîrle açıkladığı söz (K-027); mealde ve Arapçada aynı renk.
+vurgu:
+  - meal: "Güneş dürülüp"
+    arapca: ['81:1:2-3']
+
+konu: [gök ve gök cisimleri, ahiret]
+
+# Tefsir yalnız Risale-i Nur (K-044): Risale'nin bu ayeti anlattığı yer; not ekip özetidir.
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Onuncu Söz'ün Zeylinin Dördüncü Parçası: "tekvîr" sarmak ve toplamak mânâsıyla parlak bir temsile işaret eder,
+      nazîrini de îmâ eder. Temsil: Cenâb-ı Hak dünyayı ışıklandıran pırlanta-misâl lambayı hazine-i rahmetinden
+      çıkarıp gösterdi, dünya kapanınca onu perdelerine sarıp kaldıracak. Nazîr: ziyâyı zemine zulmetle nöbetleşe saran
+      Güneş her akşam metâ'ını toplar, bulut ve Ay perdesiyle alışverişini azaltır; yüzündeki büyümeye yüz tutmuş iki
+      leke büyüyünce ziyâyı geri alıp kendi başına sarabilir.
+    metin_id: sozler/10/parca-04/c052..c058
+
+# Maddi olgular (K-049): olgu sözlüğündeki kimlikler; isim ve özellik Risale'nin bu ayeti anlattığı yerden (K-064).
+olgular:
+  - {olgu: gunes, arapca: ['81:1:2'], ozellik: "Güneş zeminin başına ziyâyı zulmetle nöbetleşe sarar ve her akşam metâ'ını toplar; bir vakit memuriyetinden infisâl edip ziyâsını kendi başına saracaktır.", rol: dayanak, esma: [{isimler: [allah, rabb], ifade: "İzn-i İlâhî ile sardığı ziyâyı, emr-i Rabbânî ile", metin_id: sozler/10/parca-04/c058}]}
+  - {olgu: gece-gunduz, arapca: ['81:1:2-3'], ozellik: "Gece ile gündüzün nöbetleşmesi, Güneş'in ziyâyı zemine sarıp her akşam toplamasıdır; tekvîrin günlük nazîridir.", rol: dayanak, esma: [{isimler: [allah, rabb], ifade: "İzn-i İlâhî ile sardığı ziyâyı, emr-i Rabbânî ile", metin_id: sozler/10/parca-04/c058}]}
+  - {olgu: ay, arapca: ['81:1:2-3'], ozellik: "Ay, Güneş'in yüzüne karşı perde olup ziyâ muâmelesini bir derece çeker.", rol: dayanak, esma: [{isimler: [allah, rabb], ifade: "İzn-i İlâhî ile sardığı ziyâyı, emr-i Rabbânî ile", metin_id: sozler/10/parca-04/c058}]}
+  - {olgu: gunes-lekeleri, arapca: ['81:1:2-3'], ozellik: "Güneş'in yüzündeki şimdilik küçük, fakat büyümeye yüz tutmuş iki leke büyüyünce, Güneş yerin başına sardığı ziyâyı geri alıp kendi başına sarabilir.", rol: dayanak, esma: [{isimler: [allah, rabb], ifade: "İzn-i İlâhî ile sardığı ziyâyı, emr-i Rabbânî ile", metin_id: sozler/10/parca-04/c058}]}
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-10'
+
+dogrulama_notlari:
+  - >-
+    Kart Risale'nin açıkladığı ayet için açıldı (K-069). Risale bu ayeti başka yerlerde de anar (Zeylin Birinci
+    Parçası c012, haşir sûrelerinin başları); tarama oralara gelince notlar eklenecek. İlgili Risale kartı
+    `risale.ahiretin-dunyevi-nazireleri` (tekvir veçhesi).

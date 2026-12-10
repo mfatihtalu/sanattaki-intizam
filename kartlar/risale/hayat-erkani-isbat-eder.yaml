@@ -1,0 +1,174 @@
+id: risale.hayat-erkani-isbat-eder
+tur: risale
+
+ad:
+  tr: Hayat îmânın erkânını isbât eder
+  en: Life proves the pillars of faith
+
+oz:
+  tr: >-
+    Kâinâtın en mühim neticesi olan hayat, mâhiyetiyle âhirete, Hayy-ı Kayyûm'un hayatına, meleklere, peygamberlere
+    ve kitaplara ve kadere işâret edip onları isbât eder.
+  en: >-
+    Life, the most important fruit of the universe, by its very nature points to and proves the hereafter, the life
+    of the Ever-Living, the angels, the prophets and books, and destiny.
+
+kategori: iman_hakikati
+
+maksad:
+  - {maksadlar: [hasir], ifade: "âhirete îmân rüknünü kat'î isbât ediyor", metin_id: sozler/10/parca-02/remiz-04/c008}
+  - {maksadlar: [nubuvvet], ifade: "“Peygamberlere îmân rüknü”ne bakıp", metin_id: sozler/10/parca-02/remiz-04/c038}
+
+# Köprü düzeni (K-065): Hakikat ve Esmâ ← temsiller → olgular. Bütün 'metin', 'cozum' ve 'ifade'ler
+# Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi). Rükünler metnin kendi sırasıyla veçhedir.
+hakikat:
+  metin: Hayat, îmânın altı erkânına bakıp isbât ediyor.
+  metin_id: sozler/10/parca-02/remiz-04/c001
+  esma: [{isimler: [hay, kayyum], ifade: "Zât-ı Hayy-ı Kayyûm’un", metin_id: sozler/10/parca-02/remiz-04/c031}]
+
+vecheler:
+  - id: ahiret
+    ad: Âhirete îmân
+    hakikat:
+      metin: >-
+        Mâdem dünyada hayat var; elbette insanlardan hayatın sırrını anlayanlar ve hayatını sû‑i isti'mâl etmeyenler,
+        dâr-ı bekàda ve Cennet-i Bâkiye’de hayat-ı bâkiyeye mazhar olacaklardır.
+      metin_id: sozler/10/parca-02/remiz-04/c023
+      esma: [{isimler: [kadir, hakim], ifade: "Zât‑ı Kadîr-i Hakîm", metin_id: sozler/10/parca-02/remiz-04/c020}]
+    temsiller:
+      - id: nefer-ve-ordu
+        ad: Bir nefer ve muhteşem ordu
+        tur: beseri
+        metin: >-
+          Âdeta, bir neferin kemâl-i i'tinâ ile techiz ve idaresini yapsın ve mutî' ve muhteşem orduya hiç bakmasın!
+        metin_id: sozler/10/parca-02/remiz-04/c016
+        cozum: >-
+          hayatın en cüz'îsinin pek gizli sesini işitsin, derdini dinlesin, derman versin ve nâzını çeksin ve kemâl‑i
+          i'tinâ ve ihtimam ile beslesin ve ona dikkatle hizmet ettirsin ve büyük mahlûkatını ona hizmetkâr yapsın ve
+          sonra, en büyük ve kıymetdâr ve bâkî ve nâzdâr bir hayatın gök sadâsı gibi yüksek sesini işitmesin?
+        cozum_id: sozler/10/parca-02/remiz-04/c014
+        esleme:
+          - {temsilde: "bir nefer", hakikatte: "hayatın en cüz'îsi", metin_id: sozler/10/parca-02/remiz-04/c014}
+          - {temsilde: "mutî' ve muhteşem ordu", hakikatte: "en büyük ve kıymetdâr ve bâkî ve nâzdâr bir hayat", metin_id: sozler/10/parca-02/remiz-04/c014}
+    olgular:
+      - {olgu: baharda-canlanma, metin_id: sozler/10/parca-02/remiz-04/c008, ozellik: "Her baharda haşrin üç yüz binden ziyâde nümûnesi gözümüze gösterilir.", rol: dayanak, esma: [{isimler: [kadir], ifade: "bir Mutasarrıf‑ı Kadîr", metin_id: sozler/10/parca-02/remiz-04/c009}]}
+      - {olgu: istah, metin_id: sozler/10/parca-02/remiz-04/c009, ozellik: "Midenin bekà ve yaşamak arzusuyla ettiği cüz'î rızık duâsı işitilip hadsiz lezîz taamlarla kabul edilir; nev'-i insanın bekà duâsı da işitilip Cennet'in icâdıyla kabul edilecektir.", rol: dayanak, esma: [{isimler: [kadir], ifade: "bir Mutasarrıf‑ı Kadîr", metin_id: sozler/10/parca-02/remiz-04/c009}]}
+
+  - id: hayy-i-kayyum
+    ad: Allah'a îmân · Hayy-ı Kayyûm
+    hakikat:
+      metin: >-
+        Kudret‑i Mutlaka ve İrâde-i Şâmile ve İlm-i Muhît gibi sıfatlar, bütün delâilleri ile Zât-ı Hayy-ı
+        Kayyûm’un hayatına ve Vücûb-u Vücûduna şehâdet ederler
+      metin_id: sozler/10/parca-02/remiz-04/c031
+      esma: [{isimler: [hay, kayyum], ifade: "Zât-ı Hayy-ı Kayyûm’un", metin_id: sozler/10/parca-02/remiz-04/c031}]
+    temsiller:
+      - id: kabarciklar
+        ad: Denizdeki kabarcıklarda güneşin aksi
+        tur: fiziksel
+        metin: >-
+          yeryüzünde bulunan parlak şeylerin, güneşin akisleriyle parlamaları ve denizlerin yüzlerinde kabarcıkları
+          ziyânın lem'alarıyla parlayıp sönmeleri, arkalarından gelen kabarcıklar, gidenler gibi yine hayâlî
+          güneşçiklere âyinelik etmeleri, bilbedâhe gösteriyor ki; o lem'alar, yüksek bir tek güneşin cilve‑i
+          in'ikâsıdırlar
+        metin_id: sozler/10/parca-02/remiz-04/c025
+        cozum: >-
+          Zât‑ı Hayy-ı Kayyûm’un Muhyî isminin cilve-i a'zamı ile, berrin yüzünde ve bahrin içindeki zîhayatların
+          kudret-i İlâhiye ile parlayıp, arkalarından gelenlere yer vermek için “Yâ Hayy!” deyip perde‑i gaybda
+          gizlenmeleri; bir hayat-ı sermediye sâhibi olan Zât-ı Hayy-ı Kayyûm’un hayatına ve vücûb-u vücûduna
+          şehâdetler, işâretler ettikleri gibi
+        cozum_id: sozler/10/parca-02/remiz-04/c026
+        esleme:
+          - {temsilde: "denizlerin yüzlerinde kabarcıkların parlayıp sönmeleri", hakikatte: "berrin yüzünde ve bahrin içindeki zîhayatların parlayıp perde‑i gaybda gizlenmeleri", metin_id: sozler/10/parca-02/remiz-04/c026}
+          - {temsilde: "yüksek bir tek güneş", hakikatte: "Zât-ı Hayy-ı Kayyûm", metin_id: sozler/10/parca-02/remiz-04/c026}
+        esma: [{isimler: [hay, kayyum, muhyi], ifade: "Zât‑ı Hayy-ı Kayyûm’un Muhyî isminin", metin_id: sozler/10/parca-02/remiz-04/c026}]
+        olgular: [gunesin-aksi, olum]
+    olgular:
+      - {olgu: gunesin-aksi, metin_id: sozler/10/parca-02/remiz-04/c025, ozellik: "Denizin yüzündeki kabarcıklar güneşin ziyâsıyla parlayıp söner, arkadan gelenler yine hayâlî güneşçiklere ayna olur; bu lem'alar tek bir güneşin aksidir.", rol: ornek, esma: [{isimler: [hay, kayyum, muhyi], ifade: "Zât‑ı Hayy-ı Kayyûm’un Muhyî isminin", metin_id: sozler/10/parca-02/remiz-04/c026}]}
+      - {olgu: olum, metin_id: sozler/10/parca-02/remiz-04/c026, ozellik: "Karada ve denizdeki canlılar parlayıp arkalarından gelenlere yer vermek için gaybda gizlenir; bu gelip geçiş Hayy-ı Kayyûm'un hayatına şehâdet eder.", rol: dayanak, esma: [{isimler: [hay, kayyum, muhyi], ifade: "Zât‑ı Hayy-ı Kayyûm’un Muhyî isminin", metin_id: sozler/10/parca-02/remiz-04/c026}]}
+
+  - id: melaike
+    ad: Meleklere îmân
+    hakikat:
+      metin: Hem hayat, “Melâikeye îmân rüknü”ne dahi bakar, remzen isbât eder.
+      metin_id: sozler/10/parca-02/remiz-04/c032
+      esma: [{isimler: [hay, kayyum], ifade: "Zât-ı Hayy-ı Kayyûm’un", metin_id: sozler/10/parca-02/remiz-04/c031}]
+    olgular:
+      - {olgu: canli-turleri, metin_id: sozler/10/parca-02/remiz-04/c034, ozellik: "Küre-i arz bu kadar zîhayatın envâ'ıyla dolmuştur; zîhayat envâ'ı tecdîd ve teksir hikmetiyle her vakit dolar boşanır.", rol: dayanak, esma: [{isimler: [hay, kayyum], ifade: "Zât-ı Hayy-ı Kayyûm’un", metin_id: sozler/10/parca-02/remiz-04/c031}]}
+      - {olgu: curuyen-maddede-canlilar, metin_id: sozler/10/parca-02/remiz-04/c034, ozellik: "En hasîs ve çürümüş maddelerde bile kesretle zîhayatlar yaratılıp yer bir mahşer-i huveynât olur; yerden daha latîf ve nurânî gök cisimleri de hayatsız kalamaz.", rol: dayanak, esma: [{isimler: [hay, kayyum], ifade: "Zât-ı Hayy-ı Kayyûm’un", metin_id: sozler/10/parca-02/remiz-04/c031}]}
+
+  - id: risalet
+    ad: Peygamberlere ve kitaplara îmân
+    hakikat:
+      metin: >-
+        Elbette kâinâttaki hayat, kat'î bir sûrette Hayy‑ı Ezelî’nin vücûb-u vücûduna kat'î şehâdet ettiği gibi, o
+        hayat-ı ezeliyenin şuââtı, celevâtı, münâsebâtı olan “İrsâl‑i Rusül ve İnzâl-i Kütüb rükünleri”ne bakar,
+        remzen isbât eder.
+      metin_id: sozler/10/parca-02/remiz-04/c046
+      esma: [{isimler: [hay], ifade: "Hayy‑ı Ezelî’nin", metin_id: sozler/10/parca-02/remiz-04/c046}]
+    temsiller:
+      - id: soyleyen-adam
+        ad: Söylemesiyle diri olduğu anlaşılan adam
+        tur: beseri
+        metin: bir adamın söylemesiyle diri ve hayatdâr olduğu anlaşılır
+        metin_id: sozler/10/parca-02/remiz-04/c044
+        cozum: >-
+          bu kâinâtın perdesi altında olan âlem-i gaybın arkasında söyleyen, konuşan, emir ve nehyedip hitâb eden bir
+          Zât’ın kelimâtını, hitâbâtını gösterecek; peygamberler ve nâzil olan kitaplardır.
+        cozum_id: sozler/10/parca-02/remiz-04/c045
+        esleme:
+          - {temsilde: "bir adamın söylemesi", hakikatte: "âlem-i gaybın arkasında söyleyen bir Zât’ın kelimâtı, hitâbâtı", metin_id: sozler/10/parca-02/remiz-04/c045}
+
+  - id: kader
+    ad: Kadere îmân
+    hakikat:
+      metin: >-
+        İşte, “Kadere ve kazâya îmân rüknü”nün dahi geniş bir vechi de sırr‑ı hayatla anlaşılıyor ve sâbit oluyor.
+      metin_id: sozler/10/parca-02/remiz-04/c069
+      esma: [{isimler: [halik], ifade: "Hàlık-ı Kâinâtın", metin_id: sozler/10/parca-02/remiz-04/c056}]
+    temsiller:
+      - id: agacin-cekirdekleri
+        ad: Ağacın kökü ve çekirdekleri
+        tur: fiziksel
+        metin: >-
+          bir ağacın çekirdek‑i aslîsi ve kökü ve müntehâsında ve meyvelerindeki çekirdekleri dahi, aynen ağaç gibi
+          bir nev'i hayata mazhardırlar.
+        metin_id: sozler/10/parca-02/remiz-04/c058
+        cozum: >-
+          şecere‑i kâinâtın bütün dal ve budaklarıyla herbirinin bir mâzisi ve müstakbeli var.
+        cozum_id: sozler/10/parca-02/remiz-04/c061
+        esleme:
+          - {temsilde: ağaç, hakikatte: "şecere‑i kâinât", metin_id: sozler/10/parca-02/remiz-04/c061}
+        esma: [{isimler: [allah], ifade: "ilm-i İlâhiye’de", metin_id: sozler/10/parca-02/remiz-04/c063}]
+        olgular: [tohumun-agaci-tasimasi]
+    olgular:
+      - {olgu: tohumun-agaci-tasimasi, metin_id: sozler/10/parca-02/remiz-04/c058, ozellik: "Ağacın asıl çekirdeği, kökü ve meyvelerindeki çekirdekler ağaç gibi bir nev'i hayata mazhardır; ağacın kanunlarından daha ince hayat kanunlarını taşır.", rol: ornek, esma: [{isimler: [allah], ifade: "ilm-i İlâhiye’de", metin_id: sozler/10/parca-02/remiz-04/c063}]}
+
+yer:
+  eser: Sözler
+  bolum: Onuncu Söz › Zeylin İkinci Parçası › Otuzuncu Lem'anın Beşinci Nüktesinin Dördüncü Remzi
+  metin_id: sozler/10/parca-02/remiz-04/c001
+
+yerler:
+  - {bolum: "Lem'alar › Otuzuncu Lem'a › Beşinci Nükte › Dördüncü Remiz", metin_id: lemalar/30/nukte-05/remiz-04/c001}
+
+kuran_atiflari:
+  - {sure: 30, ayet: '17-19', metin_id: sozler/10/parca-02/c002}
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-10'
+dogrulama_notlari:
+  - >-
+    Zeylin İkinci Parçası Otuzuncu Lem'a'nın Beşinci Nüktesinin Dördüncü Remzi'dir (yeri 'yerler'de); hâşiyesi hayat
+    meselesinin "haşre münâsebeti için" buraya girdiğini söyler. Remiz, hayatın yirmi sekizinci hâssasını açar;
+    Üçüncü Remiz de yirmi dokuzuncu hâssayı aynı biçimde açıyor. Parçanın başındaki Rûm 17-19 üzerine Birinci
+    Makam'ın yazılmadığını hâşiye söylüyor (c002/h1).
+  - >-
+    Veçheler metnin rükünleri andığı sırayla (âhiret c008, Hayy-ı Kayyûm c025–c031, melâike c032, peygamberler ve
+    kitaplar c038–c046, kader c055–c069). Metin tevhid sözü anmıyor; kartın maksatları haşir ve nübüvvet.
+  - >-
+    Âhiret veçhesinin ismi bölümden (c020), melâike ve kader veçhelerininki en yakın paragraftan okundu; temsil
+    eşlemeleri "Nasıl ki ... Aynen öyle de" yapısından. Danışman gözden geçirecek.

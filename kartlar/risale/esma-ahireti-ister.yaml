@@ -105,7 +105,9 @@ yer:
   bolum: Onuncu Söz › On iki Hakikat › Onikinci Hakikat
   metin_id: sozler/10/on-iki-hakikat/hakikat-12/c009
 
-yerler: []
+yerler:
+  - {bolum: "Onuncu Söz › Zeylin Birinci Parçası › İkinci Nokta", metin_id: sozler/10/parca-01/nokta-02/c044}
+  - {bolum: "Onuncu Söz › Zeylin Beşinci Parçası", metin_id: sozler/10/parca-05/c001}
 
 kuran_atiflari: []
 

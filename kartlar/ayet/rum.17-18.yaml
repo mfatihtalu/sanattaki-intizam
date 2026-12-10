@@ -53,6 +53,12 @@ tefsir_notlari:
       Dördüncü Nükte: günün vakitleri büyük bir saatin milleri gibi yılın mevsimlerini, insan ömrünün evrelerini ve
       dünyanın devirlerini hatırlatır; fecir baharın başını, zuhr yazın ortasını, asr güzü, mağrib güzün sonunu, işâ kışı anar.
     metin_id: sozler/9/nukte-04/c004..c011
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Onuncu Söz'ün Zeyli (Dokuzuncu Şuâ'nın Mukaddimesi) Rûm 17-27 ile açılır: haşri isbât eden bu büyük ayetlerin
+      tefsiri "Dokuz Àlî Makam" ile bir Mukaddime'dir. Zeylin İkinci Parçası'na göre 17-19. ayetlerin haşir bürhânına
+      dair Birinci Makam yazılmamıştır (hâşiye).
+    metin_id: sozler/10/parca-01/c009..c010
 
 # Maddi olgular (K-049): olgu sözlüğündeki kimlikler (olgular/olgular.yaml); olgu, hakikat ile yasa arasında köprüdür.
 olgular:
@@ -66,7 +72,7 @@ son_guncelleme: '2026-12-10'
 
 dogrulama_notlari:
   - >-
-    Risale bu ayeti Onuncu Söz'ün Zeyli ve Dokuzuncu Şuâ'da da (Rûm 17-27 ile) açar; tarama oralara gelince notlar eklenecek.
+    Onuncu Söz'ün Zeyli'nin notu eklendi; Dokuzuncu Şuâ'nın Makamları tarama oraya gelince eklenecek.
   - >-
     Vurguların Arapça kelime eşlemesi ekip okumasıdır (Diyanet meali "öğle ve ikindi" sırasıyla çevirir; Arapçada önce ikindi
     gelir); gözden geçirilecek.

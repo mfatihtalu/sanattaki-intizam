@@ -9,6 +9,7 @@
 # tekrar edilir. Bir aralık gösterilirken art arda gelen aynı metin bir kez yazılır.
 #
 # Eksik ayet: python araclar/dogrula.py fetch_translation'a verilecek biçimde listeler.
+# quran.ai metni HTML kaçışıyla (&quot;) dönerse tırnak işareti (") olarak aktarılır (ör. 36:77, 36:79, 36:82).
 
 kaynak: quran.ai
 arac: fetch_translation
@@ -19,9 +20,17 @@ alinma_tarihi: '2026-12-07'
 
 ayetler:
   '7:185': "Göklerin ve yerin hükümranlığını, Allah'ın yarattığı her şeyi ve ecellerinin yaklaşmış olması ihtimalini düşünmüyorlar mı? Bundan sonra hangi söze inanacaklar?"
+  '16:77': "Göklerin ve yerin gaybı Allah'a aittir, kıyamet saatinin kopuşu bir göz kırpması kadar veya daha çabuk bir zaman içinde olur. Şüphesiz Allah her şeye Kadir'dir."
   '32:27': "Kuru yerlere suyu gönderip onunla hayvanlarının ve kendilerinin yedikleri ekinleri çıkardığımızı görmezler mi? Görmüyorlar mı?"
   '34:12': "Gündüz estiğinde bir aylık mesafeye gidip, akşam da bir aylık mesafeden gelen rüzgarı Süleyman'ın buyruğu altına verdik. Onun için su gibi erimiş bakır akıttık. Rabbinin izniyle, yanında iş gören cinleri onun buyruğu altına verdik ki, bunlar içinde buyruğumuzdan çıkan olursa ona alevli ateşin azabını tattırırdık."
   '36:38': "Güneş de yörüngesinde yürüyüp gitmektedir. Bu, güçlü ve bilgin olan Allah'ın kanunudur."
+  '36:77': &s36 "İnsan kendisini bir nutfeden yarattığımızı görmez mi ki hemen apaçık bir hasım kesilir ve kendi yaratılışını unutur da; \"Çürümüş kemikleri kim yaratacak\" diyerek, Bize misal vermeye kalkar?"
+  '36:78': *s36
+  '36:79': "De ki: \"Onları ilk defa yaratan diriltecektir. O, her türlü yaratmayı bilendir.\""
+  '36:80': "Yaş ağaçtan size ateş çıkarandır. Ondan ateş yakarsınız."
+  '36:81': "Gökleri ve yeri yaratan, kendilerinin benzerini yaratmaya kadir olmaz mı? Elbette olur; çünkü O, yaratan ve bilendir."
+  '36:82': "Bir şeyi dilediği zaman, O'nun buyruğu sadece, o şeye \"Ol\" demektir, hemen olur."
+  '36:83': "Her şeyin hükümranlığı elinde olan ve sizin de kendisine döneceğiniz Allah münezzehtir."
   '50:6': "Onlar, üstlerindeki göğü nasıl yapmışız, süslemişizdir bir bakmazlar mı? Onda hiçbir çatlak da yoktur."
   '51:1': &s51a "Esip savuran rüzgarlara, yağmur yüklü bulutlara, kolayca süzülen gemiler ve işleri yöneten meleklere and olsun ki, size söz verilen kıyametin kopması şüphesiz gerçektir. Ödeşme günü gelecektir."
   '51:2': *s51a
@@ -56,6 +65,8 @@ ayetler:
   '74:33': *s74
   '74:34': *s74
   '74:35': *s74
+  '81:1': "Güneş dürülüp ışığı kalmadığı zaman;"
+  '81:10': "Amel defterleri açıldığı zaman;"
   '81:15': &s81 "Gündüz sinip geceleri gözüken gezegenlere and olsun;"
   '81:16': *s81
   '81:17': "Kararmaya başlayan geceye and olsun;"

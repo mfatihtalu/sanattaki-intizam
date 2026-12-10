@@ -1,0 +1,164 @@
+id: risale.ahiretin-dunyevi-nazireleri
+tur: risale
+
+ad:
+  tr: Âhiret fiillerinin dünyadaki nazîreleri
+  en: The worldly counterparts of the acts of the hereafter
+
+oz:
+  tr: >-
+    Kur'an âhiretteki hârika fiilleri, dünyada gözümüz önündeki nazîreleriyle anlatarak haşri akla ve kalbe kabul
+    ettirir.
+  en: >-
+    The Qur'an makes the resurrection acceptable to mind and heart by describing the wondrous acts of the hereafter
+    through their counterparts before our eyes in this world.
+
+kategori: iman_hakikati
+
+maksad:
+  - {maksadlar: [hasir], ifade: "âhirette hàrika ef'âllerini", metin_id: sozler/10/parca-04/c010}
+
+# Köprü düzeni (K-065): Hakikat ve Esmâ ← temsiller → olgular. Bütün 'metin', 'cozum' ve 'ifade'ler
+# Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi). Veçheler metnin açıkladığı ayetlerdir;
+# her birinin ayet kartı da var (ayet.yasin.77-83, ayet.tekvir.10, ayet.tekvir.1).
+hakikat:
+  metin: >-
+    Kur'ân kâh oluyor ki; Cenâb‑ı Hakk’ın âhirette hàrika ef'âllerini kalbe kabûl ettirmek için, ihzariye hükmünde ve
+    zihni tasdike müheyyâ etmek için, bir i'dâdiye sûretinde, dünyadaki acâib ef'âlini zikreder.
+  metin_id: sozler/10/parca-04/c010
+  esma: [{isimler: [hak], ifade: "Cenâb‑ı Hakk’ın", metin_id: sozler/10/parca-04/c010}]
+
+vecheler:
+  - id: yasin
+    ad: Yâsîn 77-83 · neş'e-i ûlâ ve diriltilen ağaçlar
+    hakikat:
+      metin: İşte şu âyetler, haşrin kabûlüne zihni müheyyâ etti. Kalbi de hazır etti. Çünkü, nezâirini dünyevî ef'âl ile de gösterdi.
+      metin_id: sozler/10/parca-04/c030..c032
+      esma: [{isimler: [kadir, celil], ifade: "Kadîr‑i Zülcelâl’dir", metin_id: sozler/10/parca-04/c028}]
+    temsiller:
+      - id: ordu-ve-tabur
+        ad: Boru ile toplanan tabur
+        tur: beseri
+        metin: >-
+          bir zât göz önünde bir günde yeniden büyük bir orduyu teşkil ettiği hâlde, biri dese: “Şu zât, efrâdı
+          istirahat için dağılmış olan bir taburu bir boru ile toplar, tabur nizâmı altına getirebilir.”
+        metin_id: sozler/10/parca-04/c004
+        cozum: >-
+          hiçlikten, yeniden ordu‑misâl bütün hayvanat ve sâir zîhayatın, tabur-misâl cesedlerini kemâl-i intizamla ve
+          mîzan-ı hikmetle o bedenlerin zerrâtını ve letâifini emr-i كُنْ فَيَكُونُ ile kaydedip yerleştiren ve her
+          karnda, hattâ her baharda rû‑yi zeminde yüz binler ordu-misâl zevi'l-hayatın envâ'larını ve tâifelerini icâd
+          eden bir Zât-ı Kadîr-i Alîm, tabur-misâl bir cesedin nizâmı altına girmekle birbiriyle tanışan zerrât-ı
+          esâsiye ve eczâ-i asliyeyi, bir sayha ile Sûr-u İsrâfil’in borusuyla nasıl toplayabilir?
+        cozum_id: sozler/10/parca-04/c007
+        esleme:
+          - {temsilde: ordu, hakikatte: "bütün hayvanat ve sâir zîhayat", metin_id: sozler/10/parca-04/c007}
+          - {temsilde: tabur, hakikatte: ceset, metin_id: sozler/10/parca-04/c007}
+          - {temsilde: boru, hakikatte: "Sûr-u İsrâfil’in borusu", metin_id: sozler/10/parca-04/c007}
+        esma: [{isimler: [kadir, alim], ifade: "bir Zât-ı Kadîr-i Alîm", metin_id: sozler/10/parca-04/c007}]
+        olgular: [baharda-canlanma]
+      - id: agac-ve-meyve
+        ad: Koca ağaç ve meyvesi
+        tur: fiziksel
+        metin: Koca ağacı idare eden, o ağacın meyvesine ehemmiyet vermeyip başkasına mal eder mi?
+        metin_id: sozler/10/parca-04/c020
+        cozum: >-
+          semâvât ve arzı halkeden, semâvât ve arzın meyvesi olan insanın hayat ve memâtından âciz kalır mı?
+        cozum_id: sozler/10/parca-04/c019
+        esleme:
+          - {temsilde: "koca ağaç", hakikatte: "semâvât ve arz", metin_id: sozler/10/parca-04/c019}
+          - {temsilde: "ağacın meyvesi", hakikatte: insan, metin_id: sozler/10/parca-04/c019}
+        olgular: [agacin-meyveye-yonelmesi]
+    olgular:
+      - {olgu: insanin-sekillenmesi, metin_id: sozler/10/parca-04/c014, ozellik: "Nutfeden alakaya, alakadan mudğaya, oradan insan hilkatine kadar olan neş'e-i ûlâ gözle görülür; neş'e-i uhrâ onun misli, belki daha kolayıdır.", rol: dayanak, esma: [{isimler: [kadir, alim], ifade: "bir Zât-ı Kadîr-i Alîm", metin_id: sozler/10/parca-04/c007}]}
+      - {olgu: yanma, metin_id: sozler/10/parca-04/c017, ozellik: "Yemyeşil ağaçtan ateş çıkarılması insana yapılan büyük ihsânlardandır; böyle nimet veren Zât insanı kabre girip kalkmamak üzere başıboş bırakmaz.", rol: dayanak, esma: [{isimler: [hak], ifade: "Cenâb‑ı Hak", metin_id: sozler/10/parca-04/c017}]}
+      - {olgu: baharda-canlanma, metin_id: sozler/10/parca-04/c018, ozellik: "Ölmüş ağaçların dirilip yeşillenmesi gözle görülür; odun gibi kemiklerin hayat bulması ona kıyas edilir.", rol: dayanak, esma: [{isimler: [kadir, alim], ifade: "bir Zât-ı Kadîr-i Alîm", metin_id: sozler/10/parca-04/c007}]}
+      - {olgu: agacin-meyveye-yonelmesi, metin_id: sozler/10/parca-04/c020, ozellik: "Koca ağacı idare eden onun meyvesini terk etmez; semâvât ve arzın meyvesi olan insan da başıboş bırakılmaz.", rol: ornek, esma: [{isimler: [kadir, celil], ifade: "Kadîr‑i Zülcelâl’dir", metin_id: sozler/10/parca-04/c028}]}
+      - {olgu: gece-gunduz, metin_id: sozler/10/parca-04/c027, ozellik: "Gece ve gündüz bir kitabın sahifeleri gibi kolayca çevrilir; dünya ve âhiret de iki menzil gibi kapanıp açılır.", rol: dayanak, esma: [{isimler: [kadir, celil], ifade: "Kadîr‑i Zülcelâl’dir", metin_id: sozler/10/parca-04/c028}]}
+      - {olgu: mevsimler, metin_id: sozler/10/parca-04/c027, ozellik: "Kış ve yaz bir kitabın sahifeleri gibi kolayca çevrilir; dünya ve âhiret de iki menzil gibi kapanıp açılır.", rol: dayanak, esma: [{isimler: [kadir, celil], ifade: "Kadîr‑i Zülcelâl’dir", metin_id: sozler/10/parca-04/c028}]}
+
+  - id: nesr-i-suhuf
+    ad: Tekvîr 10 · amel defterlerinin neşri
+    hakikat:
+      metin: >-
+        sûrenin işâret ettiği gibi haşr‑i baharîde başka noktaların nazîresi olduğu gibi, şu neşr-i suhuf nazîresi pek
+        zâhirdir.
+      metin_id: sozler/10/parca-04/c043
+      esma: [{isimler: [hakim, hafiz, mudebbir, murebbi, latif], ifade: "Hakîmâne, Hafîzâne, Müdebbirâne, Mürebbiyâne, Latîfâne", metin_id: sozler/10/parca-04/c048}]
+    olgular:
+      - {olgu: tohumun-agaci-tasimasi, metin_id: sozler/10/parca-04/c046, ozellik: "Meyvedâr ağacın ve çiçekli otun bütün amelleri tarih-i hayatlarıyla çekirdeklerinde yazılır; başka baharda dal, budak, yaprak, çiçek ve meyveleriyle sahife-i a'mâlini neşreder.", rol: dayanak, esma: [{isimler: [hakim, hafiz, mudebbir, murebbi, latif], ifade: "Hakîmâne, Hafîzâne, Müdebbirâne, Mürebbiyâne, Latîfâne", metin_id: sozler/10/parca-04/c048}]}
+
+  - id: tekvir
+    ad: Tekvîr 1 · güneşin dürülmesi
+    hakikat:
+      metin: >-
+        Şu kelâm, “tekvîr” lafzıyla; yani, “sarmak” ve “toplamak” mânâsıyla parlak bir temsîle işâret ettiği gibi,
+        nazîrini dahi îmâ eder.
+      metin_id: sozler/10/parca-04/c052
+      esma: [{isimler: [hak], ifade: "Cenâb‑ı Hak tarafından", metin_id: sozler/10/parca-04/c053}]
+    temsiller:
+      - id: pirlanta-lamba
+        ad: Hazineden çıkarılıp perdelerine sarılan pırlanta lamba
+        tur: fiziksel
+        metin: >-
+          Cenâb‑ı Hak tarafından adem ve esîr ve semâ perdelerini açıp, güneş gibi dünyayı ışıklandıran pırlanta-misâl
+          bir lambayı, hazine-i rahmetinden çıkarıp dünyaya gösterdi. Dünya kapandıktan sonra o pırlantayı perdelerine
+          sarıp kaldıracak.
+        metin_id: sozler/10/parca-04/c053..c054
+        esma: [{isimler: [hak], ifade: "Cenâb‑ı Hak tarafından", metin_id: sozler/10/parca-04/c053}]
+        olgular: [gunes]
+      - id: ziya-memuru
+        ad: Ziyâ metâ'ını neşreden memur
+        tur: beseri
+        metin: >-
+          ziyâ metâ'ını neşretmek ve zeminin kafasına ziyâyı zulmetle münâvebeten sarmakla muvazzaf bir memur olduğunu
+          ve her akşam o memura metâ'ını dahi toplattırıp gizlendiği gibi, kâh olur, bir bulut perdesiyle alışverişini
+          az yapar.
+        metin_id: sozler/10/parca-04/c055
+        cozum: >-
+          Metâ'ını ve muâmelât defterlerini topladığı gibi; elbette o memur bir vakit o memuriyetten infisâl
+          edecektir.
+        cozum_id: sozler/10/parca-04/c057
+        esleme:
+          - {temsilde: memur, hakikatte: Güneş, metin_id: sozler/10/parca-04/c058}
+        esma: [{isimler: [allah, rabb], ifade: "İzn-i İlâhî ile sardığı ziyâyı, emr-i Rabbânî ile", metin_id: sozler/10/parca-04/c058}]
+        olgular: [gece-gunduz, bulut-ve-yagmur, ay, gunes-lekeleri]
+    olgular:
+      - {olgu: gunes, metin_id: sozler/10/parca-04/c053, ozellik: "Güneş, dünyayı ışıklandıran pırlanta-misâl bir lamba gibi hazine-i rahmetten çıkarılıp gösterilmiştir; dünya kapanınca perdelerine sarılıp kaldırılacaktır.", rol: ornek, esma: [{isimler: [hak], ifade: "Cenâb‑ı Hak tarafından", metin_id: sozler/10/parca-04/c053}]}
+      - {olgu: gece-gunduz, metin_id: sozler/10/parca-04/c055, ozellik: "Güneş zeminin başına ziyâyı zulmetle nöbetleşe sarar; her akşam metâ'ını toplayıp gizlenir.", rol: dayanak, esma: [{isimler: [allah, rabb], ifade: "İzn-i İlâhî ile sardığı ziyâyı, emr-i Rabbânî ile", metin_id: sozler/10/parca-04/c058}]}
+      - {olgu: bulut-ve-yagmur, metin_id: sozler/10/parca-04/c055, ozellik: "Bulut perdesi Güneş'in ziyâ alışverişini azaltır.", rol: dayanak, esma: [{isimler: [allah, rabb], ifade: "İzn-i İlâhî ile sardığı ziyâyı, emr-i Rabbânî ile", metin_id: sozler/10/parca-04/c058}]}
+      - {olgu: ay, metin_id: sozler/10/parca-04/c056, ozellik: "Ay, Güneş'in yüzüne karşı perde olup ziyâ muâmelesini bir derece çeker.", rol: dayanak, esma: [{isimler: [allah, rabb], ifade: "İzn-i İlâhî ile sardığı ziyâyı, emr-i Rabbânî ile", metin_id: sozler/10/parca-04/c058}]}
+      - {olgu: gunes-lekeleri, metin_id: sozler/10/parca-04/c058, ozellik: "Güneş'in yüzündeki şimdilik küçük, fakat büyümeye yüz tutmuş iki leke büyüyünce, Güneş yerin başına sardığı ziyâyı geri alıp kendi başına sarabilir.", rol: dayanak, esma: [{isimler: [allah, rabb], ifade: "İzn-i İlâhî ile sardığı ziyâyı, emr-i Rabbânî ile", metin_id: sozler/10/parca-04/c058}]}
+
+yer:
+  eser: Sözler
+  bolum: Onuncu Söz › Zeylin Dördüncü Parçası
+  metin_id: sozler/10/parca-04/c010
+
+yerler: []
+
+kuran_atiflari:
+  - {sure: 36, ayet: '78-79', metin_id: sozler/10/parca-04/c001}
+  - {sure: 36, ayet: '77', metin_id: sozler/10/parca-04/c012}
+  - {sure: 36, ayet: '80', metin_id: sozler/10/parca-04/c017}
+  - {sure: 36, ayet: '83', metin_id: sozler/10/parca-04/c027}
+  - {sure: 2, ayet: '117', metin_id: sozler/10/parca-04/c007}
+  - {sure: 81, ayet: '1', metin_id: sozler/10/parca-04/c035}
+  - {sure: 82, ayet: '1', metin_id: sozler/10/parca-04/c036}
+  - {sure: 84, ayet: '1', metin_id: sozler/10/parca-04/c037}
+  - {sure: 81, ayet: '10', metin_id: sozler/10/parca-04/c041}
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-10'
+dogrulama_notlari:
+  - >-
+    Parça Yâsîn 78-79 ile açılır ve Yâsîn 77-83'ü, Tekvîr 1 ile 10'u açıklar; üçünün de ayet kartı açıldı (K-069).
+    İnfitâr 1 ve İnşikâk 1 yalnız anılır ("ilâ âhir"); onlar atıfta kaldı. Ordu ve tabur temsili Dokuzuncu Hakikat'in
+    Üçüncü Temsili'dir (`risale.bahar-hasri`; bu yer orada da 'yerler'e eklendi); neşr-i suhuf veçhesi
+    `risale.hafiziyet`'in hakikatini taşır, yeri orada da var.
+  - >-
+    Ziyâ memuru temsilinde memurun Güneş olduğunu metin c058'de söylüyor ("Güneş, yerin başına ... sardığı ziyâyı");
+    çözüm temsilin içinde kalıyor. Güneş lekelerinin büyümesi metinde "hiçbir sebeb-i azl bulunmazsa" diye bir
+    imkân olarak geçer. Yaş ağaçtan ateş olgusu `yanma`ya bağlandı. Danışman gözden geçirecek.

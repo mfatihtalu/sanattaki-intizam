@@ -1,0 +1,61 @@
+id: ayet.tekvir.10
+tur: ayet
+
+ad:
+  tr: Amel defterleri açıldığı zaman
+  en: When the records of deeds are spread open
+
+oz:
+  tr: >-
+    Kıyamette amel defterlerinin açılacağı bildirilir.
+  en: >-
+    It is announced that at the Hour the records of deeds will be spread open.
+
+sure:
+  numara: 81
+  ad: Tekvîr
+
+ayetler:
+  baslangic: 10
+  bitis: 10
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [diger]
+
+# Vurgu: Risale'nin nazîriyle açıkladığı söz (K-027); mealde ve Arapçada aynı renk.
+vurgu:
+  - meal: "Amel defterleri açıldığı"
+    arapca: ['81:10:2-3']
+
+konu: [kitap ve yazı, ahiret, bitki ve canlılar]
+
+# Tefsir yalnız Risale-i Nur (K-044): Risale'nin bu ayeti anlattığı yer; not ekip özetidir.
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Onuncu Söz'ün Zeylinin Dördüncü Parçası: haşirde herkesin bütün amelleri bir sahifede yazılı olarak neşredilir;
+      akıl buna yol bulamaz, fakat bahar haşrinde nazîri pek zâhirdir. Her meyvedâr ağacın ve çiçekli otun amelleri,
+      tarih-i hayatlarıyla çekirdeklerinde yazılıp başka baharda dal, budak, yaprak, çiçek ve meyveleriyle neşredilir.
+    metin_id: sozler/10/parca-04/c041..c048
+
+# Maddi olgular (K-049): olgu sözlüğündeki kimlikler; isim ve özellik Risale'nin bu ayeti anlattığı yerden (K-064).
+olgular:
+  - {olgu: tohumun-agaci-tasimasi, arapca: ['81:10:2-3'], ozellik: "Meyvedâr ağacın ve çiçekli otun bütün amelleri tarih-i hayatlarıyla çekirdeklerinde yazılır; başka baharda dal, budak, yaprak, çiçek ve meyveleriyle sahife-i a'mâlini neşreder.", rol: dayanak, esma: [{isimler: [hakim, hafiz, mudebbir, murebbi, latif], ifade: "Hakîmâne, Hafîzâne, Müdebbirâne, Mürebbiyâne, Latîfâne", metin_id: sozler/10/parca-04/c048}]}
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-10'
+
+dogrulama_notlari:
+  - >-
+    Kart Risale'nin açıkladığı ayet için açıldı (K-069). Aynı hakikat `risale.hafiziyet` kartında (Hafîziyet); ilgili
+    Risale kartı `risale.ahiretin-dunyevi-nazireleri` (nesr-i-suhuf veçhesi). Latîf, Müdebbir, Mürebbî sözlüğe bu
+    tarama ile taslak olarak eklendi.

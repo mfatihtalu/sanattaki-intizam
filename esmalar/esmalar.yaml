@@ -280,6 +280,29 @@ esmalar:
     not: "Türevle anılır: Müstağnî-i Ale'l-Itlâk, Ganiyy-i Ale'l-Itlâk (Birinci Söz, Altıncı Sır)."
     durum: onayli   # danışman onayı, 2026-12-10 (K-065)
 
+# --- Onuncu Söz'ün Zeyli'nde anılan isimler -------------------------------------------------------
+
+  - id: murettib
+    ad: {tr: "Mürettib", en: "al-Murattib (the Orderer)"}
+    cevsen: {bab: 96, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c219, ifade: "يَا مُرَتِّبُ"}
+    not: "Onuncu Söz'ün Zeylinin Üçüncü Parçası: dünyada icâdın tedrîcî olması Hakîm, Mürettib, Müdebbir, Mürebbî gibi isimlerin iktizasıdır."
+    durum: taslak
+
+  - id: mudebbir
+    ad: {tr: "Müdebbir", en: "al-Mudabbir (the Disposer)"}
+    cevsen: {bab: 26, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c059, ifade: "يَا مُدَبِّرُ"}
+    durum: taslak
+
+  - id: murebbi
+    ad: {tr: "Mürebbî", en: "al-Murabbī (the Nurturer)"}
+    cevsen: {bab: 93, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c213, ifade: "يَا مُرَبِّىَ كُلِّ شَىْءٍ"}
+    durum: taslak
+
+  - id: latif
+    ad: {tr: "Latîf", en: "al-Laṭīf (the Subtle, the Gentle)"}
+    cevsen: {bab: 13, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c031, ifade: "يَا لَط۪يفُ"}
+    durum: taslak
+
 # --- Fenler (K-061) -------------------------------------------------------------------------------
 fenler:
 

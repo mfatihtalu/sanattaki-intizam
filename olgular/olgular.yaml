@@ -61,6 +61,12 @@ olgular:
     alan: [yer_uzay]
     durum: taslak
 
+  - id: gunes-lekeleri
+    ad: {tr: "Güneş lekeleri", en: "Sunspots"}
+    tanim: Güneş'in yüzeyinde zaman zaman görülen, büyüyüp küçülen koyu lekeler.
+    alan: [yer_uzay]
+    durum: taslak
+
   - id: gezegenler
     ad: {tr: "Gezegenlerin görünür hareketi", en: "The apparent motion of the planets"}
     tanim: Gezegenlerin gündüz görünmeyip gece sabit yıldızlar arasında yer değiştirerek görünmesi.
@@ -238,6 +244,14 @@ olgular:
       - {isimler: [munevvir], bab: 47, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c108, ifade: "يَا مُنَوِّرَ النُّورِ"}
       - {isimler: [halik], bab: 47, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c108, ifade: "يَا خَالِقَ النُّورِ"}
 
+  - id: elektrik-lambalari
+    ad: {tr: "Bir merkezden yanan elektrik lambaları", en: "Electric lamps lit from one centre"}
+    tanim: Bir merkezden verilen elektrikle çok sayıda lambanın aynı anda yanması.
+    alan: [elektromanyetizma, muhendislik]
+    durum: taslak
+    cevsen:
+      - {isimler: [munevvir], bab: 47, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c108, ifade: "يَا مُنَوِّرَ النُّورِ"}
+
   - id: sicaklik-dereceleri
     ad: {tr: "Sıcaklığın dereceleri", en: "Degrees of heat"}
     tanim: Sıcaklığın, içine giren soğuklukla derece derece azalıp artması.
@@ -390,6 +404,20 @@ olgular:
     durum: taslak
     cevsen:
       - {isimler: [hay, rezzak], bab: 69, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c159, ifade: "يَا حَىُّ الَّذ۪ى يَرْزُقُ كُلَّ حَىٍّ"}
+
+  - id: curuyen-maddede-canlilar
+    ad: {tr: "Çürüyen maddede kaynaşan canlılar", en: "Life swarming in decaying matter"}
+    tanim: Çürüyen ve değersiz maddelerde sayısız küçük canlının yaşayıp çoğalması.
+    alan: [biyoloji]
+    durum: taslak
+    cevsen:
+      - {isimler: [hay, muhyi], bab: 69, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c159, ifade: "يَا حَىُّ الَّذ۪ى يُحْيِى الْمَوْتٰى"}
+
+  - id: sinekler
+    ad: {tr: "Sineklerin çoğalması", en: "The multiplying of flies"}
+    tanim: Sineklerin her bahar kısa sürede sayısız yeni birey olarak ortaya çıkması ve yüzlerini, gözlerini, kanatlarını sürekli temizlemesi.
+    alan: [biyoloji]
+    durum: taslak
 
   - id: buyuk-ve-kucuk-canli
     ad: {tr: "Büyük ve küçük canlıda aynı yapı", en: "The same nature in great and small creatures"}

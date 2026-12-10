@@ -69,6 +69,8 @@ yerler:
   - {bolum: "Onuncu Söz › On iki Hakikat › Altıncı Hakikat › Beşinci Esâs", metin_id: sozler/10/on-iki-hakikat/hakikat-06/esas-05/c005..c011}
   - {bolum: "Onuncu Söz › On iki Hakikat › Dokuzuncu Hakikat", metin_id: sozler/10/on-iki-hakikat/hakikat-09/c034}
   - {bolum: "Onuncu Söz › On iki Sûret › Yedinci Sûret › Hâşiye", metin_id: sozler/10/on-iki-suret/suret-07/c009/h1/c003..c004}
+  - {bolum: "Onuncu Söz › Zeylin Birinci Parçası › İkinci Nokta (kadere îmân)", metin_id: sozler/10/parca-01/nokta-02/c094}
+  - {bolum: "Onuncu Söz › Zeylin Dördüncü Parçası (neşr-i suhuf)", metin_id: sozler/10/parca-04/c046}
 
 kuran_atiflari: []
 

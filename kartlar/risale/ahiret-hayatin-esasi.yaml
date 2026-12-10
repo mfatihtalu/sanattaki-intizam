@@ -1,0 +1,106 @@
+id: risale.ahiret-hayatin-esasi
+tur: risale
+
+ad:
+  tr: Âhiret akîdesi hayatın esâsıdır
+  en: Belief in the hereafter is the foundation of life
+
+oz:
+  tr: >-
+    Âhiret inancı çocuğun, ihtiyarın, gencin ve ailenin hayatının dayanağıdır; insanın bu küllî ihtiyacı haşrin
+    hakikatini, midedeki ihtiyacın taamın varlığını gösterişinden daha açık gösterir.
+  en: >-
+    Belief in the hereafter is what children, the old, the young and the family stand on; this universal need of
+    man shows the reality of the resurrection more plainly than hunger shows that food exists.
+
+kategori: iman_hakikati
+
+maksad:
+  - {maksadlar: [hasir], ifade: "Âhiret akîdesi", metin_id: sozler/10/parca-01/nokta-01/c001}
+
+# Köprü düzeni (K-065): Hakikat ve Esmâ ← temsiller → olgular. Bütün 'metin', 'cozum' ve 'ifade'ler
+# Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi).
+hakikat:
+  metin: >-
+    Âhiret akîdesi; hayat‑ı ictimâiye ve şahsiye-i insaniyenin üssü'l-esâsı ve saâdetinin ve kemâlâtının esâsâtı
+  metin_id: sozler/10/parca-01/nokta-01/c001
+  esma_notu: isim bağlamda anılmıyor
+
+temsiller:
+  - id: mide-ve-taam
+    ad: Midedeki ihtiyaç ve taamların varlığı
+    tur: fiziksel
+    metin: >-
+      Belki, insanın midesindeki ihtiyacın vücûdu; taamların vücûduna delâlet ve şehâdetinden daha zâhirdir.
+    metin_id: sozler/10/parca-01/nokta-01/delil-04/c013
+    cozum: >-
+      Hakikat-i haşriyenin tahakkuku ve vukû'u; insaniyetin ulvî hakikati ve küllî hâceti derecesinde kat'îdir.
+    cozum_id: sozler/10/parca-01/nokta-01/delil-04/c012
+    esleme:
+      - {temsilde: "insanın midesindeki ihtiyacın vücûdu", hakikatte: "insaniyetin ulvî hakikati ve küllî hâceti", metin_id: sozler/10/parca-01/nokta-01/delil-04/c012}
+      - {temsilde: "taamların vücûdu", hakikatte: "Hakikat-i haşriyenin tahakkuku ve vukû'u", metin_id: sozler/10/parca-01/nokta-01/delil-04/c012}
+    olgular: [istah]
+
+olgular:
+  - {olgu: istah, metin_id: sozler/10/parca-01/nokta-01/delil-04/c013, ozellik: "Midedeki ihtiyacın varlığı taamların varlığına delâlet eder; insanın küllî hâceti haşrin hakikatini bundan daha açık gösterir.", rol: ornek, esma_notu: isim bağlamda anılmıyor}
+
+vecheler:
+  - id: cocuklar
+    ad: Birinci Delil · çocuklar
+    hakikat:
+      metin: >-
+        Nev'‑i beşerin hemen yarısını teşkil eden çocuklar, yalnız Cennet fikriyle, onlara dehşetli ve ağlatıcı
+        görünen ölümlere ve vefâtlara karşı dayanabilirler.
+      metin_id: sozler/10/parca-01/nokta-01/c002
+      esma_notu: isim bağlamda anılmıyor
+  - id: ihtiyarlar
+    ad: İkinci Delil · ihtiyarlar
+    hakikat:
+      metin: >-
+        Nev'‑i insanın – bir cihette – nısfı olan ihtiyarlar, yalnız hayat-ı uhreviye ile yakınlarında bulunan
+        kabre karşı tahammül edebilirler.
+      metin_id: sozler/10/parca-01/nokta-01/delil-02/c001
+      esma_notu: isim bağlamda anılmıyor
+  - id: gencler
+    ad: Üçüncü Delil · gençler
+    hakikat:
+      metin: >-
+        İnsanların hayat‑ı ictimâiyesinin medârı olan gençler, delikanlılar, şiddet-i galeyânda olan hissiyatlarını
+        ve ifratkâr bulunan nefis ve hevâlarını tecâvüzâttan ve zulümlerden ve tahribâttan durduran ve hayat-ı
+        ictimâiyenin hüsn-ü cereyanını te'min eden; yalnız Cehennem fikridir.
+      metin_id: sozler/10/parca-01/nokta-01/delil-03/c001
+      esma_notu: isim bağlamda anılmıyor
+  - id: aile
+    ad: Dördüncü Delil · aile hayatı
+    hakikat:
+      metin: >-
+        Ve bu hakîki hürmet ve samîmî merhamet ise; ebedî bir arkadaşlık ve dâimî bir refâkat ve sermedî bir
+        beraberlik ve hadsiz bir zamanda ve hududsuz bir hayatta birbiriyle pederâne, ferzendâne, kardeşâne,
+        arkadaşâne münâsebetlerin bulunmak fikriyle, akîdesiyle olabilir.
+      metin_id: sozler/10/parca-01/nokta-01/delil-04/c004
+      esma_notu: isim bağlamda anılmıyor
+
+yer:
+  eser: Sözler
+  bolum: Onuncu Söz › Zeylin Birinci Parçası › Birinci Nokta
+  metin_id: sozler/10/parca-01/nokta-01/c001
+
+yerler:
+  - {bolum: "Şualar › Dokuzuncu Şuâ › Mukaddime › Birinci Nokta", metin_id: sualar/9/mukaddime/nokta-01/c001}
+
+kuran_atiflari: []
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-10'
+dogrulama_notlari:
+  - >-
+    Zeylin Birinci Parçası Dokuzuncu Şuâ'nın Mukaddimesi ile aynı metindir; Şuâ'daki yer 'yerler'de. Dört delil
+    metnin kendi sayışıyla veçhe oldu. Birinci Nokta'da isim anılmıyor; bölümün dışındaki "Hàlık‑ı Rahîm" (Zeylin
+    girişi, c006) bağlam sayılmadı.
+  - >-
+    Mide temsilinin eşlemesi metnin karşılaştırmasından okundu (c012 hakikat, c013 "daha zâhirdir"); danışman gözden
+    geçirecek. Açlık olgusu burada benzetme (örnek); Zeylin İkinci Parçası'nda midenin rızık duâsı dayanaktır
+    (`risale.hayat-erkani-isbat-eder`).

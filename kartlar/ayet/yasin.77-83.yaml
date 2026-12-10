@@ -1,0 +1,94 @@
+id: ayet.yasin.77-83
+tur: ayet
+
+ad:
+  tr: Çürümüş kemikleri kim diriltecek?
+  en: Who will revive decayed bones?
+
+oz:
+  tr: >-
+    Nutfeden yaratıldığını unutup çürümüş kemiklerin dirilmesini soran insana, onları ilk defa yaratanın, yaş ağaçtan
+    ateş çıkaranın ve gökleri ve yeri yaratanın onları yeniden yaratacağı cevabı verilir.
+  en: >-
+    To man who forgets that he was made from a drop and asks who will revive decayed bones, the answer is that He who
+    first made them, brings fire out of green trees and created the heavens and the earth will create them again.
+
+sure:
+  numara: 36
+  ad: Yâsîn
+
+ayetler:
+  baslangic: 77
+  bitis: 83
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [e_lem_yerav]
+
+# Vurgu: Risale'nin dünyadaki nazîrelerini gösterdiği şeyler (K-027); mealde ve Arapçada aynı renk.
+vurgu:
+  - meal: "bir nutfeden"
+    arapca: ['36:77:6-7']
+  - meal: "Çürümüş kemikleri"
+    arapca: ['36:78:9-11']
+  - meal: "Onları ilk defa yaratan"
+    arapca: ['36:79:3-6']
+  - meal: "Yaş ağaçtan size ateş"
+    arapca: ['36:80:3-7']
+  - meal: "Gökleri ve yeri yaratan"
+    arapca: ['36:81:3-5']
+  - meal: "Her şeyin hükümranlığı elinde olan"
+    arapca: ['36:83:2-6']
+
+konu: [insan ve nefs, ahiret, bitki ve canlılar]
+
+# Tefsir yalnız Risale-i Nur (K-044): Risale'nin bu ayetleri anlattığı yer; not ekip özetidir.
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Onuncu Söz'ün Zeylinin Dördüncü Parçası bu ayetlerle açılır: bir günde büyük bir ordu kuran zâtın dağılmış bir
+      taburu boru ile toplayacağını inkâr etmek nasıl divaneliktir, her baharda yüz binler ordu-misâl canlı türünü
+      icâd eden Kadîr-i Alîm'in çürümüş kemikleri bir sayha ile toplamasını istib'âd etmek de öyledir.
+    metin_id: sozler/10/parca-04/c002..c009
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Kur'an bu ayetlerde haşri yedi-sekiz yoldan isbât eder: nutfeden insan hilkatine uzanan ilk neşeyi gösterir; yaş
+      ağaçtan ateş çıkaran nimetle insanın başıboş bırakılmayacağını, ölmüş ağaçların yeşillenmesiyle kemiklerin
+      dirilmesini, gökleri ve yeri yaratanın onların meyvesi insanı terk etmeyeceğini hatırlatır.
+    metin_id: sozler/10/parca-04/c013..c020
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Haşirde ihyâ edecek Zât'a bütün kâinât emirber nefer gibidir; bir baharı halketmek bir çiçek kadar, bütün
+      hayvanatı icâd etmek bir sinek kadar kolaydır. Her şeyin dizgini elinde olan, gece ve gündüzü, kış ve yazı kitap
+      sahifeleri gibi çeviren Kadîr-i Zülcelâl dünya ve âhireti de iki menzil gibi kapayıp açar.
+    metin_id: sozler/10/parca-04/c022..c029
+
+# Maddi olgular (K-049): olgu sözlüğündeki kimlikler (olgular/olgular.yaml); olgu, hakikat ile yasa arasında köprüdür.
+# İsim ve özellik Risale'nin bu ayetleri anlattığı yerden okunur (K-064).
+olgular:
+  - {olgu: insanin-sekillenmesi, arapca: ['36:77:5-7'], ozellik: "Nutfeden alakaya, alakadan mudğaya, oradan insan hilkatine kadar olan neş'e-i ûlâ gözle görülür; neş'e-i uhrâ onun misli, belki daha kolayıdır.", rol: dayanak, esma: [{isimler: [kadir, alim], ifade: "bir Zât-ı Kadîr-i Alîm", metin_id: sozler/10/parca-04/c007}]}
+  - {olgu: yanma, arapca: ['36:80:3-7'], ozellik: "Yemyeşil ağaçtan ateş çıkarılması insana yapılan büyük ihsânlardandır; böyle nimet veren Zât insanı kabre girip kalkmamak üzere başıboş bırakmaz.", rol: dayanak, esma: [{isimler: [hak], ifade: "Cenâb‑ı Hak", metin_id: sozler/10/parca-04/c017}]}
+  - {olgu: baharda-canlanma, arapca: ['36:80:5-6'], ozellik: "Risale'ye göre 'yaş ağaç' remzen ölmüş ağaçların dirilip yeşillenmesini gösterir; odun gibi kemiklerin hayat bulması ona kıyas edilir.", rol: dayanak, esma: [{isimler: [kadir, alim], ifade: "bir Zât-ı Kadîr-i Alîm", metin_id: sozler/10/parca-04/c007}]}
+  - {olgu: agacin-meyveye-yonelmesi, arapca: ['36:81:3-5'], ozellik: "Gökler ve yer bir ağaç, insan onun meyvesidir; koca ağacı idare eden onun meyvesini terk etmez.", rol: ornek, esma: [{isimler: [kadir, celil], ifade: "Kadîr‑i Zülcelâl’dir", metin_id: sozler/10/parca-04/c028}]}
+  - {olgu: gece-gunduz, arapca: ['36:83:3-6'], ozellik: "Her şeyin dizgini elinde olan Zât gece ve gündüzü bir kitabın sahifeleri gibi kolayca çevirir.", rol: dayanak, esma: [{isimler: [kadir, celil], ifade: "Kadîr‑i Zülcelâl’dir", metin_id: sozler/10/parca-04/c028}]}
+  - {olgu: mevsimler, arapca: ['36:83:3-6'], ozellik: "Her şeyin dizgini elinde olan Zât kış ve yazı bir kitabın sahifeleri gibi kolayca çevirir; dünya ve âhireti de iki menzil gibi kapar, açar.", rol: dayanak, esma: [{isimler: [kadir, celil], ifade: "Kadîr‑i Zülcelâl’dir", metin_id: sozler/10/parca-04/c028}]}
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-10'
+
+dogrulama_notlari:
+  - >-
+    Kart Risale'nin açıkladığı ayetler için açıldı (K-069): Zeylin Dördüncü Parçası 78-79 ile açılır, 77'yi "tâ, sûrenin
+    âhirine kadar" diye anar ve 80, 81, 82, 83'ü sırayla anlatır. Onuncu Söz'ün asıl metninde 78-79 yalnız anılıyordu
+    (notlar/risale-taramasi.md).
+  - >-
+    Diyanet meali 77-78'i tek cümlede çevirir; vurguların Arapça kelime eşlemesi ekip okumasıdır. Risale'nin ilgili
+    Risale kartı `risale.ahiretin-dunyevi-nazireleri` (yasin veçhesi).
