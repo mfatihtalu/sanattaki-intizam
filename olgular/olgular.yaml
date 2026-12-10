@@ -134,6 +134,12 @@ olgular:
     alan: [yer_uzay]
     durum: taslak
 
+  - id: yerin-ici-ates
+    ad: {tr: "Yerin içindeki ateş", en: "The fire within the Earth"}
+    tanim: Yerin derinliklerinin çok sıcak, yer yer erimiş hâlde olması.
+    alan: [yer_uzay, termodinamik]
+    durum: taslak
+
   - id: daglar
     ad: {tr: "Dağlar", en: "Mountains"}
     tanim: Dağların yeryüzünde yüksek ve sabit kütleler olarak durması.

@@ -1,0 +1,138 @@
+id: risale.alem-sarayi
+tur: risale
+
+ad:
+  tr: Âlem sarayı ve muarrif Üstad
+  en: The palace of the world and its guiding Teacher
+
+oz:
+  tr: >-
+    Âlem, Sultan-ı Ezelî'nin hazinelerini, san'atını ve esmâsını göstermek için kurduğu bir saraydır; insanın ömrü ve
+    cihâzâtı, onu tanıtan Üstad'ı dinleyip bu tecellîlere ubûdiyet ve namazla mukabele etmek için verilmiştir.
+  en: >-
+    The world is a palace the Pre-Eternal Sultan built to display His treasures, art and Names; man's life and faculties
+    are given so that he heeds the Teacher who explains it and answers those manifestations with worship and prayer.
+
+kategori: iman_hakikati
+
+maksad:
+  - {maksadlar: [nubuvvet], ifade: "Hem resûldür; risalet noktasında Rabbinin ahkâmını Kur'ân vâsıtasıyla cin ve inse tebliğ eder.", metin_id: sozler/11/c090}
+  - {maksadlar: [namaz], ifade: "ubûdiyetin hülâsası olan “Namaz” ile mukàbele ettiler", metin_id: sozler/11/c112}
+
+# Köprü düzeni (K-065, K-070): bölüm başına bir kart; olgu atfının ismi yazılmamışsa hakikatten kalıtılır.
+# Bütün 'metin', 'cozum' ve 'ifade'ler Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi).
+hakikat:
+  metin: Evet, insana sermâye-i ömür ve cihâzât-ı insaniye, mezkûr vezâif için verilmiştir.
+  metin_id: sozler/11/c120
+  esma: [{isimler: [allah], ifade: "bütün Esmâ-i İlâhiye’nin tecelliyâtına", metin_id: sozler/11/c119}]
+
+temsiller:
+  - id: sultanin-sarayi
+    ad: Sultanın sarayı, ziyâfeti ve muarrif Üstad
+    tur: beseri
+    metin: >-
+      O Sultan‑ı Zîşan dahi istedi ki, bir meşher açsın, içinde sergiler dizsin; tâ nâsın enzârında saltanatının
+      haşmetini, hem servetinin şa'şaasını, hem kendi san'atının hàrikalarını, hem kendi mârifetinin garîbelerini
+      izhâr edip göstersin.
+    metin_id: sozler/11/c012
+    cozum: >-
+      İşte o saray, şu âlemdir ki; tavanı tebessüm eden yıldızlarla tenvir edilmiş gökyüzüdür. Tabanı ise, şarktan
+      garba, gûnâ‑gûn çiçeklerle süslendirilmiş yeryüzüdür.
+    cozum_id: sozler/11/c071..c072
+    esleme:
+      - {temsilde: saray, hakikatte: "şu âlem", metin_id: sozler/11/c071}
+      - {temsilde: tavan, hakikatte: "tebessüm eden yıldızlarla tenvir edilmiş gökyüzü", metin_id: sozler/11/c071}
+      - {temsilde: taban, hakikatte: "gûnâ‑gûn çiçeklerle süslendirilmiş yeryüzü", metin_id: sozler/11/c072}
+      - {temsilde: Melik, hakikatte: "Ezel, Ebed Sultan’ı olan bir Zât-ı Mukaddes", metin_id: sozler/11/c073}
+      - {temsilde: "sarayın menzilleri", hakikatte: "on sekiz bin âlem", metin_id: sozler/11/c075}
+      - {temsilde: "sanâyi‑i garîbe", hakikatte: "kudret-i İlâhiye’nin mu'cizeleri", metin_id: sozler/11/c076}
+      - {temsilde: taamlar, hakikatte: "Rahmet-i İlâhiye’nin semerât-ı hàrikaları", metin_id: sozler/11/c077}
+      - {temsilde: "ocak ve matbah", hakikatte: "kalbinde ateş olan arz ve sath-ı arz", metin_id: sozler/11/c078}
+      - {temsilde: "gizli definelerin cevherleri", hakikatte: "Esmâ‑i Kudsiye-i İlâhiye’nin cilveleri", metin_id: sozler/11/c079}
+      - {temsilde: nakışlar, hakikatte: "muntazam masnûât ve mevzûn nukùş-u kalem-i kudret", metin_id: sozler/11/c080}
+      - {temsilde: Üstad, hakikatte: "seyyidimiz Muhammed Aleyhissalâtü Vesselâm", metin_id: sozler/11/c081}
+      - {temsilde: avanesi, hakikatte: "Enbiyâ Aleyhimüsselâm", metin_id: sozler/11/c082}
+      - {temsilde: şâkirdleri, hakikatte: "evliyâ ve asfiyâ", metin_id: sozler/11/c083}
+      - {temsilde: "Hâkim’in hizmetkârları", hakikatte: "Melâike Aleyhimüsselâm", metin_id: sozler/11/c084}
+      - {temsilde: misâfirler, hakikatte: "cin ve ins ve insanın hizmetkârları olan hayvanlar", metin_id: sozler/11/c085}
+      - {temsilde: "iki fırka", hakikatte: "ehl‑i îmân ve ehl-i küfür ve tuğyan", metin_id: sozler/11/c086..c087}
+    esma: [{isimler: [kadir, celil], ifade: "Kadîr-i Zülcelâl’in esmâsına", metin_id: sozler/11/c080}]
+    olgular: [gok, yer, gece-gunduz, gunes, ay, yerin-ici-ates]
+
+olgular:
+  - {olgu: gok, metin_id: sozler/11/c071, ozellik: "Âlem sarayının tavanı, tebessüm eden yıldızlarla aydınlatılmış gökyüzüdür.", rol: dayanak, esma: [{isimler: [kadir], ifade: "Melik-i Kadîr", metin_id: sozler/11/c074}]}
+  - {olgu: yer, metin_id: sozler/11/c072, ozellik: "Sarayın tabanı, doğudan batıya türlü çiçeklerle süslenmiş yeryüzüdür.", rol: dayanak, esma: [{isimler: [kadir], ifade: "Melik-i Kadîr", metin_id: sozler/11/c074}]}
+  - {olgu: gece-gunduz, metin_id: sozler/11/c074, ozellik: "Gece ve gündüz siyah ve beyaz iki hat gibi birbiri ardınca döndürülür, kâinat sahifesine âyetler yazılır.", rol: dayanak, esma: [{isimler: [kadir], ifade: "Melik-i Kadîr", metin_id: sozler/11/c074}]}
+  - {olgu: gunes, metin_id: sozler/11/c074, ozellik: "Güneş, sarayın Melik-i Kadîr'inin emrine musahhardır.", rol: dayanak, esma: [{isimler: [kadir], ifade: "Melik-i Kadîr", metin_id: sozler/11/c074}]}
+  - {olgu: ay, metin_id: sozler/11/c074, ozellik: "Ay, sarayın Melik-i Kadîr'inin emrine musahhardır.", rol: dayanak, esma: [{isimler: [kadir], ifade: "Melik-i Kadîr", metin_id: sozler/11/c074}]}
+  - {olgu: yerin-ici-ates, metin_id: sozler/11/c078, ozellik: "Saraydaki ocak ve mutfak, kalbinde ateş olan arz ve yeryüzüdür.", rol: dayanak}
+
+vecheler:
+  - id: hayatin-gayesi
+    ad: İnsanın cihâzâtı ve hayatın gayesi
+    hakikat:
+      metin: İnsaniyetin cihâzâtı, hayvan gibi hayat‑ı dünyeviyeyi kazanmak için verilmemiş
+      metin_id: sozler/11/c132
+      esma: [{isimler: [allah], ifade: "Esmâ‑i Kudsiye-i İlâhiye’nin", metin_id: sozler/11/c128}]
+    temsiller:
+      - id: iki-hizmetkar
+        ad: Yirmi altın ve bin altın verilen iki hizmetkâr
+        tur: beseri
+        metin: >-
+          Meselâ: Bir zât, bir hizmetçisine yirmi altın verdi; tâ mahsûs bir kumaştan kendisine bir kat libâs alsın. O
+          hizmetçi gitti, o kumaşın a'lâsından mükemmel bir libâs aldı, giydi. Sonra gördü ki: O zât, diğer bir
+          hizmetkârına bin altın verip, bir kağıt içinde bazı şeyler yazılı olarak onun cebine koydu, ticârete gönderdi.
+        metin_id: sozler/11/c133..c135
+        cozum: >-
+          Sermâye‑i ömür ve isti'dâd-ı hayatınızı hayvan gibi, belki hayvandan çok aşağı bir derecede şu hayat-ı fânîye
+          ve lezzet-i maddiyeye sarfetmeyiniz.
+        cozum_id: sozler/11/c141
+        esleme:
+          - {temsilde: "bin altın (o sermâye)", hakikatte: "sermâye‑i ömür ve isti'dâd-ı hayat", metin_id: sozler/11/c141}
+      - id: aclik-olcusu
+        ad: Açlığın derecesiyle anlaşılan taamın lezzeti
+        tur: fiziksel
+        metin: >-
+          Nasıl ki, açlığın dereceleri nisbetinde ve ihtiyacın envâ'ı mikdarınca taamın lezzeti ve derecâtı ve
+          çeşitleri anlaşılır
+        metin_id: sozler/11/c156
+        cozum: >-
+          onun gibi sen de nihâyetsiz aczin ve fakrınla, nihâyetsiz kudret ve gınâ-yı İlâhiye’nin derecâtını
+          fehmetmelisin.
+        cozum_id: sozler/11/c156
+        esleme:
+          - {temsilde: "açlığın dereceleri ve ihtiyacın envâ'ı", hakikatte: "nihâyetsiz aczin ve fakrın", metin_id: sozler/11/c156}
+          - {temsilde: "taamın lezzeti ve derecâtı", hakikatte: "kudret ve gınâ-yı İlâhiye’nin derecâtı", metin_id: sozler/11/c156}
+        olgular: [istah]
+    olgular:
+      - {olgu: istah, metin_id: sozler/11/c156, ozellik: "Açlığın dereceleri ve ihtiyacın çeşitleri ölçüsünde taamın lezzeti anlaşılır; insan da aczi ve fakrıyla kudret ve gınâ-yı İlâhiye'nin derecelerini anlar.", rol: ornek, esma: [{isimler: [gani, allah], ifade: "gınâ-yı İlâhiye’nin", metin_id: sozler/11/c156}]}
+
+yer:
+  eser: Sözler
+  bolum: Onbirinci Söz
+  metin_id: sozler/11/c120
+
+yerler: []
+
+kuran_atiflari:
+  - {sure: 91, ayet: '1-7', metin_id: sozler/11/c002}
+  - {sure: 1, ayet: '5', metin_id: sozler/11/c103}
+  - {sure: 2, ayet: '285', metin_id: sozler/11/c111}
+  - {sure: 91, ayet: '1-10', metin_id: sozler/11/c177}
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-10'
+dogrulama_notlari:
+  - >-
+    Bölüm başına bir kart (K-070). Hakikat insanın ömür ve cihâzâtının ubûdiyet vazifeleri için verildiğini söyleyen
+    cümleden (c120); Fihrist Söz'ü "a'zam bir Rubûbiyet'i ekmel bir ubûdiyetle karşılaştırıyor" diye özetler. Namazın
+    mukabeleleri (c095–c112) temsili ve olgusu olmadığı için ayrı veçhe olmadı. Temsilin eşlemelerini metin kendisi
+    kuruyor (c071–c087).
+  - >-
+    Maksat nübüvvet (Üstad Resûl-i Ekrem, c090) ve namaz (c112); metin tevhidi de anıyor (c111 "Vahdâniyet’inin izhârına
+    karşı; tevhid"), kartta en fazla iki maksat olduğu için yazılmadı. "Melik" ismi sözlükte yok; olguların ismi aynı
+    paragraftaki "Melik-i Kadîr"den Kadîr okundu. İki hizmetkâr temsilinde metnin kurduğu tek eşleme bin altının
+    "sermâye" oluşu (c136, c141).

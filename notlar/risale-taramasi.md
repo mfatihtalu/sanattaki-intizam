@@ -50,6 +50,7 @@ de kart olur. Bilim kanadı aynı toplamayı yasalar için yapar; iki düğüm b
 | Dokuzuncu Söz | `risale.kainat-saati` (gece-gündüz, yıl, insan ömrü ve dünyanın ömrü büyük saatin milleri; Dördüncü Nükte, Beşinci Nükte c028–c031) | Rûm 17-18 | — ("Sübhâne Rabbiye'l-azîm / a'lâ": maddi dayanak yok, K-048) | — | Güneş (ikindide batışa meyli), yıldızlar (misafirhanenin lambaları) | Fâtiha 5, Fâtiha 6, En'âm 76, Bakara 117, Bakara 32 |
 | Onuncu Söz (Sûretler, Mukaddime, On iki Hakikat, Hâtime; Zeyl ayrı) | `risale.kainat-nakkassiz-olmaz` (Mukaddime, Birinci İşâret); `risale.esma-ahireti-ister` (On iki Hakikat'in kapıları); `risale.bahar-hasri` (Dokuzuncu Hakikat); `risale.hafiziyet` (Yedinci Hakikat); `risale.zeval-terhistir` (Altıncı Hakikat, Yedinci Esâs) | Rûm 50 | — ("Levlâke", "Dünya âhiretin mezraasıdır": maddi dayanak yok, K-048) | `risale.birden-her-sey` (Mukaddime c050), `risale.kainattaki-mizan` (Üçüncü Hakikat c016), `risale.kudrete-nisbeten-musavat` (Hâtime c027–c033); Hâtime'deki kudret sırları kartlarda zaten vardı | güneşin ziyâsı (Mukaddime, İkinci İşâret), bitkilerin dikenleri (Altıncı Sûret hâşiyesi) | İsrâ 44, Bakara 117, Lokmân 13, Lokmân 28, Nahl 60, En'âm 149, Yâsîn 78-79, Hac 1-2, Nisâ 87, İnfitâr 13-14, Zilzâl 1-8, Kâria 1-11, Nahl 77 |
 | Onuncu Söz'ün Zeyli (Birinci–Beşinci Parça) | `risale.ahiret-hayatin-esasi` (Birinci Parça, Birinci Nokta); `risale.erkan-hasre-sehadet` (Birinci Parça, İkinci Nokta); `risale.hayat-erkani-isbat-eder` (İkinci Parça); `risale.hasr-bir-anda` (Üçüncü Parça); `risale.ahiretin-dunyevi-nazireleri` (Dördüncü Parça); `risale.ahiret-dunya-kadar-kati` (Beşinci Parça) | Yâsîn 77-83, Tekvîr 1, Tekvîr 10 (Rûm 17-18 ve Rûm 50'ye not eklendi) | — | `risale.bahar-hasri` (beş yer), `risale.esma-ahireti-ister` (Birinci Parça c044, Beşinci Parça), `risale.hafiziyet` (Birinci Parça c094, Dördüncü Parça c046) | — | Tekvîr 1, Hac 1, Zilzâl 1, İnfitâr 1, İnşikâk 1, Nebe 1, Gâşiye 1, Ra'd 16, Yâsîn 29, Nahl 77 (suâlin içinde; K-070), A'râf 172, Bakara 117 |
+| Onbirinci Söz | `risale.alem-sarayi` (K-070: tek kart; âlem sarayı temsili, "hayatın gayesi" veçhesi) | — (Şems 1-10'a iki not; olguları Risale kartına geçti) | — | — | — | Fâtiha 5, Bakara 285 |
 
 Not (K-051): "zevâl tazelenmedir" hakikati (Yedinci Söz'de aynaların ve sinema perdelerinin tazelenmesiyle) Risale'de
 tekrar ediyor; metin onu bir olgunun işleyişine dayandırdığı yere gelince kart açılır, bu yer de o karta eklenir.
@@ -101,4 +102,4 @@ hayatın peygamberlere işâreti). Dördüncü Parça Yâsîn 77-83 ile Tekvîr 
 taslak): Mürettib, Müdebbir, Mürebbî, Latîf. Elektrik, bahar ve sinekler metinde "misâl" diye anılıyor; dayanak okundu
 (danışman gözden geçirecek).
 
-Sıradaki: Onbirinci Söz.
+Sıradaki: Onikinci Söz.
