@@ -1,0 +1,112 @@
+id: risale.kuranin-ulviyeti
+tur: risale
+
+ad:
+  tr: Kur'ân'ın bütün kelâmlar üstündeki derecesi
+  en: The Qur'an's rank above all speech
+
+oz:
+  tr: >-
+    Kur'ân İsm-i A'zamdan ve her ismin a'zamlık mertebesinden, bütün âlemlerin Rabbi itibariyle geldiği için bütün
+    kelâmların üstündedir; öteki kelâm ve ilhâmlar hususî bir ismin cüz'î tecellîsiyle, kabiliyet miktarınca gelir.
+  en: >-
+    The Qur'an stands above all speech because it comes from the Greatest Name and the greatest degree of every Name,
+    as the speech of the Lord of all the worlds; other speech and inspiration come through a particular
+    manifestation of a particular Name, in the measure of the receiver's capacity.
+
+kategori: iman_hakikati
+
+maksad:
+  - {maksadlar: [nubuvvet], ifade: "bir mu'cize-i risaletidir; nübüvvetini cin ve inse gösterdi", metin_id: sozler/12/esas-04/temsil-02/c051}
+
+# Köprü düzeni (K-065, K-070): Dördüncü Esâs kendi iki temsiliyle yeni bir hakikat; Birinci Esâs'ın kartı
+# risale.iki-hikmet. Bütün 'metin', 'cozum' ve 'ifade'ler Risale-i Nur eklentisinden birebir (e-Risale; cite ile
+# denetlendi). Olgu atıflarında isim yazılmamışsa hakikatten kalıtılır (K-070).
+hakikat:
+  metin: "Kur'ân: İsm‑i A'zamdan ve her ismin a'zamlık mertebesinden gelmiş"
+  metin_id: sozler/12/esas-04/temsil-02/c016
+  esma: [{isimler: [rabb, allah], ifade: "bütün âlemlerin Rabbi itibariyle Allah’ın kelâmıdır", metin_id: sozler/12/esas-04/temsil-02/c017}]
+
+temsiller:
+  - id: sultanin-iki-hitabi
+    ad: Sultanın iki tarz hitabı, hususî telefon ve ulvî fermân
+    tur: beseri
+    metin: >-
+      Birincisi: Bir sultanın iki çeşit mükâlemesi, iki tarzda hitâbı vardır. Birisi; âdi bir raiyet ile cüz'î bir iş
+      için, hususî bir hâcete dair hàs bir telefonla konuşmaktır. Diğeri; saltanat‑ı uzmâ ünvânıyla ve hilâfet-i
+      kübrâ nâmıyla ve hâkimiyet-i âmme haysiyetiyle, evâmirini etrafa neşir ve teşhîr maksadıyla, bir elçisiyle veya
+      büyük bir memuruyla konuşmaktır ve haşmetini izhâr eden ulvî bir fermânla mükâlemedir.
+    metin_id: sozler/12/esas-04/c002..c004
+    cozum: >-
+      İşte bir pâdişahın saltanat‑ı uzmâsı haysiyetiyle çıkan fermânı, âdi bir adamla cüz'î bir mükâlemesinden ne
+      kadar yüksek ve àlî ise ve gökteki güneşin feyzinden istifade, âyinedeki aksinin cilvesinden istifadeden ne
+      derece çok ve fâik ise; Kur'ân-ı Azîmü'ş-Şân dahi o nisbette bütün kelâmların ve hep kitapların fevkındedir.
+    cozum_id: sozler/12/esas-04/temsil-02/c040
+    esleme:
+      - {temsilde: "saltanat‑ı uzmâsı haysiyetiyle çıkan fermân", hakikatte: "Kur'ân-ı Azîmü'ş-Şân", metin_id: sozler/12/esas-04/temsil-02/c040}
+      - {temsilde: "âdi bir adamla cüz'î bir mükâleme", hakikatte: "bütün kelâmlar ve hep kitaplar", metin_id: sozler/12/esas-04/temsil-02/c040}
+      - {temsilde: "hàs bir telefonla konuşmak", hakikatte: "kalbin telefonuyla vâsıtasız münâcât eden bir velî", metin_id: sozler/12/esas-04/temsil-02/c035}
+
+  - id: ayine-ve-pencere
+    ad: Âyinedeki güneş ile pencereden gelen güneş
+    tur: fiziksel
+    metin: >-
+      Bir adam, elinde bir âyineyi güneşe karşı tutar. O âyine mikdarınca bir ışık ve yedi rengi câmi' bir ziyâ alır.
+      O nisbetle güneşle münâsebetdâr olur, sohbet eder ve o ışıklı âyineyi, karanlıklı hânesine veya dam altındaki
+      bağına tevcîh etse; güneşin kıymeti nisbetinde değil, belki o âyinenin kàbiliyeti mikdarınca istifade edebilir.
+      Diğeri ise, hânesinden veya bağının damından geniş pencereler açar. Gökteki güneşe karşı yollar yapar.
+    metin_id: sozler/12/esas-04/temsil-02/c001..c005
+    cozum: >-
+      İşte bir pâdişahın saltanat‑ı uzmâsı haysiyetiyle çıkan fermânı, âdi bir adamla cüz'î bir mükâlemesinden ne
+      kadar yüksek ve àlî ise ve gökteki güneşin feyzinden istifade, âyinedeki aksinin cilvesinden istifadeden ne
+      derece çok ve fâik ise; Kur'ân-ı Azîmü'ş-Şân dahi o nisbette bütün kelâmların ve hep kitapların fevkındedir.
+    cozum_id: sozler/12/esas-04/temsil-02/c040
+    esleme:
+      - {temsilde: "gökteki güneşin feyzinden istifade", hakikatte: "Kur'ân-ı Azîmü'ş-Şân", metin_id: sozler/12/esas-04/temsil-02/c040}
+      - {temsilde: "âyinedeki aksinin cilvesinden istifade", hakikatte: "bütün kelâmlar ve hep kitaplar", metin_id: sozler/12/esas-04/temsil-02/c040}
+      - {temsilde: âyine, hakikatte: "velînin kalbi (“Kalbim, Rabbimin âyinesidir”)", metin_id: sozler/12/esas-04/temsil-02/c037}
+    olgular: [gunesin-aksi, isigin-renkleri, gunes]
+
+olgular:
+  - {olgu: gunesin-aksi, metin_id: sozler/12/esas-04/temsil-02/c003, ozellik: "Âyinedeki güneşten, güneşin kıymeti nisbetinde değil, âyinenin kabiliyeti miktarınca istifade edilir; kayıt altındaki aksin eserleri mahduddur.", rol: ornek}
+  - {olgu: isigin-renkleri, metin_id: sozler/12/esas-04/temsil-02/c002, ozellik: "Güneşe tutulan âyine, kendi miktarınca bir ışık ve yedi rengi câmi' bir ziyâ alır.", rol: ornek}
+  - {olgu: gunes, metin_id: sozler/12/esas-04/temsil-02/c007, ozellik: "Geniş pencereden gelen güneşin dâimî ziyâsı yeryüzünü ışığıyla yaldızlar, çiçekleri güldürür, haneyi ve bahçeyi ısıtıp ışıklandırır.", rol: ornek}
+  - {olgu: hayvan-davranisi, metin_id: sozler/12/esas-04/temsil-02/c030, ozellik: "Hayvanların ilhâmı, hususî bir ismin cüz'î tecellîsiyle zâhir olan kelâmın en cüz'î ve basit derecesidir.", rol: ornek}
+
+yer:
+  eser: Sözler
+  bolum: Onikinci Söz › Dördüncü Esâs
+  metin_id: sozler/12/esas-04/temsil-02/c016
+
+yerler: []
+
+kuran_atiflari:
+  - {sure: 31, ayet: '27', metin_id: sozler/12/esas-04/temsil-02/c014}
+  - {sure: 2, ayet: '255', metin_id: sozler/12/esas-04/temsil-02/c044}
+  - {sure: 6, ayet: '59', metin_id: sozler/12/esas-04/temsil-02/c044}
+  - {sure: 3, ayet: '26', metin_id: sozler/12/esas-04/temsil-02/c044}
+  - {sure: 7, ayet: '54', metin_id: sozler/12/esas-04/temsil-02/c044}
+  - {sure: 11, ayet: '44', metin_id: sozler/12/esas-04/temsil-02/c044}
+  - {sure: 17, ayet: '44', metin_id: sozler/12/esas-04/temsil-02/c044}
+  - {sure: 31, ayet: '28', metin_id: sozler/12/esas-04/temsil-02/c044}
+  - {sure: 33, ayet: '72', metin_id: sozler/12/esas-04/temsil-02/c044}
+  - {sure: 21, ayet: '104', metin_id: sozler/12/esas-04/temsil-02/c044}
+  - {sure: 39, ayet: '67', metin_id: sozler/12/esas-04/temsil-02/c044}
+  - {sure: 59, ayet: '21', metin_id: sozler/12/esas-04/temsil-02/c044}
+  - {sure: 50, ayet: '16', metin_id: sozler/12/esas-04/temsil-02/c050}
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-10'
+dogrulama_notlari:
+  - >-
+    Dördüncü Esâs kendi iki temsiliyle (sultanın iki hitabı; âyine ve pencere) Birinci Esâs'tan ayrı bir hakikat
+    anlattığı için ayrı kart (K-070). Hakikat Kur'ân'ın İsm-i A'zamdan gelişi (c016); c017–c024 bunu sayar. İki
+    temsilin çözümü tek cümlededir (c040). Âyine ile velînin kalbi arasındaki eşlemeyi metin kendisi kuruyor
+    (c037, c039), telefonu da "kalbin telefonu" diye anar (c035).
+  - >-
+    c014 Lokmân 27'yi Türkçe anar; eklenti onu ayet olarak işaretlemiyor, eşleme ekip okumasıdır. Sûre başlarındaki
+    hamd, tesbih ve hurûf-u mukattaa anışları (c045–c046) atıfa alınmadı. İlhâm dereceleri (hayvanat, avâm-ı nâs,
+    melâike, evliyâ; c030–c034) temsilsiz sayılan öğeler; yalnız maddi olanı (hayvanların ilhâmı) olgu atfı oldu.

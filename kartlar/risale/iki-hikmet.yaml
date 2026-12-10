@@ -1,0 +1,79 @@
+id: risale.iki-hikmet
+tur: risale
+
+ad:
+  tr: Hikmet-i Kur'âniye ile hikmet-i felsefe
+  en: The wisdom of the Qur'an and the wisdom of philosophy
+
+oz:
+  tr: >-
+    Kâinât Hakîm-i Ezelî'nin yazdığı büyük bir Kur'ân'dır; Kur'ân-ı Hakîm onu mevcûdâta Sâni' hesabına bakarak tefsir
+    eder, felsefe ise mevcûdâta kendi hesabına bakıp yalnız nakışlarıyla uğraşır.
+  en: >-
+    The universe is a great Qur'an written by the Pre-Eternal All-Wise; the Wise Qur'an interprets it by looking at
+    beings on their Maker's account, whereas philosophy looks at them on their own account and busies itself only
+    with their decorations.
+
+kategori: iman_hakikati
+
+maksad:
+  - {maksadlar: [adalet-ibadet], ifade: "a'zam‑ı mahlûkata da ibâdete tenezzül etmez", metin_id: sozler/12/esas-02/c011}
+
+# Köprü düzeni (K-065, K-070): bölüm başına bir kart; Dördüncü Esâs kendi temsilleriyle yeni bir hakikat olduğu
+# için ayrı kartta (risale.kuranin-ulviyeti). Bütün 'metin', 'cozum' ve 'ifade'ler Risale-i Nur eklentisinden
+# birebir (e-Risale; cite ile denetlendi).
+hakikat:
+  metin: Evet, Kur'ân‑ı Hakîm, şu Kur'ân-ı Azîm-i Kâinât’ın en àlî bir müfessiridir ve en belîğ bir tercümânıdır.
+  metin_id: sozler/12/esas-01/c040
+  esma: [{isimler: [sani], ifade: "onlara Sâni' hesabına bakar", metin_id: sozler/12/esas-01/c042}]
+
+temsiller:
+  - id: murassa-kuran
+    ad: Murassa' Kur'ân ve iki eser, feylesofunki ile âliminki
+    tur: beseri
+    metin: >-
+      Sonra O Hâkim, şu musanna' ve murassa' Kur'ân’ı, bir ecnebî feylesofa ve bir müslüman âlime gösterdi. Hem
+      tecrübe, hem mükâfât için emretti ki: “Herbiriniz, bunun hikmetine dair bir eser yazınız!” Evvelâ o feylesof,
+      sonra o âlim, ona dair birer kitab te'lif ettiler.
+    metin_id: sozler/12/esas-01/c009..c011
+    cozum: >-
+      Amma o müzeyyen Kur'ân ise, şu musanna' kâinâttır. O hâkim ise, Hakîm‑i Ezelî’dir. Ve o iki adam ise, birisi
+      yani ecnebîsi; ilm-i felsefe ve hükemâsıdır. Diğeri, Kur'ân ve şâkirdleridir.
+    cozum_id: sozler/12/esas-01/c036..c039
+    esleme:
+      - {temsilde: "müzeyyen Kur'ân", hakikatte: "şu musanna' kâinât", metin_id: sozler/12/esas-01/c036}
+      - {temsilde: hâkim, hakikatte: "Hakîm‑i Ezelî", metin_id: sozler/12/esas-01/c037}
+      - {temsilde: "ecnebî feylesof", hakikatte: "ilm-i felsefe ve hükemâsı", metin_id: sozler/12/esas-01/c038}
+      - {temsilde: "müslüman âlim", hakikatte: "Kur'ân ve şâkirdleri", metin_id: sozler/12/esas-01/c039}
+      - {temsilde: harfler, hakikatte: "birer harf-i mânidâr olan mevcûdât", metin_id: sozler/12/esas-01/c042}
+      - {temsilde: "harflerin nakışları ve münâsebetleri", hakikatte: "hurûf-u mevcûdâtın tezyînâtında ve münâsebâtında", metin_id: sozler/12/esas-01/c044}
+    esma: [{isimler: [hakim], ifade: "O hâkim ise, Hakîm‑i Ezelî’dir.", metin_id: sozler/12/esas-01/c037}]
+
+# Çözüm temsili bütün kâinâta eşliyor, belirli bir maddi olguya varmıyor; olgu yazılmadı (K-067: olgu şart değil).
+olgular: []
+
+yer:
+  eser: Sözler
+  bolum: Onikinci Söz › Birinci Esâs
+  metin_id: sozler/12/esas-01/c040
+
+yerler: []
+
+kuran_atiflari:
+  - {sure: 2, ayet: '269', metin_id: sozler/12/c002}
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-10'
+dogrulama_notlari:
+  - >-
+    Bölüm başına bir kart (K-070). Hakikat Birinci Esâs'ın çözümünden (c040): Kur'ân-ı Hakîm kâinâtın müfessiridir;
+    mevcûdâta "mânâ-yı harfî" ile, Sâni' hesabına bakar (c042), felsefe "mânâ-yı ismî" ile bakar (c045). İkinci ve
+    Üçüncü Esâs iki hikmetin şahsî ve içtimaî hayata verdiği terbiyeyi muvâzene eder; temsilleri ve olguları
+    olmadığı için veçhe olmadı.
+  - >-
+    Maksat Birinci Esâs'ta anılmıyor; Söz düzeyinde, Hikmet-i Kur'âniye'nin tilmizini anlatan İkinci Esâs'taki ibâdet
+    anışı alındı (c011). Danışman gözden geçirsin. Temsilin eşlemelerini metin kendisi kuruyor (c036–c039, c042,
+    c044).
