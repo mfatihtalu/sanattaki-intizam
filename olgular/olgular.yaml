@@ -258,6 +258,12 @@ olgular:
     cevsen:
       - {isimler: [munevvir], bab: 47, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c108, ifade: "يَا مُنَوِّرَ النُّورِ"}
 
+  - id: uzaktan-haberlesme
+    ad: {tr: "Telefon, telgraf ve radyoyla haberleşme", en: "Communication by telephone, telegraph and radio"}
+    tanim: Telefon, telgraf ve radyoyla seslerin ve sözlerin uzaklara, aynı anda ve birbirine karışmadan iletilmesi.
+    alan: [elektromanyetizma, bilgi_sinyal]
+    durum: taslak
+
   - id: sicaklik-dereceleri
     ad: {tr: "Sıcaklığın dereceleri", en: "Degrees of heat"}
     tanim: Sıcaklığın, içine giren soğuklukla derece derece azalıp artması.
@@ -334,6 +340,12 @@ olgular:
     durum: taslak
     cevsen:
       - {isimler: [rabb], bab: 53, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c122, ifade: "يَا رَبَّ الْحُبُوبِ وَ الْاَثْمَارِ"}
+
+  - id: uzuvlarin-tenasubu
+    ad: {tr: "Uzuvlar arasındaki tenâsüp", en: "Proportion among the parts of a living thing"}
+    tanim: Bir ağacın dalları, yaprakları, çiçekleri ve meyveleri ile insanın azaları arasında bir orantı ve denge bulunması; her parçanın bütünün mahiyetine göre şekil alması.
+    alan: [biyoloji]
+    durum: taslak
 
   - id: agacin-meyveye-yonelmesi
     ad: {tr: "Ağacın meyvesine yönelmesi", en: "The tree directed towards its fruit"}

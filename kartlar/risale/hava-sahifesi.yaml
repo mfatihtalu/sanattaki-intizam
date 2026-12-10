@@ -1,0 +1,86 @@
+id: risale.hava-sahifesi
+tur: risale
+
+ad:
+  tr: Hüve nüktesi, hava sahifesi
+  en: The subtle point of "Huwa", the page of the air
+
+oz:
+  tr: >-
+    Hava Sâni'-i Zülcelâl'e verilirse bütün zerreleriyle O'nun emirber neferi olur ve sayısız sesi, sözü ve vazifeyi
+    karıştırmadan bir anda taşır; tabiata ve sebeplere verilirse her zerresine sonsuz ilim ve kudret vermek gerekir.
+  en: >-
+    Ascribed to the Majestic Maker, the air with all its particles becomes His obedient soldier and carries countless
+    sounds, words and duties at once without confusion; ascribed to nature and causes, each particle would need
+    infinite knowledge and power.
+
+kategori: iman_hakikati
+
+maksad:
+  - {maksadlar: [tevhid], ifade: "gayet nurânî bir cilve-i Ehadiyet ve çok kuvvetli bir hüccet-i Tevhid", metin_id: sozler/13/makam-02/huve-nuktesi/c018}
+
+# Köprü düzeni (K-065, K-070): Hüve Nüktesi (Onüçüncü Söz'e eklenmiş Emirdağ mektubu) tek kart. Bütün 'metin',
+# 'cozum' ve 'ifade'ler Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi). Olgu atıflarında isim
+# yazılmamışsa hakikatten kalıtılır (K-070).
+hakikat:
+  metin: Eğer Sâni'‑i Zülcelâl’e verilse, hava bütün zerrâtıyla O’nun emirber neferi olur.
+  metin_id: sozler/13/makam-02/huve-nuktesi/c013
+  esma: [{isimler: [sani, celil], ifade: "Sâni'‑i Zülcelâl’e", metin_id: sozler/13/makam-02/huve-nuktesi/c013}]
+
+temsiller:
+  - id: saksidaki-toprak
+    ad: Yüzer çiçeğe saksılık eden bir avuç toprak
+    tur: fiziksel
+    metin: >-
+      Evet; nasıl ki bir avuç toprak, yüzer çiçeklere nöbetle saksılık eden kabında, eğer tabiata, esbâba havâle
+      edilse, lâzım gelir ki; ya o kapta küçük mikyâsta yüzer, belki çiçekler adedince manevî makineler, fabrikalar
+      bulunsun veyâhut o parçacık topraktaki herbir zerre, bütün o ayrı ayrı çiçekleri, muhtelif hâsiyetleriyle ve
+      hayatdâr cihâzâtıyla yapmalarını bilsin.
+    metin_id: sozler/13/makam-02/huve-nuktesi/c007
+    cozum: >-
+      Aynen öyle de: Emir ve irâdenin bir arşı olan havanın, rüzgârın herbir parçası ve bir nefes ve tırnak kadar
+      olan «هُو» “Hû” lafzındaki havada; küçücük mikyâsta bütün dünyada mevcûd telefonların, telgrafların,
+      radyoların ve hadsiz ve muhtelif konuşmaların merkezleri, santralları, âhize ve nâkileleri bulunsun ve o hadsiz
+      işleri beraber ve bir ânda yapabilsin.
+    cozum_id: sozler/13/makam-02/huve-nuktesi/c009
+    esleme:
+      - {temsilde: "bir avuç toprak", hakikatte: "havanın, rüzgârın herbir parçası", metin_id: sozler/13/makam-02/huve-nuktesi/c009}
+      - {temsilde: "çiçekler adedince manevî makineler, fabrikalar", hakikatte: "telefonların, telgrafların, radyoların ve hadsiz ve muhtelif konuşmaların merkezleri, santralları", metin_id: sozler/13/makam-02/huve-nuktesi/c009}
+    olgular: [topraktan-bitkiler]
+
+olgular:
+  - {olgu: topraktan-bitkiler, metin_id: sozler/13/makam-02/huve-nuktesi/c007, ozellik: "Yüzer çiçeğe nöbetle saksılık eden bir avuç toprak tabiata havale edilse, ya çiçekler adedince fabrika ya da her zerresinde bütün çiçekleri yapmayı bilen bir ilim bulunmalıdır.", rol: ornek}
+  - {olgu: uzaktan-haberlesme, metin_id: sozler/13/makam-02/huve-nuktesi/c009..c011, ozellik: "Havanın her parçası dünyadaki telefon, telgraf ve radyoların sayısız konuşmasını aynı anda taşır; bu kabiliyet bilfiil kısmen görünür ve havanın bütün cüzlerinde vardır.", rol: dayanak}
+  - {olgu: ses, metin_id: sozler/13/makam-02/huve-nuktesi/c021, ozellik: "Binlerce ayrı kelime aynı havada birbirine karışmadan küçücük kulaklara girer ve dillerden çıkar; fırtına, şimşek ve gök gürültüsü dalgaları arasında da intizam bozulmaz.", rol: dayanak}
+  - {olgu: ruzgar, metin_id: sozler/13/makam-02/huve-nuktesi/c028, ozellik: "Hava sesleri naklederken aynı zamanda elektrik, câzibe, dâfia ve ziyâ gibi letâifi de nakleder; bitki ve hayvanlara teneffüs ve telkîh gibi hayat levâzımâtını intizamla yetiştirir.", rol: dayanak, esma: [{isimler: [vahid], ifade: "mezkûr cilve-i Vahdâniyet’i", metin_id: sozler/13/makam-02/huve-nuktesi/c028}]}
+  - {olgu: hafiza, metin_id: sozler/13/makam-02/huve-nuktesi/c034, ozellik: "Mercimek küçüklüğündeki kuvve-i hâfıza ve kuvve-i hayâliyede bir büyük kütüphane kadar malumat karışmadan, kemâl-i intizamla yazılır.", rol: dayanak, esma: [{isimler: [hakim, celil], ifade: "Hakîm-i Zülcelâl’in kalem-i Kader ve Hikmetinin sahifesi", metin_id: sozler/13/makam-02/huve-nuktesi/c035}]}
+
+yer:
+  eser: Sözler
+  bolum: Onüçüncü Söz › İkinci Makam › Hüve Nüktesi
+  metin_id: sozler/13/makam-02/huve-nuktesi/c013
+
+yerler: []
+
+kuran_atiflari:
+  - {sure: 17, ayet: '44', metin_id: sozler/13/makam-02/huve-nuktesi/c002}
+  - {sure: 3, ayet: '18', metin_id: sozler/13/makam-02/huve-nuktesi/c005}
+  - {sure: 9, ayet: '129', metin_id: sozler/13/makam-02/huve-nuktesi/c005}
+  - {sure: 11, ayet: '14', metin_id: sozler/13/makam-02/huve-nuktesi/c005}
+  - {sure: 112, ayet: '1', metin_id: sozler/13/makam-02/huve-nuktesi/c005}
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-10'
+dogrulama_notlari:
+  - >-
+    Hüve Nüktesi sonradan eklenmiş bir Emirdağ mektubudur (1946–1947). Hakikat tevhidin kolaylığı ile şirkin
+    muhâllerini havanın ses nakli üzerinden gösterir (c005, c012–c013). Hava olguları dayanak: hüküm havanın
+    işleyişinden çıkarılıyor ("Demek", c024; "Öyle ise", c027). Hâfıza olgusu Levh-i Mahfûz'a hüccet olarak geçiyor
+    (c034). "Vahdâniyet" kökle Vâhid okundu.
+  - >-
+    Yeni olgu `uzaktan-haberlesme`: metin telefon, telgraf ve radyo konuşmalarını havaya nispet eder; olgu tanımı
+    tarafsız yazıldı, bilimsel açıklaması (elektromanyetik dalga) Faz 2'de yasa kartında. Cevşen ne olguyu ne işini
+    anıyor. Âlem-i misâl ve "sinema-i uhreviye" kısmı (c032–c033) olgu atfı yapılmadı.

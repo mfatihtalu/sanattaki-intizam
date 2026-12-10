@@ -361,3 +361,25 @@ fenler:
       - {isimler: [adl, mukaddir], ifade: "hendese âyinesinde", metin_id: sozler/20/makam-02/bir-nukte-i-muhimme-ve-bir/c006}
       - {isimler: [mukaddir], ifade: "fenn‑i hendese, “Mukaddir” ismine", metin_id: sozler/32/mevkif-03/mebhas-01/c005}
     durum: taslak
+
+  - id: iase
+    ad: {tr: "Fenn-i iâşe", en: "Science of provisioning"}
+    alanlar: []
+    yerler:
+      - {isimler: [rahman], ifade: "küre‑i arz denilen bu Rahmânî iâşe anbarı", metin_id: sozler/13/makam-02/mesele-06/c011}
+      - {isimler: [mudebbir], ifade: "küre-i arz deposunun Sâhibini, Mutasarrıf’ını, Müdebbir’ini bildirir", metin_id: sozler/13/makam-02/mesele-06/c011}
+    durum: taslak
+
+  - id: askeri
+    ad: {tr: "Fenn-i askerî", en: "Military science"}
+    alanlar: []
+    yerler:
+      - {isimler: [haakim, rabb, mudebbir], ifade: "küre-i arzın Hâkim’ini ve Rabbini ve Müdebbir’ini", metin_id: sozler/13/makam-02/mesele-06/c013}
+    durum: taslak
+
+  - id: elektrik
+    ad: {tr: "Fenn-i elektrik", en: "Electricity"}
+    alanlar: [elektromanyetizma]
+    yerler:
+      - {isimler: [munevvir, mudebbir, sani], ifade: "bu meşher-i a'zam-ı kâinâtın Sultan’ını, Münevvir’ini, Müdebbir’ini, Sâni'ini", metin_id: sozler/13/makam-02/mesele-06/c018}
+    durum: taslak
