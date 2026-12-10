@@ -170,10 +170,11 @@ class DogrulaTesti(unittest.TestCase):
             t = p.read_text(encoding="utf-8")
             assert eski in t, eski
             p.write_text(t.replace(eski, yeni), encoding="utf-8")
-        esmasiz = lambda k: kart(k, ", esma: [{isimler: [aziz, alim], meal: \"güçlü ve bilgin olan\", arapca: ['36:38:7-8']}]", "")  # noqa: E731
-        bilinmeyen = lambda k: kart(k, "isimler: [aziz, alim]", "isimler: [aziz, yokisim]")  # noqa: E731
-        yanlis_meal = lambda k: kart(k, '"güçlü ve bilgin olan"', '"mealde olmayan söz"')  # noqa: E731
-        ikisi = lambda k: kart(k, "arapca: ['36:38:7-8']}]", "arapca: ['36:38:7-8']}], esma_notu: isim bağlamda anılmıyor")  # noqa: E731
+        gunes = "esma: [{isimler: [sani, vahid], ifade: \"kâinât Sâni'inin vücûduna ve vahdâniyetine\", metin_id: sozler/33/pencere-21/c002}]"
+        esmasiz = lambda k: kart(k, ", " + gunes, "")  # noqa: E731
+        bilinmeyen = lambda k: kart(k, "isimler: [sani, vahid]", "isimler: [sani, yokisim]")  # noqa: E731
+        yanlis_meal = lambda k: kart(k, gunes, "esma: [{isimler: [alim], meal: \"mealde olmayan söz\", arapca: ['36:38:7-8']}]")  # noqa: E731
+        ikisi = lambda k: kart(k, gunes, gunes + ", esma_notu: isim bağlamda anılmıyor")  # noqa: E731
         with gecici_depo(esmasiz):   # K-057: Esmâ zorunlu
             self.assertTrue(any("yasin.38" in h and "esma_notu" in h for h in dogrula.dogrula().hatalar))
         with gecici_depo(bilinmeyen):
@@ -228,7 +229,9 @@ class DogrulaTesti(unittest.TestCase):
         self.assertTrue(any("su.yaml" in h and "sunnah" in h for h in hatalar), hatalar)
         def tefsirsiz(k):
             yol = k / "kartlar/ayet/mulk.3-4.yaml"
-            yol.write_text(yol.read_text(encoding="utf-8").replace("durum: taslak", "durum: incelemede"), encoding="utf-8")
+            t = yol.read_text(encoding="utf-8").replace("durum: taslak", "durum: incelemede")
+            i = t.index("    not: >-"); j = t.index("    metin_id:", i)
+            yol.write_text(t[:i] + "    not: null\n" + t[j:], encoding="utf-8")
         with gecici_depo(tefsirsiz):
             hatalar = dogrula.dogrula().hatalar
         self.assertTrue(any("mulk.3-4" in h and "Risale tefsir notu" in h for h in hatalar), hatalar)

@@ -56,13 +56,13 @@ tefsir_notlari:
 
 # Maddi olgular (K-049): olgu sözlüğündeki kimlikler (olgular/olgular.yaml); olgu, hakikat ile yasa arasında köprüdür.
 olgular:
-  - {olgu: gunun-vakitleri, arapca: ['30:17:3-6', '30:18:6-8'], ozellik: "Akşam, sabah, ikindi ve öğle vakitleri; Risale'ye göre her vakit mühim bir inkılâb başı ve azîm bir tasarruf-u İlâhî'nin aynasıdır.", rol: dayanak, esma: [{isimler: [allah], meal: "Allah'ı", arapca: ['30:17:2']}, {isimler: [kadir, celil], ifade: "Kadîr-i Zülcelâl’e", metin_id: sozler/9/c006}]}
+  - {olgu: gunun-vakitleri, arapca: ['30:17:3-6', '30:18:6-8'], ozellik: "Akşam, sabah, ikindi ve öğle vakitleri; Risale'ye göre her vakit mühim bir inkılâb başı ve azîm bir tasarruf-u İlâhî'nin aynasıdır.", rol: dayanak, esma: [{isimler: [kadir, celil], ifade: "Kadîr-i Zülcelâl’e", metin_id: sozler/9/c006}]}
 
 kaynaklar: [quran_ai, diyanet_meali, erisale]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-09'
+son_guncelleme: '2026-12-10'
 
 dogrulama_notlari:
   - >-

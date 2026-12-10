@@ -46,7 +46,8 @@ konu: [kasem, gök ve gök cisimleri, yer ve mekân]
 
 tefsir_notlari:
   - kaynak: Risale-i Nur (e-Risale)
-    not: null
+    not: >-
+      Risale-i Nur bu ayetleri anmıyor (eklentide find_ayah; yalnız Hizbü'l-Kur'ân'da metin olarak geçiyor ya da hiç geçmiyor).
     metin_id: null
 
 # Maddi olgular (K-049): olgu sözlüğündeki kimlikler (olgular/olgular.yaml); olgu, hakikat ile yasa arasında köprüdür.
@@ -58,9 +59,10 @@ kaynaklar: [quran_ai, diyanet_meali]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-07'
+son_guncelleme: '2026-12-10'
 
 dogrulama_notlari:
-  - Risale tefsir notu doldurulacak; Risale ayete değinmiyorsa not bunu söyler (K-044).
   - Yemin edilenlerin anlamları (anahtar kelimeler) Risale'de anılıyorsa onunla karşılaştırılacak (K-044).
   - '''Rec'''' (yağmur, dönüş) ve ''sad'''' (bitkinin yarması) anlamları Risale''de anılıyorsa onunla karşılaştırılacak (K-044).'
+  - >-
+    Risale-i Nur bu ayetleri anmadığı için olguların ismi Risale'den okunamadı (K-064).

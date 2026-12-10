@@ -42,19 +42,25 @@ konu: [kasem, zaman, insan ve nefs]
 
 tefsir_notlari:
   - kaynak: Risale-i Nur (e-Risale)
-    not: null
-    metin_id: null
+    not: >-
+      Kastamonu Lâhikası: ayet 'asr'ı asır manasında okur; 'inne'l-insâne lefî husr' cifirle bu asrın savaş, zelzele ve yangınlarla gelen hasaretlerine bakar; kurtuluş îmân ve amel-i sâlihtir.
+    metin_id: kastamonu-lahikasi/106-164-mektuplar/120/c010..c011
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Onüçüncü Şuâ: ayet Risale-i Nur'a ilişenlerin hasaretine işaret olarak anılır.
+    metin_id: sualar/13/risale-i-nura-ilisecekler-fakat-hasarat/c002..c003
 
 # Maddi olgular (K-049): olgu sözlüğündeki kimlikler (olgular/olgular.yaml); olgu, hakikat ile yasa arasında köprüdür.
 olgular:
   - {olgu: gunun-vakitleri, arapca: ['103:1:1'], ozellik: "İkindi vakti (asır, çağ) üzerine yemin edilir.", rol: dayanak, esma_notu: isim bağlamda anılmıyor}
 
-kaynaklar: [quran_ai, diyanet_meali]
+kaynaklar: [quran_ai, diyanet_meali, erisale]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-07'
+son_guncelleme: '2026-12-10'
 
 dogrulama_notlari:
-  - Risale tefsir notu doldurulacak; Risale ayete değinmiyorsa not bunu söyler (K-044).
   - Yemin edilenlerin anlamları (anahtar kelimeler) Risale'de anılıyorsa onunla karşılaştırılacak (K-044).
+  - >-
+    Risale 'asr'ı ikindi vakti olarak açıklamıyor (asır manasında okuyor); kartın maddi dayanağı Risale'nin okumasında yok, kartın kalması danışmanın kararı (K-048, K-064).

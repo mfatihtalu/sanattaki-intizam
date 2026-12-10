@@ -137,11 +137,6 @@ esmalar:
     cevsen: {bab: 45, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c104, ifade: "يَا بَص۪يرُ"}
     durum: onayli
 
-  - id: aziz
-    ad: {tr: "Azîz", en: "al-ʿAzīz (the Mighty)"}
-    cevsen: {bab: 13, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c031, ifade: "يَا عَز۪يزُ"}
-    durum: onayli
-
   - id: kayyum
     ad: {tr: "Kayyûm", en: "al-Qayyūm (the Self-Subsisting Sustainer)"}
     cevsen: {bab: 56, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c128, ifade: "يَا قَيُّومُ"}
