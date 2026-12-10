@@ -1,0 +1,121 @@
+id: risale.cuzi-hadise-kulli-dustur
+tur: risale
+
+ad:
+  tr: Cüz'î hâdiselerin arkasındaki küllî düsturlar
+  en: The universal principles behind particular events
+
+oz:
+  tr: >-
+    Kur'ân'daki cüz'î hâdiselerin her birinin arkasında küllî bir düstur saklıdır; taşların su damarlarına, köklere ve
+    dağlardan akan ırmaklara itaati, kalplerin katılığına karşı bir derstir.
+  en: >-
+    Behind each particular event in the Qur'an a universal principle lies hidden; the obedience of stones to water
+    veins, roots and the rivers flowing from mountains is a lesson against the hardness of hearts.
+
+kategori: iman_hakikati
+
+maksad:
+  - {maksadlar: [tevhid], ifade: "şevâhid-i vahdâniyetini", metin_id: sozler/20/makam-01/nukte-03/c050}
+
+# Köprü düzeni (K-065, K-070): Yirminci Söz'ün Birinci Makamı tek kart. Birinci ve İkinci Nükte (meleklerin secdesi,
+# bakara-perestliğin kesilmesi) ana hakikatin misalleri; temsilleri ve olguları olmadığından veçhe değil, ayet
+# kartlarında (Bakara 34, 67). Üçüncü Nükte (taşların itaati) kendi hakikati, temsili ve olgularıyla veçhe.
+# Bütün 'metin', 'cozum' ve 'ifade'ler Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi).
+hakikat:
+  metin: >-
+    Kur'ân‑ı Hakîm’de çok hâdisât-ı cüz'iye vardır ki, herbirisinin arkasında bir düstur-u küllî saklanmış ve bir
+    kanun-u umumînin ucu olarak gösteriliyor.
+  metin_id: sozler/20/makam-01/nukte-01/c001
+  esma: [{isimler: [halik], ifade: "Hàlık’ın şuûnât ve evsâfına", metin_id: sozler/20/makam-01/nukte-01/c004}]
+
+temsiller: []
+
+olgular: []
+
+vecheler:
+  - id: taslarin-itaati
+    ad: Taşların emre itaati ve katı kalpler
+    hakikat:
+      metin: >-
+        Hâlbuki; o koca, sert taşların tabaka-i muazzaması, O Zât’ın evâmiri önünde kemâl-i inkıyadla, karanlıkta nâzik
+        vazifelerini mükemmel îfâ ediyorlar. İtâatsizlik göstermiyorlar.
+      metin_id: sozler/20/makam-01/nukte-03/c015..c016
+      esma: [{isimler: [hakim, celil], ifade: "Hakîm-i Zülcelâl’in dest-i kudretinde", metin_id: sozler/20/makam-01/nukte-03/c017}]
+    temsiller:
+      - id: asik
+        ad: Sevdiğinin yolunda kalbini parçalayan âşık
+        tur: beseri
+        metin: >-
+          Güyâ bir âşık gibi, o latîf ve güzellerin temâsıyla kalbini parçalıyor, yollarında toprak oluyor!
+        metin_id: sozler/20/makam-01/nukte-03/c022
+        cozum: >-
+          En sert ve hissiz o koca taşlar, nasıl balmumu gibi evâmir‑i tekvîniyeye karşı yumuşaklık gösteriyorlar ve
+          memur-u İlâhî olan o latîf sulara, o nâzik köklere, o ipek gibi damarlara o derece mukâvemetsiz ve
+          kasâvetsizdir.
+        cozum_id: sozler/20/makam-01/nukte-03/c021
+        esleme:
+          - {temsilde: "bir âşık", hakikatte: "En sert ve hissiz o koca taşlar", metin_id: sozler/20/makam-01/nukte-03/c021}
+          - {temsilde: "o latîf ve güzeller", hakikatte: "o latîf sulara, o nâzik köklere, o ipek gibi damarlara", metin_id: sozler/20/makam-01/nukte-03/c021}
+        olgular: [pinar, koklerin-tasi-delmesi]
+    olgular:
+      - olgu: pinar
+        metin_id: sozler/20/makam-01/nukte-03/c011
+        ozellik: >-
+          Toprak altında sert, sağır taşlarda su damarları, damarlarda kanın dolaşması gibi mukavemet görmeden
+          muntazam akar.
+        rol: dayanak
+        esma: [{isimler: [rabb], ifade: "icraat-ı Rabbâniye altında", metin_id: sozler/20/makam-01/nukte-03/c011}]
+      - olgu: koklerin-tasi-delmesi
+        metin_id: sozler/20/makam-01/nukte-03/c012
+        ozellik: "Köklerin nazik damarları, havada dalların yayılması gibi kolaylıkla, yer altındaki taşlarda engel görmeden yayılır."
+        rol: dayanak
+        esma: [{isimler: [allah], ifade: "evâmir-i İlâhî ile", metin_id: sozler/20/makam-01/nukte-03/c012}]
+      - olgu: daglar
+        metin_id: sozler/20/makam-01/nukte-03/c024..c026
+        ozellik: >-
+          Dağların zirvelerinden kopan taşların bir kısmı ufalanıp toprak olur ve bitkilere menşe olur, bir kısmı derelere
+          ve ovalara yuvarlanıp hizmet eder; intizamsız görünen bu işte gizli bir intizam vardır.
+        rol: dayanak
+        esma: [{isimler: [hakim, kadir], ifade: "Hakîm‑i Kadîr’in", metin_id: sozler/20/makam-01/nukte-03/c026}]
+      - olgu: irmaklarin-kaynagi
+        metin_id: sozler/20/makam-01/nukte-03/c040..c047
+        ozellik: >-
+          Dağlar tamamen su olsa büyük ırmakların akışına birkaç ay ancak dayanır, yağmur da yetmez; ırmakların masrafı
+          ile geliri arasındaki denge gizli bir hazineden sürer.
+        rol: dayanak
+        esma: [{isimler: [fatir, celil], ifade: "Fâtır‑ı Zülcelâl", metin_id: sozler/20/makam-01/nukte-03/c043}]
+
+yer:
+  eser: Sözler
+  bolum: Yirminci Söz › Birinci Makam
+  metin_id: sozler/20/makam-01/nukte-01/c001
+
+yerler: []
+
+kuran_atiflari:
+  - {sure: 2, ayet: '34', metin_id: sozler/20/makam-01/c002}
+  - {sure: 2, ayet: '67', metin_id: sozler/20/makam-01/c003}
+  - {sure: 2, ayet: '74', metin_id: sozler/20/makam-01/nukte-03/c001}
+  - {sure: 2, ayet: '31', metin_id: sozler/20/makam-01/nukte-01/c002}
+  - {sure: 36, ayet: '68', metin_id: sozler/20/makam-01/c016}
+  - {sure: 2, ayet: '32', metin_id: sozler/20/makam-01/nukte-03/c055}
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+dogrulama_notlari:
+  - >-
+    Birinci ve İkinci Nükte'nin temsili ve maddi olgusu yok; hakikatin misalleri olarak ayet kartlarında (Bakara 34, 67)
+    kaldı. İkinci Nükte'deki Nil'in feyziyle Mısır'ın verimliliği (c001) hâdisenin zemini; olgu açılmadı.
+  - >-
+    Üçüncü Nükte'de su damarlarının kan dolaşımına benzetilmesi (c011) için olgu sözlüğünde kan dolaşımı yok; fiziksel
+    temsil açılmadı. Hâşiyedeki taş tabakasının üç vazifesi (c011/h1) ve dağların sudan donmuş taşlar oluşu
+    (c051/h1/c003–c009) kartsız kaldı; uygun olgu açılırsa yer olarak yazılabilir.
+  - >-
+    Nil, Dicle ve Fırat'ın Cennet'ten olduğuna dair rivayetler (c044–c045) Türkçe anılıyor, hâşiyedeki tesbih
+    (c051/h1/c004) eklentide hadis olarak işaretli değil; hadis kartı açılmadı.
+  - >-
+    Âşık temsilinde eşleme metnin "Güyâ" bağlamından okundu (c021–c022); danışman gözden geçirsin.

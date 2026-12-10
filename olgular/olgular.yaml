@@ -205,6 +205,12 @@ olgular:
     cevsen:
       - {isimler: [kadir], bab: 6, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c013, ifade: "يَا مَنِ اسْتَسْلَمَ كُلُّ شَىْءٍ لِقُدْرَتِه۪"}
 
+  - id: irmaklarin-kaynagi
+    ad: {tr: "Büyük ırmakların dağlardan kesintisiz akması", en: "Great rivers flowing unceasingly from mountains"}
+    tanim: Nil, Dicle ve Fırat gibi büyük ırmakların dağlardaki kaynaklardan yıl boyu bol ve kesintisiz akması.
+    alan: [yer_uzay]
+    durum: taslak
+
   - id: pinar
     ad: {tr: "Suyun kaynaktan akması", en: "Water flowing from a spring"}
     tanim: Suyun yerden ya da bir kaynaktan çıkıp akması.
@@ -281,6 +287,8 @@ olgular:
     tanim: Bir merkezden verilen elektrikle çok sayıda lambanın aynı anda yanması.
     alan: [elektromanyetizma, muhendislik]
     durum: taslak
+    yerler:
+      - {bolum: "Sözler › Yirminci Söz › İkinci Makam › İkinci kısım", metin_id: sozler/20/makam-02/kisim-02/c003, ozellik: "Nûr âyeti pek çok nurlara ve sırlara işaretle beraber elektriğe de remzeder.", esma: [{isimler: [allah, nur], ifade: "اَللّٰهُ نُورُ السَّمٰوَاتِ وَالْاَرْضِ", metin_id: sozler/20/makam-02/kisim-02/c003}]}
     cevsen:
       - {isimler: [munevvir], bab: 47, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c108, ifade: "يَا مُنَوِّرَ النُّورِ"}
 
@@ -302,10 +310,22 @@ olgular:
     alan: [termodinamik]
     durum: taslak
 
+  - id: madenlerin-erimesi
+    ad: {tr: "Madenlerin ateşle yumuşayıp erimesi", en: "Metals softening and melting in fire"}
+    tanim: Demir, bakır ve altın gibi madenlerin ateşte yumuşayıp erimesi ve cevherin topraktan ayrılması.
+    alan: [kimya, mekanik]
+    durum: taslak
+
   - id: yanma
     ad: {tr: "Ateşin yanması ve sönmesi", en: "Fire burning and going out"}
     tanim: Ateşin yakıtı ve havası oldukça yanıp bunlar kesilince sönmesi.
     alan: [kimya, termodinamik]
+    durum: taslak
+
+  - id: yanki
+    ad: {tr: "Yankı", en: "Echo"}
+    tanim: Sesin dağ ve mağara gibi yüzeylerden yansıyıp geri gelmesi.
+    alan: [optik_dalgalar]
     durum: taslak
 
   - id: ses

@@ -41,6 +41,12 @@ tefsir_notlari:
     not: >-
       Ondördüncü Söz, İkinci Mes'ele: bu ve benzeri ayetlerin ifade ettiği "bütün eşya vücuda gelmeden önce de, geldikten ve gittikten sonra da yazılıdır" hakikatine nazîre olarak, baharda değişen mahlukatın fihristeleri çekirdek, tohum ve köklerinde yazılıp korunur; tabiat denilen şey, Levh-i Mahfûz'un bir cilvesi olan bu kitabet-i fıtriyedir.
     metin_id: sozler/14/bes-mesele/c004..c006
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Yirminci Söz'ün İkinci Makamı bu ayetle açılır: bir kavle göre Kitâb-ı Mübîn Kur'ân'dır; yaş ve kuru her şey onda
+      bulunur, fakat herkes göremez; muhtelif derecelerde, bazen çekirdek, nüve, icmâl, düstur ya da alamet olarak,
+      sarahaten, işareten, remzen, ibhamen ya da ihtar tarzında bulunur.
+    metin_id: sozler/20/makam-02/c007..c014
 
 # Maddi olgular (K-049, K-070): bu ayeti anlatan yer Risale kartında (risale.hakaikin-nazireleri); olgular orada.
 olgular: []
@@ -49,7 +55,7 @@ kaynaklar: [quran_ai, diyanet_meali, erisale]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-10'
+son_guncelleme: '2026-12-11'
 
 dogrulama_notlari:
   - >-

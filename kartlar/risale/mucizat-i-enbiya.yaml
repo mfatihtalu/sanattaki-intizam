@@ -1,0 +1,147 @@
+id: risale.mucizat-i-enbiya
+tur: risale
+
+ad:
+  tr: Mu'cizât-ı enbiyâ beşer terakkisinin hududunu çizer
+  en: The miracles of the prophets mark the limits of human progress
+
+oz:
+  tr: >-
+    Kur'ân peygamberlerin mucizelerini anmakla fen ve san'at-ı beşeriyenin en ileri hududunu çizer ve beşeri o gayeye
+    teşvik eder; her fennin hakikati bir ilâhî isme dayanır.
+  en: >-
+    By recounting the miracles of the prophets the Qur'an marks the furthest limits of human science and art and urges
+    mankind toward that goal; the reality of every science rests on a divine Name.
+
+kategori: iman_hakikati
+
+maksad:
+  - {maksadlar: [nubuvvet], ifade: "dîvân-ı Nübüvvet’in fâtihası", metin_id: sozler/20/makam-02/mukaddime/c149}
+  - {maksadlar: [adalet-ibadet], ifade: "ubûdiyet-i külliye-i insaniyedir", metin_id: sozler/20/makam-02/bir-nukte-i-muhimme-ve-bir/c024}
+
+# Köprü düzeni (K-065, K-070): Yirminci Söz'ün İkinci Makamı tek kart. Mukaddime'nin anlattığı mucizeler ve
+# olguları `ayet.mucizeler` kartında veçhe (her biri Risale tefsir notu ve olgusuyla); burada hakikat, Bir
+# Nükte-i Mühimme ve iki suâlin cevabı. Bütün 'metin', 'cozum' ve 'ifade'ler Risale-i Nur eklentisinden birebir
+# (e-Risale; cite ile denetlendi).
+hakikat:
+  metin: >-
+    Evet, mu'cizât‑ı enbiyâyı zikretmesiyle fen ve san'at-ı beşeriyenin nihâyet hududunu çiziyor. En ileri gâyâtına
+    parmak basıyor. En nihâyet hedeflerini ta'yin ediyor. Beşerin arkasına dest-i teşviki vurup o gayeye sevkediyor.
+  metin_id: sozler/20/makam-02/mukaddime/c010..c013
+  esma: [{isimler: [hak], ifade: "Cenâb‑ı Hak, şu âyetin lisânıyla", metin_id: sozler/20/makam-02/mukaddime/c020}]
+
+temsiller: []
+
+olgular: []
+
+vecheler:
+  - id: fenlerin-esmaya-dayanmasi
+    ad: Her fennin hakikati bir isme dayanır
+    hakikat:
+      metin: >-
+        Herbir kemâlin, herbir ilmin, herbir terakkiyâtın, herbir fennin bir hakikat‑i àliyesi var ki; o hakikat, bir
+        ism-i İlâhî’ye dayanıyor.
+      metin_id: sozler/20/makam-02/bir-nukte-i-muhimme-ve-bir/c002
+      esma: [{isimler: [allah], ifade: "bir ism-i İlâhî’ye dayanıyor", metin_id: sozler/20/makam-02/bir-nukte-i-muhimme-ve-bir/c002}]
+    olgular: []
+
+  - id: kuranin-vazifesi
+    ad: Medeniyet hârikalarına Kur'ân'da yalnız remz düşer
+    hakikat:
+      metin: >-
+        Zîra Kur'ân’ın vazife-i asliyesi; dâire-i Rubûbiyet’in kemâlât ve şuûnâtını ve dâire-i ubûdiyetin vezâif ve
+        ahvâlini ta'lim etmektir.
+      metin_id: sozler/20/makam-02/iki-muhim-suale-karsi-iki/sual-01/c004
+      esma: [{isimler: [rabb], ifade: "dâire-i Rubûbiyet’in kemâlât ve şuûnâtını", metin_id: sozler/20/makam-02/iki-muhim-suale-karsi-iki/sual-01/c004}]
+    olgular:
+      - olgu: gezegenler
+        metin_id: sozler/20/makam-02/iki-muhim-suale-karsi-iki/sual-01/c008
+        ozellik: "Seyyareler, Arz ve Kamer Rubûbiyet dairesinin tayyareleridir; beşerin tayyaresi onların yanında cirmi kadar yer alabilir."
+        rol: dayanak
+      - olgu: elektrik-lambalari
+        metin_id: sozler/20/makam-02/iki-muhim-suale-karsi-iki/sual-01/c010
+        ozellik: "Elektriğin yıldız gibi lambaları, o dairenin lambaları olan şimşeklerin, şahabların ve yıldızların yanında ışığı nisbetinde yer bulur."
+        rol: ornek
+      - olgu: sinekler
+        metin_id: sozler/20/makam-02/iki-muhim-suale-karsi-iki/sual-01/c011..c014
+        ozellik: >-
+          Beşerin cüz'-i ihtiyarıyla kazandığı bütün ince san'atlar ve nazik cihazlar toplansa bir sineğin küçücük
+          vücudundaki ince san'at ve cihazlar kadar acib olamaz.
+        rol: dayanak
+
+  - id: din-imtihandir
+    ad: Din bir imtihandır
+    hakikat:
+      metin: >-
+        Elcevab: Din bir imtihandır, teklif‑i İlâhî bir tecrübedir; tâ, ervâh-ı àliye ile ervâh-ı sâfile, müsâbaka
+        meydânında birbirinden ayrılsın.
+      metin_id: sozler/20/makam-02/iki-muhim-suale-karsi-iki/sual-02/c004
+      esma: [{isimler: [allah], ifade: "teklif‑i İlâhî bir tecrübedir", metin_id: sozler/20/makam-02/iki-muhim-suale-karsi-iki/sual-02/c004}]
+    temsiller:
+      - id: madene-ates
+        ad: Elmasla kömürü ayırmak için madene verilen ateş
+        tur: fiziksel
+        metin: >-
+          Nasıl ki bir mâdene ateş veriliyor; tâ elmasla kömür, altınla toprak birbirinden ayrılsın.
+        metin_id: sozler/20/makam-02/iki-muhim-suale-karsi-iki/sual-02/c005
+        cozum: >-
+          Öyle de, bu dâr‑ı imtihanda olan teklifat-ı İlâhiye bir ibtilâdır ve bir müsâbakaya sevktir ki; isti'dâd-ı
+          beşer mâdeninde olan cevâhir-i àliye ile mevâdd-ı süfliye birbirinden tefrik edilsin.
+        cozum_id: sozler/20/makam-02/iki-muhim-suale-karsi-iki/sual-02/c006
+        esleme:
+          - {temsilde: "bir mâdene ateş veriliyor", hakikatte: "teklifat-ı İlâhiye bir ibtilâdır", metin_id: sozler/20/makam-02/iki-muhim-suale-karsi-iki/sual-02/c006}
+          - {temsilde: "elmasla kömür, altınla toprak", hakikatte: "cevâhir-i àliye ile mevâdd-ı süfliye", metin_id: sozler/20/makam-02/iki-muhim-suale-karsi-iki/sual-02/c006}
+        olgular: [madenlerin-erimesi]
+    olgular:
+      - olgu: madenlerin-erimesi
+        metin_id: sozler/20/makam-02/iki-muhim-suale-karsi-iki/sual-02/c005
+        ozellik: "Madene ateş verilince elmasla kömür, altınla toprak birbirinden ayrılır."
+        rol: ornek
+
+yer:
+  eser: Sözler
+  bolum: Yirminci Söz › İkinci Makam › Mukaddime
+  metin_id: sozler/20/makam-02/mukaddime/c010..c013
+
+yerler: []
+
+kuran_atiflari:
+  - {sure: 6, ayet: '59', metin_id: sozler/20/makam-02/c007}
+  - {sure: 34, ayet: '12', metin_id: sozler/20/makam-02/mukaddime/c016}
+  - {sure: 2, ayet: '60', metin_id: sozler/20/makam-02/mukaddime/c023}
+  - {sure: 3, ayet: '49', metin_id: sozler/20/makam-02/mukaddime/c035}
+  - {sure: 34, ayet: '10', metin_id: sozler/20/makam-02/mukaddime/c052}
+  - {sure: 38, ayet: '20', metin_id: sozler/20/makam-02/mukaddime/c052}
+  - {sure: 27, ayet: '40', metin_id: sozler/20/makam-02/mukaddime/c069}
+  - {sure: 67, ayet: '15', metin_id: sozler/20/makam-02/mukaddime/c086}
+  - {sure: 38, ayet: '38', metin_id: sozler/20/makam-02/mukaddime/c088}
+  - {sure: 21, ayet: '82', metin_id: sozler/20/makam-02/mukaddime/c089}
+  - {sure: 19, ayet: '17', metin_id: sozler/20/makam-02/mukaddime/c097}
+  - {sure: 38, ayet: '18', metin_id: sozler/20/makam-02/mukaddime/c099}
+  - {sure: 38, ayet: '19', metin_id: sozler/20/makam-02/mukaddime/c112}
+  - {sure: 27, ayet: '16', metin_id: sozler/20/makam-02/mukaddime/c112}
+  - {sure: 21, ayet: '69', metin_id: sozler/20/makam-02/mukaddime/c126}
+  - {sure: 2, ayet: '31', metin_id: sozler/20/makam-02/mukaddime/c148}
+  - {sure: 17, ayet: '88', metin_id: sozler/20/makam-02/bir-nukte-i-muhimme-ve-bir/c015}
+  - {sure: 85, ayet: '4', metin_id: sozler/20/makam-02/kisim-02/c002}
+  - {sure: 36, ayet: '41', metin_id: sozler/20/makam-02/kisim-02/c003}
+  - {sure: 24, ayet: '35', metin_id: sozler/20/makam-02/kisim-02/c003}
+  - {sure: 22, ayet: '73', metin_id: sozler/20/makam-02/iki-muhim-suale-karsi-iki/sual-01/c014}
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+dogrulama_notlari:
+  - >-
+    Mukaddime'nin mucizeleri (Süleyman'ın rüzgârla yolculuğu, Mûsâ'nın asâsı, Îsâ'nın şifası, telyîn-i hadîd, Taht-ı
+    Belkıs, dağların tesbihi, kuş dili, İbrahim'in ateşi, ta'lim-i esmâ) `ayet.mucizeler` kartında veçhe; olguları
+    orada. Cin ve şeytanların teshiri ile ruhanilerin temessülü maddi olgu taşımadığından alınmadı.
+  - >-
+    İkinci Kısım'daki şimendifer ve elektrik işaretleri (Burûc 4–8, Yâsîn 41–42, Nûr 35) atıfta kaldı; elektriğe remz
+    olgu sözlüğünde `elektrik-lambalari` yeri olarak yazıldı.
+  - >-
+    Birinci suâldeki gezegenler ve sinek dayanak, elektrik lambaları ornek okundu ("Eğer ... diyecekler"
+    latifesi); danışman gözden geçirsin. Fenlerin isimlere dayanışı veçhesinin olgusu yok; Risale'nin andığı fenler
+    (hendese, tıb, hikmet) `esmalar.yaml` fenler bölümünde.
