@@ -221,27 +221,29 @@ def slayt_yasa(kart: Kart, ctx) -> list[str]:
     return s
 
 
-def slayt_risale(kart: Kart, ctx) -> list[str]:
+def slayt_risale_kopru(kart: Kart, ctx) -> list[str]:
+    """Yeni yapıdaki Risale kartı (K-065): hakikat ve isimler, temsiller (metin, çözüm, eşleme), olgular notta."""
     v = kart.veri
+    yer = v.get("yer") or {}
     s = [f"## {md(kart.ad)} {{.kart .kart-risale}}", "", *_rozet(kart)]
     s += ["::: {.oz}", md(v["oz"]["tr"]), ":::", ""]
-    yer = v.get("yer") or {}
-    if v.get("orijinal_ifade"):
-        kunye = ", ".join(x for x in (yer.get("eser"), yer.get("bolum"),
-                                      f"s. {yer['sayfa']}" if yer.get("sayfa") else None) if x)
-        s += ["::: {.alinti}", f"“{md(v['orijinal_ifade'])}”" + (f" — {md(kunye)}" if kunye else ""), ":::", ""]
-    else:
-        s += ["[Metin tespiti bekliyor: orijinal ifade ve yer henüz doğrulanmadı.]{.soluk}", ""]
-    if v.get("temsil"):
-        t = v["temsil"]
-        s += ["::: {.bant .temsil}", f"**Temsil** ({e(t['dayanak'])}): {md(t['aciklama'])}", ":::", ""]
+    kunye = ", ".join(x for x in (yer.get("eser"), yer.get("bolum")) if x)
+    isimler = lambda esma: ", ".join(dict.fromkeys(i for x in esma or [] for i in x.get("isimler") or []))  # noqa: E731
     h = v["hakikat"]
-    s += ["::: {.bant .hakikat}", f"**Hakikat** ({e(h['dayanak'])}): {md(h['aciklama'])}", ":::", ""]
+    s += ["::: {.alinti}", f"“{md(' '.join(h['metin'].split()))}”" + (f" — {md(kunye)}" if kunye else ""), ":::", ""]
+    for t in v.get("temsiller") or []:
+        s += ["::: {.bant .temsil}", f"**Temsil · {md(t['ad'])}** ({e(TEMSIL_TURU.get(t['tur'], t['tur']))}): “{md(' '.join(t['metin'].split()))}”"
+              + (f" → “{md(' '.join(t['cozum'].split()))}”" if t.get("cozum") else ""), ":::", ""]
     s += _mana(kart, ctx["mana"])
     s += _baglanti_satirlari(kart, ctx["baglantilar"], ctx["kimlikler"], ctx["onay"])
-    s += ["::: {.kunye}", md(f"Kategori: {e(v.get('kategori'))}" + (f" · Baskı: {yer['baski']}" if yer.get("baski") else "")), ":::", ""]
     s += _notlar([
-        ("Veçheler", [f"{i}. {x['ad']}: {x['metin']}" for i, x in enumerate(v.get("vecheler") or [], 1)] or None),
+        ("Maksat", ", ".join(dict.fromkeys(f"{m} (“{x['ifade']}”)" for x in v.get("maksad") or [] for m in x["maksadlar"]))
+         or v.get("maksad_notu")),
+        ("İsimler (hakikat)", isimler(h.get("esma")) or None),
+        ("Eşlemeler", [f"{x['temsilde']} → {x['hakikatte']}" for t in v.get("temsiller") or [] for x in t.get("esleme") or []] or None),
+        ("Veçheler", [f"{vc['ad']}: {' '.join(vc['hakikat']['metin'].split())}"
+                      + "".join(f" · temsil: {t['ad']}" for t in vc.get("temsiller") or [])
+                      for vc in v.get("vecheler") or [] if "hakikat" in vc] or None),
         ("Olgular", _olgu_adlari(v, ctx)),
         ("Öteki yerleri", ortak.yer_ozeti([y["bolum"] for y in v.get("yerler") or []]) or None),
         ("Andığı ayetler", ", ".join(f"{a['sure']}:{a['ayet']}" for a in v.get("kuran_atiflari") or []) or None),
@@ -250,6 +252,12 @@ def slayt_risale(kart: Kart, ctx) -> list[str]:
     ])
     return s
 
+
+TEMSIL_TURU = {"beseri": "beşerî", "fiziksel": "fiziksel"}
+
+
+def slayt_risale(kart: Kart, ctx) -> list[str]:
+    return slayt_risale_kopru(kart, ctx)
 
 def _olgu_adlari(v: dict, ctx) -> list[str] | None:
     """Kartın (ve veçhelerinin) olgu atıflarının adları (K-049), konuşmacı notu için."""
@@ -513,7 +521,9 @@ def main() -> int:
         if t == "ayet":  # gruplara ayrılır, her grupta mushaf sırası
             satirlar += ayet_bolumu(grup, ctx)
             continue
-        for kart in sorted(grup, key=lambda k: tr_anahtar(k.ad)):
+        sira = ((lambda k: ortak.risale_kart_sirasi(k.veri)) if t == "risale"   # Külliyat sırası
+                else (lambda k: tr_anahtar(k.ad)))
+        for kart in sorted(grup, key=sira):
             satirlar += URETICI[t](kart, ctx) + [""]
     satirlar += baglanti_tablosu(baglantilar, kimlikler, rapor.baglanti_onay)
 

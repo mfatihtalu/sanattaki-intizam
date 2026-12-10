@@ -97,7 +97,7 @@ Yeni kart gerektirenler son sütunda. Ayet kartlarının Arapça metni ve meali 
 |---|---|---|---|---|
 | B1 | `ayet.tekvir.15-19` → `yasa.kepler-yasalari` | `dikkat_ceker` | orta | Risale ayeti gezegenler diye okur [9]; gezegen hareketini Kepler yasaları anlatır. |
 | B2 | `ayet.kaf.6` → `yasa.kepler-yasalari` | `dikkat_ceker` | orta | Risale ayetin göğün düzenli hareketine dikkat çektiğini söyler [6], [8]. |
-| B3 | `ayet.zariyat.7-9` → `yasa.kepler-yasalari` | `dikkat_ceker` | düşük | Diyanet meali "yörüngeler" der; Risale bu ayeti anmıyor; "hubuk"un anlamları önce tefsirden okunmalı. |
+| B3 | ~~`ayet.zariyat.7-9` → `yasa.kepler-yasalari`~~ (kart K-069 ile çıkarıldı) | `dikkat_ceker` | düşük | Diyanet meali "yörüngeler" der; Risale bu ayeti anmıyor; "hubuk"un anlamları önce tefsirden okunmalı. |
 | B4 | `yasa.evrensel-kutle-cekimi` → `risale.kudrete-nisbeten-musavat` | `ornekler` | orta | Üçüncü veçhe "nisbeti kanunîdir: cüz', külle müsâvî gelir": tek bir kanun elmaya da Ay'a da aynı uyar. |
 | B5 | `yasa.kepler-yasalari` → `risale.itaat-sirri` | `ornekler` | orta | Risale yıldızların "inkıyad ve itâat"ini anar [7]; gezegenler aynı kanuna saniyesi şaşmadan uyar [8]. |
 | B6 | `yasa.hooke-yasasi` → `risale.itaat-sirri` | `ornekler` | düşük | Veçheler: nokta-i kemâle meyil, katlandıkça ihtiyaç, iştiyak, incizab. Yay dengeden uzaklaştıkça artan geri çağırma kuvveti; benzetme. |
@@ -131,6 +131,18 @@ C6, teknoloji ufku ve ona bağlı bağlantı türü kaldırıldığı için çı
 | D6 | Newton'un üçüncü yasası ~ enerjinin korunumu | `ayni_kalip` | orta | simetri → korunum; keşif adayı |
 | D7 | Hooke ~ Arşimet | `ayni_kalip` | orta | dengeye geri çağırma; keşif adayı |
 | D8 | Boltzmann ~ termodinamiğin ikinci yasası | `ayni_kalip` | orta | istatistiksel; keşif adayı |
+
+## E. Akli (riyazî) köprüler (K-067; Faz 2'de, `ekip_yorumu`)
+
+Bazı beşerî temsiller fiziksel bir olguya değil, matematik bir akıl yürütmeye dayanıyor; bilime köprüleri olgu
+sözlüğünden değil, yasa (kuram) kartından geçer:
+
+- Üçüncü Söz (`risale.ibadetin-ticareti`, c054–c056): zararsız yol, on ihtimalde bir ihtimalle bile olsa zararlı
+  yola tercih edilir → karar kuramı (beklenen fayda), olasılık.
+- Dördüncü Söz (`risale.namazin-kiymeti`, c039–c040): kazanma ihtimali binde bir olan piyangoya yarım malı vermek
+  ile yüzde doksan dokuz ihtimalli hazineye yirmi dörtte birini vermemek → beklenen değer karşılaştırması.
+
+Tür adı ve kurulma biçimi Faz 2'de kararlaştırılır; yasa kartları (olasılık, karar kuramı) öğrenciyle açılır.
 
 ## Köprü kavramlar (kavram sözlüğüne önerilenler)
 

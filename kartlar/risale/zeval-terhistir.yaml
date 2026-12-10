@@ -1,0 +1,75 @@
+id: risale.zeval-terhistir
+tur: risale
+
+ad:
+  tr: Zevâl i'dam değil terhistir
+  en: Passing away is discharge, not annihilation
+
+oz:
+  tr: >-
+    Güzde yaz ve bahar mahlûkatının gidişi yok edilme değil, vazifesi bitenin terhisi ve yeni gelenlere yer açmaktır.
+  en: >-
+    The departure of summer and spring creatures in autumn is not annihilation but the discharge of those whose
+    duty is done, making room for the newcomers.
+
+kategori: kainat_kanunu
+
+maksad:
+  - {maksadlar: [hasir], ifade: "meyveleri âhiret pazarına gönderilen", metin_id: sozler/10/on-iki-hakikat/hakikat-06/esas-07/c001/h1/c007}
+
+# Köprü düzeni (K-065): Hakikat ve Esmâ ← temsiller → olgular. Bütün 'metin', 'cozum' ve 'ifade'ler
+# Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi); eşlemeleri metnin kendisi kuruyor.
+hakikat:
+  metin: >-
+    güz mevsiminde; yaz‑bahar âleminin güzel mahlûkatının tahribâtı i'dâm değil; belki, vazifelerinin
+    tamamıyla terhisâtıdır.
+  metin_id: sozler/10/on-iki-hakikat/hakikat-06/esas-07/c001..c002
+  esma: [{isimler: [rabb], ifade: "muazzam bir Rubûbiyet", metin_id: sozler/10/on-iki-hakikat/hakikat-06/c002}]
+
+temsiller:
+  - id: meyvedar-agac
+    ad: Meyvesi, çiçeği ve yaprağı vazifesini bitirip giden ağaç
+    tur: fiziksel
+    metin: >-
+      rahmetin erzâk hazinelerinden olan bir şecerenin uçlarında ve dallarının başlarındaki meyveler,
+      çiçekler, yapraklar ihtiyar olup, vazifelerinin hitâma ermesiyle gitmelidirler; tâ arkalarından akıp
+      gelenlere kapı kapanmasın.
+    metin_id: sozler/10/on-iki-hakikat/hakikat-06/esas-07/c001/h1/c001..c003
+    cozum: >-
+      İşte bahar dahi, mahşer‑nümâ bir meyvedâr ağaçtır. Her asırdaki insan âlemi, ibret-nümâ bir şeceredir.
+      Arz dahi, mahşer-i acâib bir şecere-i kudrettir. Hattâ dünya dahi, meyveleri âhiret pazarına gönderilen
+      bir şecere-i hayret-nümâdır.
+    cozum_id: sozler/10/on-iki-hakikat/hakikat-06/esas-07/c001/h1/c004..c007
+    esleme:
+      - {temsilde: "meyvedâr ağaç", hakikatte: bahar, metin_id: sozler/10/on-iki-hakikat/hakikat-06/esas-07/c001/h1/c004}
+      - {temsilde: şecere, hakikatte: "her asırdaki insan âlemi", metin_id: sozler/10/on-iki-hakikat/hakikat-06/esas-07/c001/h1/c005}
+      - {temsilde: "şecere-i kudret", hakikatte: Arz, metin_id: sozler/10/on-iki-hakikat/hakikat-06/esas-07/c001/h1/c006}
+      - {temsilde: "meyveleri âhiret pazarına gönderilen şecere", hakikatte: dünya, metin_id: sozler/10/on-iki-hakikat/hakikat-06/esas-07/c001/h1/c007}
+    olgular: [degisip-gecme]
+
+olgular:
+  - {olgu: mevsimler, metin_id: sozler/10/on-iki-hakikat/hakikat-06/esas-07/c001, ozellik: "Güzde yaz ve bahar mahlûkatının gidişi i'dam değil terhistir; yeni baharda gelecek mahlûkata yer boşaltılır.", rol: dayanak, esma: [{isimler: [rabb], ifade: "muazzam bir Rubûbiyet", metin_id: sozler/10/on-iki-hakikat/hakikat-06/c002}]}
+  - {olgu: degisip-gecme, metin_id: sozler/10/on-iki-hakikat/hakikat-06/esas-07/c001/h1/c001, ozellik: "Ağacın uçlarındaki meyve, çiçek ve yapraklar vazifesi bitince gider ki arkalarından gelenlere kapı kapanmasın.", rol: ornek, esma: [{isimler: [rabb], ifade: "muazzam bir Rubûbiyet", metin_id: sozler/10/on-iki-hakikat/hakikat-06/c002}]}
+
+yer:
+  eser: Sözler
+  bolum: Onuncu Söz › On iki Hakikat › Altıncı Hakikat › Yedinci Esâs
+  metin_id: sozler/10/on-iki-hakikat/hakikat-06/esas-07/c001
+
+yerler:
+  - {bolum: "İkinci Söz", metin_id: sozler/2/c044}
+  - {bolum: "Yedinci Söz", metin_id: sozler/7/c073}
+
+kuran_atiflari: []
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-10'
+dogrulama_notlari:
+  - >-
+    Yedinci Esâs'taki "îkazât‑ı Sübhâniye" (c003) isim olarak alınmadı (danışman kararı, K-064); isim, mevsimlerin
+    değişmesini Rubûbiyet'e bağlayan Altıncı Hakikat girişinden (c002) okundu. Yedinci Söz yeri (c073) "zevâl
+    tazelenmedir" hakikatidir; birleştirme ekip okumasıdır. İkinci Söz yeri (c044: "Bütün vefiyât ... terhisâttır") K-066 ile
+    eklendi; o yerin kartı `risale.iman-nazarinda-dunya`. Eşlemeleri hâşiye kuruyor (h1/c004–c007).

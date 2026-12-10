@@ -2,6 +2,12 @@
 
 Kayıt: K-012 · 2026-12-04 · danışman (Claude ile)
 
+> **Bırakıldı (K-069, 2026-12-10).** Kalıp taraması bırakıldı: ayet ve hadis kartları artık Risale merkezlidir;
+> kart yalnız Risale-i Nur'un kendisinin açıkladığı ayet için açılır. Bu taramadan kalan kartlardan Risale'nin
+> anmadığı dokuzu (Âdiyât 1-6, Beled 1-4, Duhâ 1-3, İnşikâk 16-19, Müddessir 32-35, Secde 27, Târık 1-4 ve 11-14,
+> Zâriyât 7-9) çıkarıldı; Risale'nin açıkladığı ayet kartları ve `konu` etiketleri kalır. Aşağıdaki not tarihî
+> kayıttır.
+
 Bu not, "Kur'anî hakikatler" bölümündeki 66 ayet kartının nasıl toplandığını anlatır: hangi kalıplar
 arandı, hangi ayetler alındı, hangileri neden dışarıda kaldı, sırada ne var.
 

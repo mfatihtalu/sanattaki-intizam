@@ -1,0 +1,73 @@
+id: risale.birden-her-sey
+tur: risale
+
+ad:
+  tr: Bir şeyden her şey, her şeyden bir şey
+  en: Everything from one thing, one thing from everything
+
+oz:
+  tr: >-
+    Bir şeyden her şeyi, her şeyden bir şeyi yapmak, her şeyin Yaratıcısına has bir nişandır.
+  en: >-
+    Making everything from one thing and one thing from everything is a mark proper to the Creator of all
+    things.
+
+kategori: iman_hakikati
+
+maksad:
+  - {maksadlar: [tevhid], ifade: "Zât-ı Ehad-i Samed olan Sultan-ı Ezel ve Ebed’in sikke-i hàssasıdır", metin_id: sozler/8/c162}
+
+# Köprü düzeni (K-065): Hakikat ve Esmâ ← temsiller → olgular. Bütün 'metin', 'cozum' ve 'ifade'ler
+# Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi); eşlemeleri metnin kendisi kuruyor.
+hakikat:
+  metin: >-
+    Evet, bir şeyi herşey ve herşeyi bir şey yapmak; herşeyin Hàlık’ına hàs ve Kàdir-i Külli Şey’e mahsûs
+    bir nişandır, bir âyettir.
+  metin_id: sozler/8/c163
+  esma: [{isimler: [halik, kadir], ifade: "herşeyin Hàlık’ına hàs ve Kàdir-i Külli Şey’e mahsûs", metin_id: sozler/8/c163}]
+
+temsiller:
+  - id: binlerce-meyveli-incir
+    ad: Binlerce ağacın meyvesini taşıyan incir ağacı
+    tur: beseri
+    metin: Sonra ağacın başına baktı, gördü ki incir ağacıdır. Fakat başında binlerle ağacın meyveleri vardır.
+    metin_id: sozler/8/c085..c088
+    cozum: >-
+      Ve o ağacın birliğiyle beraber, muhtelif başka başka meyveler vermesi ise; kudret‑i Samedâniye’nin
+      sikkesine ve Rubûbiyet-i İlâhiye’nin hâtemine ve saltanat-ı Ulûhiyet’in tuğrâsına işârettir.
+    cozum_id: sozler/8/c160..c162
+    esleme:
+      - {temsilde: "ağaçtaki yemişler", hakikatte: "dünyevî ni'metler", metin_id: sozler/8/c160}
+      - {temsilde: "ağacın birliğiyle muhtelif meyveler vermesi", hakikatte: "kudret‑i Samedâniye’nin sikkesi, Rubûbiyet-i İlâhiye’nin hâtemi, saltanat-ı Ulûhiyet’in tuğrâsı", metin_id: sozler/8/c161}
+    esma:
+      - {isimler: [samed], ifade: "kudret‑i Samedâniye’nin", metin_id: sozler/8/c161}
+      - {isimler: [rabb, allah], ifade: "Rubûbiyet-i İlâhiye’nin", metin_id: sozler/8/c161}
+    olgular: [topraktan-bitkiler, sudan-canlilar, besinin-bedene-donusmesi]
+
+olgular:
+  - {olgu: topraktan-bitkiler, metin_id: sozler/8/c162, ozellik: "Bir topraktan bütün bitkiler ve meyveler yapılır; bir şeyden her şeyi yapmak Ehad-i Samed'in sikkesidir.", rol: dayanak, esma: [{isimler: [ehad, samed], ifade: "Zât-ı Ehad-i Samed", metin_id: sozler/8/c162}, {isimler: [halik, kadir], ifade: "herşeyin Hàlık’ına hàs ve Kàdir-i Külli Şey’e mahsûs", metin_id: sozler/8/c163}]}
+  - {olgu: sudan-canlilar, metin_id: sozler/8/c162, ozellik: "Bir sudan bütün hayvanlar yaratılır; bir şeyden her şeyi yapmak Ehad-i Samed'in sikkesidir.", rol: dayanak, esma: [{isimler: [ehad, samed], ifade: "Zât-ı Ehad-i Samed", metin_id: sozler/8/c162}, {isimler: [halik, kadir], ifade: "herşeyin Hàlık’ına hàs ve Kàdir-i Külli Şey’e mahsûs", metin_id: sozler/8/c163}]}
+  - {olgu: besinin-bedene-donusmesi, metin_id: sozler/8/c162, ozellik: "Basit bir yemekten bütün beden cihazları, pek farklı yemeklerden canlıya has tek bir et ve deri yapılır; bir şeyden her şey, her şeyden bir şey.", rol: dayanak, esma: [{isimler: [ehad, samed], ifade: "Zât-ı Ehad-i Samed", metin_id: sozler/8/c162}, {isimler: [halik, kadir], ifade: "herşeyin Hàlık’ına hàs ve Kàdir-i Külli Şey’e mahsûs", metin_id: sozler/8/c163}]}
+
+yer:
+  eser: Sözler
+  bolum: Sekizinci Söz
+  metin_id: sozler/8/c161..c163
+
+yerler:
+  - {bolum: "Onuncu Söz › Mukaddime › Birinci İşâret", metin_id: sozler/10/mukaddime/isaret-01/c050}
+
+kuran_atiflari:
+  - {sure: 2, ayet: '255', metin_id: sozler/8/c002}
+  - {sure: 3, ayet: '19', metin_id: sozler/8/c002}
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-10'
+dogrulama_notlari:
+  - >-
+    İncir ağacı, Sekizinci Söz'ün iki kardeş temsilinin (kuyu, ağaç, arslan, ejderha) bir unsurudur; kart yalnız
+    onun hakikatini taşır, öteki unsurların maddi dayanağı yok (K-048). Hakikat Risale'de başka yerlerde de
+    geçiyor; tarama oralara gelince yerler bu karta eklenecek.

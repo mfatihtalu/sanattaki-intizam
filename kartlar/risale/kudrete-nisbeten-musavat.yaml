@@ -15,26 +15,61 @@ oz:
 
 kategori: kudret_sirri
 
-# Çatı kartı: üç veçhe (Birinci, İkinci, Üçüncü Mes'ele). Üçüncü Mes'ele'nin temsilleri ayrı kartlarda:
-# şeffafiyet, mukabele, muvazene, intizam, tecerrüd, itaat (Yirmidokuzuncu Söz, Nokta) ve nuraniyet (Onuncu Söz Hâtimesi).
+maksad:
+  - {maksadlar: [hasir], ifade: "haşrin muktazîsi, şüphesiz mevcûddur; haşri yapacak Zât da nihâyet derecede muktedirdir", metin_id: sozler/29/maksad-02/esas-03/c002}
 
-# Metinden birebir (Risale-i Nur eklentisi, e-Risale); kimliği yer.metin_id'de.
-orijinal_ifade: >-
-  İşte, Kudret‑i İlâhiye, zâtiyedir; öyle ise, acz tahallül edemez. Hem melekûtiyet-i eşyaya
-  taalluk eder; öyle ise, mevâni' tedâhül edemez. Hem nisbeti, kanunîdir; öyle ise, cüz', külle
-  müsâvî gelir ve cüz'î, küllî hükmüne geçer.
+# Köprü düzeni (K-065): Hakikat ve Esmâ ← temsiller → olgular. Bütün 'metin', 'cozum' ve 'ifade'ler
+# Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi); eşlemeleri metnin kendisi kuruyor.
+hakikat:
+  metin: En büyük ve en küçük şeyler O’na nisbeten birdirler.
+  metin_id: sozler/29/maksad-02/esas-03/c004
+  esma: [{isimler: [kadir, celil], ifade: "Kadîr‑i Zülcelâl", metin_id: sozler/29/maksad-02/esas-03/c008}]
 
-# Veçheler (K-032): metnin saydığı yönler, metindeki sırayla; her 'metin' birebir.
+olgular:
+  - {olgu: baharda-canlanma, metin_id: sozler/29/maksad-02/esas-03/c005, ozellik: "Bir baharı yaratmak bir çiçek kadar kolaydır; Kadîr-i Zülcelâl koca bahar çiçeğini yerin başına bir çiçek gibi takar.", rol: dayanak, esma: [{isimler: [kadir, celil], ifade: "Kadîr‑i Zülcelâl", metin_id: sozler/29/maksad-02/esas-03/c008}]}
+
 vecheler:
   - id: zatiye
-    ad: "kudret zâtiyedir: acz tahallül edemez"
-    metin: "İşte, Kudret‑i İlâhiye, zâtiyedir; öyle ise, acz tahallül edemez."
+    ad: "Birinci Mes'ele · Kudret zâtiyedir"
+    hakikat:
+      metin: "İşte, Kudret‑i İlâhiye, zâtiyedir; öyle ise, acz tahallül edemez."
+      metin_id: sozler/29/maksad-02/esas-03/c012
+      esma: [{isimler: [allah], ifade: "Kudret‑i İlâhiye", metin_id: sozler/29/maksad-02/esas-03/c012}]
+    temsiller:
+    - id: sicaklik-dereceleri
+      ad: Harâretteki mertebeler
+      tur: fiziksel
+      metin: "Harâretteki merâtib, bürûdetin tahallülü iledir; hüsündeki derecât, kubhun tedâhülü iledir"
+      metin_id: sozler/29/maksad-02/esas-03/mesele-01/c008..c009
+      cozum: "Mâdemki, Kudret-i Ezeliye’de merâtib olamaz. Öyle ise; makdûrat dahi, bizzarûre kudrete nisbeti bir olur. En büyük, en küçüğe müsâvî ve zerreler, yıldızlara emsâl olur."
+      cozum_id: sozler/29/maksad-02/esas-03/mesele-01/c012..c014
+      olgular: [sicaklik-dereceleri]
+    olgular:
+      - {olgu: sicaklik-dereceleri, metin_id: sozler/29/maksad-02/esas-03/mesele-01/c009, ozellik: "Harâretteki mertebeler soğukluğun araya girmesiyle olur; mümkinâtta zıtlar birbirine girdiği için mertebe vardır, zâtî kudrette zıt giremediği için mertebe yoktur.", rol: ornek, esma: [{isimler: [allah], ifade: "Zât-ı Akdes-i İlâhiye’nin", metin_id: sozler/29/maksad-02/esas-03/mesele-01/c001}]}
   - id: melekutiyet
-    ad: "melekûtiyet-i eşyaya taalluk: mevâni' tedâhül edemez"
-    metin: "Hem melekûtiyet-i eşyaya taalluk eder; öyle ise, mevâni' tedâhül edemez."
+    ad: "İkinci Mes'ele · Kudret melekûtiyete taalluk eder"
+    hakikat:
+      metin: "Hem melekûtiyet-i eşyaya taalluk eder; öyle ise, mevâni' tedâhül edemez."
+      metin_id: sozler/29/maksad-02/esas-03/c013
+      esma: [{isimler: [allah], ifade: "Kudret‑i İlâhiye", metin_id: sozler/29/maksad-02/esas-03/c012}]
+    temsiller:
+    - id: aynanin-iki-yuzu
+      ad: Aynanın iki yüzü
+      tur: beseri
+      metin: "Evet, kâinâtın âyine gibi iki yüzü var. Biri, mülk ciheti ki; âyinenin renkli yüzüne benzer. Diğeri, melekûtiyet ciheti ki; âyinenin parlak yüzüne benzer."
+      metin_id: sozler/29/maksad-02/esas-03/ikinci-mesele-ki/c002..c004
+      cozum: "Melekûtiyet ciheti ise, herşeyde parlaktır, temizdir. Teşahhusâtın renkleri, müzahrefâtları, ona karışmaz. O cihet, vâsıtasız kendi Hàlık’ına müteveccihtir."
+      cozum_id: sozler/29/maksad-02/esas-03/ikinci-mesele-ki/c012..c014
+      esleme:
+        - {temsilde: "âyinenin renkli yüzü", hakikatte: "mülk ciheti", metin_id: sozler/29/maksad-02/esas-03/ikinci-mesele-ki/c003}
+        - {temsilde: "âyinenin parlak yüzü", hakikatte: "melekûtiyet ciheti", metin_id: sozler/29/maksad-02/esas-03/ikinci-mesele-ki/c004}
+      esma: [{isimler: [halik], ifade: "kendi Hàlık’ına", metin_id: sozler/29/maksad-02/esas-03/ikinci-mesele-ki/c014}]
   - id: kanuni
-    ad: "nisbeti kanunîdir: cüz', külle müsâvî gelir"
-    metin: "Hem nisbeti, kanunîdir; öyle ise, cüz', külle müsâvî gelir ve cüz'î, küllî hükmüne geçer."
+    ad: "Üçüncü Mes'ele · Kudretin nisbeti kanunîdir"
+    hakikat:
+      metin: "Hem nisbeti, kanunîdir; öyle ise, cüz', külle müsâvî gelir ve cüz'î, küllî hükmüne geçer."
+      metin_id: sozler/29/maksad-02/esas-03/c014
+      esma: [{isimler: [allah], ifade: "Kudret‑i İlâhiye", metin_id: sozler/29/maksad-02/esas-03/c012}]
 
 yer:
   eser: Sözler
@@ -43,35 +78,19 @@ yer:
   baski: e-Risale dijital metni (Risale-i Nur eklentisi)
   metin_id: sozler/29/maksad-02/esas-03/c012..c014
 
-temsil:
-  aciklama: >-
-    “Bir baharı halketmek, bir çiçek kadar kolaydır.”
-  dayanak: kaynak_metin
-  metin_id: sozler/29/maksad-02/esas-03/c005
-
-hakikat:
-  aciklama: >-
-    “En büyük ve en küçük şeyler O’na nisbeten birdirler.”
-  dayanak: kaynak_metin
-  metin_id: sozler/29/maksad-02/esas-03/c004
+yerler:
+  - {bolum: "Sözler › Onuncu Söz › Hâtime", metin_id: sozler/10/hatime/c027..c033}
 
 kavramlar: []
-
-# Maddi olgular (K-049): olgu sözlüğündeki kimlikler (olgular/olgular.yaml); olgu, hakikat ile yasa arasında köprüdür.
-olgular:
-  - {olgu: baharda-canlanma, metin_id: sozler/29/maksad-02/esas-03/c005, ozellik: "Bir baharı yaratmak bir çiçek kadar kolaydır; Kadîr-i Zülcelâl koca bahar çiçeğini yerin başına bir çiçek gibi takar.", rol: dayanak, esma: [{isimler: [kadir, celil], ifade: "Kadîr‑i Zülcelâl", metin_id: sozler/29/maksad-02/esas-03/c008}]}
 
 kaynaklar: [nursi_kulliyat, erisale]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-08'
-
+son_guncelleme: '2026-12-10'
 dogrulama_notlari:
   - >-
-    Metin bu hakikati Lokman 31:28 ile bağlıyor (c009); ayet kartı açılınca bağlantı kurulacak.
-  - >-
-    Sırrın adı ve sayısı eserlere göre değişiyor: Nokta ve Yirmidokuzuncu Söz şeffâfiyet,
-    mukàbele, muvâzene, intizam, tecerrüd, itâat; Onuncu Söz Hâtimesi nurâniyet, şeffâfiyet,
-    intizam, imtisal, muvâzene; Yirminci Mektup nurâniyet, şeffâfiyet, mukàbele, muvâzene,
-    intizam, itâat sayıyor.
+    Üç veçhe Üçüncü Esâs'ın üç mes'elesidir (c012–c014). Üçüncü Mes'ele'nin altı temsili (şeffâfiyet, mukàbele,
+    muvâzene, intizam, tecerrüd, itâat) ayrı kartlardadır. Metin bu hakikati Lokmân 31:28 ile bağlıyor (c009);
+    ayet kartı açılınca bağlantı kurulacak. Birinci Mes'ele'deki harâret mertebeleri zıtların karışmasına örnektir;
+    eşleme değil karşıtlık kurar, eşleme yazılmadı.

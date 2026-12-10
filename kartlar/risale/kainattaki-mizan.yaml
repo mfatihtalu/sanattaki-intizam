@@ -17,50 +17,54 @@ oz:
 
 kategori: kainat_kanunu
 
-# Metinden birebir (Risale-i Nur eklentisi, e-Risale); kimliği yer.metin_id'de.
-orijinal_ifade: >-
-  İşte, cesed‑i hayvanînin hüceyrâtından ve kandaki küreyvât-ı hamrâ ve beyzâdan ve zerrâtın
-  tahavvülâtından ve cihâzât-ı bedeniyenin tenâsübünden tut, tâ denizlerin vâridât ve
-  masârifine, tâ zemin altındaki çeşmelerin gelir ve sarfiyatlarına, tâ hayvanat ve nebâtâtın
-  tevellüdât ve vefiyâtlarına, tâ güz ve baharın tahribât ve tamiratlarına, tâ unsurların ve
-  yıldızların hidemât ve harekâtlarına, tâ mevt ve hayatın, ziyâ ve zulmetin ve harâret ve
-  bürûdetin değişmelerine ve döğüşmelerine ve çarpışmalarına kadar, o derece hassas bir mîzan
-  ile ve o kadar ince bir ölçü ile tanzim edilir ve tartılır ki, akl-ı beşer hiçbir yerde
-  hakîki olarak hiçbir isrâf, hiçbir abes görmediği gibi; hikmet-i insaniye dahi, herşeyde en
-  mükemmel bir intizam, en güzel bir mevzûniyet görüyor ve gösteriyor.
+maksad:
+  - {maksadlar: [adalet-ibadet], ifade: "kâinâttaki adâlet-i tâmme", metin_id: lemalar/30/nukte-02/c031}
 
-# Veçheler (K-032): mîzanın tarttığı şeyler, metindeki sırayla (hücreden yıldızlara); her 'metin' birebir.
+# Köprü düzeni (K-065): Hakikat ve Esmâ ← temsiller → olgular. Bütün 'metin', 'cozum' ve 'ifade'ler
+# Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi); eşlemeleri metnin kendisi kuruyor.
+hakikat:
+  metin: "Ve ism‑i Adl’in cilve-i a'zamından gelen kâinâttaki adâlet-i tâmme, umum eşyanın muvâzenelerini idare ediyor."
+  metin_id: lemalar/30/nukte-02/c031
+  esma: [{isimler: [adl], ifade: "ism‑i Adl’in", metin_id: lemalar/30/nukte-02/c031}]
+
+temsiller:
+  - id: gemimiz-kure-i-arz
+    ad: "Gemimiz küre-i arz"
+    tur: beseri
+    metin: "Ve bilhassa, seyyârâttan olan gemimiz, yani küre-i arz, bir senede yirmi dört bin senelik bir dâirede gezer, seyahat eder."
+    metin_id: lemalar/30/nukte-02/c017..c020
+    esleme:
+      - {temsilde: "gemi", hakikatte: "küre-i arz", metin_id: lemalar/30/nukte-02/c017}
+    olgular: [yerkurenin-hareketi]
+
+olgular:
+  - {olgu: yerkurenin-hareketi, metin_id: lemalar/30/nukte-02/c017..c019, ozellik: "Yerküre yılda büyük bir dairede hızla gezer; hızı biraz artsa ya da azalsa üstündekileri fezaya fırlatırdı: Adl ve Kadîr olanın mîzanı.", rol: dayanak, esma: [{isimler: [adl, kadir, celil], ifade: "Adl ve Kadîr olan Zât‑ı Zülcelâl", metin_id: lemalar/30/nukte-02/c016}]}
+
 vecheler:
-  - id: hucre
-    ad: "hüceyrât"
-    metin: "cesed‑i hayvanînin hüceyrâtından"
-  - id: kureyvat
-    ad: "küreyvât-ı hamrâ ve beyzâ"
-    metin: "kandaki küreyvât-ı hamrâ ve beyzâdan"
-  - id: zerrat
-    ad: "zerrâtın tahavvülâtı"
-    metin: "zerrâtın tahavvülâtından"
-  - id: cihazat
-    ad: "cihâzât-ı bedeniyenin tenâsübü"
-    metin: "cihâzât-ı bedeniyenin tenâsübünden"
-  - id: deniz
-    ad: "denizlerin vâridât ve masârifi"
-    metin: "denizlerin vâridât ve masârifine"
-  - id: cesme
-    ad: "çeşmelerin gelir ve sarfiyatı"
-    metin: "zemin altındaki çeşmelerin gelir ve sarfiyatlarına"
-  - id: tevellud
-    ad: "tevellüdât ve vefiyât"
-    metin: "hayvanat ve nebâtâtın tevellüdât ve vefiyâtlarına"
-  - id: mevsim
-    ad: "güz ve baharın tahribât ve tamiratı"
-    metin: "güz ve baharın tahribât ve tamiratlarına"
-  - id: yildiz
-    ad: "unsurların ve yıldızların hidemât ve harekâtı"
-    metin: "unsurların ve yıldızların hidemât ve harekâtlarına"
-  - id: zitlar
-    ad: "mevt ve hayat, ziyâ ve zulmet, harâret ve bürûdet"
-    metin: "mevt ve hayatın, ziyâ ve zulmetin ve harâret ve bürûdetin değişmelerine ve döğüşmelerine ve çarpışmalarına"
+  - id: her-seyde-mizan
+    ad: "Hücreden yıldıza her şeyde mîzan"
+    hakikat:
+      metin: "İşte, cesed‑i hayvanînin hüceyrâtından ve kandaki küreyvât-ı hamrâ ve beyzâdan ve zerrâtın tahavvülâtından ve cihâzât-ı bedeniyenin tenâsübünden tut, tâ denizlerin vâridât ve masârifine, tâ zemin altındaki çeşmelerin gelir ve sarfiyatlarına, tâ hayvanat ve nebâtâtın tevellüdât ve vefiyâtlarına, tâ güz ve baharın tahribât ve tamiratlarına, tâ unsurların ve yıldızların hidemât ve harekâtlarına, tâ mevt ve hayatın, ziyâ ve zulmetin ve harâret ve bürûdetin değişmelerine ve döğüşmelerine ve çarpışmalarına kadar, o derece hassas bir mîzan ile ve o kadar ince bir ölçü ile tanzim edilir ve tartılır ki, akl-ı beşer hiçbir yerde hakîki olarak hiçbir isrâf, hiçbir abes görmediği gibi; hikmet-i insaniye dahi, herşeyde en mükemmel bir intizam, en güzel bir mevzûniyet görüyor ve gösteriyor."
+      metin_id: lemalar/30/nukte-02/c013
+      parcalar:
+        - "cesed‑i hayvanînin hüceyrâtından"
+        - "kandaki küreyvât-ı hamrâ ve beyzâdan"
+        - "zerrâtın tahavvülâtından"
+        - "cihâzât-ı bedeniyenin tenâsübünden"
+        - "denizlerin vâridât ve masârifine"
+        - "zemin altındaki çeşmelerin gelir ve sarfiyatlarına"
+        - "hayvanat ve nebâtâtın tevellüdât ve vefiyâtlarına"
+        - "güz ve baharın tahribât ve tamiratlarına"
+        - "unsurların ve yıldızların hidemât ve harekâtlarına"
+        - "mevt ve hayatın, ziyâ ve zulmetin ve harâret ve bürûdetin değişmelerine ve döğüşmelerine ve çarpışmalarına"
+      esma: [{isimler: [adl, kadir, celil], ifade: "Adl ve Kadîr olan Zât‑ı Zülcelâl", metin_id: lemalar/30/nukte-02/c016}]
+    olgular:
+    - {olgu: deniz, metin_id: lemalar/30/nukte-02/c013, ozellik: "Denizlerin gelir ve giderleri hassas bir mîzanla tartılır.", rol: dayanak, esma: [{isimler: [adl, kadir, celil], ifade: "Adl ve Kadîr olan Zât‑ı Zülcelâl", metin_id: lemalar/30/nukte-02/c016}]}
+    - {olgu: pinar, metin_id: lemalar/30/nukte-02/c013, ozellik: "Yer altındaki çeşmelerin geliri ve sarfiyatı ince bir ölçüyle tanzim edilir.", rol: dayanak, esma: [{isimler: [adl, kadir, celil], ifade: "Adl ve Kadîr olan Zât‑ı Zülcelâl", metin_id: lemalar/30/nukte-02/c016}]}
+    - {olgu: dogum-ve-nesil, metin_id: lemalar/30/nukte-02/c013, ozellik: "Hayvan ve bitkilerin doğumları ve ölümleri hassas bir mîzanla tartılır.", rol: dayanak, esma: [{isimler: [adl, kadir, celil], ifade: "Adl ve Kadîr olan Zât‑ı Zülcelâl", metin_id: lemalar/30/nukte-02/c016}]}
+    - {olgu: mevsimler, metin_id: lemalar/30/nukte-02/c013, ozellik: "Güz ve baharın yıkımları ve onarımları ince bir ölçüyle tanzim edilir.", rol: dayanak, esma: [{isimler: [adl, kadir, celil], ifade: "Adl ve Kadîr olan Zât‑ı Zülcelâl", metin_id: lemalar/30/nukte-02/c016}]}
+    - {olgu: yildizlar, metin_id: lemalar/30/nukte-02/c013, ozellik: "Unsurların ve yıldızların hizmetleri ve hareketleri hassas bir mîzanla tartılır.", rol: dayanak, esma: [{isimler: [adl, kadir, celil], ifade: "Adl ve Kadîr olan Zât‑ı Zülcelâl", metin_id: lemalar/30/nukte-02/c016}]}
+    - {olgu: sicaklik-dereceleri, metin_id: lemalar/30/nukte-02/c013, ozellik: "Sıcaklık ve soğukluğun değişmeleri ve çarpışmaları ince bir ölçüyle tanzim edilir.", rol: dayanak, esma: [{isimler: [adl, kadir, celil], ifade: "Adl ve Kadîr olan Zât‑ı Zülcelâl", metin_id: lemalar/30/nukte-02/c016}]}
 
 yer:
   eser: Lem'alar
@@ -69,35 +73,18 @@ yer:
   baski: e-Risale dijital metni (Risale-i Nur eklentisi)
   metin_id: lemalar/30/nukte-02/c013
 
-temsil:
-  aciklama: >-
-    “Ve bilhassa, seyyârâttan olan gemimiz, yani küre-i arz, bir senede yirmi dört bin senelik
-    bir dâirede gezer, seyahat eder. Ve o hàrika sür'atiyle beraber, zeminin yüzünde dizilmiş,
-    istif edilmiş eşyayı dağıtmıyor, sarsmıyor, fezâya fırlatmıyor. Eğer sür'ati bir parça
-    tezyîd veya tenkìs edilseydi, sekenesini havaya fırlatıp fezâda dağıtacaktı.”
-  dayanak: kaynak_metin
-  metin_id: lemalar/30/nukte-02/c017..c019
-
-hakikat:
-  aciklama: >-
-    “Ve ism‑i Adl’in cilve-i a'zamından gelen kâinâttaki adâlet-i tâmme, umum eşyanın
-    muvâzenelerini idare ediyor.”
-  dayanak: kaynak_metin
-  metin_id: lemalar/30/nukte-02/c031
+yerler:
+  - {bolum: "Sözler › Onuncu Söz › On iki Hakikat › Üçüncü Hakikat", metin_id: sozler/10/on-iki-hakikat/hakikat-03/c016}
 
 kavramlar: []
-
-# Maddi olgular (K-049): olgu sözlüğündeki kimlikler (olgular/olgular.yaml); olgu, hakikat ile yasa arasında köprüdür.
-olgular:
-  - {olgu: yerkurenin-hareketi, metin_id: lemalar/30/nukte-02/c017..c019, ozellik: "Yerküre yılda büyük bir dairede hızla gezer; hızı biraz artsa ya da azalsa üstündekileri fezaya fırlatırdı: Adl ve Kadîr olanın mîzanı.", rol: dayanak, esma: [{isimler: [adl, kadir, celil], ifade: "Adl ve Kadîr olan Zât‑ı Zülcelâl", metin_id: lemalar/30/nukte-02/c016}]}
 
 kaynaklar: [nursi_kulliyat, erisale]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-08'
-
+son_guncelleme: '2026-12-10'
 dogrulama_notlari:
-  - Veçheler, mîzanın kapsadığı alanların metindeki sırasıdır (ekip okuması; metin numaralamıyor).
   - >-
-    Nükte Hicr 21 ile açılır ve Rahmân 7-9'u anar (c033); Hicr 21'in kartı yok.
+    Mîzanın kapsadığı alanlar metindeki sırasıyla sayıldı (ekip okuması; metin numaralamıyor); bunlardan altısı olgu
+    sözlüğündeki olgulara bağlandı, isim aynı Nükte'den (c016) okundu. Nükte Hicr 21 ile açılır ve Rahmân 7-9'u anar (c033);
+    Hicr 21'in kartı yok.

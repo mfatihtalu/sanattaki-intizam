@@ -124,7 +124,7 @@ CREATE TABLE capraz_denetim (
 -- Düğümler: kartlar (yasa, ayet, hadis, risale), kavramlar ('kavram.<kimlik>') ve olgular ('olgu.<kimlik>', K-049)
 CREATE TABLE dugum (
     id      TEXT PRIMARY KEY,
-    tur     TEXT NOT NULL,       -- yasa | ayet | hadis | risale | kavram | olgu
+    tur     TEXT NOT NULL,       -- yasa | ayet | hadis | risale | kavram | olgu | esma | maksad
     ad_tr   TEXT,
     ad_en   TEXT,
     oz_tr   TEXT,
@@ -195,11 +195,57 @@ CREATE INDEX esma_atif_esma ON esma_atif(esma);
 CREATE INDEX esma_atif_olgu ON esma_atif(olgu);
 
 -- Risale'nin bir isme dayandırdığı fen (K-053; Yirminci Söz'ün İkinci Makamı, Otuzikinci Söz)
+-- Fen ile bilim alanı (K-061): Risale'nin adını andığı fen, karşılık geldiği bilim alanı (ekip okuması)
+CREATE TABLE fen_alan (
+    fen  TEXT NOT NULL,   -- fennin adı (esma_fen.fen ile aynı)
+    alan TEXT NOT NULL
+);
+
 CREATE TABLE esma_fen (
     esma     TEXT NOT NULL REFERENCES dugum(id),
     fen      TEXT NOT NULL,
     ifade    TEXT NOT NULL,
     metin_id TEXT NOT NULL
+);
+
+-- Risale kartının hakikatinde ve temsillerinde anılan isimler (K-065): olgu atıflarının Esmâ'sı esma_atif'tedir
+CREATE TABLE esma_hakikat (
+    esma     TEXT NOT NULL REFERENCES dugum(id),
+    dugum    TEXT NOT NULL REFERENCES dugum(id),
+    vech     TEXT,                       -- veçhe kimliği; kartın kendisi için boş
+    yer      TEXT NOT NULL,              -- 'hakikat' | 'temsil'
+    temsil   TEXT,                       -- temsil kimliği (yer 'temsil' ise)
+    ifade    TEXT NOT NULL,
+    metin_id TEXT NOT NULL
+);
+CREATE INDEX esma_hakikat_esma ON esma_hakikat(esma);
+
+-- Risale temsilleri (K-065): hakikati akla yaklaştıran temsil; beseri | fiziksel
+CREATE TABLE temsil (
+    dugum    TEXT NOT NULL REFERENCES dugum(id),
+    vech     TEXT,
+    id       TEXT NOT NULL,
+    ad       TEXT NOT NULL,
+    tur      TEXT NOT NULL,
+    metin    TEXT NOT NULL,
+    metin_id TEXT NOT NULL,
+    cozum    TEXT,
+    cozum_id TEXT,
+    PRIMARY KEY (dugum, id)
+);
+-- Metnin kurduğu eşleme: temsildeki unsur → hakikatteki karşılığı (tezde analoji kenarları)
+CREATE TABLE temsil_esleme (
+    dugum     TEXT NOT NULL REFERENCES dugum(id),
+    temsil    TEXT NOT NULL,
+    temsilde  TEXT NOT NULL,
+    hakikatte TEXT NOT NULL,
+    metin_id  TEXT NOT NULL
+);
+-- Temsilin dayandığı ya da çözümünün vardığı olgular
+CREATE TABLE temsil_olgu (
+    dugum  TEXT NOT NULL REFERENCES dugum(id),
+    temsil TEXT NOT NULL,
+    olgu   TEXT NOT NULL REFERENCES dugum(id)
 );
 
 -- Cevşenü'l-Kebîr (K-054): ismin Cevşen'deki yeri (olgu boş) ve Cevşen'in bir olguyu andığı ifade ile çağırdığı isim
@@ -212,6 +258,19 @@ CREATE TABLE esma_cevsen (
 );
 CREATE INDEX esma_cevsen_esma ON esma_cevsen(esma);
 CREATE INDEX esma_cevsen_olgu ON esma_cevsen(olgu);
+
+-- Manevi çekirdekler (K-067): maksad sözlüğü (düğümler 'maksad.<kimlik>') ve kartların andığı maksatlar
+CREATE TABLE maksad_ust (
+    maksad TEXT NOT NULL REFERENCES dugum(id),   -- ikinci kattaki düğüm
+    ust    TEXT NOT NULL REFERENCES dugum(id)    -- bağlı olduğu maksat
+);
+CREATE TABLE maksad_atif (
+    maksad   TEXT NOT NULL REFERENCES dugum(id),
+    dugum    TEXT NOT NULL REFERENCES dugum(id),
+    ifade    TEXT NOT NULL,                      -- metnin maksadı andığı söz, birebir
+    metin_id TEXT NOT NULL
+);
+CREATE INDEX maksad_atif_maksad ON maksad_atif(maksad);
 
 -- Kartın andığı hadisler (sunnah.com kimliği; hadis kartının 'sunnah' alanı, rol 'kart')
 CREATE TABLE dugum_hadis (
@@ -304,5 +363,7 @@ UNION ALL
 SELECT DISTINCT esma, olgu, 'esma', 'esma', ifade, kaynak FROM esma_atif
 UNION ALL
 SELECT DISTINCT esma, olgu, 'esma', 'cevsen', ifade, metin_id FROM esma_cevsen WHERE olgu IS NOT NULL
+UNION ALL
+SELECT DISTINCT dugum, maksad, 'maksad', 'maksad', ifade, metin_id FROM maksad_atif
 UNION ALL
 SELECT a, b, COALESCE(tur_onerisi, 'aday'), 'aday', yontem, CAST(skor AS TEXT) FROM aday WHERE durum = 'bekliyor';

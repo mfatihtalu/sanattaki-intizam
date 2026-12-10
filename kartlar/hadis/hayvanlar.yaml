@@ -31,7 +31,7 @@ vecheler:
       en: 'A wolf spoke, a camel bowed and spoke, a lizard bore witness.'
     yerler:
       - {bolum: 'İkinci Hâdise', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-15/sube-01/hadise-02/c001..c017}
-      - {bolum: 'Üçüncü Hâdise', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-15/sube-01/hadise-03/c001..c012}
+      - {bolum: 'Üçüncü Hâdise', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-15/sube-01/hadise-03/c001..c012, sunnah: [abudawud:2549, bukhari:2718]}
       - {bolum: 'Beşinci Hâdise', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-15/sube-01/hadise-05/c006..c017}
     olgular: [{olgu: hayvan-davranisi, ozellik: "Hayvanlar insan gibi konuşmaz; burada kurt, deve ve keler konuştu.", rol: dayanak, esma: [{isimler: [allah], ifade: "Allah’tan korkmadın", metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-15/sube-01/hadise-02/c003}]}]
   - id: atin-hizlanmasi
@@ -40,13 +40,23 @@ vecheler:
       tr: 'Bindiği yavaş at, o geceden sonra hiçbir atın yetişemediği bir at oldu.'
       en: 'The slow horse he rode became, from that night, a horse none could match.'
     yerler:
-      - {bolum: 'Dördüncü Hâdise', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-15/sube-01/hadise-04/c001..c012}
+      - {bolum: 'Dördüncü Hâdise', metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-15/sube-01/hadise-04/c001..c012, sunnah: [bukhari:2627]}
 
 kavramlar: [canlilar]
 kaynaklar: [nursi_kulliyat, erisale]
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-08'
+son_guncelleme: '2026-12-09'
 dogrulama_notlari:
   - >-
     Veçhelere bölüş ekip okumasıdır (K-038, K-039).
+  - >-
+    sunnah.com kimlikleri (K-062) sunnah.com sayfalarında ravi ve hâdise misâlle karşılaştırılarak
+    yazıldı; metin ve dereceler API anahtarı gelince hadis_al.py ile alınacak.
+  - >-
+    Üçüncü Hâdise: Abdullah İbn Ca'fer'in şikâyet eden deve rivayeti abudawud:2549'da, Câbir'in yorgun
+    devesinin hızlanması bukhari:2718'de. Dördüncü Hâdise: Ebû Talha'nın atı bukhari:2627'de.
+  - >-
+    Birinci (mağaradaki güvercin ve örümcek, Dâcin kuşu), İkinci (konuşan kurt; bukhari:3471 ve
+    3690'daki kurt kıssası Risale'nin anlattığı çoban hâdisesi değil) ve Beşinci Hâdise (Sefîne ve
+    arslan: Mişkât'taki rivayet başka bir yerde geçiyor; keler; ceylan) için kimlik yazılmadı.

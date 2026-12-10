@@ -50,20 +50,26 @@ konu: [kasem, zaman, bitki ve canlılar]
 
 tefsir_notlari:
   - kaynak: Risale-i Nur (e-Risale)
-    not: null
-    metin_id: null
+    not: >-
+      Nur'un İlk Kapısı Onbirinci Ders bu ayetlerle açılır: 'sa'yiniz türlü türlüdür' iki yol temsiliyle anlatılır; Kur'an yolunda canlılardaki doğumlar askerin toplanmasına, ölümler terhise benzer.
+    metin_id: nurun-ilk-kapisi/ders-11/c071..c073
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Aynı Ders: Güneş ve Ay'dan gıda zerrelerine kadar her şeyin birbirinin imdadına koşması bir Rabb-i Kerîm'in emriyle bir yardımlaşma vazifesidir.
+    metin_id: nurun-ilk-kapisi/ders-11/c088
 
 # Maddi olgular (K-049): olgu sözlüğündeki kimlikler (olgular/olgular.yaml); olgu, hakikat ile yasa arasında köprüdür.
 olgular:
-  - {olgu: gece-gunduz, arapca: ['92:1:1-3', '92:2:1-3'], ozellik: "Kararıp ortalığı bürüyen gece ve açılıp aydınlatan gündüz.", rol: dayanak, esma_notu: isim bağlamda anılmıyor}
-  - {olgu: erkek-ve-disi, arapca: ['92:3:1-4'], ozellik: "Erkeğin ve dişinin yaratılması üzerine yemin edilir.", rol: dayanak, esma_notu: isim bağlamda anılmıyor}
+  - {olgu: gece-gunduz, arapca: ['92:1:1-3', '92:2:1-3'], ozellik: "Kararıp ortalığı bürüyen gece ve açılıp aydınlatan gündüz.", rol: dayanak, esma: [{isimler: [rabb, kerim], ifade: "bir Rabb-i Kerîm’in emriyle", metin_id: nurun-ilk-kapisi/ders-11/c088}]}
+  - {olgu: erkek-ve-disi, arapca: ['92:3:1-4'], ozellik: "Canlılardaki doğumlar askerin toplanmasına, ölümler terhise benzer.", rol: dayanak, esma: [{isimler: [rabb, kerim], ifade: "bir Rabb-i Kerîm’in emriyle", metin_id: nurun-ilk-kapisi/ders-11/c088}]}
 
-kaynaklar: [quran_ai, diyanet_meali]
+kaynaklar: [quran_ai, diyanet_meali, erisale]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-07'
+son_guncelleme: '2026-12-10'
 
 dogrulama_notlari:
-  - Risale tefsir notu doldurulacak; Risale ayete değinmiyorsa not bunu söyler (K-044).
   - Yemin edilenlerin anlamları (anahtar kelimeler) Risale'de anılıyorsa onunla karşılaştırılacak (K-044).
+  - >-
+    Gece ve gündüz olgusunun ismi Onbirinci Ders'in bütününden okundu (c088); Ders gece-gündüzü ayrıca açıklamıyor (K-064).

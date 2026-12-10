@@ -15,27 +15,30 @@ oz:
 
 kategori: kudret_sirri
 
-# Metinden birebir (Risale-i Nur eklentisi, e-Risale); kimliği yer.metin_id'de.
-orijinal_ifade: >-
-  Meselâ: Zîhayat ferdlerden – yani insanlardan – terekküb eden bir dâire‑i azîmenin nokta-i
-  merkeziyesindeki ferdin elinde bir mum ve dâire-i muhîtteki ferdlerin ellerinde de birer
-  âyine farzedilse; nokta-i merkeziyenin muhît aynalarına verdiği feyiz ve cilve-i aks,
-  müzâhemetsiz, tecezzîsiz, tenâkussuz, nisbeti birdir.
+maksad:
+  - {maksadlar: [hasir], ifade: "haşirde bütün zevi'l‑ervâhın ihyâsı", metin_id: sozler/29/maksad-02/esas-03/ucuncu-esasin-netice-ve-hulasasi/c008}
 
-# Veçheler (K-032): metnin saydığı yönler, metindeki sırayla; her 'metin' birebir.
-vecheler:
-  - id: muzahemetsiz
-    ad: "müzâhemetsiz"
-    metin: "müzâhemetsiz"
-  - id: tecezzisiz
-    ad: "tecezzîsiz"
-    metin: "tecezzîsiz"
-  - id: tenakussuz
-    ad: "tenâkussuz"
-    metin: "tenâkussuz"
-  - id: nisbeti-bir
-    ad: "nisbeti bir"
-    metin: "nisbeti birdir"
+# Köprü düzeni (K-065): Hakikat ve Esmâ ← temsiller → olgular. Bütün 'metin', 'cozum' ve 'ifade'ler
+# Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi); eşlemeleri metnin kendisi kuruyor.
+hakikat:
+  metin: "Hem, herşeyin lekesiz, perdesiz melekûtiyet ciheti, O’na müteveccihtir, hem O’na mukâbildir."
+  metin_id: sozler/29/maksad-02/esas-03/ucuncu-esasin-netice-ve-hulasasi/c003
+  esma: [{isimler: [kadir, celil], ifade: "Kadîr‑i Zülcelâl", metin_id: sozler/29/maksad-02/esas-03/c008}]
+
+temsiller:
+  - id: mum-ve-aynalar
+    ad: Merkezdeki mum ve çevredeki aynalar
+    tur: fiziksel
+    metin: "Meselâ: Zîhayat ferdlerden – yani insanlardan – terekküb eden bir dâire‑i azîmenin nokta-i merkeziyesindeki ferdin elinde bir mum ve dâire-i muhîtteki ferdlerin ellerinde de birer âyine farzedilse; nokta-i merkeziyenin muhît aynalarına verdiği feyiz ve cilve-i aks, müzâhemetsiz, tecezzîsiz, tenâkussuz, nisbeti birdir."
+    metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-02/c002
+    cozum: "elbette hem gayr-ı mütenâhî, hem ezelî, hem ebedî, hem bütün kâinâtı adem-i sırftan icâd eden ve bütün ukùlü hayrette bırakan, hem âsâr-ı azametiyle tecellî eden Kudret-i Ezeliyeye nisbeten şüphesiz herşey müsâvîdir."
+    cozum_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-06/c014..c018
+    esleme:
+      - {temsilde: "muhît aynalar", hakikatte: "herşeyin O’na mukâbil olan melekûtiyet ciheti", metin_id: sozler/29/maksad-02/esas-03/ucuncu-esasin-netice-ve-hulasasi/c003}
+    olgular: [aynalarda-aks]
+
+olgular:
+  - {olgu: aynalarda-aks, metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-02/c002, ozellik: "Merkezdeki mumun ışığı çevredeki bütün aynalara bölünmeden, eksilmeden, aynı nispette yansır.", rol: dayanak, esma: [{isimler: [kadir], ifade: "bir Kadîr ki", metin_id: sozler/29/maksad-02/esas-03/c006}]}
 
 yer:
   eser: Sözler
@@ -44,30 +47,15 @@ yer:
   baski: e-Risale dijital metni (Risale-i Nur eklentisi)
   metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-02/c002
 
-# Hakikat: Üçüncü Esâs'ın netice cümlesi ('O'na mukâbildir'); bu sırra karşılık gelişi ekip okumasıdır.
-hakikat:
-  aciklama: >-
-    “Hem, herşeyin lekesiz, perdesiz melekûtiyet ciheti, O’na müteveccihtir, hem O’na mukâbildir.”
-  dayanak: kaynak_metin
-  metin_id: sozler/29/maksad-02/esas-03/ucuncu-esasin-netice-ve-hulasasi/c003
-
 kavramlar: []
-
-# Maddi olgular (K-049): olgu sözlüğündeki kimlikler (olgular/olgular.yaml); olgu, hakikat ile yasa arasında köprüdür.
-olgular:
-  - {olgu: aynalarda-aks, metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-02/c002, ozellik: "Merkezdeki mumun ışığı çevredeki bütün aynalara bölünmeden, eksilmeden, aynı nispette yansır.", rol: dayanak, esma: [{isimler: [kadir], ifade: "bir Kadîr ki", metin_id: sozler/29/maksad-02/esas-03/c006}]}
 
 kaynaklar: [nursi_kulliyat, erisale]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-08'
-
+son_guncelleme: '2026-12-10'
 dogrulama_notlari:
   - >-
-    Hakikat cümlesinin bu sırra karşılık gelişi ekip okumasıdır.
+    Hakikat, Üçüncü Esâs'ın Netice ve Hülâsası'nda bu sırra karşılık gelen cümledir (sırların sırasıyla, c003–c006); isim Üçüncü Esâs'tan okundu (c008). Altı temsilin ortak çözümü Altıncı Temsîl'in sonundadır (c014); metin bu temsillerin yalnız akla yaklaştırmak için anıldığını söyler (c017–c018).
   - >-
-    Sırrın adı ve sayısı eserlere göre değişiyor: Nokta ve Yirmidokuzuncu Söz şeffâfiyet,
-    mukàbele, muvâzene, intizam, tecerrüd, itâat; Onuncu Söz Hâtimesi nurâniyet, şeffâfiyet,
-    intizam, imtisal, muvâzene; Yirminci Mektup nurâniyet, şeffâfiyet, mukàbele, muvâzene,
-    intizam, itâat sayıyor.
+    Sırrın adı ve sayısı eserlere göre değişiyor: Nokta ve Yirmidokuzuncu Söz şeffâfiyet, mukàbele, muvâzene, intizam, tecerrüd, itâat; Onuncu Söz Hâtimesi nurâniyet, şeffâfiyet, intizam, imtisal, muvâzene; Yirminci Mektup nurâniyet, şeffâfiyet, mukàbele, muvâzene, intizam, itâat sayıyor.

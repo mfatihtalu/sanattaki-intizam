@@ -1,0 +1,121 @@
+id: risale.esma-ahireti-ister
+tur: risale
+
+ad:
+  tr: Esmâ âhireti ister
+  en: The Divine Names require the Hereafter
+
+oz:
+  tr: >-
+    Kâinatta görünen rahmet, hikmet, adâlet, cûd ve haşmet bu kısa dünyada tam tecelli etmediğinden, onları gösteren
+    isimler âhireti ister.
+  en: >-
+    The mercy, wisdom, justice, generosity and majesty seen in the universe are not fully displayed in this brief
+    world, so the Names they manifest require the Hereafter.
+
+kategori: iman_hakikati
+
+maksad:
+  - {maksadlar: [hasir], ifade: "bütün Esmâ-i İlâhiye, Âhiret’i iktiza eder", metin_id: sozler/10/on-iki-hakikat/hakikat-12/c009}
+
+# Köprü düzeni (K-065): Hakikat ve Esmâ ← temsiller → olgular. Bütün 'metin', 'cozum' ve 'ifade'ler
+# Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi); eşlemeleri metnin kendisi kuruyor.
+hakikat:
+  metin: Hayır, belki kâinâtın tedbirinde tecellî eden bütün Esmâ-i İlâhiye, Âhiret’i iktiza eder, belki istilzam eder.
+  metin_id: sozler/10/on-iki-hakikat/hakikat-12/c009
+  esma: [{isimler: [allah], ifade: "Esmâ-i İlâhiye", metin_id: sozler/10/on-iki-hakikat/hakikat-12/c009}]
+
+temsiller:
+  - id: misafirhane
+    ad: Her gün dolup boşanan misâfirhâne
+    tur: beseri
+    metin: >-
+      Görmüyor musun ki, her gün bir kafile gelir, biri gider, kaybolur. Dâima dolar boşanır. Bir zaman sonra
+      şu memleket tebdil edilecek. Bu ahâli başka ve dâimî bir memlekete nakledilecek.
+    metin_id: sozler/10/c051..c058
+    cozum: >-
+      Hâlbuki görüyorsun; mâhiyetçe en câmi' ve mühim raiyeti ve bendeleri, şu misâfirhâne‑i dünyada perîşan
+      bir sûrette muvakkaten toplanmışlar.
+    cozum_id: sozler/10/on-iki-hakikat/hakikat-06/c001..c008
+    esleme:
+      - {temsilde: misâfirhâne, hakikatte: dünya, metin_id: sozler/10/on-iki-hakikat/hakikat-06/c004}
+      - {temsilde: "manevra meydânı", hakikatte: "meydân-ı imtihan", metin_id: sozler/10/on-iki-hakikat/hakikat-06/c006}
+      - {temsilde: "sanâyi-i sultaniyenin meşheri", hakikatte: "çarşı-yı âlem sergileri, teşhîrgâh", metin_id: sozler/10/on-iki-hakikat/hakikat-06/c008}
+    esma: [{isimler: [sani, celil], ifade: "Sâni'-i Zülcelâl’in", metin_id: sozler/10/on-iki-hakikat/hakikat-06/c008}]
+
+vecheler:
+  - id: kerem-ve-rahmet
+    ad: "Kerem ve Rahmet"
+    hakikat:
+      metin: "en âciz, en zaîften tut tâ, en kavîye kadar her canlıya lâyık bir rızık veriliyor"
+      metin_id: sozler/10/on-iki-hakikat/hakikat-02/c002
+      esma: [{isimler: [rahman, rahim], ifade: "O Rahmân‑ı Rahîm’in", metin_id: sozler/10/on-iki-hakikat/hakikat-02/c029}]
+    olgular:
+      - {olgu: zayif-canlilarin-beslenmesi, metin_id: sozler/10/on-iki-hakikat/hakikat-02/c002, ozellik: "En âciz ve zayıftan en güçlüye her canlıya lâyık rızık verilir; rızık iktidarla değil ihtiyaçla gelir.", rol: dayanak, esma: [{isimler: [rahman, rahim], ifade: "O Rahmân‑ı Rahîm’in", metin_id: sozler/10/on-iki-hakikat/hakikat-02/c029}]}
+      - {olgu: annelerin-sefkati, metin_id: sozler/10/on-iki-hakikat/hakikat-02/c008, ozellik: "Bitki, hayvan ve insan annelerinin şefkatle ve süt gibi latif gıdayla âciz yavruları terbiye etmesi geniş bir rahmetin cilvesidir.", rol: dayanak, esma: [{isimler: [rahim, kerim, sefik], ifade: "nihâyetsiz Rahîm, Kerîm, Şefîk bir Zât’ın", metin_id: sozler/10/on-iki-hakikat/hakikat-02/c008/h1/c001}]}
+
+  - id: hikmet-ve-adalet
+    ad: "Hikmet ve Adâlet"
+    hakikat:
+      metin: "Herşeye, hassas mîzanlarla, mahsûs ölçülerle vücûd vermek, sûret giydirmek, yerli yerine koymak; nihâyetsiz bir adâlet ve mîzan ile iş görüldüğünü gösterir."
+      metin_id: sozler/10/on-iki-hakikat/hakikat-03/c016
+      esma: [{isimler: [adl, celil, cemil, hakim], ifade: "Âdil olan O Zât‑ı Celîl-i Zülcemâl’in ve Hakîm olan O Zât-ı Cemîl-i Zülcelâl’in", metin_id: sozler/10/on-iki-hakikat/hakikat-03/c026}]
+    olgular:
+      - {olgu: terazi-ve-denge, metin_id: sozler/10/on-iki-hakikat/hakikat-03/c016, ozellik: "Her şeye hassas mîzanlarla, kendine has ölçülerle vücut ve sûret verilip yerli yerine konması nihâyetsiz bir adâleti gösterir.", rol: dayanak, esma: [{isimler: [adl, celil, cemil, hakim], ifade: "Âdil olan O Zât‑ı Celîl-i Zülcemâl’in ve Hakîm olan O Zât-ı Cemîl-i Zülcelâl’in", metin_id: sozler/10/on-iki-hakikat/hakikat-03/c026}]}
+
+  - id: cud-ve-cemal
+    ad: "Cûd ve Cemâl"
+    hakikat:
+      metin: "Ay ile Güneş’i lamba yapmak, yeryüzünü bir sofra‑i ni'met ederek mat'ûmâtın en güzel çeşitleriyle doldurmak"
+      metin_id: sozler/10/on-iki-hakikat/hakikat-04/c002
+      esma: [{isimler: [sani, celil], ifade: "Sâni'-i Zülcelâl’in", metin_id: sozler/10/on-iki-hakikat/hakikat-04/c017}]
+    olgular:
+      - {olgu: gunes, metin_id: sozler/10/on-iki-hakikat/hakikat-04/c002, ozellik: "Ay ile Güneş lamba, yeryüzü her mevsimde yenilenen bir nimet sofrası yapılmıştır; hadsiz bir cûdu gösterir.", rol: dayanak, esma: [{isimler: [sani, celil], ifade: "Sâni'-i Zülcelâl’in", metin_id: sozler/10/on-iki-hakikat/hakikat-04/c017}]}
+
+  - id: sefkat
+    ad: "Şefkat"
+    hakikat:
+      metin: "Hayvanatın zaîflerinin ve yavrularının rızık ve terbiyeleri hususunda görünen lütûf ve sühûleti"
+      metin_id: sozler/10/on-iki-hakikat/hakikat-05/c003
+      esma: [{isimler: [malik], ifade: "Şu kâinâtın Mâlik’i", metin_id: sozler/10/on-iki-hakikat/hakikat-05/c003}, {isimler: [rabb], ifade: "nihâyetsiz bir rahmetle Rubûbiyet eder", metin_id: sozler/10/on-iki-hakikat/hakikat-05/c003}]
+    olgular:
+      - {olgu: zayif-canlilarin-beslenmesi, metin_id: sozler/10/on-iki-hakikat/hakikat-05/c003, ozellik: "Hayvanların zayıflarının ve yavrularının rızık ve terbiyesindeki lütuf ve kolaylık, kâinatın Mâlik'inin nihayetsiz bir rahmetle terbiye ettiğini gösterir.", rol: dayanak, esma: [{isimler: [malik], ifade: "Şu kâinâtın Mâlik’i", metin_id: sozler/10/on-iki-hakikat/hakikat-05/c003}]}
+
+  - id: hasmet
+    ad: "Haşmet ve Sermediyet"
+    hakikat:
+      metin: "mevsimlerin değişmesi gibi haşmetli icraat‥ ve seyyârâtın tayyare‑misâl hareketleri gibi azametli harekât"
+      metin_id: sozler/10/on-iki-hakikat/hakikat-06/c002
+      esma: [{isimler: [rabb], ifade: "muazzam bir Rubûbiyet", metin_id: sozler/10/on-iki-hakikat/hakikat-06/c002}]
+    olgular:
+      - {olgu: mevsimler, metin_id: sozler/10/on-iki-hakikat/hakikat-06/c002, ozellik: "Mevsimlerin değişmesi gibi haşmetli icraat, perde arkasında muazzam bir Rubûbiyet'in hükmettiğini gösterir.", rol: dayanak, esma: [{isimler: [rabb], ifade: "muazzam bir Rubûbiyet", metin_id: sozler/10/on-iki-hakikat/hakikat-06/c002}]}
+      - {olgu: gezegenler, metin_id: sozler/10/on-iki-hakikat/hakikat-06/c002, ozellik: "Gezegenlerin uçak gibi hareketleri azametli bir Rubûbiyet'in saltanatını gösterir.", rol: dayanak, esma: [{isimler: [rabb], ifade: "muazzam bir Rubûbiyet", metin_id: sozler/10/on-iki-hakikat/hakikat-06/c002}]}
+
+  - id: hikmet-ve-inayet
+    ad: "Hikmet, İnâyet, Rahmet, Adâlet"
+    hakikat:
+      metin: "mu'cize-i kudret olan herbir çekirdeğin bir ağaç kadar gayesi var"
+      metin_id: sozler/10/on-iki-hakikat/hakikat-10/c035
+      esma: [{isimler: [allah], ifade: "Esmâ‑i İlâhiye’ye", metin_id: sozler/10/on-iki-hakikat/hakikat-10/c035}]
+    olgular:
+      - {olgu: tohumun-agaci-tasimasi, metin_id: sozler/10/on-iki-hakikat/hakikat-10/c035, ozellik: "Her çekirdeğin bir ağaç kadar gayesi vardır; bize rızık olması binlerce hikmetinden yalnız biridir.", rol: dayanak, esma: [{isimler: [allah], ifade: "Esmâ‑i İlâhiye’ye", metin_id: sozler/10/on-iki-hakikat/hakikat-10/c035}]}
+
+yer:
+  eser: Sözler
+  bolum: Onuncu Söz › On iki Hakikat › Onikinci Hakikat
+  metin_id: sozler/10/on-iki-hakikat/hakikat-12/c009
+
+yerler: []
+
+kuran_atiflari: []
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-10'
+dogrulama_notlari:
+  - >-
+    Veçhe seçimi ve isimleri ekip okumasıdır (K-045): isim cümlede anılmıyorsa aynı Hakikat'in içinden okundu
+    (rızık: c029; güneş: c017; mîzan: c026). Misâfirhâne temsilinin eşlemesini Altıncı Hakikat kuruyor (c004–c008).
+    Rubûbiyet ve Risalet (Birinci, Onbirinci, Onikinci) kapıları maddi delil göstermediği için veçhe olmadı.

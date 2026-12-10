@@ -6,8 +6,9 @@
 # cümle kimliğiyle (ayette Diyanet mealindeki söz ve Arapça kelimeler). Metin bir isim anmıyorsa
 # 'esma_notu: isim bağlamda anılmıyor' yazılır; isim tahminle yazılmaz.
 #
-# 'fen': Risale'nin bu isme dayandırdığı fen, metnin kendi sözüyle (Yirminci Söz'ün İkinci Makamı;
-# Otuzikinci Söz, Üçüncü Mevkıf). Faz 2'de olgudan yasaya bağın Risale'deki dayanağıdır.
+# 'fenler' (dosyanın sonunda, K-061): Risale'nin adını andığı fenler; metnin o fenni bir isme dayandırdığı ya da
+# o fennin bir ismi tanıttırdığı yerler ve fennin karşılık geldiği bilim alanları. Fen-isim bağı metnindir;
+# fen-alan eşlemesi ekip okumasıdır, yalnız Risale'nin adını andığı fenler için yapılır.
 #
 # 'cevsen': ismin Cevşenü'l-Kebîr'deki yeri (K-054). Esmâ en iyi Cevşen'den öğrenilir; Risale bu münâcâtta
 # binbir isimle Hâlık'ın emsalsiz tavsif ve tarif edildiğini söyler (Şuâlar, Onbeşinci Şuâ). İfade eklentiden birebir
@@ -62,32 +63,21 @@ esmalar:
 
   - id: hakim
     ad: {tr: "Hakîm", en: "al-Ḥakīm (the All-Wise)"}
-    fen:
-      - {ad: "hikmet-i eşya", ifade: "hikmetü'l-eşya", metin_id: sozler/20/makam-02/bir-nukte-i-muhimme-ve-bir/c009}
-      - {ad: "hikmet", ifade: "fenn‑i hikmet, “Hakîm” ismine", metin_id: sozler/32/mevkif-03/mebhas-01/c005}
     cevsen: {bab: 1, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c002, ifade: "يَا حَك۪يمُ"}
     durum: onayli
 
   - id: safi
     ad: {tr: "Şâfî", en: "ash-Shāfī (the Healer)"}
-    fen:
-      - {ad: "tıp", ifade: "“Şâfi” ismine dayanıp", metin_id: sozler/20/makam-02/bir-nukte-i-muhimme-ve-bir/c008}
-      - {ad: "tıp", ifade: "fenn‑i tıb, “Şâfi” ismine", metin_id: sozler/32/mevkif-03/mebhas-01/c005}
     cevsen: {bab: 37, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c084, ifade: "يَا شَاف۪ى"}
     durum: onayli
 
   - id: mukaddir
     ad: {tr: "Mukaddir", en: "al-Muqaddir (the Determiner)"}
-    fen:
-      - {ad: "hendese", ifade: "hendese âyinesinde", metin_id: sozler/20/makam-02/bir-nukte-i-muhimme-ve-bir/c006}
-      - {ad: "hendese", ifade: "fenn‑i hendese, “Mukaddir” ismine", metin_id: sozler/32/mevkif-03/mebhas-01/c005}
     cevsen: {bab: 26, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c059, ifade: "يَا مُقَدِّرُ"}
     durum: onayli
 
   - id: adl
     ad: {tr: "Adl", en: "al-ʿAdl (the Just)"}
-    fen:
-      - {ad: "hendese", ifade: "hendese âyinesinde", metin_id: sozler/20/makam-02/bir-nukte-i-muhimme-ve-bir/c006}
     cevsen: {bab: 80, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c183, ifade: "يَا عَادِلُ"}
     not: "Cevşen'de 'Âdil' (80. bab)."
     durum: onayli
@@ -145,11 +135,6 @@ esmalar:
   - id: basir
     ad: {tr: "Basîr", en: "al-Baṣīr (the All-Seeing)"}
     cevsen: {bab: 45, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c104, ifade: "يَا بَص۪يرُ"}
-    durum: onayli
-
-  - id: aziz
-    ad: {tr: "Azîz", en: "al-ʿAzīz (the Mighty)"}
-    cevsen: {bab: 13, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c031, ifade: "يَا عَز۪يزُ"}
     durum: onayli
 
   - id: kayyum
@@ -263,3 +248,93 @@ esmalar:
     ad: {tr: "Bârî", en: "al-Bāriʾ (the Maker of all from nothing)"}
     cevsen: {bab: 79, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c181, ifade: "يَا بَارِىَٔ الذَّرِّ وَ النَّسَمِ"}
     durum: onayli
+
+  - id: hafiz
+    ad: {tr: "Hafîz", en: "al-Ḥafīẓ (the Preserver)"}
+    cevsen: {bab: 72, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c166, ifade: "يَا حَف۪يظُ"}
+    durum: onayli   # danışman onayı, 2026-12-10 (K-064)
+
+  - id: hakem
+    ad: {tr: "Hakem", en: "al-Ḥakam (the Judge)"}
+    cevsen: {bab: 81, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c185, ifade: "يَا مَنْ حَكَمَ بِتَدْب۪يرِه۪"}
+    not: "Cevşen'de isim kalıbıyla değil, fiille anılır: tedbiriyle hükmeden (81. bab). Risale her fennin bu ismin bir cilvesini tarif ettiğini söyler (Otuzuncu Lem'a, Üçüncü Nükte)."
+    durum: onayli   # danışman onayı, 2026-12-09 (K-061)
+
+# --- Risale kartlarının temsil ve hakikatlerinde anılan isimler (K-065) ----------------------------
+
+  - id: malik
+    ad: {tr: "Mâlik", en: "al-Mālik (the Owner)"}
+    cevsen: {bab: 10, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c023, ifade: "يَا مَالِكَ كُلِّ مَمْلُوكٍ"}
+    not: "Birinci Söz: çöldeki yolcu temsilinde kabile reisinin karşılığı, şu sahrânın Mâlik-i Ebedî'si."
+    durum: onayli   # danışman onayı, 2026-12-10 (K-065)
+
+  - id: haakim
+    ad: {tr: "Hâkim", en: "al-Ḥākim (the Ruler)"}
+    cevsen: {bab: 29, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c066, ifade: "يَا حَاكِمُ"}
+    not: "Kimlik 'haakim': 'hakim' Hakîm'indir. Birinci Söz: şu sahrânın Hâkim-i Ezelî'si."
+    durum: onayli   # danışman onayı, 2026-12-10 (K-065)
+
+  - id: gani
+    ad: {tr: "Ganî", en: "al-Ghanī (the Self-Sufficient)"}
+    cevsen: {bab: 21, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c048, ifade: "يَا غَنِىُّ"}
+    not: "Türevle anılır: Müstağnî-i Ale'l-Itlâk, Ganiyy-i Ale'l-Itlâk (Birinci Söz, Altıncı Sır)."
+    durum: onayli   # danışman onayı, 2026-12-10 (K-065)
+
+# --- Fenler (K-061) -------------------------------------------------------------------------------
+fenler:
+
+  - id: hikmet
+    ad: {tr: "Fenn-i hikmet (hikmetü'l-eşya)", en: "Wisdom of things"}
+    alanlar: []
+    yerler:
+      - {isimler: [hakim], ifade: "hikmetü'l-eşya", metin_id: sozler/20/makam-02/bir-nukte-i-muhimme-ve-bir/c009}
+      - {isimler: [hakim], ifade: "fenn‑i hikmet, “Hakîm” ismine", metin_id: sozler/32/mevkif-03/mebhas-01/c005}
+    durum: taslak
+
+  - id: tib
+    ad: {tr: "Fenn-i tıb", en: "Medicine"}
+    alanlar: [biyoloji]
+    yerler:
+      - {isimler: [safi], ifade: "“Şâfi” ismine dayanıp", metin_id: sozler/20/makam-02/bir-nukte-i-muhimme-ve-bir/c008}
+      - {isimler: [safi], ifade: "fenn‑i tıb, “Şâfi” ismine", metin_id: sozler/32/mevkif-03/mebhas-01/c005}
+      - {isimler: [hakim, celil], ifade: "eczâcısı olan Hakîm-i Zülcelâl’i", metin_id: sozler/13/makam-02/mesele-06/c007}
+      - {isimler: [hakem], ifade: "Hakem isminin, bir nev'ide bir cilvesini ta'rif ediyor", metin_id: lemalar/30/nukte-03/nokta-03/c006..c009}
+    durum: taslak
+
+  - id: nebatat-hayvanat
+    ad: {tr: "Fenn-i nebâtât ve fenn-i hayvanat", en: "Botany and zoology"}
+    alanlar: [biyoloji]
+    yerler:
+      - {isimler: [vahid, ehad, kadir], ifade: "bir tek vâhid-i ehad’den ve herşeyde herşeyi görebilecek ve yapabilecek bir Kadîr-i Mutlak’tan", metin_id: sualar/7/ayetul-kubra/bab-02/menzil-03/hakikat-01/c006}
+    durum: taslak
+
+  - id: kozmografya
+    ad: {tr: "Kozmoğrafya", en: "Cosmography"}
+    alanlar: [yer_uzay]
+    yerler:
+      - {isimler: [hakim, celil], ifade: "Hakîm‑i Zülcelâl’in hikmetine, kudretine", metin_id: lemalar/30/nukte-03/nokta-03/c026}
+      - {isimler: [kadir, celil, rabb], ifade: "bir Kadîr‑i Zülcelâl’in vücûd ve vahdetini ve kemâl-i Rubûbiyet’ini gösterir", metin_id: sozler/33/pencere-06/c005}
+    durum: taslak
+
+  - id: makine
+    ad: {tr: "Fenn-i makine", en: "Mechanics (science of machines)"}
+    alanlar: [mekanik, muhendislik]
+    yerler:
+      - {isimler: [hakem], ifade: "Hakem isminin, bir nev'ide bir cilvesini ta'rif ediyor", metin_id: lemalar/30/nukte-03/nokta-03/c006..c012}
+      - {isimler: [rabb], ifade: "makine-i Rabbâniye", metin_id: sozler/13/makam-02/mesele-06/c009}
+    durum: taslak
+
+  - id: kimya
+    ad: {tr: "Fenn-i kimya", en: "Chemistry"}
+    alanlar: [kimya]
+    yerler:
+      - {isimler: [hakem], ifade: "Hakem isminin, bir nev'ide bir cilvesini ta'rif ediyor", metin_id: lemalar/30/nukte-03/nokta-03/c006..c011}
+    durum: taslak
+
+  - id: hendese
+    ad: {tr: "Fenn-i hendese", en: "Geometry"}
+    alanlar: []
+    yerler:
+      - {isimler: [adl, mukaddir], ifade: "hendese âyinesinde", metin_id: sozler/20/makam-02/bir-nukte-i-muhimme-ve-bir/c006}
+      - {isimler: [mukaddir], ifade: "fenn‑i hendese, “Mukaddir” ismine", metin_id: sozler/32/mevkif-03/mebhas-01/c005}
+    durum: taslak

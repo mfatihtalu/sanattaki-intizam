@@ -15,26 +15,43 @@ oz:
 
 kategori: kudret_sirri
 
-# Metinden birebir (Risale-i Nur eklentisi, e-Risale); kimliği yer.metin_id'de.
-orijinal_ifade: >-
-  Meselâ: Şemsin feyz‑i tecellîsi olan timsâli ve aksi, denizin yüzünde ve denizin herbir
-  katresinde aynı hüviyeti gösterir. Eğer küre-i arz, perdesiz, güneşe karşı muhtelif cam
-  parçalarından mürekkeb olsa; şemsin aksi, herbir parçada ve bütün zemin yüzünde müzâhemetsiz,
-  tecezzîsiz, tenâkussuz bir olur. Eğer farazâ şems, fâil-i muhtar olsa idi ve feyz-i ziyâsını,
-  timsâl-i aksini, irâdesiyle verse idi; bütün zemin yüzüne verdiği feyzi, bir zerreye verdiği
-  feyzden daha ağır olamazdı.
+maksad:
+  - {maksadlar: [hasir], ifade: "haşirde bütün zevi'l‑ervâhın ihyâsı", metin_id: sozler/29/maksad-02/esas-03/ucuncu-esasin-netice-ve-hulasasi/c008}
 
-# Veçheler (K-032): metnin saydığı yönler, metindeki sırayla; her 'metin' birebir.
-vecheler:
-  - id: muzahemetsiz
-    ad: "müzâhemetsiz"
-    metin: "müzâhemetsiz"
-  - id: tecezzisiz
-    ad: "tecezzîsiz"
-    metin: "tecezzîsiz"
-  - id: tenakussuz
-    ad: "tenâkussuz"
-    metin: "tenâkussuz"
+# Köprü düzeni (K-065): Hakikat ve Esmâ ← temsiller → olgular. Bütün 'metin', 'cozum' ve 'ifade'ler
+# Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi); eşlemeleri metnin kendisi kuruyor.
+hakikat:
+  metin: "Hem, herşeyin lekesiz, perdesiz melekûtiyet ciheti, O’na müteveccihtir, hem O’na mukâbildir."
+  metin_id: sozler/29/maksad-02/esas-03/ucuncu-esasin-netice-ve-hulasasi/c003
+  esma: [{isimler: [kadir, celil], ifade: "Kadîr‑i Zülcelâl", metin_id: sozler/29/maksad-02/esas-03/c008}]
+
+temsiller:
+  - id: gunes-ve-cam
+    ad: Denizde ve cam parçalarında güneşin aksi
+    tur: fiziksel
+    metin: "Meselâ: Şemsin feyz‑i tecellîsi olan timsâli ve aksi, denizin yüzünde ve denizin herbir katresinde aynı hüviyeti gösterir. Eğer küre-i arz, perdesiz, güneşe karşı muhtelif cam parçalarından mürekkeb olsa; şemsin aksi, herbir parçada ve bütün zemin yüzünde müzâhemetsiz, tecezzîsiz, tenâkussuz bir olur. Eğer farazâ şems, fâil-i muhtar olsa idi ve feyz-i ziyâsını, timsâl-i aksini, irâdesiyle verse idi; bütün zemin yüzüne verdiği feyzi, bir zerreye verdiği feyzden daha ağır olamazdı."
+    metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-01/c002..c004
+    cozum: "elbette hem gayr-ı mütenâhî, hem ezelî, hem ebedî, hem bütün kâinâtı adem-i sırftan icâd eden ve bütün ukùlü hayrette bırakan, hem âsâr-ı azametiyle tecellî eden Kudret-i Ezeliyeye nisbeten şüphesiz herşey müsâvîdir."
+    cozum_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-06/c014..c018
+    esleme:
+      - {temsilde: "şeffâf cam parçaları, denizin katreleri", hakikatte: "herşeyin lekesiz, perdesiz melekûtiyet ciheti", metin_id: sozler/29/maksad-02/esas-03/ucuncu-esasin-netice-ve-hulasasi/c003}
+      - {temsilde: "fâil-i muhtar farzedilen şems", hakikatte: "Kudret-i Ezeliye", metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-06/c014}
+    olgular: [gunesin-aksi]
+  - id: goz-bebegi-ve-deniz
+    ad: Zerrenin göz bebeği ve denizin yüzü
+    tur: fiziksel
+    metin: "Hem, “şeffâfiyet sırrıyla” bir zerre‑i şeffâfenin küçük göz bebeği güneşin aksini almasında, denizin geniş yüzüne müsâvîdir."
+    metin_id: sozler/10/hatime/c011
+    cozum: "melekûtiyet-i eşyanın şeffâfiyeti"
+    cozum_id: sozler/10/hatime/c017..c019
+    esleme:
+      - {temsilde: "zerrenin göz bebeği ve denizin geniş yüzü", hakikatte: "az-çok, büyük-küçük", metin_id: sozler/10/hatime/c019}
+    esma: [{isimler: [kadir], ifade: "Kadîr‑i Mutlak", metin_id: sozler/10/hatime/c019}]
+    olgular: [gunesin-aksi]
+
+olgular:
+  - {olgu: gunesin-aksi, metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-01/c002..c004, ozellik: "Güneşin aksi denizin yüzünde de her katresinde de aynı hüviyeti gösterir; şems fâil-i muhtar olsa bütün yeryüzüne verdiği feyz bir zerreye verdiğinden ağır olmazdı.", rol: dayanak, esma: [{isimler: [kadir, celil], ifade: "Kadîr‑i Zülcelâl", metin_id: sozler/29/maksad-02/esas-03/c008}]}
+  - {olgu: gunesin-aksi, metin_id: sozler/10/hatime/c011, ozellik: "Şeffaf bir zerrenin küçük göz bebeği güneşin aksini almada denizin geniş yüzüne eşittir.", rol: dayanak, esma: [{isimler: [kadir], ifade: "Kadîr‑i Mutlak", metin_id: sozler/10/hatime/c019}]}
 
 yer:
   eser: Sözler
@@ -43,38 +60,17 @@ yer:
   baski: e-Risale dijital metni (Risale-i Nur eklentisi)
   metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-01/c002..c004
 
-temsil:
-  aciklama: >-
-    “Hem, “şeffâfiyet sırrıyla” bir zerre‑i şeffâfenin küçük göz bebeği güneşin aksini almasında,
-    denizin geniş yüzüne müsâvîdir.”
-  dayanak: kaynak_metin
-  metin_id: sozler/10/hatime/c011
-
-# Hakikat: Üçüncü Esâs'ın netice cümlesi; şeffafiyet ve mukabele sırlarına karşılık gelişi ekip okumasıdır.
-hakikat:
-  aciklama: >-
-    “Hem, herşeyin lekesiz, perdesiz melekûtiyet ciheti, O’na müteveccihtir, hem O’na mukâbildir.”
-  dayanak: kaynak_metin
-  metin_id: sozler/29/maksad-02/esas-03/ucuncu-esasin-netice-ve-hulasasi/c003
-
 kavramlar: []
-
-# Maddi olgular (K-049): olgu sözlüğündeki kimlikler (olgular/olgular.yaml); olgu, hakikat ile yasa arasında köprüdür.
-olgular:
-  - {olgu: gunesin-aksi, metin_id: sozler/10/hatime/c011, ozellik: "Şeffaf bir zerrenin küçük göz bebeği güneşin aksini almada denizin geniş yüzüne eşittir.", rol: dayanak, esma: [{isimler: [kadir], ifade: "Kadîr‑i Mutlak", metin_id: sozler/10/hatime/c019}]}
 
 kaynaklar: [nursi_kulliyat, erisale]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-08'
-
+son_guncelleme: '2026-12-10'
 dogrulama_notlari:
   - >-
-    Hakikat cümlesinin bu sırra karşılık gelişi ekip okumasıdır; Onuncu Söz Hâtimesi (c019)
-    şeffafiyeti 'melekûtiyet-i eşyanın şeffâfiyeti' diye anar.
+    Hakikat, Üçüncü Esâs'ın Netice ve Hülâsası'nda bu sırra karşılık gelen cümledir (sırların sırasıyla, c003–c006); isim Üçüncü Esâs'tan okundu (c008). Altı temsilin ortak çözümü Altıncı Temsîl'in sonundadır (c014); metin bu temsillerin yalnız akla yaklaştırmak için anıldığını söyler (c017–c018).
   - >-
-    Sırrın adı ve sayısı eserlere göre değişiyor: Nokta ve Yirmidokuzuncu Söz şeffâfiyet,
-    mukàbele, muvâzene, intizam, tecerrüd, itâat; Onuncu Söz Hâtimesi nurâniyet, şeffâfiyet,
-    intizam, imtisal, muvâzene; Yirminci Mektup nurâniyet, şeffâfiyet, mukàbele, muvâzene,
-    intizam, itâat sayıyor.
+    Onuncu Söz Hâtimesi aynı sırrı başka bir temsille anlatır; çözümü Hâtime c017–c019.
+  - >-
+    Sırrın adı ve sayısı eserlere göre değişiyor: Nokta ve Yirmidokuzuncu Söz şeffâfiyet, mukàbele, muvâzene, intizam, tecerrüd, itâat; Onuncu Söz Hâtimesi nurâniyet, şeffâfiyet, intizam, imtisal, muvâzene; Yirminci Mektup nurâniyet, şeffâfiyet, mukàbele, muvâzene, intizam, itâat sayıyor.

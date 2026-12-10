@@ -50,10 +50,10 @@ def gecici_depo(degistir=None):
     yolları bu kopyaya çevrilir. 'degistir(kok)' kopyada değişiklik yapar."""
     eski = {ad: getattr(ortak, ad) for ad in (
         "KOK", "SEMA_DIZINI", "KART_DIZINI", "BAGLANTI_DIZINI", "KAYNAKCA", "BAGLANTI_TURLERI",
-        "KAVRAM_DIZINI", "OLGU_DIZINI", "ESMA_DIZINI", "ADAY_KARARLARI", "KURAN_METNI", "MEAL_DIYANET", "HADIS_METNI", "CANLI_DIZINI")}
+        "KAVRAM_DIZINI", "OLGU_DIZINI", "ESMA_DIZINI", "MAKSAD_DIZINI", "ADAY_KARARLARI", "KURAN_METNI", "MEAL_DIYANET", "HADIS_METNI", "CANLI_DIZINI")}
     with tempfile.TemporaryDirectory() as d:
         kok = Path(d)
-        for klasor in ("sema", "kartlar", "baglantilar", "kavramlar", "olgular", "esmalar", "adaylar", "kaynaklar", "gorseller"):
+        for klasor in ("sema", "kartlar", "baglantilar", "kavramlar", "olgular", "esmalar", "maksadlar", "adaylar", "kaynaklar", "gorseller"):
             shutil.copytree(KOK / klasor, kok / klasor)
         if degistir:
             degistir(kok)
@@ -66,6 +66,7 @@ def gecici_depo(degistir=None):
         ortak.KAVRAM_DIZINI = kok / "kavramlar"
         ortak.OLGU_DIZINI = kok / "olgular"
         ortak.ESMA_DIZINI = kok / "esmalar"
+        ortak.MAKSAD_DIZINI = kok / "maksadlar"
         ortak.ADAY_KARARLARI = kok / "adaylar" / "kararlar.yaml"
         ortak.KURAN_METNI = kok / "kaynaklar" / "kuran-metni.yaml"
         ortak.MEAL_DIYANET = kok / "kaynaklar" / "meal-diyanet.yaml"

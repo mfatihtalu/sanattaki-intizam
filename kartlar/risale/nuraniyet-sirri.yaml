@@ -15,10 +15,38 @@ oz:
 
 kategori: kudret_sirri
 
-# Metinden birebir (Risale-i Nur eklentisi, e-Risale); kimliği yer.metin_id'de.
-orijinal_ifade: >-
-  Nasıl ki, “nurâniyet sırrıyla” güneşin cilvesi – kendi ihtiyarıyla olsa da – bir zerreye
-  sühûletle verdiği cilveyi, aynı sühûletle hadsiz şeffâfata da verir.
+maksad:
+  - {maksadlar: [hasir], ifade: "bütün insanları bir tek insan gibi bir sayha ile Haşr’e getirebilir", metin_id: sozler/10/hatime/c019}
+
+# Köprü düzeni (K-065): Hakikat ve Esmâ ← temsiller → olgular. Bütün 'metin', 'cozum' ve 'ifade'ler
+# Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi); eşlemeleri metnin kendisi kuruyor.
+hakikat:
+  metin: >-
+    Elbette Kadîr‑i Mutlak’ın zâtî ve nihâyetsiz ve gayet kemâlde olan kudretinin nurânî tecelliyâtı ve
+    melekûtiyet-i eşyanın şeffâfiyeti ve hikmet ve kaderin intizamâtı ve eşyanın evâmir-i tekvîniyesine kemâl-i
+    imtisali ve mümkinâtın vücûd ve ademinin müsâvâtından ibaret olan imkânındaki muvâzenesi sırlarıyla; az-çok,
+    büyük-küçük O’na müsâvî olduğu gibi, bütün insanları bir tek insan gibi bir sayha ile Haşr’e getirebilir.
+  metin_id: sozler/10/hatime/c019
+  esma: [{isimler: [kadir], ifade: "Kadîr‑i Mutlak", metin_id: sozler/10/hatime/c019}]
+
+temsiller:
+  - id: gunesin-cilvesi
+    ad: Güneşin bir zerreye ve hadsiz şeffafa cilvesi
+    tur: fiziksel
+    metin: >-
+      Nasıl ki, “nurâniyet sırrıyla” güneşin cilvesi – kendi ihtiyarıyla olsa da – bir zerreye sühûletle
+      verdiği cilveyi, aynı sühûletle hadsiz şeffâfata da verir.
+    metin_id: sozler/10/hatime/c010
+    cozum: Kadîr‑i Mutlak’ın zâtî ve nihâyetsiz ve gayet kemâlde olan kudretinin nurânî tecelliyâtı
+    cozum_id: sozler/10/hatime/c017..c019
+    esleme:
+      - {temsilde: "güneşin cilvesi", hakikatte: "Kadîr‑i Mutlak’ın kudretinin nurânî tecelliyâtı", metin_id: sozler/10/hatime/c019}
+      - {temsilde: "bir zerre ve hadsiz şeffâfat", hakikatte: "bir tek insan ve bütün insanlar", metin_id: sozler/10/hatime/c019}
+    esma: [{isimler: [kadir], ifade: "Kadîr‑i Mutlak", metin_id: sozler/10/hatime/c019}]
+    olgular: [gunesin-aksi]
+
+olgular:
+  - {olgu: gunesin-aksi, metin_id: sozler/10/hatime/c010, ozellik: "Güneş cilvesini bir zerreye verdiği kolaylıkla hadsiz şeffaf şeye de verir.", rol: dayanak, esma: [{isimler: [kadir], ifade: "Kadîr‑i Mutlak", metin_id: sozler/10/hatime/c019}]}
 
 yer:
   eser: Sözler
@@ -27,32 +55,20 @@ yer:
   baski: e-Risale dijital metni (Risale-i Nur eklentisi)
   metin_id: sozler/10/hatime/c010
 
-hakikat:
-  aciklama: >-
-    “Kadîr‑i Mutlak’ın zâtî ve nihâyetsiz ve gayet kemâlde olan kudretinin nurânî tecelliyâtı”
-  dayanak: kaynak_metin
-  metin_id: sozler/10/hatime/c019
-
 kavramlar: []
-
-# Maddi olgular (K-049): olgu sözlüğündeki kimlikler (olgular/olgular.yaml); olgu, hakikat ile yasa arasında köprüdür.
-olgular:
-  - {olgu: gunesin-aksi, metin_id: sozler/10/hatime/c010, ozellik: "Güneş cilvesini bir zerreye verdiği kolaylıkla hadsiz şeffaf şeye de verir.", rol: dayanak, esma: [{isimler: [kadir], ifade: "Kadîr‑i Mutlak", metin_id: sozler/10/hatime/c019}]}
 
 kaynaklar: [nursi_kulliyat, erisale]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-08'
-
+son_guncelleme: '2026-12-10'
 dogrulama_notlari:
   - >-
-    Nurâniyet sırrı Onuncu Söz Hâtimesi'nde ve Yirminci Mektup'un listesinde geçiyor;
-    Yirmidokuzuncu Söz ve Nokta'da yerinde tecerrüd sırrı var.
+    Hâtime beş sırrı birer temsille sayar (c010–c016): nurâniyet (güneşin cilvesi), şeffâfiyet (zerrenin göz
+    bebeği ve deniz), intizam (çocuk ve gemi), imtisal (kumandan ve ordu), muvâzene (fezâdaki terazi); bu kart
+    nurâniyeti taşır, ötekiler Yirmidokuzuncu Söz'deki sır kartlarına yer olarak eklenebilir. Olgu rolü dayanak:
+    metin hakikati sırrın işleyişine "Mâdem ... elbette" diye dayandırıyor (c017–c019).
   - >-
-    Orijinal ifade, cümlenin başındaki Arapça ayet parçasından (Nahl 16:60) sonrasıdır.
-  - >-
-    Sırrın adı ve sayısı eserlere göre değişiyor: Nokta ve Yirmidokuzuncu Söz şeffâfiyet,
-    mukàbele, muvâzene, intizam, tecerrüd, itâat; Onuncu Söz Hâtimesi nurâniyet, şeffâfiyet,
-    intizam, imtisal, muvâzene; Yirminci Mektup nurâniyet, şeffâfiyet, mukàbele, muvâzene,
-    intizam, itâat sayıyor.
+    Sırrın adı ve sayısı eserlere göre değişiyor: Nokta ve Yirmidokuzuncu Söz şeffâfiyet, mukàbele, muvâzene,
+    intizam, tecerrüd, itâat; Onuncu Söz Hâtimesi nurâniyet, şeffâfiyet, intizam, imtisal, muvâzene; Yirminci
+    Mektup nurâniyet, şeffâfiyet, mukàbele, muvâzene, intizam, itâat sayıyor.

@@ -15,36 +15,37 @@ oz:
 
 kategori: kudret_sirri
 
-# Ad: Yirmidokuzuncu Söz ve Yirminci Mektup "İtâat sırrı" der (K-015).
-# Yirmi Dokuzuncu Lem'a'daki hâşiyede aynı sır "imtisal" adıyla geçer.
+maksad:
+  - {maksadlar: [hasir], ifade: "haşri yapacak Zât da nihâyet derecede muktedirdir", metin_id: sozler/29/maksad-02/esas-03/c002}
 
-# Metinden birebir alıntı (Risale-i Nur eklentisi, e-Risale); kimliği yer.metin_id'de.
-orijinal_ifade: >-
-  İşte bütün kâinâtın “Kün!” emrine itâati, bir tek nefer hükmünde olan bir zerrenin
-  itâati gibidir.
+# Köprü düzeni (K-065): Hakikat ve Esmâ ← temsiller → olgular. Bütün 'metin', 'cozum' ve 'ifade'ler
+# Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi); eşlemeleri metnin kendisi kuruyor.
+hakikat:
+  metin: "İrâde‑i Ezeliye’den gelen “Kün” emr-i ezelîsine mümkinâtın itâati ve imtisalinde, yine irâdenin tecellîsi olan meyil ve ihtiyaç ve şevk ve incizab; birden, beraber mündemicdir."
+  metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-06/c012
+  esma: [{isimler: [hak], ifade: "Cenâb-ı Hakk’ın evâmir-i tekvîniyesinin", metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-06/c008}]
 
-# Veçheler (K-032): itaatin hakikatindeki zincir, metindeki sırayla (temsil-06/c003..c007).
-vecheler:
-  - id: nokta-i-kemal
-    ad: "nokta-i kemâl"
-    metin: "herşeyin bir nokta-i kemâli vardır"
-    metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-06/c003
-  - id: meyil
-    ad: "meyil"
-    metin: "O şeyin, o noktaya bir meyli vardır."
-    metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-06/c004
-  - id: ihtiyac
-    ad: "ihtiyaç"
-    metin: "Muzâaf meyil, ihtiyaç olur."
-    metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-06/c005
-  - id: istiyak
-    ad: "iştiyak"
-    metin: "Muzâaf ihtiyaç, iştiyak olur."
-    metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-06/c006
-  - id: incizab
-    ad: "incizab"
-    metin: "Muzâaf iştiyak, incizab olur."
-    metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-06/c007
+temsiller:
+  - id: kumandan-ve-ordu
+    ad: Bir “Arş!” emriyle nefer ve ordu
+    tur: beseri
+    metin: "Bir kumandan, “Arş!” emri ile bir neferi tahrîk ettiği gibi, aynı emir ile bir orduyu tahrîk eder."
+    metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-06/c002
+    cozum: "İşte bütün kâinâtın “Kün!” emrine itâati, bir tek nefer hükmünde olan bir zerrenin itâati gibidir."
+    cozum_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-06/c011
+    esleme:
+      - {temsilde: "nefer", hakikatte: "zerre", metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-06/c011}
+      - {temsilde: "ordu", hakikatte: "bütün kâinât", metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-06/c011}
+      - {temsilde: "“Arş!” emri", hakikatte: "“Kün!” emri", metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-06/c011}
+  - id: donan-su
+    ad: Donarken demiri parçalayan su
+    tur: fiziksel
+    metin: "Latîf su, nâzik bir meyille incimâd emrini aldığı vakit demiri parçalaması, itâat sırrının kuvvetini gösterir."
+    metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-06/c013
+    olgular: [suyun-donarken-genlesmesi]
+
+olgular:
+  - {olgu: suyun-donarken-genlesmesi, metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-06/c013, ozellik: "Latîf su donma emrini alınca demiri parçalar; Hakk'ın tekvînî emirlerine itaatin kuvveti.", rol: dayanak, esma: [{isimler: [hak], ifade: "Cenâb-ı Hakk’ın evâmir-i tekvîniyesinin", metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-06/c008}]}
 
 yer:
   eser: Sözler
@@ -53,32 +54,11 @@ yer:
   baski: e-Risale dijital metni (Risale-i Nur eklentisi)
   metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-06/c011
 
-temsil:
-  aciklama: >-
-    “Bir kumandan, “Arş!” emri ile bir neferi tahrîk ettiği gibi, aynı emir ile bir orduyu
-    tahrîk eder.”
-  dayanak: kaynak_metin
-  metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-06/c002
-
-# Hakikat metnin kendi sözüyle (özet değil).
-hakikat:
-  aciklama: >-
-    “İrâde‑i Ezeliye’den gelen “Kün” emr-i ezelîsine mümkinâtın itâati ve imtisalinde, yine
-    irâdenin tecellîsi olan meyil ve ihtiyaç ve şevk ve incizab; birden, beraber mündemicdir.”
-  dayanak: kaynak_metin
-  metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-06/c012
-
-# Maddi olgular (K-049): olgu sözlüğündeki kimlikler (olgular/olgular.yaml); olgu, hakikat ile yasa arasında köprüdür.
-olgular:
-  - {olgu: suyun-donarken-genlesmesi, metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-06/c013, ozellik: "Latîf su donma emrini alınca demiri parçalar; Hakk'ın tekvînî emirlerine itaatin kuvveti.", rol: dayanak, esma: [{isimler: [hak], ifade: "Cenâb-ı Hakk’ın evâmir-i tekvîniyesinin", metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-06/c008}]}
-
 kaynaklar: [nursi_kulliyat, erisale]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-08'
-
+son_guncelleme: '2026-12-10'
 dogrulama_notlari:
   - >-
-    Sırrın adı eserlere göre değişiyor: Yirmidokuzuncu Söz, Nokta ve Yirminci Mektup "itâat",
-    Onuncu Söz Hâtimesi ve Yirmi Dokuzuncu Lem'a "imtisal" diyor (K-015).
+    Sırrın adı eserlere göre değişiyor: Yirmidokuzuncu Söz, Nokta ve Yirminci Mektup "itâat", Onuncu Söz Hâtimesi ve Yirmi Dokuzuncu Lem'a "imtisal" diyor (K-015). Hâtime'deki imtisal temsili (kumandan ve ordu, c013) buradaki temsilin aynısıdır. Meyilden incizaba zincir (c003–c008) hakikatin içinde anılıyor; isim aynı bölümden (c008) okundu.

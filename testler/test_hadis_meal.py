@@ -4,6 +4,7 @@ from __future__ import annotations
 import io
 import json
 import os
+import re
 import sqlite3
 import subprocess
 import sys
@@ -31,7 +32,10 @@ HADIS_KARTI = "kartlar/hadis/su.yaml"
 
 
 def _sunnah(ref: str):
+    """Bütün hadis kartlarının misâl kimliklerini (K-062) siler, Su kartına tek bir 'sunnah' kimliği yazar."""
     def degistir(k: Path) -> None:
+        for kart in (k / "kartlar/hadis").glob("*.yaml"):
+            kart.write_text(re.sub(r", sunnah: \[[^\]]*\]", "", kart.read_text(encoding="utf-8")), encoding="utf-8")
         yol = k / HADIS_KARTI
         yol.write_text(yol.read_text(encoding="utf-8") + f"sunnah: '{ref}'\n", encoding="utf-8")
     return degistir
@@ -89,6 +93,20 @@ class SunnahTesti(unittest.TestCase):
             self.assertEqual(hadisler["bukhari:1"]["ingilizce"], "EN deneme metni")
             self.assertEqual(ust["kaynak"], "sunnah.com")
             self.assertEqual(dogrula.dogrula().hadis_eksik, [])
+
+    def test_misal_kimlikleri(self):
+        # K-062: tema kartında misâl yerlerinin kimlikleri karta sayılır; koleksiyon denetlenir
+        kart = next(k for k in ortak.kartlari_yukle()[0] if k.id == "hadis.su")
+        refs = ortak.hadis_atiflari(kart)
+        self.assertIn("bukhari:3572", refs)
+        self.assertEqual(len(refs), len(set(refs)))
+
+        def bozuk(k: Path) -> None:
+            yol = k / HADIS_KARTI
+            yol.write_text(yol.read_text(encoding="utf-8").replace("bukhari:3572", "boyleyok:3572", 1), encoding="utf-8")
+        with gecici_depo(bozuk):
+            hatalar = dogrula.dogrula().hatalar
+        self.assertTrue(any("boyleyok" in h for h in hatalar), hatalar)
 
     def test_bilinmeyen_koleksiyon(self):
         with gecici_depo(_sunnah("boyleyok:1")):

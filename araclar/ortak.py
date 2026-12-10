@@ -23,6 +23,7 @@ BAGLANTI_TURLERI = SEMA_DIZINI / "baglanti_turleri.yaml"
 KAVRAM_DIZINI = KOK / "kavramlar"
 OLGU_DIZINI = KOK / "olgular"         # olgu sözlüğü: manevi hakikat ile yasa arasında köprü (K-049)
 ESMA_DIZINI = KOK / "esmalar"         # Esmâ sözlüğü: olguların dayandığı isimler, temel katman (K-053)
+MAKSAD_DIZINI = KOK / "maksadlar"     # maksad sözlüğü: manevi çekirdekler (K-067)
 ADAY_KARARLARI = KOK / "adaylar" / "kararlar.yaml"
 CANLI_DIZINI = KOK / "gorseller" / "canli"   # yasa sayfalarının canlı görselleri (K-030)
 
@@ -164,6 +165,28 @@ def cevsen_babi(metin_id: str) -> int | None:
 def esma_dosyalarini_yukle() -> tuple[list[tuple[Path, object]], list[str]]:
     """esmalar/*.yaml dosyalarını (Esmâ sözlüğü, K-053) ham hâliyle döndürür."""
     return sozluk_dosyalarini_yukle(ESMA_DIZINI)
+
+
+def maksad_dosyalarini_yukle() -> tuple[list[tuple[Path, object]], list[str]]:
+    """maksadlar/*.yaml dosyalarını (manevi çekirdekler, K-067) ham hâliyle döndürür."""
+    return sozluk_dosyalarini_yukle(MAKSAD_DIZINI)
+
+
+_BUYUK = str.maketrans({"İ": "i", "I": "ı"})
+_SAPKA = str.maketrans({"â": "a", "à": "a", "î": "i", "ì": "i", "û": "u", "ù": "u", "ê": "e", "ô": "o",
+                        "\u2011": "-", "’": "'"})
+
+
+def sade_kucuk(metin: str) -> str:
+    """Karşılaştırma için: Türkçe küçük harf, şapka ve vurgu işaretleri atılmış (ş, ç, ğ, ı, ö, ü korunur)."""
+    return metin.translate(_BUYUK).lower().translate(_SAPKA)
+
+
+def anis_var_mi(ifade: str, anislar: list[str]) -> bool:
+    """İfadede, anış sözlerinden biriyle başlayan bir kelime var mı (K-067)."""
+    import re
+    s = sade_kucuk(ifade)
+    return any(re.search(r"(?:^|[^a-zçğıöşü])" + re.escape(sade_kucuk(a)), s) for a in anislar)
 
 
 def sozluk_dosyalarini_yukle(dizin: Path) -> tuple[list[tuple[Path, object]], list[str]]:
@@ -395,8 +418,13 @@ def hadis_metni_yukle(yol: Path | None = None) -> tuple[dict[str, dict] | None, 
 
 
 def hadis_atiflari(kart: "Kart") -> list[str]:
-    """Kartın andığı hadislerin sunnah.com kimlikleri (hadis kartının 'sunnah' alanı)."""
-    return [kart.veri["sunnah"]] if isinstance(kart.veri.get("sunnah"), str) else []
+    """Kartın andığı hadislerin sunnah.com kimlikleri: kartın 'sunnah' alanı ve tema kartında veçhe
+    yerlerinin (misâllerin) 'sunnah' listeleri (K-062); sırayla, tekrarsız."""
+    refs = [kart.veri["sunnah"]] if isinstance(kart.veri.get("sunnah"), str) else []
+    for x in kart.veri.get("vecheler") or []:
+        for y in x.get("yerler") or []:
+            refs.extend(y.get("sunnah") or [])
+    return list(dict.fromkeys(refs))
 
 
 
@@ -408,6 +436,36 @@ def kart_olgu_atiflari(veri: dict) -> list[tuple[dict, dict | None]]:
         if isinstance(vc, dict):
             sonuc += [(x, vc) for x in vc.get("olgular") or [] if isinstance(x, dict)]
     return sonuc
+
+def risale_yeni_mi(veri: dict) -> bool:
+    """Köprü düzenindeki Risale kartı mı (K-065): hakikat metnin kendi sözüyle ('metin'), temsiller ayrı.
+    Bütün Risale kartları bu yapıdadır; işlev biçimi bozuk kartlara karşı korur."""
+    return isinstance(veri.get("hakikat"), dict) and "metin" in veri["hakikat"]
+
+
+def risale_katmanlari(veri: dict) -> list[tuple[dict | None, dict, list, list]]:
+    """Yeni yapıdaki Risale kartının katmanları (K-065): (veçhe ya da None, hakikat, temsiller, olgu atıfları);
+    önce kartın kendisi, sonra veçheler metindeki sırayla. Eski yapıdaki kartta boş."""
+    if not risale_yeni_mi(veri):
+        return []
+    sonuc = [(None, veri["hakikat"], veri.get("temsiller") or [], veri.get("olgular") or [])]
+    for vc in veri.get("vecheler") or []:
+        if isinstance(vc, dict) and isinstance(vc.get("hakikat"), dict):
+            sonuc.append((vc, vc["hakikat"], vc.get("temsiller") or [], vc.get("olgular") or []))
+    return sonuc
+
+
+def kart_esma_kaynaklari(veri: dict) -> list[tuple[str, str | None, str | None, dict]]:
+    """Risale kartının olgu dışındaki Esmâ atıfları (K-065): (yer: 'hakikat' | 'temsil', veçhe kimliği,
+    temsil kimliği, esma öğesi). Olgu atıflarının Esmâ'sı kart_olgu_atiflari'ndadır (K-053)."""
+    sonuc = []
+    for vc, hakikat, temsiller, _ in risale_katmanlari(veri):
+        vid = vc["id"] if vc else None
+        sonuc += [("hakikat", vid, None, e) for e in hakikat.get("esma") or []]
+        for t in temsiller:
+            sonuc += [("temsil", vid, t.get("id"), e) for e in t.get("esma") or []]
+    return sonuc
+
 
 def derleme_mi(veri: dict) -> bool:
     """Derleme ayet kartı mı (K-047, ör. ayet.mucizeler): ayetler veçhelerde, kartın kendi aralığı yok."""
@@ -482,3 +540,49 @@ def yer_ozeti(bolumler: list[str]) -> str:
                 bas = x
         parca.append(f"{s} {', '.join(araliklar)}")
     return ", ".join(parca)
+
+
+# --- Risale-i Nur sırası -------------------------------------------------------------------------
+# Risale kartları Külliyat'taki yerlerine göre dizilir: önce eser, sonra kartın yer.metin_id'sindeki
+# bölümler kitap sırasıyla. Eser sırası Külliyat'ın ana ciltleri; ötekiler sonra, adlarına göre.
+ESER_SIRASI = ["sozler", "mektubat", "lemalar", "sualar", "mesnevi-i-nuriye", "isaratul-icaz",
+               "barla-lahikasi", "kastamonu-lahikasi", "emirdag-lahikasi", "tarihce-i-hayat",
+               "asa-yi-musa", "sikke-i-tasdik-i-gaybi", "zulfikar", "tilsimlar", "siracun-nur"]
+ESER_ADI = {"sozler": "Sözler", "mektubat": "Mektubat", "lemalar": "Lem'alar", "sualar": "Şualar",
+            "mesnevi-i-nuriye": "Mesnevî-i Nuriye", "isaratul-icaz": "İşaratü'l-İ'caz",
+            "barla-lahikasi": "Barla Lâhikası", "kastamonu-lahikasi": "Kastamonu Lâhikası",
+            "emirdag-lahikasi": "Emirdağ Lâhikası", "tarihce-i-hayat": "Tarihçe-i Hayat",
+            "asa-yi-musa": "Asâ-yı Mûsâ", "sikke-i-tasdik-i-gaybi": "Sikke-i Tasdik-i Gaybî"}
+# Sayısız bölüm adlarının kardeşleri arasındaki yeri: mukaddime başta, hâtime/netice ve zeyl sonda.
+# Onuncu Söz'de On iki Sûret Mukaddime'den önce gelir (eklentinin bölüm ağacı).
+_BOLUM_ONCELIGI = {"on-iki-suret": -1, "mukaddime": 0, "ihtar": 0, "hatime": 90, "zeyl": 95, "parca": 95}
+_SIRA_KELIME = {k: i for i, k in enumerate(
+    ["birinci", "ikinci", "ucuncu", "dorduncu", "besinci", "altinci", "yedinci", "sekizinci", "dokuzuncu",
+     "onuncu", "onbirinci", "onikinci", "onucuncu", "ondorduncu", "onbesinci", "onaltinci", "onyedinci",
+     "onsekizinci", "ondokuzuncu", "yirminci"], 1)}
+
+
+def _bolum_anahtari(parca: str) -> tuple:
+    m = re.fullmatch(r"c(\d+)(?:\.\.c?\d+)?", parca)
+    if m:                                    # cümle: bölümün kendi cümleleri alt bölümlerinden önce gelir
+        return (0, 0, int(m.group(1)), "")
+    kelimeler = parca.split("-")
+    oncelik = next((v for k, v in _BOLUM_ONCELIGI.items() if parca == k or parca.startswith(k + "-")), 50)
+    if any(k in ("netice", "hulasasi", "hatimesi") for k in kelimeler):
+        oncelik = 90
+    sayi = int(kelimeler[-1]) if kelimeler[-1].isdigit() else _SIRA_KELIME.get(kelimeler[0], 0)
+    return (1, oncelik, sayi, parca)
+
+
+def risale_sirasi(metin_id: str | None) -> tuple:
+    """Bir e-Risale cümle kimliğinin Külliyat'taki sıra anahtarı (ör. sozler/10/on-iki-hakikat/hakikat-09/c007)."""
+    if not metin_id:
+        return (len(ESER_SIRASI) + 1, "", ())
+    eser, *bolumler = str(metin_id).split("/")
+    sira = ESER_SIRASI.index(eser) if eser in ESER_SIRASI else len(ESER_SIRASI)
+    return (sira, eser, tuple(_bolum_anahtari(p) for p in bolumler))
+
+
+def risale_kart_sirasi(veri: dict) -> tuple:
+    """Risale kartının sıra anahtarı: yer.metin_id'ye göre Külliyat sırası, eşitlikte kart kimliği."""
+    return (risale_sirasi((veri.get("yer") or {}).get("metin_id")), veri.get("id", ""))

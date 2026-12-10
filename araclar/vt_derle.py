@@ -239,11 +239,25 @@ def cizgeyi_yukle(db: sqlite3.Connection, rapor, c: cizge_mod.Cizge) -> None:
             x.get("durum"), None, ortak.goreli(rapor.esma_dosyasi[eid]), _json(x)))
         db.execute("INSERT INTO dugum_ara VALUES (?,?,?)",
                    (f"esma.{eid}", "esma", " ".join(filter(None, [x["ad"].get("tr"), x["ad"].get("en")]))))
-        db.executemany("INSERT INTO esma_fen VALUES (?,?,?,?)",
-                       [(f"esma.{eid}", f["ad"], f["ifade"], f["metin_id"]) for f in x.get("fen") or []])
         if x.get("cevsen"):   # Cevşen'deki yeri (K-054)
             y = x["cevsen"]
             db.execute("INSERT INTO esma_cevsen VALUES (?,?,?,?,?)", (f"esma.{eid}", None, y["bab"], y["metin_id"], y["ifade"]))
+    for mid, x in c.maksadlar.items():   # manevi çekirdekler (K-067)
+        db.execute("INSERT INTO dugum VALUES (?,?,?,?,?,?,?,?,?,?)", (
+            f"maksad.{mid}", "maksad", x["ad"].get("tr"), x["ad"].get("en"), x.get("not"), None,
+            x.get("durum"), None, ortak.goreli(rapor.maksad_dosyasi[mid]), _json(x)))
+        db.execute("INSERT INTO dugum_ara VALUES (?,?,?)",
+                   (f"maksad.{mid}", "maksad", " ".join(filter(None, [x["ad"].get("tr"), x["ad"].get("en")]))))
+    db.executemany("INSERT INTO maksad_ust VALUES (?,?)",
+                   [(f"maksad.{mid}", f"maksad.{x['ust']}") for mid, x in c.maksadlar.items() if x.get("ust")])
+    for kid, k in c.kartlar.items():
+        db.executemany("INSERT INTO maksad_atif VALUES (?,?,?,?)",
+                       [(f"maksad.{m}", kid, e["ifade"], e["metin_id"])
+                        for e in k.veri.get("maksad") or [] for m in e["maksadlar"] if m in c.maksadlar])
+    for f in c.fenler.values():   # Risale'nin fenleri ve isimleri (K-061)
+        db.executemany("INSERT INTO esma_fen VALUES (?,?,?,?)",
+                       [(f"esma.{i}", f["ad"]["tr"], y["ifade"], y["metin_id"]) for y in f["yerler"] for i in y["isimler"]])
+        db.executemany("INSERT INTO fen_alan VALUES (?,?)", [(f["ad"]["tr"], a) for a in f["alanlar"]])
 
     def esma_yaz(olgu: str, kart: str | None, vech: str | None, yer: str | None, atif: dict) -> None:
         for e in atif.get("esma") or []:
@@ -258,6 +272,20 @@ def cizgeyi_yukle(db: sqlite3.Connection, rapor, c: cizge_mod.Cizge) -> None:
                         for o, vc, x in liste])
         for o, vc, x in liste:
             esma_yaz(o, kid, vc, x.get("metin_id"), x)
+    for kid, k in c.kartlar.items():   # Risale yeni yapı (K-065): hakikat ve temsillerin isimleri, temsiller, eşlemeler
+        v = k.veri
+        db.executemany("INSERT INTO esma_hakikat VALUES (?,?,?,?,?,?,?)",
+                       [(f"esma.{i}", kid, vid, yer, tid, e["ifade"], e["metin_id"])
+                        for yer, vid, tid, e in ortak.kart_esma_kaynaklari(v) for i in e["isimler"] if i in c.esmalar])
+        for vc, _, temsiller, _ in ortak.risale_katmanlari(v):
+            for t in temsiller:
+                db.execute("INSERT INTO temsil VALUES (?,?,?,?,?,?,?,?,?)",
+                           (kid, vc["id"] if vc else None, t["id"], t["ad"], t["tur"], " ".join(t["metin"].split()),
+                            t["metin_id"], " ".join(t["cozum"].split()) if t.get("cozum") else None, t.get("cozum_id")))
+                db.executemany("INSERT INTO temsil_esleme VALUES (?,?,?,?,?)",
+                               [(kid, t["id"], x["temsilde"], x["hakikatte"], x["metin_id"]) for x in t.get("esleme") or []])
+                db.executemany("INSERT INTO temsil_olgu VALUES (?,?,?)",
+                               [(kid, t["id"], f"olgu.{o}") for o in t.get("olgular") or [] if o in c.olgular])
     for oid, o in c.olgular.items():   # kart açılmayan Risale yerleri (K-051)
         db.executemany("INSERT INTO olgu_yer VALUES (?,?,?,?,?)",
                        [(f"olgu.{oid}", y["bolum"], y["metin_id"], y["ozellik"], y.get("esma_notu"))

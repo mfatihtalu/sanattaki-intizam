@@ -1,0 +1,83 @@
+id: risale.hafiziyet
+tur: risale
+
+ad:
+  tr: Hafîziyet
+  en: The Preserver's keeping
+
+oz:
+  tr: >-
+    Göçüp giden her şeyin sûreti hâfızalarda, hayat tarihçesi çekirdeğinde korunduğuna göre insanın amelleri de
+    korunup hesaba çıkarılacaktır.
+  en: >-
+    Since the image of every passing thing is kept in memories and its life-history in its seed, human deeds too
+    are kept and will be brought to account.
+
+kategori: iman_hakikati
+
+maksad:
+  - {maksadlar: [hasir], ifade: "âlem-i âhirette", metin_id: sozler/10/on-iki-hakikat/hakikat-07/c015}
+
+# Köprü düzeni (K-065): Hakikat ve Esmâ ← temsiller → olgular. Bütün 'metin', 'cozum' ve 'ifade'ler
+# Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi); eşlemeleri metnin kendisi kuruyor.
+hakikat:
+  metin: >-
+    Acaba; geçici, âdi, bekàsız, ehemmiyetsiz şeylerde böyle muhâfaza edilirse, âlem‑i gaybda, âlem-i âhirette,
+    âlem-i ervâhta, Rubûbiyet-i âmmede mühim semere veren beşerin amelleri hıfz içinde gözetilmek sûretiyle,
+    ehemmiyetle zaptedilmemesi kàbil midir!
+  metin_id: sozler/10/on-iki-hakikat/hakikat-07/c015
+  esma: [{isimler: [rabb], ifade: "Rubûbiyet-i âmmede", metin_id: sozler/10/on-iki-hakikat/hakikat-07/c015}]
+
+temsiller:
+  - id: fotograf-ve-katibler
+    ad: Her köşedeki fotoğraflar ve kâtibler
+    tur: beseri
+    metin: >-
+      Her yerde, her köşede, müteaddid fotoğraflar kurulmuş, sûret alıyorlar. Bak, her yerde müteaddid kâtibler
+      oturmuşlar, bir şeyler yazıyorlar.
+    metin_id: sozler/10/on-iki-suret/suret-07/c004..c009
+    cozum: >-
+      benî beşerin kuvve-i hâfızaları, ağaçların meyveleri, meyvelerin çekirdekleri, tohumları; elbette bir
+      hâfıza-i kübrâyı, bir defter-i ekberi, bir Levh-i Mahfûz-u A'zam’ı ihsâs eder, iş'âr eder ve isbât eder.
+    cozum_id: sozler/10/on-iki-suret/suret-07/c009/h1/c002..c004
+    esleme:
+      - {temsilde: "Pâdişah’a mahsûs büyük fotoğraf", hakikatte: "Levh‑i Mahfûz", metin_id: sozler/10/on-iki-suret/suret-07/c009/h1/c002}
+      - {temsilde: "küçük küçük cüzdanlar", hakikatte: "kuvve-i hâfızalar, ağaçların meyveleri, meyvelerin çekirdekleri, tohumları", metin_id: sozler/10/on-iki-suret/suret-07/c009/h1/c004}
+    esma: [{isimler: [haakim, hafiz], ifade: "Hâkim‑i Hafîz", metin_id: sozler/10/on-iki-suret/suret-07/c013}]
+    olgular: [hafiza, tohumun-agaci-tasimasi]
+  - id: fotograf-ve-menzil
+    ad: Hâfıza ve tohum, birer fotoğraf ve menzil
+    tur: beseri
+    metin: >-
+      Güyâ her hâfıza ile her tohum, hıfz-ı zîneti için birer fotoğraf ve devam-ı bekàsı için birer
+      menzildirler.
+    metin_id: sozler/10/on-iki-hakikat/hakikat-06/esas-05/c011
+    esleme:
+      - {temsilde: "fotoğraf ve menzil", hakikatte: "her hâfıza ile her tohum", metin_id: sozler/10/on-iki-hakikat/hakikat-06/esas-05/c011}
+    olgular: [hafiza, tohumun-agaci-tasimasi]
+
+olgular:
+  - {olgu: hafiza, metin_id: sozler/10/on-iki-hakikat/hakikat-07/c012, ozellik: "İnsan hâfızası göçüp giden şeylerin sûretlerini saklar; Hafîziyet kanununun genişliğini gösterir.", rol: dayanak, esma: [{isimler: [hafiz], ifade: "kanun-u Hafîziyet’in", metin_id: sozler/10/on-iki-hakikat/hakikat-07/c012}]}
+  - {olgu: tohumun-agaci-tasimasi, metin_id: sozler/10/on-iki-hakikat/hakikat-07/c013, ozellik: "Koca baharın bütün çiçekli, meyveli mevcudatının teşkilat kanunları ve sûretleri sınırlı tohumcuklarda yazılıp korunur, ikinci baharda neşredilir.", rol: dayanak, esma: [{isimler: [hafiz], ifade: "Hafîziyet’in", metin_id: sozler/10/on-iki-hakikat/hakikat-07/c014}]}
+
+yer:
+  eser: Sözler
+  bolum: Onuncu Söz › On iki Hakikat › Yedinci Hakikat
+  metin_id: sozler/10/on-iki-hakikat/hakikat-07/c010
+
+yerler:
+  - {bolum: "Onuncu Söz › On iki Hakikat › Altıncı Hakikat › Beşinci Esâs", metin_id: sozler/10/on-iki-hakikat/hakikat-06/esas-05/c005..c011}
+  - {bolum: "Onuncu Söz › On iki Hakikat › Dokuzuncu Hakikat", metin_id: sozler/10/on-iki-hakikat/hakikat-09/c034}
+  - {bolum: "Onuncu Söz › On iki Sûret › Yedinci Sûret › Hâşiye", metin_id: sozler/10/on-iki-suret/suret-07/c009/h1/c003..c004}
+
+kuran_atiflari: []
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-10'
+dogrulama_notlari:
+  - >-
+    Eşlemeleri Yedinci Sûret'in hâşiyesi kuruyor (h1/c002, h1/c004). Hafîz ismi sözlüğe bu kartla eklendi (Cevşen
+    bab 72; danışman onayı, K-064).

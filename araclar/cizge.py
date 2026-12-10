@@ -23,6 +23,8 @@ class Cizge:
     kararlar: dict[str, dict]                     # aday kimliği -> inceleme kararı
     olgular: dict[str, dict] = field(default_factory=dict)   # olgu sözlüğü (olgular/*.yaml, K-049)
     esmalar: dict[str, dict] = field(default_factory=dict)   # Esmâ sözlüğü (esmalar/*.yaml, K-053)
+    fenler: dict[str, dict] = field(default_factory=dict)    # Risale'nin adını andığı fenler (K-061)
+    maksadlar: dict[str, dict] = field(default_factory=dict)  # manevi çekirdekler (maksadlar/*.yaml, K-067)
     kart_kavram: dict[str, dict[str, set[str]]] = field(default_factory=dict)
     kart_ayet: dict[str, list[tuple[int, int, str]]] = field(default_factory=dict)
     kart_hadis: dict[str, list[str]] = field(default_factory=dict)   # kart id -> sunnah.com kimlikleri
@@ -86,6 +88,7 @@ def cizge_kur(rapor) -> Cizge:
     turler = (ortak.yaml_oku(ortak.BAGLANTI_TURLERI) or {}).get("turler") or {}
     cizge = Cizge(
         kartlar=kartlar, kavramlar=dict(rapor.kavramlar), olgular=dict(rapor.olgular), esmalar=dict(rapor.esmalar),
+        fenler=dict(rapor.fenler), maksadlar=dict(rapor.maksadlar),
         baglantilar=[b for b in rapor.baglantilar
                      if b.veri.get("kaynak") in kartlar and b.veri.get("hedef") in kartlar],
         turler=turler, kararlar={k["aday"]: k for k in rapor.aday_kararlari},
@@ -143,10 +146,11 @@ _METIN_ALANLARI = {
     "yasa": ("ad", "oz", "calisma_prensibi", "gecerlilik", "kullanim"),
     "ayet": ("ad", "oz", "meal", "vurgu", "anahtar_kelimeler", "vecheler"),
     "hadis": ("ad", "oz", "vecheler"),
-    "risale": ("ad", "oz", "orijinal_ifade", "temsil", "hakikat"),
+    "risale": ("ad", "oz", "hakikat", "temsiller", "vecheler"),
 }
 # Veçhelerde (K-047) kimlik, Risale'deki yerler ve tefsir notları da alınmaz.
-_ATLANAN_ANAHTARLAR = {"en", "kaynak", "dayanak", "metin_id", "kelime", "baski", "id", "yerler", "tefsir_notlari"}
+_ATLANAN_ANAHTARLAR = {"en", "kaynak", "dayanak", "metin_id", "kelime", "baski", "id", "yerler", "tefsir_notlari",
+                       "cozum_id", "tur", "esma"}   # Risale yeni yapı (K-065): kimlik ve Esmâ atıfları alınmaz
 
 
 def _metinler(deger, anahtar: str | None = None):

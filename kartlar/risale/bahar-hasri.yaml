@@ -1,0 +1,121 @@
+id: risale.bahar-hasri
+tur: risale
+
+ad:
+  tr: Bahar haşrin nümûnesidir
+  en: Spring is a model of the resurrection
+
+oz:
+  tr: >-
+    Ölmüş yeryüzünün baharda diriltilip üç yüz binden fazla türün karışık hâlde şaşmadan haşredilmesi, insanların
+    haşrinin gözle görünen nümûnesidir.
+  en: >-
+    The revival of the dead earth in spring, raising over three hundred thousand kinds intermixed yet without
+    confusion, is a visible model of the resurrection of mankind.
+
+kategori: iman_hakikati
+
+maksad:
+  - {maksadlar: [hasir], ifade: "İnsanı bir sayha ile haşredemesin!", metin_id: sozler/10/on-iki-hakikat/hakikat-09/c014}
+
+# Köprü düzeni (K-065): Hakikat ve Esmâ ← temsiller → olgular. Bütün 'metin', 'cozum' ve 'ifade'ler
+# Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi); eşlemeleri metnin kendisi kuruyor.
+hakikat:
+  metin: >-
+    Hiç kàbil midir ki, bu işleri yapan Zât’a bir şey ağır gelebilsin! Semâvât ve arzı altı günde
+    halkedemesin! İnsanı bir sayha ile haşredemesin!
+  metin_id: sozler/10/on-iki-hakikat/hakikat-09/c012..c014
+  esma: [{isimler: [kadir, rahim, alim, hakim], ifade: "bir Kadîr-i Rahîm, bir Alîm-i Hakîm", metin_id: sozler/10/on-iki-hakikat/hakikat-09/c001}]
+
+temsiller:
+  - id: mucize-numa-katib
+    ad: Üç yüz bin kitabı bir sahifede yazan kâtib
+    tur: beseri
+    metin: >-
+      mu'ciz‑nümâ bir kâtib bulunsa, harfleri, ya bozulmuş veya mahvolmuş üç yüz bin kitabı, tek bir sahifede
+      karıştırmaksızın, galatsız, sehivsiz, noksansız, hepsini beraber, gayet güzel bir sûrette bir saatte
+      yazarsa
+    metin_id: sozler/10/on-iki-hakikat/hakikat-09/c016..c017
+    cozum: >-
+      Nakkàş‑ı Ezelî, gözümüzün önünde kışın beyaz sahifesini çevirip, bahar ve yaz yeşil yaprağını açıp,
+      rû-yi arzın sahifesinde üç yüz binden ziyâde envâ'ı, Kudret ve Kader kalemiyle ahsen-i sûret üzere yazar.
+    cozum_id: sozler/10/on-iki-hakikat/hakikat-09/c027..c034
+    esleme:
+      - {temsilde: "mu'ciz‑nümâ kâtib", hakikatte: "Nakkàş‑ı Ezelî", metin_id: sozler/10/on-iki-hakikat/hakikat-09/c028}
+      - {temsilde: "üç yüz bin kitab", hakikatte: "üç yüz binden ziyâde envâ'", metin_id: sozler/10/on-iki-hakikat/hakikat-09/c028}
+      - {temsilde: "tek bir sahife", hakikatte: "rû-yi arzın sahifesi", metin_id: sozler/10/on-iki-hakikat/hakikat-09/c028}
+      - {temsilde: "suya düşmüş kitabı hâfızasından yeniden yazmak", hakikatte: "en büyük ağacın rûh programını en küçük çekirdekte muhâfaza etmek", metin_id: sozler/10/on-iki-hakikat/hakikat-09/c034}
+    esma: [{isimler: [hakim, hafiz], ifade: "Zât‑ı Hakîm-i Hafîz", metin_id: sozler/10/on-iki-hakikat/hakikat-09/c034}]
+    olgular: [baharda-canlanma, tohumun-curuyup-filizlenmesi, tohumun-agaci-tasimasi]
+  - id: sultan-ve-tas
+    ad: Dağları kaldıran sultan ve yoldaki taş
+    tur: beseri
+    metin: >-
+      bir sultan‑ı mu'cizekâr, kendi iktidarını göstermek için veya ibret ve tenezzüh için bir işâretle dağları
+      kaldırır, memleketleri tebdil eder, denizi karaya çevirdiğini gördüğün hâlde, sonra görsen ki; büyük bir
+      taş dereye yuvarlanmış.
+    metin_id: sozler/10/on-iki-hakikat/hakikat-09/c018..c022
+    cozum: >-
+      Ve küre‑i arzı bir sapan taşı gibi çeviren Zât-ı Kadîr; Âhiret’e giden misâfirlerinin yolunda, “Nasıl
+      bu Arz’ı kaldıracak veya dağıtacak.” denilir mi?
+    cozum_id: sozler/10/on-iki-hakikat/hakikat-09/c035
+    esleme:
+      - {temsilde: "sultan‑ı mu'cizekâr", hakikatte: "Zât-ı Kadîr", metin_id: sozler/10/on-iki-hakikat/hakikat-09/c035}
+      - {temsilde: "yoldaki büyük taş", hakikatte: Arz, metin_id: sozler/10/on-iki-hakikat/hakikat-09/c035}
+      - {temsilde: "ziyâfete dâvet edilen misâfirler", hakikatte: "Âhiret’e giden misâfirler", metin_id: sozler/10/on-iki-hakikat/hakikat-09/c035}
+    esma: [{isimler: [kadir], ifade: "Zât-ı Kadîr", metin_id: sozler/10/on-iki-hakikat/hakikat-09/c035}]
+    olgular: [yerkurenin-hareketi, sapan-tasi]
+  - id: ordu-ve-boru
+    ad: Boru sesiyle toplanan taburlar
+    tur: beseri
+    metin: >-
+      bir zât bir günde, yeniden büyük bir orduyu teşkil ettiği hâlde, biri dese: “O zât bir boru sesiyle,
+      efrâdı, istirahat için dağılmış olan taburları toplar. Taburlar, nizâmı altına girerler.”
+    metin_id: sozler/10/on-iki-hakikat/hakikat-09/c023..c026
+    cozum: >-
+      ordular icâd eden Zât‑ı Zülcelâl; tabur-misâl cesedin nizâmı altına girmekle, “Birbiriyle tanışan
+      zerrât-ı esâsiye ve eczâ-yı asliyesini bir sayha ile nasıl toplayabilir.” denilir mi?
+    cozum_id: sozler/10/on-iki-hakikat/hakikat-09/c036
+    esleme:
+      - {temsilde: ordu, hakikatte: "bütün zîhayatın orduları", metin_id: sozler/10/on-iki-hakikat/hakikat-09/c036}
+      - {temsilde: tabur, hakikatte: ceset, metin_id: sozler/10/on-iki-hakikat/hakikat-09/c036}
+      - {temsilde: "dağılmış efrâd", hakikatte: "zerrât-ı esâsiye ve eczâ-yı asliye", metin_id: sozler/10/on-iki-hakikat/hakikat-09/c036}
+      - {temsilde: "boru sesi", hakikatte: sayha, metin_id: sozler/10/on-iki-hakikat/hakikat-09/c036}
+    esma: [{isimler: [celil], ifade: "Zât‑ı Zülcelâl", metin_id: sozler/10/on-iki-hakikat/hakikat-09/c036}]
+
+olgular:
+  - {olgu: baharda-canlanma, metin_id: sozler/10/on-iki-hakikat/hakikat-09/c008, ozellik: "Beş-altı günde üç yüz binden fazla bitki ve hayvan türü haşredilir; köklerin ve bazı hayvanların kendisi, ötekilerin misli diriltilir.", rol: dayanak, esma: [{isimler: [kadir, rahim, alim, hakim], ifade: "bir Kadîr-i Rahîm, bir Alîm-i Hakîm", metin_id: sozler/10/on-iki-hakikat/hakikat-09/c001}]}
+  - {olgu: tohumun-curuyup-filizlenmesi, metin_id: sozler/10/on-iki-hakikat/hakikat-09/c011, ozellik: "Maddece farkı pek az tohumcuklar karışık hâlde iken her biri kendi türüyle, şaşmadan, süratle ve kolayca diriltilir.", rol: dayanak, esma: [{isimler: [kadir, rahim, alim, hakim], ifade: "bir Kadîr-i Rahîm, bir Alîm-i Hakîm", metin_id: sozler/10/on-iki-hakikat/hakikat-09/c001}]}
+  - {olgu: gece-gunduz, metin_id: sozler/10/on-iki-hakikat/hakikat-09/c037, ozellik: "Gece ile gündüzün değişmesi de bahar haşrine benzeyen, haşre nümûne ve emâre olan bir nakıştır.", rol: dayanak, esma: [{isimler: [muhyi], ifade: "لَمُحْيِ الْمَوْتٰى", metin_id: sozler/10/on-iki-hakikat/hakikat-09/c041}]}
+  - {olgu: bulut-ve-yagmur, metin_id: sozler/10/on-iki-hakikat/hakikat-09/c037, ozellik: "Havada bulutların yaratılıp yok edilmesi haşre nümûne ve emâredir.", rol: dayanak, esma: [{isimler: [muhyi], ifade: "لَمُحْيِ الْمَوْتٰى", metin_id: sozler/10/on-iki-hakikat/hakikat-09/c041}]}
+  - {olgu: sapan-tasi, metin_id: sozler/10/on-iki-hakikat/hakikat-09/c035, ozellik: "Küre-i arzı bir sapan taşı gibi çeviren Kadîr, âhirete giden misafirlerin yolunda arzı kaldırıp dağıtabilir.", rol: ornek, esma: [{isimler: [kadir], ifade: "Zât-ı Kadîr", metin_id: sozler/10/on-iki-hakikat/hakikat-09/c035}]}
+  - {olgu: yerkurenin-hareketi, metin_id: sozler/10/on-iki-hakikat/hakikat-09/c035, ozellik: "Küre-i arz bir sapan taşı gibi çevrilir; onu çeviren Kadîr için âhirete giden yolda arzı kaldırmak ağır değildir.", rol: dayanak, esma: [{isimler: [kadir], ifade: "Zât-ı Kadîr", metin_id: sozler/10/on-iki-hakikat/hakikat-09/c035}]}
+  - {olgu: tohumun-agaci-tasimasi, metin_id: sozler/10/on-iki-hakikat/hakikat-09/c034, ozellik: "En büyük ağacın rûh programı bir nokta gibi en küçük çekirdekte saklanır; ölenlerin rûhlarını muhâfaza da böyle kolaydır.", rol: dayanak, esma: [{isimler: [hakim, hafiz], ifade: "Zât‑ı Hakîm-i Hafîz", metin_id: sozler/10/on-iki-hakikat/hakikat-09/c034}]}
+
+yer:
+  eser: Sözler
+  bolum: Onuncu Söz › On iki Hakikat › Dokuzuncu Hakikat
+  metin_id: sozler/10/on-iki-hakikat/hakikat-09/c007
+
+yerler:
+  - {bolum: "Onuncu Söz › On iki Hakikat › Beşinci Hakikat", metin_id: sozler/10/on-iki-hakikat/hakikat-05/c040}
+  - {bolum: "Onuncu Söz › On iki Hakikat › Yedinci Hakikat", metin_id: sozler/10/on-iki-hakikat/hakikat-07/c027}
+  - {bolum: "Onuncu Söz › On iki Hakikat › Sekizinci Hakikat", metin_id: sozler/10/on-iki-hakikat/hakikat-08/c003}
+  - {bolum: "Dokuzuncu Söz › Dördüncü Nükte", metin_id: sozler/9/nukte-04/c016}
+  - {bolum: "Dokuzuncu Söz › Beşinci Nükte", metin_id: sozler/9/nukte-05/c039}
+
+kuran_atiflari:
+  - {sure: 30, ayet: '50', metin_id: sozler/10/on-iki-hakikat/hakikat-09/c041}
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-10'
+dogrulama_notlari:
+  - >-
+    Dokuzuncu Hakikat'in üç temsili (c016–c026) ve çözümleri (c027–c036) metnin kendi sırasıyla eşlendi ("İşte şu
+    üç temsîli fehmettin ise, bak!"). Bahar ve tohum olgularının ismi Dokuzuncu Hakikat'in giriş cümlesinden (c001),
+    gece-gündüz ve bulut olgularınınki aynı paragrafta anılan ayetten (c041, Muhyî) okundu; başlıktaki isimler
+    cümle kimliği taşımadığı için yazılmadı. Haşir hakikati Onuncu Söz'ün Zeyli ve Dokuzuncu Şuâ'da da geniş
+    anlatılıyor; tarama oralara gelince yerler eklenecek.

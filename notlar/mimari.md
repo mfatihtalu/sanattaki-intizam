@@ -56,7 +56,7 @@ Her şeyin değişmeyen bir kimliği vardır; bağlantılar ve kararlar bu kimli
 | Kelime parçası (QAC) | sure:ayet:kelime:parça | `67:3:5:1` |
 | Risale cümlesi | e-Risale cümle kimliği (`metin_id`, K-016) | `sozler/29/.../c011` |
 | Keşif adayı | `yontem:kart1~kart2` (alfabetik) | `ortak_kavram:yasa.larmor~yasa.manyetik-rezonans` |
-| Hadis | sunnah.com kimliği `koleksiyon:numara` (K-024) | `bukhari:3583` → https://sunnah.com/bukhari:3583 |
+| Hadis | sunnah.com kimliği `koleksiyon:numara` (K-024; tema kartında misâl yerinde, K-062) | `bukhari:3583` → https://sunnah.com/bukhari:3583 |
 | Bilimsel kavram, yasa (isteğe bağlı) | Wikidata QID | kavramın `wikidata` alanı |
 
 ## Dosyalar (insanın yazdığı)
@@ -89,8 +89,15 @@ Her şeyin değişmeyen bir kimliği vardır; bağlantılar ve kararlar bu kimli
 | `dugum_olgu` | Kartın vurguladığı maddi olgular (K-049): kart, `olgu.<kimlik>` düğümü, veçhe, cümle kimliği, metnin vurguladığı özellik ve rol (dayanak, ornek; K-051) |
 | `olgu_yer` | Olgunun kart açılmayan Risale yerleri (K-051): `olgu.<kimlik>`, bölüm, cümle kimliği, özellik, Esmâ notu |
 | `esma_atif` | Temel katman (K-053): `esma.<kimlik>`, olgu, kart ya da kartsız yer (`yer_metin_id`), veçhe, metindeki ifade, kaynak (Risale cümlesi ya da ayet kelimeleri) |
-| `esma_fen` | Risale'nin bir fenni bir isme dayandırdığı yerler (K-053): isim, fen, ifade, cümle kimliği |
+| `esma_fen` | Risale'nin bir fenni bir isme dayandırdığı ya da fennin bir ismi tanıttırdığı yerler (K-053, K-061): isim, fen, ifade, cümle kimliği |
+| `fen_alan` | Fen ile bilim alanı (K-061; ekip okuması): fen adı, alan |
 | `esma_cevsen` | Cevşenü'l-Kebîr (K-054): ismin Cevşen'deki yeri (olgu boş) ve Cevşen'in bir olguyu andığı ifade; isim, olgu, bab, cümle kimliği, Arapça ifade |
+| `esma_hakikat` | Risale kartının hakikatinde ve temsillerinde anılan isimler (K-065): isim, kart, veçhe, yer (hakikat, temsil), temsil, birebir ifade, cümle kimliği |
+| `temsil` | Risale temsilleri (K-065): kart, veçhe, kimlik, ad, tür (beseri, fiziksel), temsilin metni ve çözümü cümle kimlikleriyle |
+| `temsil_esleme` | Metnin kurduğu eşleme: temsildeki unsur → hakikatteki karşılığı (tezde analoji kenarları) |
+| `temsil_olgu` | Temsilin dayandığı ya da çözümünün vardığı olgular |
+| `maksad_atif` | Kartın dayandığı manevi çekirdek (K-067): maksat (`maksad.<kimlik>` düğümü), kart, metnin maksadı andığı birebir ifade, cümle kimliği |
+| `maksad_ust` | Maksad sözlüğünün ikinci katı: düğüm ve bağlı olduğu maksat (K-067; şimdilik boş) |
 | `dugum_ayet` | Kartın andığı ayetler (ayet kartının kapsadığı, Risale ve hadis kartlarının atıfları) |
 | `kenar`, `baglanti_turu` | İncelenmiş bağlantılar ve türleri |
 | `aday`, `yontem_basarisi` | Keşif adayları ve yöntem başına isabet |

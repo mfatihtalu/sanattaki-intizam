@@ -51,8 +51,17 @@ konu: [gök ve gök cisimleri, nizam]
 
 tefsir_notlari:
   - kaynak: Risale-i Nur (e-Risale)
-    not: null
-    metin_id: null
+    not: >-
+      Otuzüçüncü Söz'ün Yirmibirinci Penceresi bu ayetle açılır: kâinatın lambası Güneş, Sâni'in vücûduna ve vahdâniyetine bir penceredir; seyyareler Güneş'e câzibe kanunuyla bağlanıp kemâl-i intizam ve mîzanla döner.
+    metin_id: sozler/33/pencere-21/c002..c003
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Muhakemat: 'tecrî' bir üslûba, 'li-müstekarr' bir hakikate işaret eder; Güneş müstakarrında mihveri üzerinde döner, seyyareleriyle birlikte seyr ü sefer eder; maksad nizam ve intizamı göstermektir.
+    metin_id: muhakemat/makale-01/mesele-08/ayet-02/c001..c002
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Yirmibeşinci Söz: 'li-müstekarr'daki Lâm üç mana ifade eder; avâm onu 'ilâ' manasında anlayıp Güneş'in seyrinin bir gün biteceğini düşünür ve Hàlık-ı Zülcelâl'in Güneş'e bağladığı nimetler için hamd eder.
+    metin_id: sozler/25/sule-01/sua-02/lema-01/c020..c022
 
 # Risale-i Nur bu ayeti câzibe kanunuyla açıklar (Yirmibeşinci Söz, Otuzüçüncü Söz Yirmibirinci
 # Pencere): tefsir notuna ve bağlantı aşamasında (K-040)
@@ -60,17 +69,16 @@ tefsir_notlari:
 
 # Maddi olgular (K-049): olgu sözlüğündeki kimlikler (olgular/olgular.yaml); olgu, hakikat ile yasa arasında köprüdür.
 olgular:
-  - {olgu: gunes, arapca: ['36:38:1'], ozellik: "Güneş yörüngesinde yürüyüp gider; bu, Azîz ve Alîm olanın takdiridir.", rol: dayanak, esma: [{isimler: [aziz, alim], meal: "güçlü ve bilgin olan", arapca: ['36:38:7-8']}]}
-  - {olgu: yorungeler, arapca: ['36:38:3-4'], ozellik: "Güneşin kendi yörüngesinde akması; Azîz ve Alîm olanın takdiri.", rol: dayanak, esma: [{isimler: [aziz, alim], meal: "güçlü ve bilgin olan", arapca: ['36:38:7-8']}]}
+  - {olgu: gunes, arapca: ['36:38:1'], ozellik: "Kâinatın lambası Güneş, Sâni'in vücûduna ve vahdâniyetine parlak bir penceredir.", rol: dayanak, esma: [{isimler: [sani, vahid], ifade: "kâinât Sâni'inin vücûduna ve vahdâniyetine", metin_id: sozler/33/pencere-21/c002}]}
+  - {olgu: yorungeler, arapca: ['36:38:3-4'], ozellik: "Seyyareler Güneş'e câzibe kanunuyla bağlanıp kemâl-i intizam ve mîzanla, bir saniye şaşmadan döner.", rol: dayanak, esma: [{isimler: [allah, vahid, rabb], ifade: "azamet-i kudret-i İlâhiye’yi ve vahdâniyet-i Rabbâniye’yi", metin_id: sozler/33/pencere-21/c003}]}
 
-kaynaklar: [quran_ai, diyanet_meali]
+kaynaklar: [quran_ai, diyanet_meali, erisale]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-08'
+son_guncelleme: '2026-12-10'
 
 dogrulama_notlari:
-  - Risale tefsir notu doldurulacak; Risale ayete değinmiyorsa not bunu söyler (K-044).
   - >-
     "li-müstekarrin lehâ"nın Risale'deki açıklaması (Yirmibeşinci Söz, câzibe kanunu) tefsir
     notuna yazılmalı; Diyanet meali "yörüngesinde" der (K-044).

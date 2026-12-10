@@ -52,23 +52,25 @@ konu: [kasem, gök ve gök cisimleri, ahiret]
 
 tefsir_notlari:
   - kaynak: Risale-i Nur (e-Risale)
-    not: null
-    metin_id: null
+    not: >-
+      Birinci Şuâ: Bürûc Sûresi cifirle bu asrın yangınlarına bakan bir işaret olarak anılır; burçlu gök açıklanmaz.
+    metin_id: sualar/1/sual-02/ayet-05/sabrinin-sadakatinin-bir-kerametidir/c008
 
 # Maddi olgular (K-049): olgu sözlüğündeki kimlikler (olgular/olgular.yaml); olgu, hakikat ile yasa arasında köprüdür.
 olgular:
   - {olgu: gok, arapca: ['85:1:1'], ozellik: "İçinde burçlar bulunan gök.", rol: dayanak, esma_notu: isim bağlamda anılmıyor}
   - {olgu: yildizlar, arapca: ['85:1:2-3'], ozellik: "Gökteki burçlar.", rol: dayanak, esma_notu: isim bağlamda anılmıyor}
 
-kaynaklar: [quran_ai, diyanet_meali]
+kaynaklar: [quran_ai, diyanet_meali, erisale]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-07'
+son_guncelleme: '2026-12-10'
 
 dogrulama_notlari:
-  - Risale tefsir notu doldurulacak; Risale ayete değinmiyorsa not bunu söyler (K-044).
   - Yemin edilenlerin anlamları (anahtar kelimeler) Risale'de anılıyorsa onunla karşılaştırılacak (K-044).
   - >-
     'Burûc'un burçlar, büyük yıldızlar ya da kaleler olarak; 'şâhid ve meşhûd'un yorumları
     Risale'de anılıyorsa ondan kontrol edilecek (K-044).
+  - >-
+    Risale burçlu göğü açıklamıyor; olguların ismi Risale'den okunamadı, kartın kalması danışmanın kararı (K-048, K-064).

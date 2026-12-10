@@ -1,0 +1,74 @@
+id: risale.ibadetin-ticareti
+tur: risale
+
+ad:
+  tr: İbâdetin ticâreti
+  en: The trade of worship
+
+oz:
+  tr: >-
+    İbâdetin görünüşte bir yükü vardır ama kalbi korkulardan ve minnetlerden kurtarır; âhiret gibi dünya saâdeti
+    de ibâdettedir.
+  en: >-
+    Worship carries an outward burden but frees the heart from fears and obligations; happiness in this world, as
+    in the Hereafter, lies in worship.
+
+kategori: iman_hakikati
+
+maksad:
+  - {maksadlar: [adalet-ibadet, hasir], ifade: "Âhiret gibi dünya saâdeti dahi, ibâdette", metin_id: sozler/3/c057}
+
+# Köprü düzeni (K-065): Hakikat ve Esmâ ← temsiller → olgular. Bütün 'metin', 'cozum' ve 'ifade'ler
+# Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi); eşlemeleri metnin kendisi kuruyor.
+# Kart K-067 ölçütüyle açıldı: Söz'ün özlü hakikati ve temsili kart olur; olgu şart değil, köprüdür.
+hakikat:
+  metin: "Elhâsıl: Âhiret gibi dünya saâdeti dahi, ibâdette ve Allah’a asker olmaktadır."
+  metin_id: sozler/3/c057
+  esma: [{isimler: [allah], ifade: "Allah’a asker olmaktadır", metin_id: sozler/3/c057}]
+
+temsiller:
+  - id: iki-asker-iki-yol
+    ad: İki asker ve iki yol
+    tur: beseri
+    metin: >-
+      Onlara der: “Şu sağdaki yol, hiç zararı olmamakla beraber, onda giden yolculardan ondan dokuzu büyük kâr ve
+      rahat görür. Soldaki yol ise, menfaati olmamakla beraber, on yolcusundan dokuzu zarar görür. Hem ikisi, kısa
+      ve uzunlukta birdirler. Yalnız bir fark var ki; intizamsız, hükûmetsiz olan sol yolun yolcusu çantasız,
+      silâhsız gider. Zâhirî bir hìffet, yalancı bir rahatlık görür. İntizam‑ı askerî altındaki sağ yolun yolcusu
+      ise, mugaddî hülâsalardan dolu dört okkalık bir çanta ve her adüvvü alt ve mağlûb edecek iki kıyyelik bir
+      mükemmel mîrî silâhı taşımağa mecburdur.”
+    metin_id: sozler/3/c007..c012
+    cozum: >-
+      Bil ki: O iki yolcu, biri; mutî'-i kanun-u İlâhî, birisi de; âsî ve hevâya tâbi insanlardır. O yol ise,
+      hayat yoludur ki; âlem-i ervâhtan gelip kabirden geçer, âhirete gider. O çanta ve silâh ise, ibâdet ve
+      takvâdır.
+    cozum_id: sozler/3/c027..c030
+    esleme:
+      - {temsilde: "iki yolcu", hakikatte: "mutî'-i kanun-u İlâhî ve âsî, hevâya tâbi insanlar", metin_id: sozler/3/c028}
+      - {temsilde: yol, hakikatte: "âlem-i ervâhtan gelip kabirden geçen, âhirete giden hayat yolu", metin_id: sozler/3/c029}
+      - {temsilde: "çanta ve silâh", hakikatte: "ibâdet ve takvâ", metin_id: sozler/3/c030}
+    esma: [{isimler: [allah], ifade: "kanun-u İlâhî", metin_id: sozler/3/c028}]
+
+olgular:
+  - {olgu: kuyruklu-yildiz, metin_id: sozler/3/c045..c048, ozellik: "Gökte görünen kuyruklu yıldız îmânsız feylesofu arza çarpar korkusuyla titretir; tam îmânlı âbid, yerküre patlasa da Kudret-i Samedâniye'yi hayretle seyreder.", rol: ornek, esma: [{isimler: [samed], ifade: "Kudret-i Samedâniye’yi", metin_id: sozler/3/c044}]}
+
+yer:
+  eser: Sözler
+  bolum: Üçüncü Söz
+  metin_id: sozler/3/c057
+
+yerler: []
+
+kuran_atiflari:
+  - {sure: 2, ayet: '21', metin_id: sozler/3/c002}
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-10'
+dogrulama_notlari:
+  - >-
+    Kart K-067 ölçütüyle açıldı (önceki taramada K-048 ile kartsızdı). Temsilin çözümü manevi unsurlara varıyor
+    (hayat yolu, ibâdet ve takvâ); bilime köprü yalnız kuyruklu yıldız örneğinde. Zararsız yolun on ihtimalde bir
+    ihtimalle bile tercih edilmesi (c054–c056) Faz 2'de akli bir köprü adayı olarak notlara yazıldı.

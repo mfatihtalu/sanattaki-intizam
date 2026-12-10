@@ -17,38 +17,50 @@ oz:
 
 kategori: kainat_kanunu
 
-# Metinden birebir (Risale-i Nur eklentisi, e-Risale); kimliği yer.metin_id'de.
-orijinal_ifade: >-
-  Evet manzûme‑i şemsiye denilen küremizle beraber on iki seyyâre; cirmleri, küçüklük-büyüklük
-  itibariyle pek çok muhtelif ve mevkileri, uzaklık-yakınlık noktasında pek çok mütefâvit ve
-  sür'at-i hareketleri, çok mütenevvi' olduğu hâlde kemâl-i intizam ve hikmet ile ve kemâl-i
-  mîzan ile ve bir sâniye kadar şaşırmayarak hareketleri ve deverânları ve Güneş ile, câzibe
-  kanunu tâbir edilen bir kanun-u İlâhî ile bağlanmaları yani, onlar imâmlarına iktidâları;
-  büyük bir mikyâsta bir azamet-i kudret-i İlâhiye’yi ve vahdâniyet-i Rabbâniye’yi gösterir.
+maksad:
+  - {maksadlar: [tevhid], ifade: "vahdâniyet-i Rabbâniye’yi gösterir", metin_id: sozler/33/pencere-21/c003}
 
-# Veçheler (K-032): cümlenin saydığı yönler, metindeki sırayla; her 'metin' birebir.
-vecheler:
-  - id: buyukluk
-    ad: "küçüklük-büyüklük"
-    metin: "cirmleri, küçüklük-büyüklük itibariyle pek çok muhtelif"
-  - id: uzaklik
-    ad: "uzaklık-yakınlık"
-    metin: "mevkileri, uzaklık-yakınlık noktasında pek çok mütefâvit"
-  - id: surat
-    ad: "sür'at-i hareket"
-    metin: "sür'at-i hareketleri, çok mütenevvi'"
-  - id: intizam
-    ad: "kemâl-i intizam ve hikmet"
-    metin: "kemâl-i intizam ve hikmet ile"
-  - id: mizan
-    ad: "kemâl-i mîzan"
-    metin: "kemâl-i mîzan ile"
-  - id: sasirmama
-    ad: "bir sâniye kadar şaşırmamak"
-    metin: "bir sâniye kadar şaşırmayarak hareketleri ve deverânları"
-  - id: cazibe
-    ad: "câzibe kanunu"
-    metin: "câzibe kanunu tâbir edilen bir kanun-u İlâhî ile bağlanmaları"
+# Köprü düzeni (K-065): Hakikat ve Esmâ ← temsiller → olgular. Bütün 'metin', 'cozum' ve 'ifade'ler
+# Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi); eşlemeleri metnin kendisi kuruyor.
+hakikat:
+  metin: "Evet manzûme‑i şemsiye denilen küremizle beraber on iki seyyâre; cirmleri, küçüklük-büyüklük itibariyle pek çok muhtelif ve mevkileri, uzaklık-yakınlık noktasında pek çok mütefâvit ve sür'at-i hareketleri, çok mütenevvi' olduğu hâlde kemâl-i intizam ve hikmet ile ve kemâl-i mîzan ile ve bir sâniye kadar şaşırmayarak hareketleri ve deverânları ve Güneş ile, câzibe kanunu tâbir edilen bir kanun-u İlâhî ile bağlanmaları yani, onlar imâmlarına iktidâları; büyük bir mikyâsta bir azamet-i kudret-i İlâhiye’yi ve vahdâniyet-i Rabbâniye’yi gösterir."
+  metin_id: sozler/33/pencere-21/c003
+  parcalar:
+    - "cirmleri, küçüklük-büyüklük itibariyle pek çok muhtelif"
+    - "mevkileri, uzaklık-yakınlık noktasında pek çok mütefâvit"
+    - "sür'at-i hareketleri, çok mütenevvi'"
+    - "kemâl-i intizam ve hikmet ile"
+    - "kemâl-i mîzan ile"
+    - "bir sâniye kadar şaşırmayarak hareketleri ve deverânları"
+    - "câzibe kanunu tâbir edilen bir kanun-u İlâhî ile bağlanmaları"
+  esma: [{isimler: [allah, vahid, rabb], ifade: "azamet-i kudret-i İlâhiye’yi ve vahdâniyet-i Rabbâniye’yi", metin_id: sozler/33/pencere-21/c003}]
+
+temsiller:
+  - id: imama-iktida
+    ad: "İmamlarına uyan cemaat"
+    tur: beseri
+    metin: "onlar imâmlarına iktidâları"
+    metin_id: sozler/33/pencere-21/c003
+    esleme:
+      - {temsilde: "imâm", hakikatte: "Güneş", metin_id: sozler/33/pencere-21/c003}
+      - {temsilde: "imâma iktidâ edenler", hakikatte: "seyyâreler", metin_id: sozler/33/pencere-21/c003}
+    olgular: [yorungeler]
+  - id: sapan-taslari
+    ad: "Sapan taşları gibi bağlanan seyyareler"
+    tur: fiziksel
+    metin: "Sâni'‑i Hakîm, işlerine esbâb-ı zâhiriyeyi perde ettiğinden câzibe-i umumiye nâmında bir kanun-u İlâhî’siyle sapan taşları gibi seyyâreleri Güneş’le bağlamış ve o câzibe ile muhtelif, fakat muntazam hareketle o seyyâreleri dâire-i hikmetinde döndürüyor"
+    metin_id: sozler/25/sule-01/sua-02/lema-01/c027
+    cozum: "Çünkü; o câmid cirmleri, o şuûrsuz büyük kütleleri, nihâyet derecede intizam ve mîzan‑ı hikmet içinde muhtelif şekillerde ve muhtelif mesâfelerde ve muhtelif hareketlerde döndürmek, istihdam etmek ne derece bir kudreti ve bir hikmeti isbât ettiğini kıyâs et."
+    cozum_id: sozler/33/pencere-21/c004
+    esleme:
+      - {temsilde: "sapan taşları", hakikatte: "seyyâreler", metin_id: sozler/25/sule-01/sua-02/lema-01/c027}
+    esma: [{isimler: [sani, hakim], ifade: "Sâni'‑i Hakîm", metin_id: sozler/25/sule-01/sua-02/lema-01/c027}]
+    olgular: [yorungeler, sapan-tasi]
+
+olgular:
+  - {olgu: yorungeler, metin_id: sozler/33/pencere-21/c003, ozellik: "Büyüklük, uzaklık ve hızları farklı on iki seyyare Güneş'e câzibe kanunuyla bağlanıp kemâl-i intizam ve mîzanla, bir saniye şaşmadan döner.", rol: dayanak, esma: [{isimler: [allah, vahid, rabb], ifade: "azamet-i kudret-i İlâhiye’yi ve vahdâniyet-i Rabbâniye’yi", metin_id: sozler/33/pencere-21/c003}]}
+  - {olgu: yorungeler, metin_id: sozler/25/sule-01/sua-02/lema-01/c027, ozellik: "Câzibe-i umumiye seyyâreleri Güneş'e bağlar, muhtelif fakat muntazam hareketle döndürür; Sâni'-i Hakîm sebepleri işine perde eder.", rol: dayanak, esma: [{isimler: [sani, hakim], ifade: "Sâni'‑i Hakîm", metin_id: sozler/25/sule-01/sua-02/lema-01/c027}]}
+  - {olgu: sapan-tasi, metin_id: sozler/25/sule-01/sua-02/lema-01/c027, ozellik: "Seyyâreler sapan taşları gibi Güneş'e bağlı döner.", rol: ornek, esma: [{isimler: [sani, hakim], ifade: "Sâni'‑i Hakîm", metin_id: sozler/25/sule-01/sua-02/lema-01/c027}]}
 
 yer:
   eser: Sözler
@@ -57,40 +69,15 @@ yer:
   baski: e-Risale dijital metni (Risale-i Nur eklentisi)
   metin_id: sozler/33/pencere-21/c003
 
-# Temsil: Yirmibeşinci Söz, Yâsîn 38'deki "li-müstekarrin" ifadesini açarken (cümlenin bir parçası).
-temsil:
-  aciklama: >-
-    “Sâni'‑i Hakîm, işlerine esbâb-ı zâhiriyeyi perde ettiğinden câzibe-i umumiye nâmında bir
-    kanun-u İlâhî’siyle sapan taşları gibi seyyâreleri Güneş’le bağlamış ve o câzibe ile
-    muhtelif, fakat muntazam hareketle o seyyâreleri dâire-i hikmetinde döndürüyor”
-  dayanak: kaynak_metin
-  metin_id: sozler/25/sule-01/sua-02/lema-01/c027
-
-hakikat:
-  aciklama: >-
-    “Çünkü; o câmid cirmleri, o şuûrsuz büyük kütleleri, nihâyet derecede intizam ve mîzan‑ı
-    hikmet içinde muhtelif şekillerde ve muhtelif mesâfelerde ve muhtelif hareketlerde döndürmek,
-    istihdam etmek ne derece bir kudreti ve bir hikmeti isbât ettiğini kıyâs et.”
-  dayanak: kaynak_metin
-  metin_id: sozler/33/pencere-21/c004
-
 kavramlar: []
-
-# Maddi olgular (K-049): olgu sözlüğündeki kimlikler (olgular/olgular.yaml); olgu, hakikat ile yasa arasında köprüdür.
-olgular:
-  - {olgu: yorungeler, metin_id: sozler/25/sule-01/sua-02/lema-01/c027, ozellik: "Câzibe-i umumiye seyyâreleri Güneş'e bağlar, muhtelif fakat muntazam hareketle döndürür; Sâni'-i Hakîm sebepleri işine perde eder.", rol: dayanak, esma: [{isimler: [sani, hakim], ifade: "Sâni'‑i Hakîm", metin_id: sozler/25/sule-01/sua-02/lema-01/c027}]}
-  - {olgu: sapan-tasi, metin_id: sozler/25/sule-01/sua-02/lema-01/c027, ozellik: "Seyyâreler sapan taşları gibi Güneş'e bağlı döner.", rol: ornek, esma: [{isimler: [sani, hakim], ifade: "Sâni'‑i Hakîm", metin_id: sozler/25/sule-01/sua-02/lema-01/c027}]}
 
 kaynaklar: [nursi_kulliyat, erisale]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-08'
-
+son_guncelleme: '2026-12-10'
 dogrulama_notlari:
-  - Veçheler, cümlenin saydığı farklılık ve düzen yönleridir (ekip okuması; metin numaralamıyor).
   - >-
-    Yirmibeşinci Söz aynı yerde câzibenin doğmasına Güneş'in kendi merkezindeki hareketini
-    "zâhirî bir sebeb" olarak gösterir (lema-01/c027, c029). Bugünkü fizikte kütle çekimi
-    kütleden doğar. Bilim bağlantıları yalnız metnin câzibeyi kanun-u İlâhî diye anmasına dayanır;
-    mekanizma iddiası bağlantıya taşınmaz.
+    Yirmibeşinci Söz aynı yerde câzibenin doğmasına Güneş'in kendi merkezindeki hareketini "zâhirî bir sebeb" olarak gösterir (lema-01/c027, c029). Bugünkü fizikte kütle çekimi kütleden doğar. Bilim bağlantıları yalnız metnin câzibeyi kanun-u İlâhî diye anmasına dayanır; mekanizma iddiası bağlantıya taşınmaz.
+  - >-
+    Sayılan farklılık ve düzen yönleri metinde numaralı değil (ekip okuması). İmam temsilini cümle kuruyor ("onlar imâmlarına iktidâları").
