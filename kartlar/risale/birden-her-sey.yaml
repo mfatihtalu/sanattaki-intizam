@@ -14,21 +14,37 @@ oz:
 
 kategori: iman_hakikati
 
-# Metinden birebir (Risale-i Nur eklentisi, e-Risale; cite ile denetlendi); kimliği yer.metin_id'de.
-orijinal_ifade: >-
-  Evet, bir şeyi herşey ve herşeyi bir şey yapmak; herşeyin Hàlık’ına hàs ve Kàdir-i Külli Şey’e mahsûs
-  bir nişandır, bir âyettir.
+# Köprü düzeni (K-065): Hakikat ve Esmâ ← temsiller → olgular. Bütün 'metin', 'cozum' ve 'ifade'ler
+# Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi); eşlemeleri metnin kendisi kuruyor.
+hakikat:
+  metin: >-
+    Evet, bir şeyi herşey ve herşeyi bir şey yapmak; herşeyin Hàlık’ına hàs ve Kàdir-i Külli Şey’e mahsûs
+    bir nişandır, bir âyettir.
+  metin_id: sozler/8/c163
+  esma: [{isimler: [halik, kadir], ifade: "herşeyin Hàlık’ına hàs ve Kàdir-i Külli Şey’e mahsûs", metin_id: sozler/8/c163}]
 
-# Veçheler (K-032, K-045): her 'metin' kendi cümlesinden birebir. Bölüş ekip okumasıdır.
-vecheler:
-  - id: birden-her-sey
-    ad: bir tek şeyden herşeyi yapmak
-    metin: "“Bir tek şeyden herşeyi yapmak” yani; bir topraktan bütün nebâtât ve meyveleri yapmak; hem bir sudan bütün hayvanatı halketmek; hem basit bir yemekten bütün cihâzât-ı hayvaniyeyi icâd etmek"
-    metin_id: sozler/8/c162
-  - id: herseyden-bir-sey
-    ad: herşeyi bir tek şey yapmak
-    metin: "“Herşeyi bir tek şey yapmak” yani; zîhayatın yediği gayet muhtelifü'l-cins taamlardan o zîhayata bir lahm-ı mahsûs yapmak, bir cild-i basit dokumak"
-    metin_id: sozler/8/c162
+temsiller:
+  - id: binlerce-meyveli-incir
+    ad: Binlerce ağacın meyvesini taşıyan incir ağacı
+    tur: beseri
+    metin: Sonra ağacın başına baktı, gördü ki incir ağacıdır. Fakat başında binlerle ağacın meyveleri vardır.
+    metin_id: sozler/8/c085..c088
+    cozum: >-
+      Ve o ağacın birliğiyle beraber, muhtelif başka başka meyveler vermesi ise; kudret‑i Samedâniye’nin
+      sikkesine ve Rubûbiyet-i İlâhiye’nin hâtemine ve saltanat-ı Ulûhiyet’in tuğrâsına işârettir.
+    cozum_id: sozler/8/c160..c162
+    esleme:
+      - {temsilde: "ağaçtaki yemişler", hakikatte: "dünyevî ni'metler", metin_id: sozler/8/c160}
+      - {temsilde: "ağacın birliğiyle muhtelif meyveler vermesi", hakikatte: "kudret‑i Samedâniye’nin sikkesi, Rubûbiyet-i İlâhiye’nin hâtemi, saltanat-ı Ulûhiyet’in tuğrâsı", metin_id: sozler/8/c161}
+    esma:
+      - {isimler: [samed], ifade: "kudret‑i Samedâniye’nin", metin_id: sozler/8/c161}
+      - {isimler: [rabb, allah], ifade: "Rubûbiyet-i İlâhiye’nin", metin_id: sozler/8/c161}
+    olgular: [topraktan-bitkiler, sudan-canlilar, besinin-bedene-donusmesi]
+
+olgular:
+  - {olgu: topraktan-bitkiler, metin_id: sozler/8/c162, ozellik: "Bir topraktan bütün bitkiler ve meyveler yapılır; bir şeyden her şeyi yapmak Ehad-i Samed'in sikkesidir.", rol: dayanak, esma: [{isimler: [ehad, samed], ifade: "Zât-ı Ehad-i Samed", metin_id: sozler/8/c162}, {isimler: [halik, kadir], ifade: "herşeyin Hàlık’ına hàs ve Kàdir-i Külli Şey’e mahsûs", metin_id: sozler/8/c163}]}
+  - {olgu: sudan-canlilar, metin_id: sozler/8/c162, ozellik: "Bir sudan bütün hayvanlar yaratılır; bir şeyden her şeyi yapmak Ehad-i Samed'in sikkesidir.", rol: dayanak, esma: [{isimler: [ehad, samed], ifade: "Zât-ı Ehad-i Samed", metin_id: sozler/8/c162}, {isimler: [halik, kadir], ifade: "herşeyin Hàlık’ına hàs ve Kàdir-i Külli Şey’e mahsûs", metin_id: sozler/8/c163}]}
+  - {olgu: besinin-bedene-donusmesi, metin_id: sozler/8/c162, ozellik: "Basit bir yemekten bütün beden cihazları, pek farklı yemeklerden canlıya has tek bir et ve deri yapılır; bir şeyden her şey, her şeyden bir şey.", rol: dayanak, esma: [{isimler: [ehad, samed], ifade: "Zât-ı Ehad-i Samed", metin_id: sozler/8/c162}, {isimler: [halik, kadir], ifade: "herşeyin Hàlık’ına hàs ve Kàdir-i Külli Şey’e mahsûs", metin_id: sozler/8/c163}]}
 
 yer:
   eser: Sözler
@@ -38,36 +54,17 @@ yer:
 yerler:
   - {bolum: "Onuncu Söz › Mukaddime › Birinci İşâret", metin_id: sozler/10/mukaddime/isaret-01/c050}
 
-# Metnin bu hakikati anlatırken andığı ayetler (Söz'ün başındaki ayetler; maddi dayanakları yok, K-048)
 kuran_atiflari:
   - {sure: 2, ayet: '255', metin_id: sozler/8/c002}
   - {sure: 3, ayet: '19', metin_id: sozler/8/c002}
-
-temsil:
-  aciklama: >-
-    “Sonra ağacın başına baktı, gördü ki incir ağacıdır. Fakat başında binlerle ağacın meyveleri vardır.”
-  dayanak: kaynak_metin
-  metin_id: sozler/8/c085..c086
-
-# Maddi olgular (K-049): olgu sözlüğündeki kimlikler (olgular/olgular.yaml); olgu, hakikat ile yasa arasında köprüdür.
-olgular:
-  - {olgu: topraktan-bitkiler, metin_id: sozler/8/c162, ozellik: "Bir topraktan bütün bitkiler ve meyveler yapılır; bir şeyden her şeyi yapmak Ehad-i Samed'in sikkesidir.", rol: dayanak, esma: [{isimler: [ehad, samed], ifade: "Zât-ı Ehad-i Samed", metin_id: sozler/8/c162}, {isimler: [halik, kadir], ifade: "herşeyin Hàlık’ına hàs ve Kàdir-i Külli Şey’e mahsûs", metin_id: sozler/8/c163}]}
-  - {olgu: sudan-canlilar, metin_id: sozler/8/c162, ozellik: "Bir sudan bütün hayvanlar yaratılır; bir şeyden her şeyi yapmak Ehad-i Samed'in sikkesidir.", rol: dayanak, esma: [{isimler: [ehad, samed], ifade: "Zât-ı Ehad-i Samed", metin_id: sozler/8/c162}, {isimler: [halik, kadir], ifade: "herşeyin Hàlık’ına hàs ve Kàdir-i Külli Şey’e mahsûs", metin_id: sozler/8/c163}]}
-  - {olgu: besinin-bedene-donusmesi, metin_id: sozler/8/c162, ozellik: "Basit bir yemekten bütün beden cihazları, pek farklı yemeklerden canlıya has tek bir et ve deri yapılır; bir şeyden her şey, her şeyden bir şey.", rol: dayanak, esma: [{isimler: [ehad, samed], ifade: "Zât-ı Ehad-i Samed", metin_id: sozler/8/c162}, {isimler: [halik, kadir], ifade: "herşeyin Hàlık’ına hàs ve Kàdir-i Külli Şey’e mahsûs", metin_id: sozler/8/c163}]}
-
-hakikat:
-  aciklama: >-
-    “Ve o ağacın birliğiyle beraber, muhtelif başka başka meyveler vermesi ise; kudret‑i Samedâniye’nin
-    sikkesine ve Rubûbiyet-i İlâhiye’nin hâtemine ve saltanat-ı Ulûhiyet’in tuğrâsına işârettir.”
-  dayanak: kaynak_metin
-  metin_id: sozler/8/c161
 
 kaynaklar: [nursi_kulliyat, erisale]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-09'
+son_guncelleme: '2026-12-10'
 dogrulama_notlari:
   - >-
-    Veçhelere bölüş ve olgu adları ekip okumasıdır (K-045); gözden geçirilecek. Hakikat Risale'de başka
-    yerlerde de geçiyor; tarama oralara gelince yerler bu karta eklenecek.
+    İncir ağacı, Sekizinci Söz'ün iki kardeş temsilinin (kuyu, ağaç, arslan, ejderha) bir unsurudur; kart yalnız
+    onun hakikatini taşır, öteki unsurların maddi dayanağı yok (K-048). Hakikat Risale'de başka yerlerde de
+    geçiyor; tarama oralara gelince yerler bu karta eklenecek.

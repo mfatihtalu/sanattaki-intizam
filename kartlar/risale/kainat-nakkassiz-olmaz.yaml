@@ -15,28 +15,71 @@ oz:
 
 kategori: iman_hakikati
 
-# Metinden birebir (Risale-i Nur eklentisi, e-Risale; cite ile denetlendi); kimliği yer.metin_id'de.
-orijinal_ifade: >-
-  Öyle de, şu kâinât nakkàşsız olmak, son derece muhâl‑ender muhâldir.
+# Köprü düzeni (K-065): Hakikat ve Esmâ ← temsiller → olgular. Bütün 'metin', 'cozum' ve 'ifade'ler
+# Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi); eşlemeleri metnin kendisi kuruyor.
+hakikat:
+  metin: Demek; Vâhid‑i Ehad’i kabûl etmemek ile, mevcûdât adedince ilâhları kabûl etmek lâzım gelir.
+  metin_id: sozler/10/mukaddime/isaret-01/c052
+  esma: [{isimler: [vahid, ehad], ifade: "Vâhid‑i Ehad’i", metin_id: sozler/10/mukaddime/isaret-01/c052}]
 
-# Veçheler (K-032, K-045): Birinci İşâret'in dört temsili; her 'metin' kendi cümlesinden birebir. Bölüş ekip okumasıdır.
-vecheler:
-  - id: kitab
-    ad: kitab
-    metin: "O noktada koca bir ağacın programı, fihristesi var."
-    metin_id: sozler/10/mukaddime/isaret-01/c018
+temsiller:
+  - id: kitap
+    ad: Her harfinde bir kaside yazılı kitap
+    tur: beseri
+    metin: >-
+      Nasıl ki bir kitab, bâhusus öyle bir kitab ki; her kelimesi içinde küçük kalemle bir kitab yazılmış. Her
+      harfi içinde ince kalem ile muntazam bir kaside yazılmış. Kâtibsiz olmak, son derece muhâldir.
+    metin_id: sozler/10/mukaddime/isaret-01/c008..c010
+    cozum: Öyle de, şu kâinât nakkàşsız olmak, son derece muhâl‑ender muhâldir.
+    cozum_id: sozler/10/mukaddime/isaret-01/c011..c018
+    esleme:
+      - {temsilde: kitab, hakikatte: kâinât, metin_id: sozler/10/mukaddime/isaret-01/c012}
+      - {temsilde: sahife, hakikatte: yeryüzü, metin_id: sozler/10/mukaddime/isaret-01/c015}
+      - {temsilde: kelime, hakikatte: ağaç, metin_id: sozler/10/mukaddime/isaret-01/c016}
+      - {temsilde: harf, hakikatte: meyve, metin_id: sozler/10/mukaddime/isaret-01/c017}
+      - {temsilde: nokta, hakikatte: çekirdek, metin_id: sozler/10/mukaddime/isaret-01/c017}
+    esma: [{isimler: [celil], ifade: "Zât-ı Zülcelâl’in", metin_id: sozler/10/mukaddime/isaret-01/c019}]
+    olgular: [tohumun-agaci-tasimasi]
   - id: saray
-    ad: saray
-    metin: "nihâyet ihtilât içinde ve karışmış oldukları hâlde, nihâyet derecede imtiyaz ve farkla birbirlerinden ayrılıyor"
-    metin_id: sozler/10/mukaddime/isaret-01/c034
-  - id: gunes
-    ad: güneş
-    metin: "bir tek güneşi inkâr ve kabûl etmemekle, katarât sayısınca, kabarcıklar mikdarınca, parçalar adedince, hakîki ve bil'asâle güneşçikleri kabûl etmek lâzım geliyor"
-    metin_id: sozler/10/mukaddime/isaret-01/c038
-  - id: zerre
-    ad: zerre
-    metin: "Havanın herbir zerresi; herbir çiçek ile herbir meyveye, herbir yaprağa girer ve işleyebilir."
-    metin_id: sozler/10/mukaddime/isaret-01/c041
+    ad: Hârika san'atlı hâne ve saray
+    tur: beseri
+    metin: >-
+      Hem nasıl ki, bir hâne ustasız olmaz. Bâhusus öyle bir hâne ki; hàrika san'atlarla, acîb nakışlarla,
+      garîb zînetlerle tezyîn edilmiş.
+    metin_id: sozler/10/mukaddime/isaret-01/c022..c027
+    cozum: Öyle de, şu kâinât nihâyetsiz hakîm, alîm, kadîr bir Sâni' ister.
+    cozum_id: sozler/10/mukaddime/isaret-01/c028..c029
+    esleme:
+      - {temsilde: saray, hakikatte: "muhteşem kâinât", metin_id: sozler/10/mukaddime/isaret-01/c029}
+      - {temsilde: lambalar, hakikatte: "Ay, Güneş", metin_id: sozler/10/mukaddime/isaret-01/c029}
+      - {temsilde: mumlar, hakikatte: yıldızlar, metin_id: sozler/10/mukaddime/isaret-01/c029}
+      - {temsilde: "ip, şerit", hakikatte: zaman, metin_id: sozler/10/mukaddime/isaret-01/c029}
+    esma: [{isimler: [hakim, alim, kadir, sani], ifade: "nihâyetsiz hakîm, alîm, kadîr bir Sâni'", metin_id: sozler/10/mukaddime/isaret-01/c028}]
+    olgular: [baharda-canlanma]
+  - id: gunesin-cilveleri
+    ad: Her parlak şeyde güneşin cilvesi
+    tur: fiziksel
+    metin: >-
+      Hem nasıl ki; bulutsuz, gündüz ortasında, güneşin deniz yüzünde bütün kabarcıklar üstünde ve karada
+      bütün parlak şeylerde ve kar’ın bütün parçalarında cilvesi göründüğü ve aksi müşâhede edildiği hâlde,
+      güneşi inkâr etmek, ne derece acîb bir dîvânelik hezeyanıdır.
+    metin_id: sozler/10/mukaddime/isaret-01/c037..c038
+    cozum: >-
+      aynen öyle de: Şu sıravâri içinde her zaman hikmetle değişen ve düzgünlük içinde her vakit tazelenen
+      şu muntazam kâinâtı görüp, Hàlık‑ı Zülcelâl’i evsâf-ı kemâliyle tasdik etmemek, ondan daha berbat bir
+      dalâlet dîvâneliğidir
+    cozum_id: sozler/10/mukaddime/isaret-01/c039..c040
+    esleme:
+      - {temsilde: "bir tek güneşi inkâr edip katarât sayısınca güneşçikler kabûl etmek", hakikatte: "Hàlık‑ı Zülcelâl’i tasdik etmeyip herbir zerrede bir Ulûhiyet-i Mutlaka kabûl etmek", metin_id: sozler/10/mukaddime/isaret-01/c038..c040}
+    esma: [{isimler: [halik, celil], ifade: "Hàlık‑ı Zülcelâl’i", metin_id: sozler/10/mukaddime/isaret-01/c039}]
+    olgular: [gunesin-aksi]
+
+olgular:
+  - {olgu: tohumun-agaci-tasimasi, metin_id: sozler/10/mukaddime/isaret-01/c018, ozellik: "Çekirdek bir noktadır; o noktada koca bir ağacın programı ve fihristesi yazılıdır.", rol: dayanak, esma: [{isimler: [celil], ifade: "Zât-ı Zülcelâl’in", metin_id: sozler/10/mukaddime/isaret-01/c019}]}
+  - {olgu: baharda-canlanma, metin_id: sozler/10/mukaddime/isaret-01/c032, ozellik: "Her baharda yeryüzü üç yüz bin çeşit eserle süslenir; karışık hâlde iken her biri farkla ayrılır.", rol: dayanak, esma: [{isimler: [hakim, alim, kadir, sani], ifade: "nihâyetsiz hakîm, alîm, kadîr bir Sâni'", metin_id: sozler/10/mukaddime/isaret-01/c028}]}
+  - {olgu: gunesin-aksi, metin_id: sozler/10/mukaddime/isaret-01/c037, ozellik: "Güneşin aksi denizdeki her kabarcıkta ve karın her parçasında görünür; güneşi inkâr eden her kabarcıkta bir güneş kabul etmek zorunda kalır.", rol: ornek, esma: [{isimler: [halik, celil], ifade: "Hàlık‑ı Zülcelâl’i", metin_id: sozler/10/mukaddime/isaret-01/c039}]}
+  - {olgu: havanin-zerreleri, metin_id: sozler/10/mukaddime/isaret-01/c041, ozellik: "Havanın her zerresi her çiçeğe, meyveye ve yaprağa girip işler; memur olmazsa hepsinin yapısını bilmesi gerekir.", rol: dayanak, esma: [{isimler: [halik, celil], ifade: "Hàlık‑ı Zülcelâl’i", metin_id: sozler/10/mukaddime/isaret-01/c039}]}
+  - {olgu: topraktan-bitkiler, metin_id: sozler/10/mukaddime/isaret-01/c045, ozellik: "Toprağın her zerresi bütün tohum ve çekirdeklere menşe olabilir; memur olmazsa bütün bitkilerin cihazlarını taşıması gerekir.", rol: dayanak, esma: [{isimler: [vahid, ehad], ifade: "Vâhid‑i Ehad’i", metin_id: sozler/10/mukaddime/isaret-01/c052}]}
 
 yer:
   eser: Sözler
@@ -45,38 +88,16 @@ yer:
 
 yerler: []
 
-# Metnin bu hakikati anlatırken andığı ayetler (İsrâ 44: geçerken anılır, K-048)
 kuran_atiflari:
   - {sure: 17, ayet: '44', metin_id: sozler/10/mukaddime/isaret-01/c051}
-
-temsil:
-  aciklama: >-
-    “Nasıl ki bir kitab, bâhusus öyle bir kitab ki; her kelimesi içinde küçük kalemle bir kitab yazılmış. Her harfi
-    içinde ince kalem ile muntazam bir kaside yazılmış. Kâtibsiz olmak, son derece muhâldir.”
-  dayanak: kaynak_metin
-  metin_id: sozler/10/mukaddime/isaret-01/c008..c010
-
-# Maddi olgular (K-049): olgu sözlüğündeki kimlikler (olgular/olgular.yaml); olgu, hakikat ile yasa arasında köprüdür.
-olgular:
-  - {olgu: tohumun-agaci-tasimasi, metin_id: sozler/10/mukaddime/isaret-01/c018, ozellik: "Çekirdek bir noktadır; o noktada koca bir ağacın programı ve fihristesi yazılıdır.", rol: dayanak, esma: [{isimler: [celil], ifade: "Zât-ı Zülcelâl’in", metin_id: sozler/10/mukaddime/isaret-01/c019}]}
-  - {olgu: baharda-canlanma, metin_id: sozler/10/mukaddime/isaret-01/c032, ozellik: "Her baharda yeryüzü üç yüz bin çeşit eserle süslenir; karışık hâlde iken her biri farkla ayrılır.", rol: dayanak, esma: [{isimler: [hakim, alim, kadir, sani], ifade: "nihâyetsiz hakîm, alîm, kadîr bir Sâni'", metin_id: sozler/10/mukaddime/isaret-01/c028}]}
-  - {olgu: gunesin-aksi, metin_id: sozler/10/mukaddime/isaret-01/c037, ozellik: "Güneşin aksi denizdeki her kabarcıkta ve karın her parçasında görünür; güneşi inkâr eden her kabarcıkta bir güneş kabul etmek zorunda kalır.", rol: dayanak, esma: [{isimler: [halik, celil], ifade: "Hàlık‑ı Zülcelâl’i", metin_id: sozler/10/mukaddime/isaret-01/c039}]}
-  - {olgu: havanin-zerreleri, metin_id: sozler/10/mukaddime/isaret-01/c041, ozellik: "Havanın her zerresi her çiçeğe, meyveye ve yaprağa girip işler; memur olmazsa hepsinin yapısını bilmesi gerekir.", rol: dayanak, esma: [{isimler: [halik, celil], ifade: "Hàlık‑ı Zülcelâl’i", metin_id: sozler/10/mukaddime/isaret-01/c039}]}
-  - {olgu: topraktan-bitkiler, metin_id: sozler/10/mukaddime/isaret-01/c045, ozellik: "Toprağın her zerresi bütün tohum ve çekirdeklere menşe olabilir; memur olmazsa bütün bitkilerin cihazlarını taşıması gerekir.", rol: dayanak, esma: [{isimler: [vahid, ehad], ifade: "Vâhid‑i Ehad’i", metin_id: sozler/10/mukaddime/isaret-01/c052}]}
-
-hakikat:
-  aciklama: >-
-    “Demek; Vâhid‑i Ehad’i kabûl etmemek ile, mevcûdât adedince ilâhları kabûl etmek lâzım gelir.”
-  dayanak: kaynak_metin
-  metin_id: sozler/10/mukaddime/isaret-01/c052
 
 kaynaklar: [nursi_kulliyat, erisale]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-09'
+son_guncelleme: '2026-12-10'
 dogrulama_notlari:
   - >-
-    Veçhelere bölüş ekip okumasıdır (K-045). Güneş, hava ve toprak olgularının ismi cümlede ve paragrafta anılmadığı
-    için Birinci İşâret'ten okundu (c039, c052); danışman gözden geçirecek. Hakikat Yirmiikinci Söz'de geniş anlatılıyor
-    (c001'in gönderdiği yerler); tarama oraya gelince yerler eklenecek.
+    Eşlemeleri metin kuruyor (c012–c017, c029, c038–c040). Hava ve toprak olgularının ismi cümlede ve paragrafta
+    anılmadığı için Birinci İşâret'ten okundu (c039, c052). Hakikat Yirmiikinci Söz'de geniş anlatılıyor; tarama
+    oraya gelince yerler eklenecek.

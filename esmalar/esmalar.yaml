@@ -266,19 +266,19 @@ esmalar:
     ad: {tr: "Mâlik", en: "al-Mālik (the Owner)"}
     cevsen: {bab: 10, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c023, ifade: "يَا مَالِكَ كُلِّ مَمْلُوكٍ"}
     not: "Birinci Söz: çöldeki yolcu temsilinde kabile reisinin karşılığı, şu sahrânın Mâlik-i Ebedî'si."
-    durum: taslak
+    durum: onayli   # danışman onayı, 2026-12-10 (K-065)
 
   - id: haakim
     ad: {tr: "Hâkim", en: "al-Ḥākim (the Ruler)"}
     cevsen: {bab: 29, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c066, ifade: "يَا حَاكِمُ"}
     not: "Kimlik 'haakim': 'hakim' Hakîm'indir. Birinci Söz: şu sahrânın Hâkim-i Ezelî'si."
-    durum: taslak
+    durum: onayli   # danışman onayı, 2026-12-10 (K-065)
 
   - id: gani
     ad: {tr: "Ganî", en: "al-Ghanī (the Self-Sufficient)"}
     cevsen: {bab: 21, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c048, ifade: "يَا غَنِىُّ"}
     not: "Türevle anılır: Müstağnî-i Ale'l-Itlâk, Ganiyy-i Ale'l-Itlâk (Birinci Söz, Altıncı Sır)."
-    durum: taslak
+    durum: onayli   # danışman onayı, 2026-12-10 (K-065)
 
 # --- Fenler (K-061) -------------------------------------------------------------------------------
 fenler:

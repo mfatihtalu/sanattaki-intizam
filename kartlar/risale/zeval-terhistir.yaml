@@ -14,48 +14,57 @@ oz:
 
 kategori: kainat_kanunu
 
-# Metinden birebir (Risale-i Nur eklentisi, e-Risale; cite ile denetlendi); kimliği yer.metin_id'de.
-orijinal_ifade: >-
-  Yedinci Esâs: Hem anlarsın ki; güz mevsiminde; yaz‑bahar âleminin güzel mahlûkatının tahribâtı i'dâm değil; belki,
-  vazifelerinin tamamıyla terhisâtıdır.
+# Köprü düzeni (K-065): Hakikat ve Esmâ ← temsiller → olgular. Bütün 'metin', 'cozum' ve 'ifade'ler
+# Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi); eşlemeleri metnin kendisi kuruyor.
+hakikat:
+  metin: >-
+    güz mevsiminde; yaz‑bahar âleminin güzel mahlûkatının tahribâtı i'dâm değil; belki, vazifelerinin
+    tamamıyla terhisâtıdır.
+  metin_id: sozler/10/on-iki-hakikat/hakikat-06/esas-07/c001..c002
+  esma: [{isimler: [rabb], ifade: "muazzam bir Rubûbiyet", metin_id: sozler/10/on-iki-hakikat/hakikat-06/c002}]
+
+temsiller:
+  - id: meyvedar-agac
+    ad: Meyvesi, çiçeği ve yaprağı vazifesini bitirip giden ağaç
+    tur: fiziksel
+    metin: >-
+      rahmetin erzâk hazinelerinden olan bir şecerenin uçlarında ve dallarının başlarındaki meyveler,
+      çiçekler, yapraklar ihtiyar olup, vazifelerinin hitâma ermesiyle gitmelidirler; tâ arkalarından akıp
+      gelenlere kapı kapanmasın.
+    metin_id: sozler/10/on-iki-hakikat/hakikat-06/esas-07/c001/h1/c001..c003
+    cozum: >-
+      İşte bahar dahi, mahşer‑nümâ bir meyvedâr ağaçtır. Her asırdaki insan âlemi, ibret-nümâ bir şeceredir.
+      Arz dahi, mahşer-i acâib bir şecere-i kudrettir. Hattâ dünya dahi, meyveleri âhiret pazarına gönderilen
+      bir şecere-i hayret-nümâdır.
+    cozum_id: sozler/10/on-iki-hakikat/hakikat-06/esas-07/c001/h1/c004..c007
+    esleme:
+      - {temsilde: "meyvedâr ağaç", hakikatte: bahar, metin_id: sozler/10/on-iki-hakikat/hakikat-06/esas-07/c001/h1/c004}
+      - {temsilde: şecere, hakikatte: "her asırdaki insan âlemi", metin_id: sozler/10/on-iki-hakikat/hakikat-06/esas-07/c001/h1/c005}
+      - {temsilde: "şecere-i kudret", hakikatte: Arz, metin_id: sozler/10/on-iki-hakikat/hakikat-06/esas-07/c001/h1/c006}
+      - {temsilde: "meyveleri âhiret pazarına gönderilen şecere", hakikatte: dünya, metin_id: sozler/10/on-iki-hakikat/hakikat-06/esas-07/c001/h1/c007}
+    olgular: [degisip-gecme]
+
+olgular:
+  - {olgu: mevsimler, metin_id: sozler/10/on-iki-hakikat/hakikat-06/esas-07/c001, ozellik: "Güzde yaz ve bahar mahlûkatının gidişi i'dam değil terhistir; yeni baharda gelecek mahlûkata yer boşaltılır.", rol: dayanak, esma: [{isimler: [rabb], ifade: "muazzam bir Rubûbiyet", metin_id: sozler/10/on-iki-hakikat/hakikat-06/c002}]}
+  - {olgu: degisip-gecme, metin_id: sozler/10/on-iki-hakikat/hakikat-06/esas-07/c001/h1/c001, ozellik: "Ağacın uçlarındaki meyve, çiçek ve yapraklar vazifesi bitince gider ki arkalarından gelenlere kapı kapanmasın.", rol: ornek, esma: [{isimler: [rabb], ifade: "muazzam bir Rubûbiyet", metin_id: sozler/10/on-iki-hakikat/hakikat-06/c002}]}
 
 yer:
   eser: Sözler
   bolum: Onuncu Söz › On iki Hakikat › Altıncı Hakikat › Yedinci Esâs
   metin_id: sozler/10/on-iki-hakikat/hakikat-06/esas-07/c001
 
-# Aynı hakikat: zevâl tazelenmedir (Yedinci Söz; olgu sözlüğünde görüntünün yenilenmesi yeri).
 yerler:
   - {bolum: "Yedinci Söz", metin_id: sozler/7/c073}
 
 kuran_atiflari: []
 
-temsil:
-  aciklama: >-
-    “Evet, rahmetin erzâk hazinelerinden olan bir şecerenin uçlarında ve dallarının başlarındaki meyveler, çiçekler,
-    yapraklar ihtiyar olup, vazifelerinin hitâma ermesiyle gitmelidirler; tâ arkalarından akıp gelenlere kapı
-    kapanmasın.”
-  dayanak: kaynak_metin
-  metin_id: sozler/10/on-iki-hakikat/hakikat-06/esas-07/c001/h1/c001
-
-# Maddi olgular (K-049): olgu sözlüğündeki kimlikler (olgular/olgular.yaml); olgu, hakikat ile yasa arasında köprüdür.
-olgular:
-  - {olgu: mevsimler, metin_id: sozler/10/on-iki-hakikat/hakikat-06/esas-07/c001, ozellik: "Güzde yaz ve bahar mahlûkatının gidişi i'dam değil terhistir; yeni baharda gelecek mahlûkata yer boşaltılır.", rol: dayanak, esma: [{isimler: [rabb], ifade: "muazzam bir Rubûbiyet", metin_id: sozler/10/on-iki-hakikat/hakikat-06/c002}]}
-  - {olgu: degisip-gecme, metin_id: sozler/10/on-iki-hakikat/hakikat-06/esas-07/c001/h1/c001, ozellik: "Ağacın uçlarındaki meyve, çiçek ve yapraklar vazifesi bitince gider ki arkalarından gelenlere kapı kapanmasın.", rol: dayanak, esma: [{isimler: [rabb], ifade: "muazzam bir Rubûbiyet", metin_id: sozler/10/on-iki-hakikat/hakikat-06/c002}]}
-
-hakikat:
-  aciklama: >-
-    “Hem, yeni baharda gelecek mahlûkata yer boşaltmak için tefrîğattır ve yeni vazifedârlar gelip konacak ve vazifedâr
-    mevcûdâtın gelmesine yer hazırlamaktır ve ihzarâttır.”
-  dayanak: kaynak_metin
-  metin_id: sozler/10/on-iki-hakikat/hakikat-06/esas-07/c002
-
 kaynaklar: [nursi_kulliyat, erisale]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-09'
+son_guncelleme: '2026-12-10'
 dogrulama_notlari:
   - >-
     Yedinci Esâs'taki "îkazât‑ı Sübhâniye" (c003) isim olarak alınmadı (danışman kararı, K-064); isim, mevsimlerin
-    değişmesini Rubûbiyet'e bağlayan Altıncı Hakikat girişinden (c002) okundu. Yedinci Söz yeri (c073) "zevâl tazelenmedir" hakikatidir; birleştirme ekip okumasıdır.
+    değişmesini Rubûbiyet'e bağlayan Altıncı Hakikat girişinden (c002) okundu. Yedinci Söz yeri (c073) "zevâl
+    tazelenmedir" hakikatidir; birleştirme ekip okumasıdır. Eşlemeleri hâşiye kuruyor (h1/c004–c007).

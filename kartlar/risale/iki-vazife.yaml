@@ -15,33 +15,52 @@ oz:
 
 kategori: iman_hakikati
 
-# Metinden birebir (Risale-i Nur eklentisi, e-Risale; cite ile denetlendi); kimliği yer.metin_id'de.
-orijinal_ifade: >-
-  Ve o iki vazife ise; birisi: Hayatı verip beslemektir. Diğeri: Hayatı verene ve besleyene perestiş edip
-  yalvarmaktır. O’na tevekkül edip emniyet etmektir.
+# Köprü düzeni (K-065): Hakikat ve Esmâ ← temsiller → olgular. Bütün 'metin', 'cozum' ve 'ifade'ler
+# Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi); eşlemeleri metnin kendisi kuruyor.
+hakikat:
+  metin: >-
+    Ve o iki vazife ise; birisi: Hayatı verip beslemektir. Diğeri: Hayatı verene ve besleyene perestiş edip
+    yalvarmaktır. O’na tevekkül edip emniyet etmektir.
+  metin_id: sozler/5/c040..c042
+  esma: [{isimler: [rezzak], ifade: "Rezzâk-ı Hakîki", metin_id: sozler/5/c037}]
 
-# Veçheler (K-032, K-045): her 'metin' kendi cümlesinden birebir. Bölüş ekip okumasıdır.
+temsiller:
+  - id: iki-asker
+    ad: Seferberlikte iki asker ve iki vazife
+    tur: beseri
+    metin: >-
+      Evet, iki vazife peşimizde görünüyor. Biri; pâdişahın vazifesidir. Bazen biz onun angaryasını çekeriz
+      ki, bizi beslemektir. Diğeri; bizim vazifemizdir. Pâdişah bize teshîlât ile yardım eder ki, ta'lim ve
+      harptir.
+    metin_id: sozler/5/c026..c030
+    cozum: >-
+      O dalgalı meydân‑ı harb, bu dağdağalı dünya hayatıdır. O taburlara taksim edilen ordu ise,
+      cem'iyet-i beşeriyedir.
+    cozum_id: sozler/5/c032..c039
+    esleme:
+      - {temsilde: "meydân‑ı harb", hakikatte: "dünya hayatı", metin_id: sozler/5/c033}
+      - {temsilde: ordu, hakikatte: "cem'iyet-i beşeriye", metin_id: sozler/5/c034}
+      - {temsilde: "vazife-perver nefer", hakikatte: "müttakì Müslüman", metin_id: sozler/5/c036}
+      - {temsilde: "nefis-perver nefer", hakikatte: "fâsık-ı hâsir", metin_id: sozler/5/c037}
+      - {temsilde: "ta'lim", hakikatte: "başta namaz, ibâdet", metin_id: sozler/5/c038}
+      - {temsilde: harb, hakikatte: "nefis, hevâ ve şeytanlara karşı mücâhede", metin_id: sozler/5/c039}
+      - {temsilde: "pâdişahın vazifesi: beslemek", hakikatte: "hayatı verip beslemek", metin_id: sozler/5/c040}
+    esma: [{isimler: [rezzak], ifade: "Rezzâk-ı Hakîki", metin_id: sozler/5/c037}]
+    olgular: [zayif-canlilarin-beslenmesi]
+
+olgular:
+  - {olgu: zayif-canlilarin-beslenmesi, metin_id: sozler/5/c046..c048, ozellik: "En zayıf ve âciz canlılar (meyve kurtları, balıklar, yavrular) en iyi beslenir; rızık Rezzâk-ı Kerîm'in rahmet matbahından gelir.", rol: dayanak, esma: [{isimler: [rezzak, kerim], ifade: "Cenâb-ı Rezzâk-ı Kerîm", metin_id: sozler/5/c051}]}
+  - {olgu: zayif-canlilarin-beslenmesi, metin_id: sozler/5/c049, ozellik: "Balıklar ile tilkiler, yavrular ile canavarlar karşılaştırılınca rızkın güçle değil acizlikle geldiği görülür.", rol: dayanak, esma: [{isimler: [rezzak, kerim], ifade: "Cenâb-ı Rezzâk-ı Kerîm", metin_id: sozler/5/c051}]}
+
 vecheler:
-  - id: zayif-beslenir
-    ad: en zaîf en iyi beslenir
-    metin: "En zaîf, en aptal hayvan, en iyi beslenir."
-    metin_id: sozler/5/c046
-  - id: acz-ile-rizik
-    ad: acz ve za'f ile rızık
-    metin: "vâsıta‑i rızk-ı helâl, iktidar ve ihtiyar ile olmadığını; belki, acz ve za'f ile olduğunu"
-    metin_id: sozler/5/c049
-  - id: helal-kazanc
-    ad: helâl kazanç da ibâdet
-    metin: "başkalara bâr olmamak için kendisi bizzat gitmek güzeldir, mertliktir; o dahi bir ibâdettir"
-    metin_id: sozler/5/c051
   - id: fitrat
-    ad: fıtrat
-    metin: "insan ibâdet için halk olunduğunu, fıtratı ve cihâzât-ı maneviyesi gösteriyor"
-    metin_id: sozler/5/c052
-  - id: hayvanatin-sultani
-    ad: hayvanâtın sultanı
-    metin: "hayvanatın sultanı ve kumandanı hükmündedir"
-    metin_id: sozler/5/c054
+    ad: "Fıtrat ibâdet için"
+    hakikat:
+      metin: insan ibâdet için halk olunduğunu, fıtratı ve cihâzât-ı maneviyesi gösteriyor
+      metin_id: sozler/5/c052
+      esma: [{isimler: [rezzak, kerim], ifade: "Cenâb-ı Rezzâk-ı Kerîm", metin_id: sozler/5/c051}]
+    olgular:
+      - {olgu: hayvan-davranisi, metin_id: sozler/5/c053..c054, ozellik: "Dünya hayatına lâzım amel ve iktidarda insan en aşağı bir serçe kuşuna yetişmez; ilim, iftikar ve ibâdette hayvanların sultanı hükmündedir.", rol: dayanak, esma: [{isimler: [rezzak, kerim], ifade: "Cenâb-ı Rezzâk-ı Kerîm", metin_id: sozler/5/c051}]}
 
 yer:
   eser: Sözler
@@ -50,34 +69,13 @@ yer:
 
 yerler: []
 
-# Metnin bu hakikati anlatırken andığı ayetler
 kuran_atiflari:
   - {sure: 16, ayet: '128', metin_id: sozler/5/c002}
-
-temsil:
-  aciklama: >-
-    “Seferberlikte bir taburda, biri muallem vazife‑perver; diğeri acemî nefis-perver iki asker beraber
-    bulunuyordu.”
-  dayanak: kaynak_metin
-  metin_id: sozler/5/c004
-
-# Maddi olgular (K-049): olgu sözlüğündeki kimlikler (olgular/olgular.yaml); olgu, hakikat ile yasa arasında köprüdür.
-olgular:
-  - {olgu: zayif-canlilarin-beslenmesi, metin_id: sozler/5/c046..c048, ozellik: "En zayıf ve âciz canlılar (meyve kurtları, balıklar, yavrular) en iyi beslenir; rızık Rezzâk-ı Kerîm'in rahmet matbahından gelir.", rol: dayanak, esma: [{isimler: [rezzak, kerim], ifade: "Cenâb-ı Rezzâk-ı Kerîm", metin_id: sozler/5/c051}]}
-  - {olgu: zayif-canlilarin-beslenmesi, metin_id: sozler/5/c049, ozellik: "Balıklar ile tilkiler, yavrular ile canavarlar karşılaştırılınca rızkın güçle değil acizlikle geldiği görülür.", rol: dayanak, esma: [{isimler: [rezzak, kerim], ifade: "Cenâb-ı Rezzâk-ı Kerîm", metin_id: sozler/5/c051}]}
-
-hakikat:
-  aciklama: >-
-    “Eğer hayat-ı uhreviyeyi gaye-i maksad yapsan ve şu hayatı dahi ona vesile ve mezraa etsen ve ona göre
-    çalışsan, o vakit hayvanatın büyük bir kumandanı hükmünde ve şu dünyada Cenâb-ı Hakk’ın nâzlı ve
-    niyâzdâr bir abdi, mükerrem ve muhterem bir misâfiri olursun.”
-  dayanak: kaynak_metin
-  metin_id: sozler/5/c057
 
 kaynaklar: [nursi_kulliyat, erisale]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-08'
+son_guncelleme: '2026-12-10'
 dogrulama_notlari:
-  - Veçhelere bölüş ve olgu adları ekip okumasıdır (K-045); gözden geçirilecek.
+  - Temsil-hakikat eşlemesini metin kuruyor (c033–c040); veçhe ve olgu adları ekip okumasıdır (K-045, K-065); gözden geçirilecek.

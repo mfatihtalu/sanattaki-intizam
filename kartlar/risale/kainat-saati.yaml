@@ -14,68 +14,79 @@ oz:
 
 kategori: kainat_kanunu
 
-# Metinden birebir (Risale-i Nur eklentisi, e-Risale; cite ile denetlendi); kimliği yer.metin_id'de.
-orijinal_ifade: >-
-  Öyle de, Cenâb‑ı Hakk’ın bir saat-ı kübrâsı olan şu âlem-i dünyanın sâniyesi hükmünde olan gece ve gündüz
-  deverânı ve dakikaları sayan seneler ve saatleri sayan tabakàt-ı ömr-ü insan ve günleri sayan edvâr-ı ömr-ü âlem;
-  birbirine bakarlar, birbirinin misâlidirler ve birbirinin hükmündedirler ve birbirini hatırlatırlar.
+# Köprü düzeni (K-065): Hakikat ve Esmâ ← temsiller → olgular. Bütün 'metin', 'cozum' ve 'ifade'ler
+# Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi); eşlemeleri metnin kendisi kuruyor.
+hakikat:
+  metin: >-
+    Demek bu beş vaktin herbiri, bir mühim inkılâb başında olduğu ve büyük inkılâbları ihtar ettiği gibi;
+    kudret‑i Samedâniye’nin tasarrufât-ı azîme-i yevmiyesinin işâretiyle; hem senevî, hem asrî, hem dehrî,
+    Kudret’in mu'cizâtını ve Rahmet’in hedâyâsını hatırlatır.
+  metin_id: sozler/9/nukte-04/c017
+  esma: [{isimler: [samed], ifade: "kudret‑i Samedâniye’nin", metin_id: sozler/9/nukte-04/c017}]
 
-# Veçheler (K-032): saatin milleri; her 'metin' orijinal ifadeden birebir, metindeki sırayla.
-vecheler:
-  - id: saniye
-    ad: sâniye
-    metin: "şu âlem-i dünyanın sâniyesi hükmünde olan gece ve gündüz deverânı"
-  - id: dakika
-    ad: dakika
-    metin: "dakikaları sayan seneler"
-  - id: saat
-    ad: saat
-    metin: "saatleri sayan tabakàt-ı ömr-ü insan"
-  - id: gun
-    ad: gün
-    metin: "günleri sayan edvâr-ı ömr-ü âlem"
+temsiller:
+  - id: haftalik-saat
+    ad: Haftalık saatin milleri
+    tur: beseri
+    metin: >-
+      Nasıl ki haftalık bir saatin sâniye ve dakika ve saat ve günlerini sayan milleri birbirine bakarlar,
+      birbirinin misâlidirler ve birbirinin hükmünü alırlar.
+    metin_id: sozler/9/nukte-04/c001
+    cozum: >-
+      Öyle de, Cenâb‑ı Hakk’ın bir saat-ı kübrâsı olan şu âlem-i dünyanın sâniyesi hükmünde olan gece ve
+      gündüz deverânı ve dakikaları sayan seneler ve saatleri sayan tabakàt-ı ömr-ü insan ve günleri sayan
+      edvâr-ı ömr-ü âlem; birbirine bakarlar, birbirinin misâlidirler ve birbirinin hükmündedirler ve
+      birbirini hatırlatırlar.
+    cozum_id: sozler/9/nukte-04/c002
+    esleme:
+      - {temsilde: "haftalık saat", hakikatte: "Cenâb‑ı Hakk’ın saat-ı kübrâsı olan âlem-i dünya", metin_id: sozler/9/nukte-04/c002}
+      - {temsilde: "sâniye mili", hakikatte: "gece ve gündüz deverânı", metin_id: sozler/9/nukte-04/c002}
+      - {temsilde: "dakika mili", hakikatte: seneler, metin_id: sozler/9/nukte-04/c002}
+      - {temsilde: "saat mili", hakikatte: "tabakàt-ı ömr-ü insan", metin_id: sozler/9/nukte-04/c002}
+      - {temsilde: "gün mili", hakikatte: "edvâr-ı ömr-ü âlem", metin_id: sozler/9/nukte-04/c002}
+    esma: [{isimler: [hak], ifade: "Cenâb‑ı Hakk’ın", metin_id: sozler/9/nukte-04/c002}]
+    olgular: [gece-gunduz, mevsimler, omrun-evreleri]
+  - id: kitabin-sahifeleri
+    ad: Kitabın sahifeleri
+    tur: beseri
+    metin: >-
+      gece-gündüzü, kış ve yazı, Dünya ve Âhiret’i bir kitabın sahifeleri gibi sühûletle çevirir, yazar,
+      bozar, değiştirir
+    metin_id: sozler/9/nukte-05/c031
+    cozum: bütün bunlara hükmeder bir Kadîr-i Mutlak olduğunu isbât eden bir vaziyettir.
+    cozum_id: sozler/9/nukte-05/c031
+    esleme:
+      - {temsilde: "beyaz sahife ve siyah sahife", hakikatte: "gündüz ve gece", metin_id: sozler/9/nukte-05/c028}
+      - {temsilde: "yeşil sahife ve beyaz sahife", hakikatte: "yaz ve kış", metin_id: sozler/9/nukte-05/c028}
+      - {temsilde: "kitabın sahifeleri", hakikatte: "gece-gündüz, kış ve yaz, Dünya ve Âhiret", metin_id: sozler/9/nukte-05/c031}
+    esma:
+      - {isimler: [malik], ifade: "Mâlik ve Mutasarrıf-ı Hakîki’si", metin_id: sozler/9/nukte-05/c031}
+      - {isimler: [kadir], ifade: "Kadîr-i Mutlak", metin_id: sozler/9/nukte-05/c031}
+    olgular: [gece-gunduz, mevsimler]
 
-yer:
-  eser: Sözler
-  bolum: Dokuzuncu Söz › Dördüncü Nükte
-  metin_id: sozler/9/nukte-04/c002
-
-# Aynı hakikat: gece-gündüzü, kış ve yazı, dünya ve âhireti bir kitabın sahifeleri gibi çeviren Kadîr-i Mutlak.
-yerler:
-  - {bolum: "Dokuzuncu Söz › Beşinci Nükte", metin_id: sozler/9/nukte-05/c028..c031}
-
-# Metnin bu hakikati anlatırken andığı ayetler (Rûm 17-18'in kartı var; K-048)
-kuran_atiflari:
-  - {sure: 30, ayet: '17-18', metin_id: sozler/9/c002}
-
-temsil:
-  aciklama: >-
-    “Nasıl ki haftalık bir saatin sâniye ve dakika ve saat ve günlerini sayan milleri birbirine bakarlar, birbirinin
-    misâlidirler ve birbirinin hükmünü alırlar.”
-  dayanak: kaynak_metin
-  metin_id: sozler/9/nukte-04/c001
-
-# Maddi olgular (K-049): olgu sözlüğündeki kimlikler (olgular/olgular.yaml); olgu, hakikat ile yasa arasında köprüdür.
 olgular:
   - {olgu: gece-gunduz, metin_id: sozler/9/nukte-05/c028, ozellik: "Gece ile gündüz, beyaz sahifenin siyah sahifeye çevrilmesi gibi dönüşür; büyük saatin sâniyesidir.", rol: dayanak, esma: [{isimler: [mukallib, kadir, celil], ifade: "مُقَلِّبُ الَّيْلِ وَالنَّهَارِ olan Kadîr‑i Zülcelâl’in", metin_id: sozler/9/nukte-05/c028}]}
   - {olgu: mevsimler, metin_id: sozler/9/nukte-05/c028, ozellik: "Yazın süslü yeşil sahifesi kışın soğuk beyaz sahifesine çevrilir; günün vakitleri bu yıllık dönüşü küçük ölçekte tekrarlar.", rol: dayanak, esma: [{isimler: [musahhir, hakim, allah], ifade: "مُسَخِّرُ الشَّمْسِ وَالْقَمَرِ olan Hakîm‑i Zülkemâl’in icraat-ı İlâhiye’sini", metin_id: sozler/9/nukte-05/c028}]}
   - {olgu: omrun-evreleri, metin_id: sozler/9/nukte-04/c002, ozellik: "İnsan ömrünün evreleri büyük saatin saatleridir; ana rahmi, gençlik, ihtiyarlık ve ölüm günün vakitlerinde hatırlanır.", rol: dayanak, esma: [{isimler: [hak], ifade: "Cenâb‑ı Hakk’ın", metin_id: sozler/9/nukte-04/c002}]}
   - {olgu: gunun-vakitleri, metin_id: sozler/9/nukte-04/c017, ozellik: "Beş vaktin her biri bir dönüm noktasıdır; günlük tasarruf yıllık, asırlık ve dehrî tasarrufları hatırlatır.", rol: dayanak, esma: [{isimler: [samed], ifade: "kudret‑i Samedâniye’nin", metin_id: sozler/9/nukte-04/c017}]}
 
-hakikat:
-  aciklama: >-
-    “Demek bu beş vaktin herbiri, bir mühim inkılâb başında olduğu ve büyük inkılâbları ihtar ettiği gibi; kudret‑i
-    Samedâniye’nin tasarrufât-ı azîme-i yevmiyesinin işâretiyle; hem senevî, hem asrî, hem dehrî, Kudret’in mu'cizâtını
-    ve Rahmet’in hedâyâsını hatırlatır.”
-  dayanak: kaynak_metin
-  metin_id: sozler/9/nukte-04/c017
+yer:
+  eser: Sözler
+  bolum: Dokuzuncu Söz › Dördüncü Nükte
+  metin_id: sozler/9/nukte-04/c002
+
+yerler:
+  - {bolum: "Dokuzuncu Söz › Beşinci Nükte", metin_id: sozler/9/nukte-05/c028..c031}
+
+kuran_atiflari:
+  - {sure: 30, ayet: '17-18', metin_id: sozler/9/c002}
 
 kaynaklar: [nursi_kulliyat, erisale]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-09'
+son_guncelleme: '2026-12-10'
 dogrulama_notlari:
   - >-
-    Kart adı ("Kâinat saati") ve veçhelere bölüş ekip okumasıdır (K-045); metin milleri sâniye, dakika, saat, gün diye
-    sayar. Namazın mânâsı (Birinci, İkinci, Üçüncü ve Beşinci Nükte) maddi dayanağı olmadığı için karta alınmadı (K-048).
+    Kart adı ("Kâinat saati") ekip okumasıdır (K-045); eşlemeleri metin kuruyor. Namazın mânâsı (Birinci, İkinci,
+    Üçüncü ve Beşinci Nükte) maddi dayanağı olmadığı için karta alınmadı (K-048).

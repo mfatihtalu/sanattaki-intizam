@@ -255,13 +255,8 @@ kuran_atiflari:
 
 kaynaklar: [nursi_kulliyat, erisale]
 
-durum: incelemede   # 2026-12-08'de onaylıydı; yeni yapıya taşındı (K-065), danışmanın yeniden onayı bekleniyor
-dogrulama_notlari:
-  - >-
-    Yeni yapı (K-065) danışmanın gözden geçirmesini bekliyor: temsiller, metnin kurduğu eşlemeler ve yeni
-    isimler (Mâlik, Hâkim, Ganî).
-  - >-
-    "Mün'im-i Hakîki" (c067, c072) Cevşenü'l-Kebîr'de "yâ Mün'im" olarak geçmediği için isim sözlüğüne
-    alınmadı (K-054); pâdişahın hediyesi temsilinin ismi aynı paragraftaki "Ehad, Samed’in" ifadesinden okundu.
+# Not: "Mün'im-i Hakîki" (c067, c072) Cevşenü'l-Kebîr'de "yâ Mün'im" olarak geçmediği için isim sözlüğüne alınmadı
+# (K-054); pâdişahın hediyesi temsilinin ismi aynı paragraftaki "Ehad, Samed’in" ifadesinden okundu.
+durum: onayli   # danışman (hakem: Risale) yeni yapıyı (K-065) onayladı, 2026-12-10
 sorumlu: danisman
 son_guncelleme: '2026-12-10'
