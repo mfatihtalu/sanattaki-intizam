@@ -13,9 +13,39 @@ oz:
 
 kategori: kudret_sirri
 
-# Metinden birebir (Risale-i Nur eklentisi, e-Risale); kimliği yer.metin_id'de.
-orijinal_ifade: >-
-  Meselâ: En azîm bir gemi, en küçük bir oyuncak gibi çevrilebilir.
+# Köprü düzeni (K-065): Hakikat ve Esmâ ← temsiller → olgular. Bütün 'metin', 'cozum' ve 'ifade'ler
+# Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi); eşlemeleri metnin kendisi kuruyor.
+hakikat:
+  metin: "Hem, şerîat-ı fıtriye-i kübrâ olan nizâm-ı fıtrata ve kavânîn-i âdetullâha mutî'dir."
+  metin_id: sozler/29/maksad-02/esas-03/ucuncu-esasin-netice-ve-hulasasi/c005
+  esma: [{isimler: [allah], ifade: "kavânîn-i âdetullâha", metin_id: sozler/29/maksad-02/esas-03/ucuncu-esasin-netice-ve-hulasasi/c005}]
+
+temsiller:
+  - id: gemi-ve-oyuncak
+    ad: Oyuncak gibi çevrilen gemi
+    tur: fiziksel
+    metin: "Meselâ: En azîm bir gemi, en küçük bir oyuncak gibi çevrilebilir."
+    metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-04/c002
+    cozum: "elbette hem gayr-ı mütenâhî, hem ezelî, hem ebedî, hem bütün kâinâtı adem-i sırftan icâd eden ve bütün ukùlü hayrette bırakan, hem âsâr-ı azametiyle tecellî eden Kudret-i Ezeliyeye nisbeten şüphesiz herşey müsâvîdir."
+    cozum_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-06/c014..c018
+    esleme:
+      - {temsilde: "geminin intizamı", hakikatte: "nizâm-ı fıtrat ve kavânîn-i âdetullâh", metin_id: sozler/29/maksad-02/esas-03/ucuncu-esasin-netice-ve-hulasasi/c005}
+    olgular: [kucuk-kuvvetle-gemi]
+  - id: cocuk-ve-diritnot
+    ad: Çocuğun parmağı, oyuncak ve diritnot
+    tur: fiziksel
+    metin: "Hem “intizam sırrıyla” bir çocuk, parmağıyla gemi sûretindeki oyuncağını çevirdiği gibi, kocaman bir diritnotu da çevirir."
+    metin_id: sozler/10/hatime/c012
+    cozum: "hikmet ve kaderin intizamâtı"
+    cozum_id: sozler/10/hatime/c017..c019
+    esleme:
+      - {temsilde: "oyuncak ve diritnot", hakikatte: "az-çok, büyük-küçük", metin_id: sozler/10/hatime/c019}
+    esma: [{isimler: [kadir], ifade: "Kadîr‑i Mutlak", metin_id: sozler/10/hatime/c019}]
+    olgular: [kucuk-kuvvetle-gemi]
+
+olgular:
+  - {olgu: kucuk-kuvvetle-gemi, metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-04/c002, ozellik: "İntizamla en büyük bir gemi en küçük bir oyuncak gibi çevrilebilir.", rol: dayanak, esma: [{isimler: [kadir, celil], ifade: "Kadîr‑i Zülcelâl", metin_id: sozler/29/maksad-02/esas-03/c008}]}
+  - {olgu: kucuk-kuvvetle-gemi, metin_id: sozler/10/hatime/c012, ozellik: "Düzen sayesinde bir çocuk parmağıyla oyuncak gemiyi çevirdiği gibi kocaman bir zırhlıyı da çevirir; Kadîr-i Mutlak'a nisbeten az ile çok müsâvîdir.", rol: dayanak, esma: [{isimler: [kadir], ifade: "Kadîr‑i Mutlak", metin_id: sozler/10/hatime/c019}]}
 
 yer:
   eser: Sözler
@@ -24,38 +54,17 @@ yer:
   baski: e-Risale dijital metni (Risale-i Nur eklentisi)
   metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-04/c002
 
-temsil:
-  aciklama: >-
-    “Hem “intizam sırrıyla” bir çocuk, parmağıyla gemi sûretindeki oyuncağını çevirdiği gibi,
-    kocaman bir diritnotu da çevirir.”
-  dayanak: kaynak_metin
-  metin_id: sozler/10/hatime/c012
-
-# Hakikat: netice cümlesi (şerîat-ı fıtriye, K-008); intizam ve itaat sırlarına karşılık gelişi ekip okumasıdır.
-hakikat:
-  aciklama: >-
-    “Hem, şerîat-ı fıtriye-i kübrâ olan nizâm-ı fıtrata ve kavânîn-i âdetullâha mutî'dir.”
-  dayanak: kaynak_metin
-  metin_id: sozler/29/maksad-02/esas-03/ucuncu-esasin-netice-ve-hulasasi/c005
-
 kavramlar: [nizam]
-
-# Maddi olgular (K-049): olgu sözlüğündeki kimlikler (olgular/olgular.yaml); olgu, hakikat ile yasa arasında köprüdür.
-olgular:
-  - {olgu: kucuk-kuvvetle-gemi, metin_id: sozler/10/hatime/c012, ozellik: "Düzen sayesinde bir çocuk parmağıyla oyuncak gemiyi çevirdiği gibi kocaman bir zırhlıyı da çevirir; Kadîr-i Mutlak'a nisbeten az ile çok müsâvîdir.", rol: dayanak, esma: [{isimler: [kadir], ifade: "Kadîr‑i Mutlak", metin_id: sozler/10/hatime/c019}]}
 
 kaynaklar: [nursi_kulliyat, erisale]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-08'
-
+son_guncelleme: '2026-12-10'
 dogrulama_notlari:
   - >-
-    Hakikat cümlesinin bu sırra karşılık gelişi ekip okumasıdır; Onuncu Söz Hâtimesi (c019)
-    intizamı 'hikmet ve kaderin intizamâtı' diye anar.
+    Hakikat, Üçüncü Esâs'ın Netice ve Hülâsası'nda bu sırra karşılık gelen cümledir (sırların sırasıyla, c003–c006); hakikatin ismi cümlenin kendisinden (âdetullâh), temsil olgusunun ismi Üçüncü Esâs'tan okundu (c008). Altı temsilin ortak çözümü Altıncı Temsîl'in sonundadır (c014); metin bu temsillerin yalnız akla yaklaştırmak için anıldığını söyler (c017–c018).
   - >-
-    Sırrın adı ve sayısı eserlere göre değişiyor: Nokta ve Yirmidokuzuncu Söz şeffâfiyet,
-    mukàbele, muvâzene, intizam, tecerrüd, itâat; Onuncu Söz Hâtimesi nurâniyet, şeffâfiyet,
-    intizam, imtisal, muvâzene; Yirminci Mektup nurâniyet, şeffâfiyet, mukàbele, muvâzene,
-    intizam, itâat sayıyor.
+    Onuncu Söz Hâtimesi aynı sırrı başka bir temsille anlatır; çözümü Hâtime c017–c019.
+  - >-
+    Sırrın adı ve sayısı eserlere göre değişiyor: Nokta ve Yirmidokuzuncu Söz şeffâfiyet, mukàbele, muvâzene, intizam, tecerrüd, itâat; Onuncu Söz Hâtimesi nurâniyet, şeffâfiyet, intizam, imtisal, muvâzene; Yirminci Mektup nurâniyet, şeffâfiyet, mukàbele, muvâzene, intizam, itâat sayıyor.

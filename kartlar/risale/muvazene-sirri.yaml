@@ -15,29 +15,39 @@ oz:
 
 kategori: kudret_sirri
 
-# Metinden birebir (Risale-i Nur eklentisi, e-Risale); kimliği yer.metin_id'de.
-orijinal_ifade: >-
-  Meselâ: Hakîki ve hassas ve çok büyük bir mîzan bulunsa; iki gözünde iki güneş veya iki
-  yıldız veya iki dağ veya iki yumurta veya iki zerre herhangisi bulunursa bulunsun,
-  sarfolunacak aynı kuvvet ile o hassas azîm terâzinin bir gözü göğe, biri zemine inebilir.
+# Köprü düzeni (K-065): Hakikat ve Esmâ ← temsiller → olgular. Bütün 'metin', 'cozum' ve 'ifade'ler
+# Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi); eşlemeleri metnin kendisi kuruyor.
+hakikat:
+  metin: "Hem, tesâvi-i tarafeynden ibaret olan imkân itibariyle muvâzenettedir."
+  metin_id: sozler/29/maksad-02/esas-03/ucuncu-esasin-netice-ve-hulasasi/c004
+  esma: [{isimler: [kadir, celil], ifade: "Kadîr‑i Zülcelâl", metin_id: sozler/29/maksad-02/esas-03/c008}]
 
-# Veçheler (K-032): metnin saydığı yönler, metindeki sırayla; her 'metin' birebir.
-vecheler:
-  - id: gunes
-    ad: "iki güneş"
-    metin: "iki güneş"
-  - id: yildiz
-    ad: "iki yıldız"
-    metin: "iki yıldız"
-  - id: dag
-    ad: "iki dağ"
-    metin: "iki dağ"
-  - id: yumurta
-    ad: "iki yumurta"
-    metin: "iki yumurta"
-  - id: zerre
-    ad: "iki zerre"
-    metin: "iki zerre"
+temsiller:
+  - id: buyuk-terazi
+    ad: İki güneşi de iki zerreyi de tartan terazi
+    tur: fiziksel
+    metin: "Meselâ: Hakîki ve hassas ve çok büyük bir mîzan bulunsa; iki gözünde iki güneş veya iki yıldız veya iki dağ veya iki yumurta veya iki zerre herhangisi bulunursa bulunsun, sarfolunacak aynı kuvvet ile o hassas azîm terâzinin bir gözü göğe, biri zemine inebilir."
+    metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-03/c002
+    cozum: "elbette hem gayr-ı mütenâhî, hem ezelî, hem ebedî, hem bütün kâinâtı adem-i sırftan icâd eden ve bütün ukùlü hayrette bırakan, hem âsâr-ı azametiyle tecellî eden Kudret-i Ezeliyeye nisbeten şüphesiz herşey müsâvîdir."
+    cozum_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-06/c014..c018
+    esleme:
+      - {temsilde: "terazinin iki gözü", hakikatte: "mümkinâtın vücûd ve ademi", metin_id: sozler/10/hatime/c019}
+    olgular: [terazi-ve-denge]
+  - id: fezadaki-terazi
+    ad: Fezâdaki hassas terazi
+    tur: fiziksel
+    metin: "Hem “muvâzene sırrıyla” cevv‑i fezâda bir terâzi ki, öyle hakîki hassas ve o derece büyük farzedelim ki; iki ceviz terâzinin iki gözüne konulsa hisseder. Ve iki güneşi de istiâb edip tartar."
+    metin_id: sozler/10/hatime/c014..c016
+    cozum: "mümkinâtın vücûd ve ademinin müsâvâtından ibaret olan imkânındaki muvâzenesi"
+    cozum_id: sozler/10/hatime/c017..c019
+    esleme:
+      - {temsilde: "iki ceviz ve iki güneş", hakikatte: "az-çok, büyük-küçük", metin_id: sozler/10/hatime/c019}
+    esma: [{isimler: [kadir], ifade: "Kadîr‑i Mutlak", metin_id: sozler/10/hatime/c019}]
+    olgular: [terazi-ve-denge]
+
+olgular:
+  - {olgu: terazi-ve-denge, metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-03/c002, ozellik: "Hakiki, hassas ve çok büyük bir terazinin gözlerinde iki güneş de iki zerre de bulunsa aynı kuvvetle bir gözü göğe, öbürü yere iner.", rol: dayanak, esma: [{isimler: [kadir, celil], ifade: "Kadîr‑i Zülcelâl", metin_id: sozler/29/maksad-02/esas-03/c008}]}
+  - {olgu: terazi-ve-denge, metin_id: sozler/10/hatime/c014..c016, ozellik: "Hassas ve büyük bir terazi iki cevizi de iki güneşi de aynı kuvvetle tartar, kaldırır, indirir.", rol: dayanak, esma: [{isimler: [kadir], ifade: "Kadîr‑i Mutlak", metin_id: sozler/10/hatime/c019}]}
 
 yer:
   eser: Sözler
@@ -46,38 +56,17 @@ yer:
   baski: e-Risale dijital metni (Risale-i Nur eklentisi)
   metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-03/c002
 
-temsil:
-  aciklama: >-
-    “Hem “muvâzene sırrıyla” cevv‑i fezâda bir terâzi ki, öyle hakîki hassas ve o derece büyük
-    farzedelim ki; iki ceviz terâzinin iki gözüne konulsa hisseder. Ve iki güneşi de istiâb edip
-    tartar. O iki kefesinde bulunan iki cevizi, birini semâvâta, birini yere indiren aynı
-    kuvvetle, iki şems bulunsa; birini arşa, diğerini ferşe kaldırır, indirir.”
-  dayanak: kaynak_metin
-  metin_id: sozler/10/hatime/c014..c016
-
-hakikat:
-  aciklama: >-
-    “Hem, tesâvi-i tarafeynden ibaret olan imkân itibariyle muvâzenettedir.”
-  dayanak: kaynak_metin
-  metin_id: sozler/29/maksad-02/esas-03/ucuncu-esasin-netice-ve-hulasasi/c004
-
 kavramlar: []
-
-# Maddi olgular (K-049): olgu sözlüğündeki kimlikler (olgular/olgular.yaml); olgu, hakikat ile yasa arasında köprüdür.
-olgular:
-  - {olgu: terazi-ve-denge, metin_id: sozler/10/hatime/c014..c016, ozellik: "Hassas ve büyük bir terazi iki cevizi de iki güneşi de aynı kuvvetle tartar, kaldırır, indirir.", rol: dayanak, esma: [{isimler: [kadir], ifade: "Kadîr‑i Mutlak", metin_id: sozler/10/hatime/c019}]}
 
 kaynaklar: [nursi_kulliyat, erisale]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-08'
-
+son_guncelleme: '2026-12-10'
 dogrulama_notlari:
   - >-
-    Veçheler, metnin güneşten zerreye saydığı ölçek basamaklarıdır (ekip okuması).
+    Hakikat, Üçüncü Esâs'ın Netice ve Hülâsası'nda bu sırra karşılık gelen cümledir (sırların sırasıyla, c003–c006); isim Üçüncü Esâs'tan okundu (c008). Altı temsilin ortak çözümü Altıncı Temsîl'in sonundadır (c014); metin bu temsillerin yalnız akla yaklaştırmak için anıldığını söyler (c017–c018).
   - >-
-    Sırrın adı ve sayısı eserlere göre değişiyor: Nokta ve Yirmidokuzuncu Söz şeffâfiyet,
-    mukàbele, muvâzene, intizam, tecerrüd, itâat; Onuncu Söz Hâtimesi nurâniyet, şeffâfiyet,
-    intizam, imtisal, muvâzene; Yirminci Mektup nurâniyet, şeffâfiyet, mukàbele, muvâzene,
-    intizam, itâat sayıyor.
+    Onuncu Söz Hâtimesi aynı sırrı başka bir temsille anlatır; çözümü Hâtime c017–c019.
+  - >-
+    Sırrın adı ve sayısı eserlere göre değişiyor: Nokta ve Yirmidokuzuncu Söz şeffâfiyet, mukàbele, muvâzene, intizam, tecerrüd, itâat; Onuncu Söz Hâtimesi nurâniyet, şeffâfiyet, intizam, imtisal, muvâzene; Yirminci Mektup nurâniyet, şeffâfiyet, mukàbele, muvâzene, intizam, itâat sayıyor.

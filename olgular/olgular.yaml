@@ -248,6 +248,12 @@ olgular:
       - {isimler: [munevvir], bab: 47, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c108, ifade: "يَا مُنَوِّرَ النُّورِ"}
       - {isimler: [halik], bab: 47, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c108, ifade: "يَا خَالِقَ النُّورِ"}
 
+  - id: sicaklik-dereceleri
+    ad: {tr: "Sıcaklığın dereceleri", en: "Degrees of heat"}
+    tanim: Sıcaklığın, içine giren soğuklukla derece derece azalıp artması.
+    alan: [termodinamik]
+    durum: taslak
+
   - id: kivilcim
     ad: {tr: "Kıvılcım saçılması", en: "Striking sparks"}
     tanim: Sert cisimlerin birbirine çarpmasıyla kıvılcım çıkması.
