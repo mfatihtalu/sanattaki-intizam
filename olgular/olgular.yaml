@@ -377,6 +377,12 @@ olgular:
     alan: [biyoloji]
     durum: taslak
 
+  - id: meyvenin-aksamasi
+    ad: {tr: "Ağacın bir yıl meyve verip öbür yıl vermemesi", en: "Fruit trees bearing one year and not the next"}
+    tanim: Bazı meyveli ağaçların bir yıl meyve verip ertesi yıl, dış şartlar hazırken az meyve vermesi ya da hiç vermemesi.
+    alan: [biyoloji]
+    durum: taslak
+
   - id: tohumun-curuyup-filizlenmesi
     ad: {tr: "Tohumun çürüyüp filizlenmesi", en: "The seed decaying and sprouting"}
     tanim: Toprağa giren tohum ve çekirdeğin görünüşte çürüyüp filizlenerek çiçek ve başak vermesi.
@@ -540,6 +546,12 @@ olgular:
     durum: taslak
     cevsen:
       - {isimler: [musavvir], bab: 82, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c188, ifade: "يَا مَنْ يُصَوِّرُ فِى الْاَرْحَامِ كَيْفَ يَشَٓاءُ"}
+
+  - id: simalarin-farkliligi
+    ad: {tr: "Yüzlerin birbirinden farklı olması", en: "The distinctness of faces"}
+    tanim: Aynı türün fertlerine, özellikle her insana, onu ötekilerden ayıran kendine özgü bir yüz verilmesi.
+    alan: [biyoloji]
+    durum: taslak
 
   - id: dil-ve-renk
     ad: {tr: "Dillerin ve renklerin çeşitliliği", en: "The diversity of tongues and colours"}

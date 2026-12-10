@@ -1,0 +1,170 @@
+id: risale.ehadiyet-ve-kurbiyet
+tur: risale
+
+ad:
+  tr: Ehadiyet, kurbiyet ve namazın mi'râcı
+  en: Divine oneness, nearness and the ascent of the prayer
+
+oz:
+  tr: >-
+    Tek güneş akisleriyle her şeffafta bulunduğu gibi, Zât-ı Akdes de teveccüh-ü Ehadiyetiyle her şeye her şeyden
+    yakındır; her şey ise O'ndan nihayetsiz uzaktır, namaz da bu huzura mi'râç gibi bir kabuldür.
+  en: >-
+    As the one sun is present in every transparent thing through its reflections, the Most Holy Being is nearer to
+    everything than anything through His unique regard, while everything is infinitely far from Him; the prayer is an
+    admission to His presence like an ascent.
+
+kategori: iman_hakikati
+
+maksad:
+  - {maksadlar: [tevhid], ifade: "Ehadiyet-i Zât-ı İlâhiye ile Külliyet-i Ef'âli", metin_id: sozler/16/sua-01/c002}
+  - {maksadlar: [namaz], ifade: "Bir nev'i mi'râc hükmünde olan namazın hakikati", metin_id: sozler/16/sua-04/c002}
+
+# Köprü düzeni (K-065, K-070): Onaltıncı Söz Yâsîn 82-83'ün nurundan dört şuâ gösterir. Birinci, Üçüncü ve Dördüncü
+# Şuâ aynı hakikatin (Ehadiyet ile her şeye yakınlık) yüzleri: bu kart; kart hakikati Birinci Şuâ'nın sonucu,
+# Üçüncü ve Dördüncü Şuâ veçhe. İkinci Şuâ kendi temsiliyle ayrı kartta (risale.model-ve-iade), Küçük Bir Zeyl de
+# (risale.kanun-ve-suzuz). Bütün 'metin', 'cozum' ve 'ifade'ler Risale-i Nur eklentisinden birebir (e-Risale; cite
+# ile denetlendi).
+hakikat:
+  metin: >-
+    sıfâtı muhîta ve şuûnâtı külliye olan bir Zât-ı Akdes’in irâde-i külliye ve kudret-i mutlaka ve ilm-i muhîtle
+    tecellî-i sıfâtı ve cilve-i ef'âli içindeki teveccüh-ü Ehadiyet’inden hangi şey saklanabilir, hangi iş ağır
+    gelebilir, hangi şey gizlenebilir, hangi ferd uzak kalabilir, hangi şahıs külliyet kesbetmeden O’na yanaşabilir?
+  metin_id: sozler/16/sua-01/c049
+  esma: [{isimler: [ehad], ifade: "teveccüh-ü Ehadiyet", metin_id: sozler/16/sua-01/c049}]
+
+temsiller:
+  - id: gunesin-timsalleri
+    ad: Akisleriyle yeryüzünü dolduran tek güneş
+    tur: fiziksel
+    metin: >-
+      Şems, bir cüz'i-yi müşahhas iken eşya-yı şeffâfe vâsıtasıyla öyle bir küllî hükmüne geçer ki; rû-yi zemini
+      timsâlleriyle, akisleriyle dolduruyor.
+    metin_id: sozler/16/sua-01/c013
+    cozum: >-
+      Mâdem güneş gibi âciz ve musahhar mahlûklar ve rûhâni gibi madde ile mukayyed nîm‑nurânî masnû'lar, nurâniyet
+      sırrıyla bir yerde iken pek çok yerlerde bulunabilirler. Mukayyed bir cüz'î iken, mutlak bir küllî hükmünü
+      alırlar.
+    cozum_id: sozler/16/sua-01/c046..c047
+    esleme:
+      - {temsilde: "harâreti", hakikatte: "ayn-ı kudreti", metin_id: sozler/16/sua-01/c031}
+      - {temsilde: "ziyâsı", hakikatte: "ayn-ı ilmi", metin_id: sozler/16/sua-01/c031}
+      - {temsilde: "elvân-ı seb'ası", hakikatte: "sıfât-ı seb'ası", metin_id: sozler/16/sua-01/c031}
+    olgular: [gunesin-aksi, isigin-renkleri]
+
+olgular:
+  - {olgu: gunesin-aksi, metin_id: sozler/16/sua-01/c013..c016, ozellik: "Tek güneş şeffaf şeyler vasıtasıyla küllî hükmüne geçer; her damla ve parlak zerrede harareti, ziyası ve yedi rengiyle bulunur.", rol: dayanak}
+  - {olgu: isigin-renkleri, metin_id: sozler/16/sua-01/c031, ozellik: "Güneşin ziyasındaki yedi renk her âyinedeki akiste de bulunur; güneş zîşuur farz edilse yedi rengi yedi sıfatı olurdu.", rol: ornek}
+
+vecheler:
+  - id: kurbiyet-ve-budiyet
+    ad: O her şeye yakın, her şey O'ndan uzak
+    hakikat:
+      metin: Zât‑ı Zülcelâl, herşeye herşeyden daha ziyâde yakın olduğu hâlde herşey O’ndan nihâyetsiz uzaktır.
+      metin_id: sozler/16/sua-03/c023
+      esma: [{isimler: [celil], ifade: "Zât‑ı Zülcelâl", metin_id: sozler/16/sua-03/c023}]
+    temsiller:
+      - id: gunes-yakin-biz-uzak
+        ad: Göz bebeğinden yakın, ama yanaşılamayan güneş
+        tur: fiziksel
+        metin: >-
+          Nasıl ki güneş, kayıdsız nuruyla ve maddesiz aksi cihetiyle; sana, senin rûhun penceresi ve onun âyinesi olan
+          göz bebeğinden daha yakın olduğu hâlde, sen, mukayyed ve maddede mahpus olduğun için ondan gayet uzaksın.
+        metin_id: sozler/16/sua-03/c007
+        cozum: >-
+          Öyle de; O Celîl‑i Pür-kemâl, O Cemîl-i Bî-misâl, O Vâcibü'l-Vücûd, O Mûcid-i Küll-i Mevcûd, O Şems-i Sermed,
+          O Sultan-ı Ezel ve Ebed, sana senden yakındır. Sen, O’ndan nihâyetsiz uzaksın.
+        cozum_id: sozler/16/sua-03/c011..c012
+        esleme:
+          - {temsilde: "elvânları", hakikatte: "bir sınıf sıfatları", metin_id: sozler/16/sua-03/c008}
+          - {temsilde: "şuâları", hakikatte: "bir tâife isimleri", metin_id: sozler/16/sua-03/c008}
+        esma: [{isimler: [celil, cemil], ifade: "O Celîl‑i Pür-kemâl, O Cemîl-i Bî-misâl", metin_id: sozler/16/sua-03/c011}]
+        olgular: [gunesin-aksi, isigin-renkleri]
+      - id: kumandan-ve-nefer
+        ad: Nefere yakın, neferin uzak olduğu kumandan pâdişah
+        tur: beseri
+        metin: >-
+          Demek pâdişah, o nefere ismiyle, hükmüyle, kanunuyla ve ilmiyle, telefonuyla ve tedbiriyle ve eğer o pâdişah,
+          evliyâ‑i ebdâliyeden nurânî olsa, bizzat huzuruyla gayet yakındır. Hiçbir şey mâni olup hâil olamaz. Hâlbuki o
+          nefer, gayet uzaktır. Binler mertebeler hâil, binler hicâblar fâsıldır.
+        metin_id: sozler/16/sua-03/c018..c021
+        cozum: >-
+          O’nun huzur-u Kibriyâ’sına perdesiz girmek istenilse; zulmânî ve nurânî, yani maddî ve ekvânî ve esmâî ve
+          sıfâtî yetmiş binler hicâbdan geçmek, her ismin binler hususî ve küllî derecât-ı tecellîsinden çıkmak
+        cozum_id: sozler/16/sua-03/c024
+        esleme:
+          - {temsilde: "binler hicâblar", hakikatte: "yetmiş binler hicâb", metin_id: sozler/16/sua-03/c024}
+          - {temsilde: "onbaşılıktan tâ serasker mertebe-i külliyesine çıkmak", hakikatte: "her ismin binler hususî ve küllî derecât-ı tecellîsinden çıkmak", metin_id: sozler/16/sua-03/c024}
+          - {temsilde: "“Kumandan” ismi", hakikatte: "“Hàlık” ismi", metin_id: sozler/16/sua-03/c025}
+        esma: [{isimler: [halik], ifade: "“Hàlık” ismiyle", metin_id: sozler/16/sua-03/c025}]
+        olgular: []
+    olgular:
+      - {olgu: gunesin-aksi, metin_id: sozler/16/sua-03/c007..c010, ozellik: "Güneş maddesiz aksiyle göz bebeğinden daha yakındır; ama zâtına yanaşmak için yer kadar büyüyüp kamer kadar yükselmek gerekir.", rol: ornek}
+      - {olgu: isigin-renkleri, metin_id: sozler/16/sua-03/c008, ozellik: "Güneşin renkleri sıfatları, şuâları isimleri hükmündedir; onlarla ancak cüz'î cilvelerine yanaşılır.", rol: ornek}
+
+  - id: namazin-miraci
+    ad: Namaz, huzura kabulün mi'râcı
+    hakikat:
+      metin: >-
+        Bir nev'i mi'râc hükmünde olan namazın hakikati; sâbık temsîlde bir nefer mahz‑ı lütûf olarak huzur-u şâhâneye
+        kabûlü gibi, mahz-ı rahmet olarak Zât-ı Celîl-i Zülcemâl ve Ma'bûd-u Cemîl-i Zülcelâl’in huzuruna kabûlündür.
+      metin_id: sozler/16/sua-04/c002
+      esma: [{isimler: [celil, cemil], ifade: "Zât-ı Celîl-i Zülcemâl ve Ma'bûd-u Cemîl-i Zülcelâl", metin_id: sozler/16/sua-04/c002}]
+    temsiller:
+      - id: bayrama-giden-nefer
+        ad: Pâdişahın bayramına ferîk gibi giden nefer
+        tur: beseri
+        metin: >-
+          Nasıl ki bir nefer, bayram gibi bir yevm-i mahsûsta ferîk dâiresinde bir ferîk gibi, pâdişahın bayramına gider
+          ve lütfuna mazhar olur.
+        metin_id: sozler/16/sua-04/c009
+        cozum: >-
+          Öyle de; bir hacı, ne kadar âmî de olsa, kat'-ı merâtib etmiş bir velî gibi umum aktâr-ı arzın Rabb-i Azîm’i
+          ünvânıyla Rabbine müteveccihtir.
+        cozum_id: sozler/16/sua-04/c010
+        esleme:
+          - {temsilde: "bir nefer", hakikatte: "bir hacı", metin_id: sozler/16/sua-04/c010}
+          - {temsilde: "ferîk dâiresinde bir ferîk gibi", hakikatte: "kat'-ı merâtib etmiş bir velî gibi", metin_id: sozler/16/sua-04/c010}
+        esma: [{isimler: [rabb], ifade: "Rabb-i Azîm’i", metin_id: sozler/16/sua-04/c010}]
+        olgular: []
+    olgular: []
+
+yer:
+  eser: Sözler
+  bolum: Onaltıncı Söz › Birinci Şuâ
+  metin_id: sozler/16/sua-01/c049
+
+yerler: []
+
+kuran_atiflari:
+  - {sure: 36, ayet: '82-83', metin_id: sozler/16/c002}
+  - {sure: 36, ayet: '83', metin_id: sozler/16/sua-03/c002}
+  - {sure: 11, ayet: '56', metin_id: sozler/16/sua-03/c002}
+  - {sure: 50, ayet: '16', metin_id: sozler/16/sua-03/c002}
+  - {sure: 70, ayet: '4', metin_id: sozler/16/sua-03/c003}
+  - {sure: 16, ayet: '60', metin_id: sozler/16/sua-03/c014}
+  - {sure: 2, ayet: '117', metin_id: sozler/16/sua-03/c023}
+  - {sure: 1, ayet: '5', metin_id: sozler/16/sua-04/c003}
+  - {sure: 2, ayet: '32', metin_id: sozler/16/sua-04/c017}
+  - {sure: 2, ayet: '286', metin_id: sozler/16/sua-04/c018}
+  - {sure: 3, ayet: '8', metin_id: sozler/16/sua-04/c019}
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+dogrulama_notlari:
+  - >-
+    Bölüm başına kart (K-070): Birinci, Üçüncü ve Dördüncü Şuâ aynı hakikatin yüzleri olduğu için tek kart; İkinci
+    Şuâ (model ve iâde) ile Küçük Bir Zeyl (kanun ve şüzûz) kendi hakikatleriyle ayrı kartta. Birinci Şuâ'nın saydığı
+    üç temessül nev'i (kesif şeylerin ölü akisleri, nurânînin hayy akisleri, nurânî ruhların ayn akisleri; c017–c045)
+    temsilin açılımı olarak kartta ayrı yer almadı; danışman gözden geçirsin.
+  - >-
+    Güneşin akisleri dayanak: metin "Mâdem güneş gibi ... nurâniyet sırrıyla bir yerde iken pek çok yerlerde
+    bulunabilirler" diye hükmü olgunun işleyişinden çıkarıyor (c046–c049); Üçüncü Şuâ'da aynı olgu "Nasıl ki ... öyle
+    de" ile benzetme (ornek). Bu, `risale.nuraniyet-sirri` kartındaki sırrın Ehadiyet yüzü; Faz 2'de iki kart
+    arasında bağ düşünülebilir.
+  - >-
+    Maksatlar: Ehadiyet (tevhid, Birinci Şuâ'nın suâli) ve namaz (Dördüncü Şuâ). Üçüncü Şuâ'nın andığı "yetmiş bin
+    hicâb" hadisi Türkçe anılıyor, eklentide Arapça metni ve dipnot kaynağı yok; hadis kartı açılmadı.

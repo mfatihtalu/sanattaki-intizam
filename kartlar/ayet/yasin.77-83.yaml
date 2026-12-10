@@ -74,6 +74,24 @@ tefsir_notlari:
       yakın, eşya O'ndan nihayetsiz uzaktır. Güneş'in şeffaf şeylere yakınlığı ve zerre ile seyyareye eşit işlemesi
       bunun nazîresidir.
     metin_id: sozler/14/bes-mesele/c016..c018
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Onaltıncı Söz 82-83. ayetlerle açılır ve onların nurundan dört şuâ gösterir: Ehadiyetle külliyet-i ef'âlin
+      birleşmesi, eşyanın bir emirle def'î ve san'atla tedrîcî vücûdu, kurbiyet ile bu'diyetin birlikte bulunması ve
+      namazın bir mi'râç oluşu.
+    metin_id: sozler/16/c002..c003
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Onaltıncı Söz, İkinci Şuâ: 82. ayet kudretin kemâlini ve haşrin kudrete nisbeten külfetsizliğini ilân eder; bir
+      emirle işler yaptığını söylemesi, eşyanın emrine musahhar ve münkad oluşunu ve icâdındaki mutlak sühûleti
+      anlatır. Bir kısım ayetler ilk icâddaki san'atı, diğer kısmı iâdedeki sühûlet ve sürati beyan eder.
+    metin_id: sozler/16/sua-02/c032..c035
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Onaltıncı Söz, Üçüncü Şuâ: "Her şeyin melekûtu O'nun elindedir" ile "O'na döndürüleceksiniz" kurbiyet ile
+      bu'diyeti birlikte gösterir: Zât-ı Zülcelâl her şeye her şeyden yakındır, her şey O'ndan nihayetsiz uzaktır;
+      vâsıtalar O'nun yardımcısı değil, izzet ve azamet perdesidir.
+    metin_id: sozler/16/sua-03/c023..c029
 
 # Maddi olgular (K-049, K-070): bu ayeti anlatan yer Risale kartında; olgular orada (site kartı bağlar).
 olgular: []
