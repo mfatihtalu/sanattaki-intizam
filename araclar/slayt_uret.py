@@ -255,36 +255,7 @@ TEMSIL_TURU = {"beseri": "beşerî", "fiziksel": "fiziksel"}
 
 
 def slayt_risale(kart: Kart, ctx) -> list[str]:
-    v = kart.veri
-    if ortak.risale_yeni_mi(v):
-        return slayt_risale_kopru(kart, ctx)
-    s = [f"## {md(kart.ad)} {{.kart .kart-risale}}", "", *_rozet(kart)]
-    s += ["::: {.oz}", md(v["oz"]["tr"]), ":::", ""]
-    yer = v.get("yer") or {}
-    if v.get("orijinal_ifade"):
-        kunye = ", ".join(x for x in (yer.get("eser"), yer.get("bolum"),
-                                      f"s. {yer['sayfa']}" if yer.get("sayfa") else None) if x)
-        s += ["::: {.alinti}", f"“{md(v['orijinal_ifade'])}”" + (f" — {md(kunye)}" if kunye else ""), ":::", ""]
-    else:
-        s += ["[Metin tespiti bekliyor: orijinal ifade ve yer henüz doğrulanmadı.]{.soluk}", ""]
-    if v.get("temsil"):
-        t = v["temsil"]
-        s += ["::: {.bant .temsil}", f"**Temsil** ({e(t['dayanak'])}): {md(t['aciklama'])}", ":::", ""]
-    h = v["hakikat"]
-    s += ["::: {.bant .hakikat}", f"**Hakikat** ({e(h['dayanak'])}): {md(h['aciklama'])}", ":::", ""]
-    s += _mana(kart, ctx["mana"])
-    s += _baglanti_satirlari(kart, ctx["baglantilar"], ctx["kimlikler"], ctx["onay"])
-    s += ["::: {.kunye}", md(f"Kategori: {e(v.get('kategori'))}" + (f" · Baskı: {yer['baski']}" if yer.get("baski") else "")), ":::", ""]
-    s += _notlar([
-        ("Veçheler", [f"{i}. {x['ad']}: {x['metin']}" for i, x in enumerate(v.get("vecheler") or [], 1)] or None),
-        ("Olgular", _olgu_adlari(v, ctx)),
-        ("Öteki yerleri", ortak.yer_ozeti([y["bolum"] for y in v.get("yerler") or []]) or None),
-        ("Andığı ayetler", ", ".join(f"{a['sure']}:{a['ayet']}" for a in v.get("kuran_atiflari") or []) or None),
-        ("Kaynaklar", ", ".join(v.get("kaynaklar", []))),
-        ("Açık doğrulama notları", v.get("dogrulama_notlari")),
-    ])
-    return s
-
+    return slayt_risale_kopru(kart, ctx)
 
 def _olgu_adlari(v: dict, ctx) -> list[str] | None:
     """Kartın (ve veçhelerinin) olgu atıflarının adları (K-049), konuşmacı notu için."""

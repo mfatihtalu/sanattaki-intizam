@@ -17,37 +17,100 @@ oz:
 
 kategori: kainat_kanunu
 
-# Metinden birebir (Risale-i Nur eklentisi, e-Risale); kimliği yer.metin_id'de.
-orijinal_ifade: >-
-  Yani; âyet‑i kerîme, nazar-ı dikkati, semânın zînetli ve güzel yüzüne çeviriyor.
+# Köprü düzeni (K-065): Hakikat ve Esmâ ← temsiller → olgular. Bütün 'metin', 'cozum' ve 'ifade'ler
+# Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi); eşlemeleri metnin kendisi kuruyor.
+hakikat:
+  metin: "İşte sükûnet içindeki sükût‑u ecrâmdan, Sâni'-i Zülcelâl’in ve Kadîr-i Zülkemâl’in derece-i kudret ve teshìrini ve nücûmun O’na derece-i inkıyad ve itâatini anla."
+  metin_id: sozler/32/mevkif-01/zeyl/c011
+  esma: [{isimler: [sani, celil, kadir], ifade: "Sâni'-i Zülcelâl’in ve Kadîr-i Zülkemâl’in", metin_id: sozler/32/mevkif-01/zeyl/c011}]
 
-# Veçheler (K-032): Zeyl'in Kâf 6'yı açtığı dört yön, metindeki sırayla; her biri kendi cümlesinden
-# birebir (metin_id'leriyle).
+olgular:
+  - {olgu: gok, metin_id: sozler/32/mevkif-01/zeyl/c006..c008, ozellik: "Dehşetli büyük ve hızlı gök cisimleri başıboş olsa kâinatı sağır edecek bir velvele ve dağıtacak bir karışıklık çıkardı; göğün yüzünde fevkalâde sükûnet içinde bir sükût vardır.", rol: dayanak, esma: [{isimler: [kadir], ifade: "bir Kadîr-i Mutlak’ın", metin_id: sozler/32/mevkif-01/zeyl/c006}]}
+  - {olgu: yildizlar, metin_id: sozler/32/mevkif-01/zeyl/c010, ozellik: "Kozmoğrafyaya göre yıldızlar arasında Yerküre'den bin defa büyük, top güllesinden yetmiş defa hızlı olanlar vardır.", rol: dayanak, esma: [{isimler: [kadir], ifade: "bir Kadîr-i Mutlak’ın", metin_id: sozler/32/mevkif-01/zeyl/c006}]}
+
 vecheler:
-  - id: sukunet
-    ad: "sükûnet içinde sükût"
-    metin: >-
-      Tâ dikkat-i nazar ile, semânın yüzünde fevkalâde sükûnet içinde bir sükûtu görüp, bir
-      Kadîr-i Mutlak’ın emir ve teshìriyle o vaziyeti aldığını anlasın.
-    metin_id: sozler/32/mevkif-01/zeyl/c006
   - id: hareket
-    ad: "hikmet içinde hareket"
-    metin: >-
-      Hem, semânın yüzünde, hikmet içinde bir hareketi görmeği âyet emrediyor.
-    metin_id: sozler/32/mevkif-01/zeyl/c012
+    ad: "Hikmet içinde hareket"
+    hakikat:
+      metin: "Evet, gayet acîb ve azîm o harekât, gayet dakîk ve geniş hikmet içindedir."
+      metin_id: sozler/32/mevkif-01/zeyl/c013
+      esma: [{isimler: [kadir, celil], ifade: "Kadîr-i Zülcelâl’in", metin_id: sozler/32/mevkif-01/zeyl/c014}]
+    temsiller:
+    - id: fabrika
+      ad: "Fabrikanın çarkları ve san'atkârı"
+      tur: beseri
+      metin: "Nasıl ki, bir fabrikanın çarklarını ve dolaplarını bir hikmet içinde çeviren bir san'atkâr, fabrikanın azamet ve intizamı derecesinde derece‑i san'at ve mehâretini gösterir;"
+      metin_id: sozler/32/mevkif-01/zeyl/c014
+      cozum: "öyle de; koca Güneş’e, seyyârât ile beraber fabrika vaziyetini veren ve o müdhiş azîm küreleri sapan taşları misillû ve fabrika çarkları gibi etrafında döndüren bir Kadîr-i Zülcelâl’in derece-i kudret ve hikmeti, o nisbette nazara tezâhür eder."
+      cozum_id: sozler/32/mevkif-01/zeyl/c014
+      esleme:
+        - {temsilde: "fabrika", hakikatte: "Güneş ve seyyârât", metin_id: sozler/32/mevkif-01/zeyl/c014}
+        - {temsilde: "çarklar ve dolaplar", hakikatte: "etrafında döndürülen azîm küreler", metin_id: sozler/32/mevkif-01/zeyl/c014}
+        - {temsilde: "san'atkâr", hakikatte: "Kadîr-i Zülcelâl", metin_id: sozler/32/mevkif-01/zeyl/c014}
+      esma: [{isimler: [kadir, celil], ifade: "Kadîr-i Zülcelâl’in", metin_id: sozler/32/mevkif-01/zeyl/c014}]
+      olgular: [yorungeler, sapan-tasi]
+    olgular:
+    - {olgu: yorungeler, metin_id: sozler/32/mevkif-01/zeyl/c014, ozellik: "Güneş seyyârelerle bir fabrika gibidir; azîm küreler fabrika çarkları gibi döner ve Kadîr-i Zülcelâl'in kudretini gösterir.", rol: dayanak, esma: [{isimler: [kadir, celil], ifade: "Kadîr-i Zülcelâl", metin_id: sozler/32/mevkif-01/zeyl/c014}]}
+    - {olgu: sapan-tasi, metin_id: sozler/32/mevkif-01/zeyl/c014, ozellik: "Azîm küreler sapan taşları gibi Güneş'in etrafında döndürülür.", rol: ornek, esma: [{isimler: [kadir, celil], ifade: "Kadîr-i Zülcelâl", metin_id: sozler/32/mevkif-01/zeyl/c014}]}
   - id: parlama
-    ad: "haşmet içinde parlamak, zînet içinde tebessüm"
-    metin: >-
-      Hem, semâvât yüzünde öyle bir haşmet içinde bir parlamak ve bir zînet içinde bir tebessüm
-      var ki; Sâni'‑i Zülcelâl’in ne kadar muazzam bir saltanatı, ne kadar güzel bir san'atı
-      olduğunu gösterir.
-    metin_id: sozler/32/mevkif-01/zeyl/c015
+    ad: "Haşmet içinde parlama"
+    hakikat:
+      metin: "semâvât yüzünde öyle bir haşmet içinde bir parlamak ve bir zînet içinde bir tebessüm var ki; Sâni'‑i Zülcelâl’in ne kadar muazzam bir saltanatı, ne kadar güzel bir san'atı olduğunu gösterir."
+      metin_id: sozler/32/mevkif-01/zeyl/c015
+      esma: [{isimler: [sani, celil], ifade: "Sâni'‑i Zülcelâl’in", metin_id: sozler/32/mevkif-01/zeyl/c015}]
+    temsiller:
+    - id: donanma
+      ad: "Donanma günlerinin elektrik lambaları"
+      tur: beseri
+      metin: "Donanma günlerinde kesretli elektrik lambaları, sultanın derece-i haşmetini ve terakkiyât-ı medeniyede derece-i kemâlini gösterdiği gibi;"
+      metin_id: sozler/32/mevkif-01/zeyl/c016
+      cozum: "koca semâvât, o haşmetli, zînetli yıldızlarıyla Sâni'-i Zülcelâl’in kemâl-i saltanatını ve cemâl-i san'atını, öylece nazar-ı dikkate gösteriyorlar."
+      cozum_id: sozler/32/mevkif-01/zeyl/c016
+      esleme:
+        - {temsilde: "elektrik lambaları", hakikatte: "haşmetli, zînetli yıldızlar", metin_id: sozler/32/mevkif-01/zeyl/c016}
+        - {temsilde: "sultan", hakikatte: "Sâni'-i Zülcelâl", metin_id: sozler/32/mevkif-01/zeyl/c016}
+      olgular: [yildizlar]
+    olgular:
+    - {olgu: yildizlar, metin_id: sozler/32/mevkif-01/zeyl/c015..c016, ozellik: "Gökte yıldızlar haşmet içinde parlar, zînet içinde tebessüm eder; donanma lambaları gibi saltanatı gösterir.", rol: dayanak, esma: [{isimler: [sani, celil], ifade: "Sâni'‑i Zülcelâl’in", metin_id: sozler/32/mevkif-01/zeyl/c015}]}
   - id: intizam
-    ad: "intizam ve mîzan"
-    metin: >-
-      Semânın yüzündeki mahlûkatın intizamını, dakîk mîzanlar içinde masnûâtın mevzûniyetini gör
-      ve anla ki: Onların Sâni'i ne kadar Kadîr ve ne kadar Hakîm olduğunu bil.
-    metin_id: sozler/32/mevkif-01/zeyl/c017
+    ad: "Dakik mîzan içinde intizam"
+    hakikat:
+      metin: "Semânın yüzündeki mahlûkatın intizamını, dakîk mîzanlar içinde masnûâtın mevzûniyetini gör ve anla ki: Onların Sâni'i ne kadar Kadîr ve ne kadar Hakîm olduğunu bil."
+      metin_id: sozler/32/mevkif-01/zeyl/c017
+      esma: [{isimler: [sani, kadir, hakim], ifade: "Onların Sâni'i ne kadar Kadîr ve ne kadar Hakîm", metin_id: sozler/32/mevkif-01/zeyl/c017}]
+    temsiller:
+    - id: cirimleri-sevkeden
+      ad: "Küçük cirimleri ve hayvanları yolunda sevkeden"
+      tur: beseri
+      metin: "muhtelif ve küçük cirimleri veyâhut hayvanları döndüren ve bir vazife için çeviren ve bir mîzan‑ı mahsûs ile herbirini muayyen bir yolda sevkeden bir Zât’ın derece-i iktidar ve hikmetini ve hareket eden cirmlerin O’na derece-i itâat ve musahhariyetlerini gösterdikleri gibi;"
+      metin_id: sozler/32/mevkif-01/zeyl/c018
+      cozum: "zerre mikdar ve bir sâniyecik kadar hududlarından tecâvüz etmemeleri, bir âşire-i dakika kadar vazifelerinden geri kalmamaları, Sâni'-i Zülcelâl’lerinin ne kadar dakîk bir mîzan-ı mahsûs ile Rubûbiyet’ini icra ettiğini nazar-ı dikkate gösterirler."
+      cozum_id: sozler/32/mevkif-01/zeyl/c018
+      esleme:
+        - {temsilde: "küçük cirimler ve hayvanlar", hakikatte: "koca semâvât ve hadsiz yıldızlar", metin_id: sozler/32/mevkif-01/zeyl/c018}
+      esma: [{isimler: [sani, celil], ifade: "Sâni'-i Zülcelâl’lerinin", metin_id: sozler/32/mevkif-01/zeyl/c018}]
+      olgular: [yorungeler]
+    olgular:
+    - {olgu: yorungeler, metin_id: sozler/32/mevkif-01/zeyl/c018, ozellik: "Dehşetli büyüklük ve hızdaki yıldızlar zerre kadar hudutlarını aşmaz, bir saniyenin onda biri kadar vazifelerinden geri kalmaz.", rol: dayanak, esma: [{isimler: [sani, celil], ifade: "Sâni'-i Zülcelâl’lerinin", metin_id: sozler/32/mevkif-01/zeyl/c018}]}
+  - id: seair
+    ad: "Lamba ve saatin akrebi: Rubûbiyet'in şeâiri"
+    hakikat:
+      metin: "elbette nihâyetsiz bir Saltanat-ı Rubûbiyet’in şeâiridir."
+      metin_id: sozler/32/mevkif-01/zeyl/c020
+      esma: [{isimler: [rabb], ifade: "Saltanat-ı Rubûbiyet’in", metin_id: sozler/32/mevkif-01/zeyl/c020}]
+    temsiller:
+    - id: lamba-ve-akrep
+      ad: "Tavandaki lamba ve kulelerdeki saatin akrebi"
+      tur: beseri
+      metin: "yüksek minâre ve kulelerdeki büyük saatlerin parlayan akrebleri misillû, kubbe-i semâda Kamer’i, zamanın saat-ı kübrâsına bir akrep yapmak"
+      metin_id: sozler/32/mevkif-01/zeyl/c020
+      esleme:
+        - {temsilde: "büyük saatlerin parlayan akrebi", hakikatte: "Kamer", metin_id: sozler/32/mevkif-01/zeyl/c020}
+        - {temsilde: "tavandaki ışık verici, ısındırıcı lamba", hakikatte: "güneş", metin_id: sozler/32/mevkif-01/zeyl/c020}
+      olgular: [ay, gunes]
+    olgular:
+    - {olgu: ay, metin_id: sozler/32/mevkif-01/zeyl/c020, ozellik: "Kamer her gece ayrı bir hilâl sûretinde menzillerinde kemâl-i mîzan ve dakik hesapla hareket ettirilir; zamanın büyük saatinde bir akreptir.", rol: dayanak, esma: [{isimler: [rabb], ifade: "Saltanat-ı Rubûbiyet’in", metin_id: sozler/32/mevkif-01/zeyl/c020}]}
+    - {olgu: gunes, metin_id: sozler/32/mevkif-01/zeyl/c020, ozellik: "Güneş göğün süslü tavanına takılmış ışık verici, ısındırıcı bir lambadır.", rol: dayanak, esma: [{isimler: [rabb], ifade: "Saltanat-ı Rubûbiyet’in", metin_id: sozler/32/mevkif-01/zeyl/c020}]}
 
 yer:
   eser: Sözler
@@ -56,37 +119,14 @@ yer:
   baski: e-Risale dijital metni (Risale-i Nur eklentisi)
   metin_id: sozler/32/mevkif-01/zeyl/c005
 
-temsil:
-  aciklama: >-
-    “Nasıl ki, bir fabrikanın çarklarını ve dolaplarını bir hikmet içinde çeviren bir san'atkâr,
-    fabrikanın azamet ve intizamı derecesinde derece‑i san'at ve mehâretini gösterir; öyle de;
-    koca Güneş’e, seyyârât ile beraber fabrika vaziyetini veren ve o müdhiş azîm küreleri sapan
-    taşları misillû ve fabrika çarkları gibi etrafında döndüren bir Kadîr-i Zülcelâl’in derece-i
-    kudret ve hikmeti, o nisbette nazara tezâhür eder.”
-  dayanak: kaynak_metin
-  metin_id: sozler/32/mevkif-01/zeyl/c014
-
-hakikat:
-  aciklama: >-
-    “İşte sükûnet içindeki sükût‑u ecrâmdan, Sâni'-i Zülcelâl’in ve Kadîr-i Zülkemâl’in derece-i
-    kudret ve teshìrini ve nücûmun O’na derece-i inkıyad ve itâatini anla.”
-  dayanak: kaynak_metin
-  metin_id: sozler/32/mevkif-01/zeyl/c011
-
 kavramlar: []
-
-# Maddi olgular (K-049): olgu sözlüğündeki kimlikler (olgular/olgular.yaml); olgu, hakikat ile yasa arasında köprüdür.
-olgular:
-  - {olgu: yorungeler, metin_id: sozler/32/mevkif-01/zeyl/c014, ozellik: "Güneş seyyârelerle bir fabrika gibidir; azîm küreler fabrika çarkları gibi döner ve Kadîr-i Zülcelâl'in kudretini gösterir.", rol: dayanak, esma: [{isimler: [kadir, celil], ifade: "Kadîr-i Zülcelâl", metin_id: sozler/32/mevkif-01/zeyl/c014}]}
-  - {olgu: sapan-tasi, metin_id: sozler/32/mevkif-01/zeyl/c014, ozellik: "Azîm küreler sapan taşları gibi Güneş'in etrafında döndürülür.", rol: ornek, esma: [{isimler: [kadir, celil], ifade: "Kadîr-i Zülcelâl", metin_id: sozler/32/mevkif-01/zeyl/c014}]}
 
 kaynaklar: [nursi_kulliyat, erisale]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-08'
-
+son_guncelleme: '2026-12-10'
 dogrulama_notlari:
   - >-
-    Veçheler, Zeyl'in Kâf 6'nın "bir nev'i tercümesi" dediği Arapça cümlenin (c002) parçalarını
-    Türkçe açtığı yerlerdir; bölüş metnin kendi sırasını izler (ekip okuması).
+    Veçheler, Zeyl'in Kâf 6'nın "bir nev'i tercümesi" dediği Arapça cümlenin (c002, c004) parçalarını Türkçe açtığı
+    yerlerdir; bölüş metnin kendi sırasını izler. Kartın kendi hakikati sükûnet kısmının sonucudur (c011).

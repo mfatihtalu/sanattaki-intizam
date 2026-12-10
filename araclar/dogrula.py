@@ -457,43 +457,8 @@ def kartlari_denetle(rapor: Rapor, registry, bib: set[str] | None, kuran) -> dic
             for parca in ortak.ayet_parcalari(v):
                 _ayet_parcasini_denetle(rapor, konum, parca, kuran, v.get("durum"))
 
-        elif kart.tur == "risale" and ortak.risale_yeni_mi(v):
-            _risale_yeni_denetle(rapor, konum, v)
-
         elif kart.tur == "risale":
-            if onayli and not v.get("orijinal_ifade"):
-                rapor.hata(f"{konum}: 'onayli' Risale kartında orijinal ifade boş olamaz")
-            for alan in ("temsil", "hakikat"):
-                if onayli and (v.get(alan) or {}).get("dayanak") == "ekip_ozeti":
-                    rapor.uyari(f"{konum}: '{alan}' hâlâ ekip özetine dayanıyor; mümkünse metne bağlayın")
-            # Veçheler (K-032): kimlik tekil; metin orijinal ifadeden birebir parça, metindeki sırayla
-            vecheler = v.get("vecheler") or []
-            ifade = " ".join(str(v.get("orijinal_ifade") or "").split())
-            yer_id = (v.get("yer") or {}).get("metin_id")
-            onceki, gorulen_vech = -1, set()
-            for x in vecheler:
-                if x["id"] in gorulen_vech:
-                    rapor.hata(f"{konum}: veçhe kimliği '{x['id']}' tekrarlanmış")
-                gorulen_vech.add(x["id"])
-                if x.get("metin_id") not in (None, yer_id):
-                    continue  # başka cümleden; orijinal ifadeyle karşılaştırılmaz
-                parca = " ".join(x["metin"].split())
-                yer_ = ifade.find(parca, onceki + 1)
-                if yer_ < 0:
-                    if parca in ifade:
-                        rapor.uyari(f"{konum}: veçhe '{x['id']}' metindeki sırada değil")
-                    else:
-                        rapor.hata(f"{konum}: veçhe '{x['id']}' metni orijinal ifadede birebir geçmiyor")
-                    continue
-                onceki = yer_
-            # Cümle kimlikleri (K-016)
-            # Yer bilgisi e-Risale cümle kimliğidir; sayfa ve baskı istenmez (K-043)
-            if onayli and not (v.get("yer") or {}).get("metin_id"):
-                rapor.hata(f"{konum}: 'onayli' Risale kartında orijinal ifadenin cümle kimliği (yer.metin_id) zorunlu")
-            for alan in ("temsil", "hakikat"):
-                bolum = v.get(alan) or {}
-                if onayli and bolum.get("dayanak") == "kaynak_metin" and not bolum.get("metin_id"):
-                    rapor.hata(f"{konum}: '{alan}' metne dayanıyorsa onay için cümle kimliği ({alan}.metin_id) zorunlu")
+            _risale_denetle(rapor, konum, v)
 
         elif kart.tur == "hadis":
             # Risale'de yer: bölüm ve e-Risale cümle kimliği (K-043, K-046)
@@ -521,16 +486,10 @@ def kartlari_denetle(rapor: Rapor, registry, bib: set[str] | None, kuran) -> dic
     return kimlikler
 
 
-def _risale_yeni_denetle(rapor: Rapor, konum: str, v: dict) -> None:
-    """Yeni yapıdaki Risale kartı (K-065): hakikat ve Esmâ ← temsiller → olgular; veçheler aynı üçlüyle.
-    Veçhe ve temsil kimlikleri kart içinde tekil; isimler sözlükte; temsilin andığı olgu aynı düzeyin olgu
-    atıflarında; fiziksel temsil en az bir olgu anar. Eski yapının alanları yeni yapıyla birlikte yazılmaz."""
-    for alan in ("orijinal_ifade", "temsil"):
-        if v.get(alan):
-            rapor.hata(f"{konum}: yeni yapıdaki kartta eski '{alan}' alanı kalmış (K-065); hakikat ve temsiller'e taşıyın")
-    for vc in v.get("vecheler") or []:
-        if "hakikat" not in vc:
-            rapor.hata(f"{konum}: veçhe '{vc.get('id')}' eski yapıda; yeni yapıdaki kartta her veçhenin hakikati olmalı (K-065)")
+def _risale_denetle(rapor: Rapor, konum: str, v: dict) -> None:
+    """Risale kartı (K-065): hakikat ve Esmâ ← temsiller → olgular; veçheler aynı üçlüyle. Veçhe ve temsil
+    kimlikleri kart içinde tekil; hakikatin sayılan parçaları metinde birebir ve sırayla (K-032); isimler
+    sözlükte; temsilin andığı olgu aynı düzeyin olgu atıflarında; fiziksel temsil en az bir olgu anar."""
     vech_id, temsil_id = set(), set()
     for vc, hakikat, temsiller, olgular in ortak.risale_katmanlari(v):
         yer = f"{konum}" + (f": veçhe '{vc['id']}'" if vc else "")
@@ -539,6 +498,14 @@ def _risale_yeni_denetle(rapor: Rapor, konum: str, v: dict) -> None:
                 rapor.hata(f"{konum}: veçhe kimliği '{vc['id']}' tekrarlanmış")
             vech_id.add(vc["id"])
         olgu_idleri = {x.get("olgu") for x in olgular}
+        metin, onceki = " ".join(hakikat["metin"].split()), -1   # sayılan parçalar metinde birebir ve sırayla (K-032)
+        for n, parca in enumerate(hakikat.get("parcalar") or [], 1):
+            parca = " ".join(parca.split())
+            yer_ = metin.find(parca, onceki + 1)
+            if yer_ < 0:
+                rapor.hata(f"{yer}: hakikatin {n}. parçası " + ("metindeki sırada değil" if parca in metin else "hakikat metninde birebir geçmiyor"))
+                continue
+            onceki = yer_
         for e in hakikat.get("esma") or []:
             for isim in e.get("isimler") or []:
                 if isim not in rapor.esmalar:

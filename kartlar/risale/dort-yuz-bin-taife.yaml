@@ -17,34 +17,34 @@ oz:
 
 kategori: kainat_kanunu
 
-# Metinden birebir (Risale-i Nur eklentisi, e-Risale); kimliği yer.metin_id'de.
-orijinal_ifade: >-
-  Zeminin yüzünde dört yüz bin muhtelif tâifeden ibaret olan bütün hayvanat ve nebâtât
-  envâ'ının ordusu, bilmüşâhede ayrı ayrı erzâkları, sûretleri, silâhları, libâsları,
-  ta'limâtları, terhisâtları kemâl‑i mîzan ve intizamla; hiçbir şey unutulmayarak, hiçbirini
-  şaşırmayarak bir sûrette tedbir ve terbiye etmek öyle bir sikkedir ki; hiçbir şübhe kabûl
-  etmez, güneş gibi parlak bir sikke-i Vâhid-i Ehad’dir.
+# Köprü düzeni (K-065): Hakikat ve Esmâ ← temsiller → olgular. Bütün 'metin', 'cozum' ve 'ifade'ler
+# Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi); eşlemeleri metnin kendisi kuruyor.
+hakikat:
+  metin: "Zeminin yüzünde dört yüz bin muhtelif tâifeden ibaret olan bütün hayvanat ve nebâtât envâ'ının ordusu, bilmüşâhede ayrı ayrı erzâkları, sûretleri, silâhları, libâsları, ta'limâtları, terhisâtları kemâl‑i mîzan ve intizamla; hiçbir şey unutulmayarak, hiçbirini şaşırmayarak bir sûrette tedbir ve terbiye etmek öyle bir sikkedir ki; hiçbir şübhe kabûl etmez, güneş gibi parlak bir sikke-i Vâhid-i Ehad’dir."
+  metin_id: sozler/33/pencere-03/c001
+  parcalar:
+    - "erzâkları"
+    - "sûretleri"
+    - "silâhları"
+    - "libâsları"
+    - "ta'limâtları"
+    - "terhisâtları"
+  esma: [{isimler: [vahid, ehad], ifade: "Vâhid-i Ehad", metin_id: sozler/33/pencere-03/c001}]
 
-# Veçheler (K-032): metnin saydığı idare yönleri, metindeki sırayla; her 'metin' birebir.
-vecheler:
-  - id: erzak
-    ad: "erzâk"
-    metin: "erzâkları"
-  - id: suret
-    ad: "sûret"
-    metin: "sûretleri"
-  - id: silah
-    ad: "silâh"
-    metin: "silâhları"
-  - id: libas
-    ad: "libâs"
-    metin: "libâsları"
-  - id: talimat
-    ad: "ta'limât"
-    metin: "ta'limâtları"
-  - id: terhisat
-    ad: "terhisât"
-    metin: "terhisâtları"
+temsiller:
+  - id: ordu
+    ad: "Dört yüz bin tâifeden bir ordu"
+    tur: beseri
+    metin: "dört yüz bin muhtelif tâifeden ibaret olan bütün hayvanat ve nebâtât envâ'ının ordusu"
+    metin_id: sozler/33/pencere-03/c001
+    cozum: "Hadsiz bir kudret ve muhît bir ilim ve nihâyetsiz bir hikmet sâhibinden başka kimin haddi var ki, o hadsiz derecede hàrika olan şu idareye karışsın."
+    cozum_id: sozler/33/pencere-03/c002
+    esleme:
+      - {temsilde: "ordu", hakikatte: "dört yüz bin tâife hayvanat ve nebâtât envâ'ı", metin_id: sozler/33/pencere-03/c001}
+    olgular: [canli-turleri]
+
+olgular:
+  - {olgu: canli-turleri, metin_id: sozler/33/pencere-03/c001, ozellik: "Dört yüz bin türün her biri ayrı rızık, sûret, silah ve elbiseyle, hiçbiri şaşırılmadan beslenir ve yönetilir: Vâhid-i Ehad'in sikkesi.", rol: dayanak, esma: [{isimler: [vahid, ehad], ifade: "Vâhid-i Ehad", metin_id: sozler/33/pencere-03/c001}]}
 
 yer:
   eser: Sözler
@@ -53,28 +53,17 @@ yer:
   baski: e-Risale dijital metni (Risale-i Nur eklentisi)
   metin_id: sozler/33/pencere-03/c001
 
-# Aynı hakikatin öteki yerleri (K-045)
 yerler:
   - {bolum: "Birinci Söz › Ondördüncü Lem'a'nın İkinci Makamı › Üçüncü Sır", metin_id: sozler/1/makam-02/sir-03/c030..c031}
 
-hakikat:
-  aciklama: >-
-    “Hadsiz bir kudret ve muhît bir ilim ve nihâyetsiz bir hikmet sâhibinden başka kimin haddi
-    var ki, o hadsiz derecede hàrika olan şu idareye karışsın.”
-  dayanak: kaynak_metin
-  metin_id: sozler/33/pencere-03/c002
-
 kavramlar: []
-
-# Maddi olgular (K-049): olgu sözlüğündeki kimlikler (olgular/olgular.yaml); olgu, hakikat ile yasa arasında köprüdür.
-olgular:
-  - {olgu: canli-turleri, metin_id: sozler/33/pencere-03/c001, ozellik: "Dört yüz bin türün her biri ayrı rızık, sûret, silah ve elbiseyle, hiçbiri şaşırılmadan beslenir ve yönetilir: Vâhid-i Ehad'in sikkesi.", rol: dayanak, esma: [{isimler: [vahid, ehad], ifade: "Vâhid-i Ehad", metin_id: sozler/33/pencere-03/c001}]}
 
 kaynaklar: [nursi_kulliyat, erisale]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-08'
-
+son_guncelleme: '2026-12-10'
 dogrulama_notlari:
-  - Veçheler, metnin saydığı altı idare yönüdür (ekip okuması; metin numaralamıyor).
+  - >-
+    Ordu temsili cümlenin içindedir (istiâre: "envâ'ının ordusu"; erzâk, silâh, libâs, ta'limât, terhisât askerlik
+    terimleri). Sayılan altı idare yönü metinde numaralı değil (ekip okuması).

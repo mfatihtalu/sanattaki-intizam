@@ -19,6 +19,7 @@ kategori: ''            # iman_hakikati, kainat_kanunu, kudret_sirri, ictimai_du
 hakikat:                # sol: hakikat metnin kendi sözüyle ve dayandığı isimler
   metin: ''             # birebir parça
   metin_id: null        # cümle kimliği ya da aralığı, ör. sozler/1/c060..c063
+  # parcalar: ['...', '...'] # isteğe bağlı: metnin saydığı unsurlar (ör. 'on beş dil'), metindeki sırayla, birebir (K-032)
   esma: []              # bağlamda (cümle → paragraf → bölüm) anılan isim, K-053:
                         #   - {isimler: [allah], ifade: 'Allah nâmına', metin_id: ...}
                         # isim anılmıyorsa 'esma' yerine: esma_notu: isim bağlamda anılmıyor

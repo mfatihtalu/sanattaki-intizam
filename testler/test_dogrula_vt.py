@@ -45,15 +45,15 @@ class DogrulaTesti(unittest.TestCase):
             hatalar = dogrula.dogrula().hatalar
         self.assertTrue(any("boyle_kalip_yok" in h for h in hatalar), hatalar)
 
-    def test_vech_metni_orijinal_ifadede_olmali(self):
-        # K-032: her veçhenin metni orijinal ifadeden birebir parça olmalı
+    def test_hakikat_parcalari_metinde_olmali(self):
+        # K-032, K-065: hakikatin sayılan parçaları metinden birebir ve sırayla
         def bozuk(k):
             yol = k / "kartlar/risale/tohumlardaki-intizam.yaml"
-            t = yol.read_text(encoding="utf-8").replace('metin: "kemâl-i intizam"', 'metin: "metinde olmayan söz"')
+            t = yol.read_text(encoding="utf-8").replace('- "kemâl-i intizam"', '- "metinde olmayan söz"')
             yol.write_text(t, encoding="utf-8")
         with gecici_depo(bozuk):
             hatalar = dogrula.dogrula().hatalar
-        self.assertTrue(any("kemal-i-intizam" in h and "birebir" in h for h in hatalar), hatalar)
+        self.assertTrue(any("tohumlardaki-intizam" in h and "parçası" in h and "birebir" in h for h in hatalar), hatalar)
 
     def test_hadis_vecheleri(self):
         # K-038, K-047: hadis tema kartının veçheleri şemaya uyar; kimlikler tekil, her veçhenin en az bir yeri var
@@ -141,10 +141,10 @@ class DogrulaTesti(unittest.TestCase):
             p.write_text(p.read_text(encoding="utf-8") + "\n  - id: deneme-olgu\n    ad: {tr: Deneme, en: Test}\n"
                          "    tanim: Deneme.\n    alan: [mekanik]\n    durum: taslak\n" + yer
                          + yer.split("\n", 1)[1], encoding="utf-8")
-        def rol_yaz(k, rol):   # iki-vazife'nin bütün olgu atıflarında rolü değiştir
+        def rol_yaz(k, rol):   # iki-vazife'nin bütün olgu atıflarında (kart ve veçhe düzeyi) rolü değiştir
             p = k / "kartlar/risale/iki-vazife.yaml"
             t = p.read_text(encoding="utf-8")
-            assert t.count("{olgu: zayif-canlilarin-beslenmesi") == t.count("rol: dayanak") > 0
+            assert t.count("rol: dayanak") > 0 and "rol: ornek" not in t
             p.write_text(t.replace("rol: dayanak", f"rol: {rol}"), encoding="utf-8")
         yalniz_ornek = lambda k: rol_yaz(k, "ornek")   # noqa: E731
         yanlis_rol = lambda k: rol_yaz(k, "benzetme")  # noqa: E731
@@ -200,10 +200,10 @@ class DogrulaTesti(unittest.TestCase):
         olgusuz = lambda k: kart(k, "        olgular: [gunesin-aksi]\n", "")  # noqa: E731
         yanlis_olgu = lambda k: kart(k, "olgular: [agacin-meyveye-yonelmesi]", "olgular: [deniz]")  # noqa: E731
         bilinmeyen = lambda k: kart(k, "isimler: [malik, haakim]", "isimler: [malik, yokisim]")  # noqa: E731
-        eski_alan = lambda k: kart(k, "kategori: iman_hakikati", "kategori: iman_hakikati\norijinal_ifade: eski")  # noqa: E731
+        eski_alan = lambda k: kart(k, "kategori: iman_hakikati", "kategori: iman_hakikati\norijinal_ifade: eski")  # noqa: E731  # K-065: eski alan şemada yok
         ikiz = lambda k: kart(k, "  - id: devlet-namina-asker", "  - id: yolcu-ve-reis")  # noqa: E731
         for bozuk, beklenen in ((olgusuz, "fiziksel temsil 'gunese-yetisemeyiz'"), (yanlis_olgu, "'deniz' bu düzeyin"),
-                                (bilinmeyen, "yokisim"), (eski_alan, "eski 'orijinal_ifade'"),
+                                (bilinmeyen, "yokisim"), (eski_alan, "orijinal_ifade"),
                                 (ikiz, "temsil kimliği 'yolcu-ve-reis' tekrarlanmış")):
             with gecici_depo(bozuk):
                 hatalar = dogrula.dogrula().hatalar

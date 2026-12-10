@@ -145,7 +145,7 @@ _METIN_ALANLARI = {
     "yasa": ("ad", "oz", "calisma_prensibi", "gecerlilik", "kullanim"),
     "ayet": ("ad", "oz", "meal", "vurgu", "anahtar_kelimeler", "vecheler"),
     "hadis": ("ad", "oz", "vecheler"),
-    "risale": ("ad", "oz", "orijinal_ifade", "temsil", "hakikat", "temsiller", "vecheler"),
+    "risale": ("ad", "oz", "hakikat", "temsiller", "vecheler"),
 }
 # Veçhelerde (K-047) kimlik, Risale'deki yerler ve tefsir notları da alınmaz.
 _ATLANAN_ANAHTARLAR = {"en", "kaynak", "dayanak", "metin_id", "kelime", "baski", "id", "yerler", "tefsir_notlari",

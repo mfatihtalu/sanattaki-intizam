@@ -5,8 +5,6 @@ ad:
   tr: Tohumlardaki intizam
   en: The order in seeds
 
-# Öz, cümlenin saydığı veçheleri metnin sırasıyla ve kendi kelimeleriyle tek cümlede toplar;
-# metnin tamamı orijinal_ifade'dedir.
 oz:
   tr: >-
     Nutfe, yumurta, tohum ve çekirdeklerin her biri ve hepsi birlikte; ilimden gelen ince nizâm,
@@ -27,70 +25,49 @@ oz:
 
 kategori: kainat_kanunu
 
-# Cümlenin tamamı, birebir (Risale-i Nur eklentisi, e-Risale). Sitede her "‥" ve ";" sonrası
-# yeni satırda gösterilir: veçheler metnin kendi zinciriyle ("o mîzan, … o ise, … o dahi, …") okunur.
-orijinal_ifade: >-
-  Evet, meselâ: Nutfeler, yumurtalar, tohumlar, çekirdekler herbiri birden ilimden gelen bir ince
-  nizâm ve o nizâm‑ı mehâretten gelen tam bir mîzan içinde‥ o mîzan, yeni bir tanzim; o ise, taze
-  bir ölçü ve tevzîn içinde‥ o dahi, bir temyiz ve terbiye ve müteşâbih emsâlinden kasdî fârika
-  alâmetleri içinde‥ o da, san'atlı bir tezyîn ve süslemek içinde‥ bu dahi, hakîmâne, lâyık,
-  mükemmel cihâzât ve tasvir içinde‥ bu ise, kerîmâne, rızık isteyenlerin zevklerini memnun etmek
-  için, o mahlûkların ve meyvelerin etleri ve yenilen kısımları ihtilâf içinde; bu ise, alîmâne,
-  mu'cizâne, ayrı ayrı nakışlar, zînetler içinde‥ bu da, ayrı ayrı güzel, hoş kokular ve lezzetli
-  tatlar içinde ki; kemâl-i intizam içinde, birbirinden mütemâyiz, ayrı iken kesret ve sür'at ve
-  vüs'at-i mutlaka içinde sehivsiz hatâsız, bütün onların sûretlerinin inkişafları ve her
-  mevsimde o hàrika hâlin devamı içinde bütün o mübâreklerin herbiri ve beraber, bu mezkûr on beş
-  dil ile ustalarının hàrika mehâretini ve mu'cizâtlı ilmini göze gösterip Allâmü'l-Guyûb,
-  Vâcibü'l-Vücûd Sâni'lerini güneş gibi bildiriyorlar.
+# Köprü düzeni (K-065): Hakikat ve Esmâ ← temsiller → olgular. Bütün 'metin', 'cozum' ve 'ifade'ler
+# Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi); eşlemeleri metnin kendisi kuruyor.
+hakikat:
+  metin: "Evet, meselâ: Nutfeler, yumurtalar, tohumlar, çekirdekler herbiri birden ilimden gelen bir ince nizâm ve o nizâm‑ı mehâretten gelen tam bir mîzan içinde‥ o mîzan, yeni bir tanzim; o ise, taze bir ölçü ve tevzîn içinde‥ o dahi, bir temyiz ve terbiye ve müteşâbih emsâlinden kasdî fârika alâmetleri içinde‥ o da, san'atlı bir tezyîn ve süslemek içinde‥ bu dahi, hakîmâne, lâyık, mükemmel cihâzât ve tasvir içinde‥ bu ise, kerîmâne, rızık isteyenlerin zevklerini memnun etmek için, o mahlûkların ve meyvelerin etleri ve yenilen kısımları ihtilâf içinde; bu ise, alîmâne, mu'cizâne, ayrı ayrı nakışlar, zînetler içinde‥ bu da, ayrı ayrı güzel, hoş kokular ve lezzetli tatlar içinde ki; kemâl-i intizam içinde, birbirinden mütemâyiz, ayrı iken kesret ve sür'at ve vüs'at-i mutlaka içinde sehivsiz hatâsız, bütün onların sûretlerinin inkişafları ve her mevsimde o hàrika hâlin devamı içinde bütün o mübâreklerin herbiri ve beraber, bu mezkûr on beş dil ile ustalarının hàrika mehâretini ve mu'cizâtlı ilmini göze gösterip Allâmü'l-Guyûb, Vâcibü'l-Vücûd Sâni'lerini güneş gibi bildiriyorlar."
+  metin_id: sualar/15/makam-02/dort-kudsi-kelime-i-miraciye/ikinci-kudsi-kelime-i-miraciye/c007
+  parcalar:
+    - "ilimden gelen bir ince nizâm"
+    - "o nizâm‑ı mehâretten gelen tam bir mîzan"
+    - "o mîzan, yeni bir tanzim"
+    - "o ise, taze bir ölçü ve tevzîn"
+    - "o dahi, bir temyiz ve terbiye ve müteşâbih emsâlinden kasdî fârika alâmetleri"
+    - "o da, san'atlı bir tezyîn ve süslemek"
+    - "bu dahi, hakîmâne, lâyık, mükemmel cihâzât ve tasvir"
+    - "bu ise, kerîmâne, rızık isteyenlerin zevklerini memnun etmek için, o mahlûkların ve meyvelerin etleri ve yenilen kısımları ihtilâf"
+    - "bu ise, alîmâne, mu'cizâne, ayrı ayrı nakışlar, zînetler"
+    - "bu da, ayrı ayrı güzel, hoş kokular ve lezzetli tatlar"
+    - "kemâl-i intizam"
+    - "birbirinden mütemâyiz, ayrı iken"
+    - "kesret ve sür'at ve vüs'at-i mutlaka"
+    - "sehivsiz hatâsız, bütün onların sûretlerinin inkişafları"
+    - "her mevsimde o hàrika hâlin devamı"
+  esma: [{isimler: [alim, sani], ifade: "Allâmü'l-Guyûb, Vâcibü'l-Vücûd Sâni'lerini", metin_id: sualar/15/makam-02/dort-kudsi-kelime-i-miraciye/ikinci-kudsi-kelime-i-miraciye/c007}]
 
-# Veçheler (K-032): cümlenin "on beş dil" dediği veçheler, metindeki sırayla; her 'metin'
-# orijinal_ifade'den birebir parçadır. On beşe bölüş ekip okumasıdır (doğrulama notuna bakın).
-vecheler:
-  - id: nizam
-    ad: "nizâm"
-    metin: "ilimden gelen bir ince nizâm"
-  - id: mizan
-    ad: "mîzan"
-    metin: "o nizâm‑ı mehâretten gelen tam bir mîzan"
-  - id: tanzim
-    ad: "tanzim"
-    metin: "o mîzan, yeni bir tanzim"
-  - id: olcu-tevzin
-    ad: "ölçü ve tevzîn"
-    metin: "o ise, taze bir ölçü ve tevzîn"
-  - id: temyiz
-    ad: "temyiz, terbiye ve fârika alâmetleri"
-    metin: "o dahi, bir temyiz ve terbiye ve müteşâbih emsâlinden kasdî fârika alâmetleri"
-  - id: tezyin
-    ad: "tezyîn"
-    metin: "o da, san'atlı bir tezyîn ve süslemek"
-  - id: cihazat-tasvir
-    ad: "cihâzât ve tasvir"
-    metin: "bu dahi, hakîmâne, lâyık, mükemmel cihâzât ve tasvir"
-  - id: ihtilaf
-    ad: "rızıkta ihtilâf"
-    metin: "bu ise, kerîmâne, rızık isteyenlerin zevklerini memnun etmek için, o mahlûkların ve meyvelerin etleri ve yenilen kısımları ihtilâf"
-  - id: nakis-zinet
-    ad: "nakış ve zînet"
-    metin: "bu ise, alîmâne, mu'cizâne, ayrı ayrı nakışlar, zînetler"
-  - id: koku-tat
-    ad: "koku ve tat"
-    metin: "bu da, ayrı ayrı güzel, hoş kokular ve lezzetli tatlar"
-  - id: kemal-i-intizam
-    ad: "kemâl-i intizam"
-    metin: "kemâl-i intizam"
-  - id: temayuz
-    ad: "mütemâyiz"
-    metin: "birbirinden mütemâyiz, ayrı iken"
-  - id: kesret-surat-vusat
-    ad: "kesret, sür'at ve vüs'at"
-    metin: "kesret ve sür'at ve vüs'at-i mutlaka"
-  - id: hatasiz-inkisaf
-    ad: "sehivsiz, hatâsız inkişaf"
-    metin: "sehivsiz hatâsız, bütün onların sûretlerinin inkişafları"
-  - id: devam
-    ad: "devam"
-    metin: "her mevsimde o hàrika hâlin devamı"
+temsiller:
+  - id: kutucuklar
+    ad: "Programların kutucukları ve sandıkçıklar"
+    tur: beseri
+    metin: "bütün zîhayatın mukadderât ve programlarının kutucukları olan tohum ve çekirdekleri"
+    metin_id: sualar/15/makam-02/dort-kudsi-kelime-i-miraciye/ikinci-kudsi-kelime-i-miraciye/c003..c004
+    esleme:
+      - {temsilde: "kutucuk, mahzencik, sandıkçık", hakikatte: "tohum ve çekirdek", metin_id: sualar/15/makam-02/dort-kudsi-kelime-i-miraciye/ikinci-kudsi-kelime-i-miraciye/c003..c004}
+    esma: [{isimler: [alim, hakim], ifade: "bir Alîm‑i Hakîm’in", metin_id: sualar/15/makam-02/dort-kudsi-kelime-i-miraciye/ikinci-kudsi-kelime-i-miraciye/c004}]
+    olgular: [tohumun-agaci-tasimasi]
+  - id: on-bes-dil
+    ad: "On beş dil"
+    tur: beseri
+    metin: "bu mezkûr on beş dil ile ustalarının hàrika mehâretini ve mu'cizâtlı ilmini göze gösterip"
+    metin_id: sualar/15/makam-02/dort-kudsi-kelime-i-miraciye/ikinci-kudsi-kelime-i-miraciye/c007
+    esleme:
+      - {temsilde: "dil", hakikatte: "tohum ve çekirdeklerin her biri ve hepsinde görünen on beş hâl (nizâm, mîzan, tanzim ...)", metin_id: sualar/15/makam-02/dort-kudsi-kelime-i-miraciye/ikinci-kudsi-kelime-i-miraciye/c007}
+
+olgular:
+  - {olgu: tohumun-agaci-tasimasi, metin_id: sualar/15/makam-02/dort-kudsi-kelime-i-miraciye/ikinci-kudsi-kelime-i-miraciye/c003, ozellik: "Tohum ve çekirdekler bütün canlıların mukadderat ve programlarının kutucuklarıdır; Allâmü'l-Guyûb Hâlık'ın ilmini gösterir.", rol: dayanak, esma: [{isimler: [alim, halik], ifade: "Allâmü'l-Guyûb Hàlık’ını", metin_id: sualar/15/makam-02/dort-kudsi-kelime-i-miraciye/ikinci-kudsi-kelime-i-miraciye/c003}]}
 
 yer:
   eser: Şualar
@@ -99,38 +76,13 @@ yer:
   baski: e-Risale dijital metni (Risale-i Nur eklentisi)
   metin_id: sualar/15/makam-02/dort-kudsi-kelime-i-miraciye/ikinci-kudsi-kelime-i-miraciye/c007
 
-# Metnin kendi nitelemesi: tohum ve çekirdekler, zîhayatın mukadderât ve programlarının kutucuklarıdır.
-temsil:
-  aciklama: >-
-    “bütün zîrûhun masûm, mübârek yavrularını ve bütün zîhayatın mukadderât ve programlarının
-    kutucukları olan tohum ve çekirdekleri”
-  dayanak: kaynak_metin
-  metin_id: sualar/15/makam-02/dort-kudsi-kelime-i-miraciye/ikinci-kudsi-kelime-i-miraciye/c003
-
-# Hakikat metnin kendi sözüyle (özet değil).
-hakikat:
-  aciklama: >-
-    “bütün o mübâreklerin herbiri ve beraber, bu mezkûr on beş dil ile ustalarının hàrika mehâretini
-    ve mu'cizâtlı ilmini göze gösterip Allâmü'l-Guyûb, Vâcibü'l-Vücûd Sâni'lerini güneş gibi
-    bildiriyorlar.”
-  dayanak: kaynak_metin
-  metin_id: sualar/15/makam-02/dort-kudsi-kelime-i-miraciye/ikinci-kudsi-kelime-i-miraciye/c007
-
-# nizâm, ilim ve canlıların tohumları metinde açıkça geçer.
 kavramlar: [nizam, bilgi, canlilar]
-
-# Maddi olgular (K-049): olgu sözlüğündeki kimlikler (olgular/olgular.yaml); olgu, hakikat ile yasa arasında köprüdür.
-olgular:
-  - {olgu: tohumun-agaci-tasimasi, metin_id: sualar/15/makam-02/dort-kudsi-kelime-i-miraciye/ikinci-kudsi-kelime-i-miraciye/c003, ozellik: "Tohum ve çekirdekler bütün canlıların mukadderat ve programlarının kutucuklarıdır; Allâmü'l-Guyûb Hâlık'ın ilmini gösterir.", rol: dayanak, esma: [{isimler: [alim, halik], ifade: "Allâmü'l-Guyûb Hàlık’ını", metin_id: sualar/15/makam-02/dort-kudsi-kelime-i-miraciye/ikinci-kudsi-kelime-i-miraciye/c003}]}
 
 kaynaklar: [nursi_kulliyat, erisale]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-08'
-
+son_guncelleme: '2026-12-10'
 dogrulama_notlari:
   - >-
-    Metin "on beş dil" diyor ama veçheleri numaralamıyor; 'vecheler' alanındaki on beşe bölüş ekip
-    okumasıdır. Hangi ifadelerin birer veçhe sayıldığı (ör. "temyiz ve terbiye ve fârika alâmetleri" ile
-    "kesret ve sür'at ve vüs'at" birer mi, üçer mi) metinle birlikte teyit edilecek.
+    Metin "on beş dil" diyor ama veçheleri numaralamıyor; 'vecheler' alanındaki on beşe bölüş ekip okumasıdır. Hangi ifadelerin birer veçhe sayıldığı (ör. "temyiz ve terbiye ve fârika alâmetleri" ile "kesret ve sür'at ve vüs'at" birer mi, üçer mi) metinle birlikte teyit edilecek.

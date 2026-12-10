@@ -1,28 +1,8 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "Risale-i Nur hakikat/sır/düstur/kanun kartı",
-  "description": "Risale'de anlatılan bir hakikat, sır, düstur veya kanun. Kart birimi hakikattir: aynı hakikati anlatan yerler tek kartta toplanır (K-045). Temsil (fiziksel örnek) ile hakikat (anlatılan mana) ayrı alanlardadır. Yeni yapı (K-065): kart köprünün kendisidir: hakikat ve Esmâ (sol) ← temsiller (orta) → olgular (sağ); veçheler aynı üçlüyle. Eski yapı (orijinal_ifade, temsil, hakikat.aciklama) geçiş süresince tanınır.",
+  "description": "Risale'de anlatılan bir hakikat, sır, düstur veya kanun. Kart birimi hakikattir: aynı hakikati anlatan yerler tek kartta toplanır (K-045). Kart köprünün kendisidir (K-065): hakikat ve Esmâ (sol) ← temsiller (orta) → olgular (sağ); veçheler aynı üçlüyle.",
   "$defs": {
-    "hakikat_eski": {
-      "type": "object",
-      "properties": {
-        "aciklama": {
-          "type": "string",
-          "minLength": 1
-        },
-        "dayanak": {
-          "$ref": "ortak.schema.json#/$defs/dayanak"
-        },
-        "metin_id": {
-          "$ref": "ortak.schema.json#/$defs/metin_id"
-        }
-      },
-      "required": [
-        "aciklama",
-        "dayanak"
-      ],
-      "additionalProperties": false
-    },
     "hakikat_yeni": {
       "type": "object",
       "description": "Yeni yapı (K-065), köprünün sol ucu: hakikat metnin kendi sözüyle (birebir) ve onun dayandığı isimler. İsim bağlamdan okunur: önce cümle, sonra paragraf, sonra bölüm (K-053).",
@@ -34,6 +14,15 @@
         },
         "metin_id": {
           "$ref": "ortak.schema.json#/$defs/metin_id"
+        },
+        "parcalar": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": "Metnin hakikati anlatırken saydığı unsurlar (ör. Onbeşinci Şuâ'daki 'on beş dil'), metindeki sırayla; her biri 'metin'den birebir parça (K-032, K-065). Sayılış metnin kendisinde numaralı değilse ekip okumasıdır."
         },
         "esma": {
           "type": "array",
@@ -159,35 +148,6 @@
       },
       "additionalProperties": false
     },
-    "vech_eski": {
-      "type": "object",
-      "properties": {
-        "id": {
-          "type": "string",
-          "pattern": "^[a-z0-9-]+$",
-          "description": "Kart içinde tekil kısa kimlik; bağlantılarda kart-kimliği#id olarak anılabilir."
-        },
-        "ad": {
-          "type": "string",
-          "minLength": 1,
-          "description": "Kısa ad, metnin kendi kelimesiyle (ör. mîzan)."
-        },
-        "metin": {
-          "type": "string",
-          "minLength": 1,
-          "description": "Orijinal ifadeden birebir parça."
-        },
-        "metin_id": {
-          "$ref": "ortak.schema.json#/$defs/metin_id"
-        }
-      },
-      "required": [
-        "id",
-        "ad",
-        "metin"
-      ],
-      "additionalProperties": false
-    },
     "vech_yeni": {
       "type": "object",
       "description": "Yeni yapıda veçhe (K-065): hakikatin bir yüzü (ör. Besmele'nin bir sırrı), kendi hakikati, temsilleri ve olgularıyla.",
@@ -246,25 +206,11 @@
       ],
       "description": "iman_hakikati: Allah'ın isim ve sıfatlarına, insana, ahirete dair hakikatler (ör. Besmele'nin sırları). kainat_kanunu: kâinatın işleyişine dair ifadeler (âdetullah, şeriat-ı fıtriye...). kudret_sirri: nuraniyet, şeffafiyet vb. ictimai_dustur: teavün vb."
     },
-    "orijinal_ifade": {
-      "type": [
-        "string",
-        "null"
-      ],
-      "description": "Metinden kısa ve birebir alıntı. Tespit edilmediyse null."
-    },
     "vecheler": {
       "type": "array",
-      "description": "Metnin saydığı veçheler (ör. Onbeşinci Şuâ'daki 'on beş dil'), metindeki sırayla; her biri ayrı öğe olarak bağlantı kurulabilsin diye (K-032). 'metin' orijinal ifadeden birebir bir parçadır. Yeni yapıda (K-065) her veçhe kendi hakikati, temsilleri ve olgularıyla.",
+      "description": "Hakikatin veçheleri (ör. Besmele'nin altı sırrı), metindeki sırayla; her biri kendi hakikati, temsilleri ve olgularıyla (K-032, K-065).",
       "items": {
-        "oneOf": [
-          {
-            "$ref": "#/$defs/vech_eski"
-          },
-          {
-            "$ref": "#/$defs/vech_yeni"
-          }
-        ]
+        "$ref": "#/$defs/vech_yeni"
       }
     },
     "yer": {
@@ -352,26 +298,6 @@
         "additionalProperties": false
       }
     },
-    "temsil": {
-      "type": "object",
-      "properties": {
-        "aciklama": {
-          "type": "string",
-          "minLength": 1
-        },
-        "dayanak": {
-          "$ref": "ortak.schema.json#/$defs/dayanak"
-        },
-        "metin_id": {
-          "$ref": "ortak.schema.json#/$defs/metin_id"
-        }
-      },
-      "required": [
-        "aciklama",
-        "dayanak"
-      ],
-      "additionalProperties": false
-    },
     "temsiller": {
       "type": "array",
       "description": "Hakikati akla yaklaştıran temsiller (K-065), metindeki sırayla.",
@@ -383,14 +309,7 @@
       "$ref": "ortak.schema.json#/$defs/olgu_atiflari"
     },
     "hakikat": {
-      "oneOf": [
-        {
-          "$ref": "#/$defs/hakikat_eski"
-        },
-        {
-          "$ref": "#/$defs/hakikat_yeni"
-        }
-      ]
+      "$ref": "#/$defs/hakikat_yeni"
     },
     "kaynaklar": {
       "$ref": "ortak.schema.json#/$defs/kaynak_listesi"

@@ -203,7 +203,7 @@ a.sayi b { color:var(--vurgu); }
 .kopru3 .k-olgu { border-top:4px solid var(--olgu); }
 .k-baslik { font-size:.72rem; text-transform:uppercase; letter-spacing:.06em; color:var(--soluk); font-weight:600; margin-bottom:.35rem; }
 .kopru3 blockquote { margin:0 0 .4rem; padding:0; border:0; background:none; font-style:normal; }
-.kopru3 ul { margin:0; padding-left:1.1rem; } .kopru3 li { margin:.25rem 0; }
+.kopru3 ul, .kopru3 ol { margin:0; padding-left:1.1rem; } .kopru3 ol.parcalar { margin:.1rem 0 .4rem; font-size:.88rem; color:#4a4438; } .kopru3 li { margin:.25rem 0; }
 .isimler { margin:.3rem 0 0; } a.isim { display:inline-block; font-size:.8rem; padding:.02rem .5rem; margin:.1rem .25rem .1rem 0;
   border-radius:999px; background:#f7e8ee; color:var(--esma); text-decoration:none; }
 .temsil { padding:.35rem 0; border-bottom:1px dashed var(--cizgi); } .temsil:last-child { border-bottom:0; }
@@ -385,26 +385,9 @@ def kart_html(veri: Veri, d: dict) -> str:
             govde.append("<p><b>Kullanım:</b> " + ", ".join(e(str(x)) for x in v["kullanim"]) + "</p>")
         if v.get("gecerlilik"):
             govde.append(f'<p class="soluk"><b>Sınır:</b> {e(" ".join(str(v["gecerlilik"]).split()))}</p>')
-    elif tur == "risale" and ortak.risale_yeni_mi(v):   # köprü düzeni (K-065)
+    elif tur == "risale":   # köprü düzeni (K-065)
         govde.append(f'<p class="oz">{e(v["oz"]["tr"])}</p>')
         govde.append(risale_kopru_html(veri, kid, v))
-        if v.get("yerler"):
-            govde.append('<p class="soluk"><b>Öteki yerleri:</b> ' + e(ortak.yer_ozeti([y["bolum"] for y in v["yerler"]])) + "</p>")
-        atif = ", ".join(f'{a["sure"]}:{a["ayet"]}' for a in v.get("kuran_atiflari") or [])
-        if atif:
-            govde.append(f'<p class="soluk">Andığı ayetler: {e(atif)}</p>')
-    elif tur == "risale":
-        govde.append(f'<p class="oz">{e(v["oz"]["tr"])}</p>')
-        if v.get("orijinal_ifade"):
-            yer = v.get("yer") or {}
-            ifade, liste = risale_ifadesi(kid, v)
-            govde.append(f'<blockquote>{ifade}<br>'
-                         f'<span class="soluk">{e(yer.get("eser", ""))} › {e(yer.get("bolum", ""))} (e-Risale)</span></blockquote>')
-            if liste:
-                govde.append(liste)
-        for alan, ad in (("temsil", "Temsil"), ("hakikat", "Hakikat")):
-            if (v.get(alan) or {}).get("aciklama"):
-                govde.append(f'<p><b>{ad}:</b> {e(" ".join(v[alan]["aciklama"].split()))}</p>')
         if v.get("yerler"):
             govde.append('<p class="soluk"><b>Öteki yerleri:</b> ' + e(ortak.yer_ozeti([y["bolum"] for y in v["yerler"]])) + "</p>")
         atif = ", ".join(f'{a["sure"]}:{a["ayet"]}' for a in v.get("kuran_atiflari") or [])
@@ -424,7 +407,7 @@ def kart_html(veri: Veri, d: dict) -> str:
         if atif:
             govde.append(f'<p class="soluk">Andığı ayetler: {e(atif)}</p>')
     olgu_idler = list(dict.fromkeys(b["olgu"] for b in veri.olgu_bag if b["dugum"] == kid))
-    if olgu_idler and not (tur == "risale" and ortak.risale_yeni_mi(v)):   # yeni yapıda olgular sağ sütunda   # maddi olgular: hakikat ile yasa arasındaki köprü (K-049); özellik ipucunda (K-051)
+    if olgu_idler and tur != "risale":   # Risale kartında olgular sağ sütunda (K-065)   # maddi olgular: hakikat ile yasa arasındaki köprü (K-049); özellik ipucunda (K-051)
         ozellik = {}
         for b in veri.olgu_bag:
             if b["dugum"] == kid and b["ozellik"]:
@@ -462,7 +445,9 @@ def risale_kopru_html(veri: "Veri", kid: str, v: dict) -> str:
     """Yeni yapıdaki Risale kartı (K-065) köprü düzeninde: Hakikat ve Esmâ (sol) ← Temsil (orta) → Olgu (sağ).
     Kartın kendi üçlüsü açık; veçheler (ör. Besmele'nin altı sırrı) kapalı gelir, tıklayınca aynı üçlüyle açılır."""
     def uclu(hakikat, temsiller, olgular, onek):
+        parcalar = "".join(f"<li>{e(' '.join(p.split()))}</li>" for p in hakikat.get("parcalar") or [])
         sol = (f'<blockquote>“{e(" ".join(hakikat["metin"].split()))}”</blockquote>'
+               + (f'<ol class="parcalar">{parcalar}</ol>' if parcalar else "")
                + (f'<p class="isimler">{_isimler_html(veri, hakikat.get("esma"))}</p>' if hakikat.get("esma") else ""))
         orta = []
         for t in temsiller:
@@ -527,33 +512,6 @@ def derleme_html(veri: "Veri", kid: str, v: dict) -> str:
                 ic.append(f'<p><b>Risale:</b> {e(" ".join(n["not"].split()))}</p>')
         parca.append(f'<div class="derleme-vech">{"".join(ic)}</div>')
     return "".join(parca)
-
-
-def risale_ifadesi(kid: str, v: dict) -> tuple[str, str]:
-    """Risale kartının orijinal ifadesi: veçheler (K-032) numaralı ve işaretli; metnin kendi ayraçlarından
-    ("‥", ";") sonra satır başı, böylece zincirleme veçheler okunur kalır. İkinci değer veçhe listesinin HTML'i
-    (veçhe başka cümleden geliyorsa kendi metniyle numaralı liste)."""
-    def bol(s: str) -> str:
-        return e(s.replace("\u2025 ", "\u2025\x00").replace("; ", ";\x00")).replace("\x00", "<br>")
-    metin = " ".join(str(v.get("orijinal_ifade") or "").split())
-    yer_id = (v.get("yer") or {}).get("metin_id")
-    parca, liste, i = [], [], 0
-    dis = []   # orijinal ifadenin dışındaki cümlelerden gelen veçheler: ayrı, numaralı satırlar
-    for n, x in enumerate(v.get("vecheler") or [], 1):
-        hedef = f"{kid}--{x['id']}"
-        liste.append(f'<a href="#{e(hedef)}">{n} {e(x["ad"])}</a>')
-        p = " ".join(x["metin"].split())
-        j = metin.find(p, i) if x.get("metin_id") in (None, yer_id) else -1
-        if j < 0:
-            dis.append(f'<li class="vech" id="{e(hedef)}" value="{n}"><b>{e(x["ad"])}:</b> {e(p)}</li>')
-            continue
-        parca.append(bol(metin[i:j]))
-        parca.append(f'<span class="vech" id="{e(hedef)}" title="{e(x["ad"])}"><sup>{n}</sup>{e(p)}</span>')
-        i = j + len(p)
-    parca.append(bol(metin[i:]))
-    if dis:   # veçheler metnin içinde değilse liste yerine kendi metinleriyle gösterilir
-        return "".join(parca), f'<p class="vech-liste"><b>Veçheler:</b></p><ol class="vech-dis">{"".join(dis)}</ol>'
-    return "".join(parca), (f'<p class="vech-liste"><b>Veçheler:</b> {" · ".join(liste)}</p>' if liste else "")
 
 
 def katalog(veri: Veri) -> str:

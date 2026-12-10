@@ -415,7 +415,8 @@ def kart_olgu_atiflari(veri: dict) -> list[tuple[dict, dict | None]]:
     return sonuc
 
 def risale_yeni_mi(veri: dict) -> bool:
-    """Yeni yapıdaki Risale kartı mı (K-065): hakikat metnin kendi sözüyle ('metin'), temsiller ayrı."""
+    """Köprü düzenindeki Risale kartı mı (K-065): hakikat metnin kendi sözüyle ('metin'), temsiller ayrı.
+    Bütün Risale kartları bu yapıdadır; işlev biçimi bozuk kartlara karşı korur."""
     return isinstance(veri.get("hakikat"), dict) and "metin" in veri["hakikat"]
 
 
