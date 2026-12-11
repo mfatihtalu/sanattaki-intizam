@@ -148,6 +148,7 @@ vecheler:
 
 yerler:
   - {bolum: "Sözler › Yirmibeşinci Söz › Birinci Şu'le › Üçüncü Şuâ › Üçüncü Cilve", metin_id: sozler/25/sule-01/sua-03/cilve-03/c001..c005}
+  - {bolum: "Yirmibeşinci Söz › Birinci Zeyl › Beşinci Nokta", metin_id: sozler/25/zeyl-01/nokta-05/c001}
 
 yer:
   eser: Sözler

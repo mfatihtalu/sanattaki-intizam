@@ -252,7 +252,9 @@ yer:
   bolum: Yirmibeşinci Söz › Birinci Şu'le › Birinci Şuâ
   metin_id: sozler/25/sule-01/sua-01/c001..c002
 
-yerler: []
+yerler:
+  - {bolum: "Yirmibeşinci Söz › Birinci Zeyl › Üçüncü Nokta", metin_id: sozler/25/zeyl-01/nokta-03/c001..c006}
+  - {bolum: "Yirmibeşinci Söz › Birinci Zeyl › Üçüncü Nokta", metin_id: sozler/25/zeyl-01/nokta-03/c012..c016}
 
 kuran_atiflari:
   - {sure: 17, ayet: '88', metin_id: sozler/25/mucizat-i-kuraniye-risalesi/c002}

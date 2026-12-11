@@ -162,7 +162,8 @@ vecheler:
       - {olgu: yildizlar, metin_id: sozler/25/sule-02/nur-03/c064, ozellik: "Yıldızların aslı, şişelerdeki küçücük akislerinin çok üstündedir.", rol: ornek, esma_notu: isim bağlamda anılmıyor}
       - {olgu: tohumun-agaci-tasimasi, metin_id: sozler/25/sule-02/nur-03/c074, ozellik: "Ağacın meyvelerindeki çekirdekler birer program hükmüne geçip yine meyveli ağaç olarak birbirini takip eden bir silsileyi gösterir.", rol: ornek, esma_notu: isim bağlamda anılmıyor}
 
-yerler: []
+yerler:
+  - {bolum: "Yirmibeşinci Söz › Birinci Zeyl › Altıncı Nokta", metin_id: sozler/25/zeyl-01/nokta-06/c006..c007}
 
 yer:
   eser: Sözler

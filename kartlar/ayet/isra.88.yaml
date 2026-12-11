@@ -50,6 +50,11 @@ tefsir_notlari:
       cinnin, hatta şeytanların fikir neticesi olan medeniyet, felsefe ve yabancı edebiyat Kur'an'ın hüküm, hikmet
       ve belâgatına karşı âcizdir.
     metin_id: sozler/25/sule-01/sua-03/cilve-02/esas-04/c026..c031
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Hâtime: risalenin baştan sona bütün şu'le, şuâ, lem'a, nur ve ziyâları, başta da'vâ olarak konan bu âyeti
+      şimdi kat'î bir netice olarak yüksek sesle ilan ediyor.
+    metin_id: sozler/25/hatime/c009..c010
 
 # Maddi olgular (K-049, K-070): bu ayeti anlatan yer Risale kartında (risale.belagat-i-kuraniye); olgular orada.
 olgular: []
