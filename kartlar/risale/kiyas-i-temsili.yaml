@@ -1,0 +1,125 @@
+id: risale.kiyas-i-temsili
+tur: risale
+
+ad:
+  tr: Kıyâs-ı temsîlî cüz'î bir maddede küllî hakikatin kanununu gösterir
+  en: Analogy shows the law of a universal truth in a particular instance
+
+oz:
+  tr: >-
+    Sözler'deki temsiller, cüz'î bir maddede küllî bir hakikatin kanununu gösterip hükmü o hakikate bina ettikleri için
+    mantığın kat'î bürhânından daha kuvvetlidir; hikâyeleri de kinâî olup doğrulukları sonlarındaki hakikattedir.
+  en: >-
+    The comparisons in the Words show the law of a universal truth in a particular instance and build the judgment on
+    that truth, so they are stronger than a decisive logical proof; their stories are allusive, and their truth lies in
+    the reality they end with.
+
+kategori: iman_hakikati
+
+maksad:
+  - {maksadlar: [tevhid], ifade: "o sırr-ı Ehadiyet’in bir mazharıdır", metin_id: sozler/32/mevkif-02/maksad-02/hatime/c067}
+
+# Köprü düzeni (K-065, K-070): Otuzikinci Söz, İkinci Mevkıf, İkinci Maksadın Hâtimesi, "Bir Suâl" (Sözler'de kıyâs-ı
+# temsîlî ve hikâyeler). Kartın hakikati projenin temsil merkezli kart yapısının metindeki dayanağıdır. Bütün 'metin',
+# 'cozum' ve 'ifade'ler Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi).
+hakikat:
+  metin: >-
+    Fakat kıyâs-ı temsîlînin bir nev'i var ki, mantığın yakìnî bürhânından çok kuvvetlidir ve mantığın birinci
+    şeklinin birinci darbından daha yakìnîdir. O kısım da şudur ki: Bir temsîl-i cüz'î vâsıtasıyla bir hakikat-i
+    küllînin ucunu gösterip, hükmü o hakikate bina ediyor. O hakikatin kanununu, bir hususî maddede gösteriyor; tâ o
+    hakikat-i uzmâ bilinsin ve cüz'î maddeler ona ircâ edilsin.
+  metin_id: sozler/32/mevkif-02/maksad-02/hatime/c062..c064
+  esma_notu: isim bağlamda anılmıyor
+
+temsiller: []
+
+olgular: []
+
+vecheler:
+  - id: nurun-kanunu
+    ad: Nur için kayıt yoktur
+    hakikat:
+      metin: nur ve nurânî için kayıd olamaz, uzak ve yakın bir olur, az ve çok müsâvî olur, mekân onu zaptedemez.
+      metin_id: sozler/32/mevkif-02/maksad-02/hatime/c065
+      esma_notu: isim bağlamda anılmıyor
+    temsiller:
+      - id: gunes-her-parlakta
+        ad: Her parlak şeyin yanında bulunan tek güneş
+        tur: fiziksel
+        metin: Güneş, nurâniyet vâsıtasıyla, bir tek zât iken her parlak şeyin yanında bulunuyor.
+        metin_id: sozler/32/mevkif-02/maksad-02/hatime/c065
+        cozum: bir kanun‑u hakikat gösteriliyor ki; nur ve nurânî için kayıd olamaz
+        cozum_id: sozler/32/mevkif-02/maksad-02/hatime/c065
+        olgular: [gunesin-aksi]
+    olgular:
+      - {olgu: gunesin-aksi, metin_id: sozler/32/mevkif-02/maksad-02/hatime/c065, ozellik: "Tek güneş nurâniyet vasıtasıyla her parlak şeyin yanında bulunur; bu temsil, nur için kayıt olmadığı, uzak ile yakının, az ile çoğun müsavi olduğu kanunu gösterir.", rol: dayanak}
+
+  - id: agacin-kanun-u-emrisi
+    ad: Ağaç gibi kâinat da sırr-ı Ehadiyet'in mazharıdır
+    hakikat:
+      metin: >-
+        O hakikat ve o hakikatin kanununu gayet kat'î bir sûrette isbât eder ki; o koca kâinât dahi şu ağaç gibi o
+        kanun‑u hakikatin ve o sırr-ı Ehadiyet’in bir mazharıdır, bir meydân-ı cevelânıdır.
+      metin_id: sozler/32/mevkif-02/maksad-02/hatime/c067
+      esma: [{isimler: [ehad], ifade: "o sırr-ı Ehadiyet’in", metin_id: sozler/32/mevkif-02/maksad-02/hatime/c067}]
+    temsiller:
+      - id: agacin-teskili
+        ad: Bir merkezden tek kanunla biçimlenen meyve ve yapraklar
+        tur: fiziksel
+        metin: >-
+          Ağacın meyveleri, yaprakları bir ânda, bir tarzda, kolaylıkla ve mükemmel olarak bir tek merkezde, bir
+          kanun‑u emrî ile teşkili ve tasviri
+        metin_id: sozler/32/mevkif-02/maksad-02/hatime/c066
+        cozum: o koca kâinât dahi şu ağaç gibi o kanun‑u hakikatin ve o sırr-ı Ehadiyet’in bir mazharıdır
+        cozum_id: sozler/32/mevkif-02/maksad-02/hatime/c067
+        esleme:
+          - {temsilde: "Ağacın", hakikatte: "o koca kâinât", metin_id: sozler/32/mevkif-02/maksad-02/hatime/c067}
+        olgular: [agacin-tek-kanunla-teskili]
+    olgular:
+      - {olgu: agacin-tek-kanunla-teskili, metin_id: sozler/32/mevkif-02/maksad-02/hatime/c066, ozellik: "Ağacın meyve ve yaprakları bir anda, bir tarzda, kolayca ve mükemmel olarak bir tek merkezden bir kanun-u emrî ile teşkil ve tasvir edilir; bu temsil küllî bir kanunun ucunu gösterir.", rol: dayanak}
+
+  - id: kinai-hikayeler
+    ad: Hikâyeler kinâîdir
+    hakikat:
+      metin: >-
+        İşte, Onuncu Söz’ün ve Yirmiikinci Söz’ün hikâyeleri gibi, sâir Söz’lerin hikâyeleri kinâiyât kısmındandırlar
+        ki; be‑gayet doğru ve gayet sâdık ve mutâbık-ı vâki olan hikâyelerin sonlarındaki hakikatler, o hikâyelerin
+        mânâ-yı kinâiyeleridir. Mânâ-yı asliyeleri, bir temsîl-i dûrbînîdir.
+      metin_id: sozler/32/mevkif-02/maksad-02/hatime/c081..c082
+      esma_notu: isim bağlamda anılmıyor
+    temsiller:
+      - id: uzun-kilic-kayisi
+        ad: Kılıcının kayışı uzundur
+        tur: beseri
+        metin: >-
+          Meselâ: Kinâî misâllerinden, “Filânün tavîlü'n‑necâd” denilir. Yani: “Kılıncının kayışı, bendi uzundur.”
+          Şu kelâm, o adamın kàmetinin uzunluğuna kinâyedir. Eğer o adam uzun ise, kılıncı ve kayışı ve bendi olmasa da
+          yine bu kelâm sâdıktır, doğrudur.
+        metin_id: sozler/32/mevkif-02/maksad-02/hatime/c075..c078
+        cozum: Nasıl olursa olsun sıdkına ve hakkâniyetine zarar vermez.
+        cozum_id: sozler/32/mevkif-02/maksad-02/hatime/c083
+        esleme:
+          - {temsilde: "Kılıncının kayışı, bendi uzundur", hakikatte: "Mânâ-yı asliyeleri", metin_id: sozler/32/mevkif-02/maksad-02/hatime/c082}
+          - {temsilde: "o adamın kàmetinin uzunluğuna", hakikatte: "hikâyelerin sonlarındaki hakikatler", metin_id: sozler/32/mevkif-02/maksad-02/hatime/c081}
+    olgular: []
+
+yer:
+  eser: Sözler
+  bolum: Otuzikinci Söz › İkinci Mevkıf › İkinci Maksadın Hâtimesi › Bir Suâl
+  metin_id: sozler/32/mevkif-02/maksad-02/hatime/c062..c064
+
+yerler: []
+
+kuran_atiflari: []
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+dogrulama_notlari:
+  - >-
+    Projenin temsil merkezli kart yapısının (K-065) metindeki dayanağı: temsil cüz'î bir maddede küllî hakikatin
+    kanununu gösterir, hüküm o hakikate bina edilir; temsil ile hakikat arasındaki eşleme bu yüzden kartın
+    merkezindedir. Nur için kayıt olmaması metinde "kanun-u hakikat" diye anılıyor; `risale.nuraniyet-sirri` ve
+    `risale.ehadiyet-ve-kurbiyet` ile Faz 2'de bağ düşünülebilir. Veçhelere bölüş ekip okumasıdır.

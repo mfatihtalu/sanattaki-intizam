@@ -51,10 +51,36 @@ temsiller:
       - {temsilde: "ziyâsı", hakikatte: "ayn-ı ilmi", metin_id: sozler/16/sua-01/c031}
       - {temsilde: "elvân-ı seb'ası", hakikatte: "sıfât-ı seb'ası", metin_id: sozler/16/sua-01/c031}
     olgular: [gunesin-aksi, isigin-renkleri]
+  - id: cinar-agaci
+    ad: Bir tek kanun-u emrî ile on bin meyve veren çınar ağacı
+    tur: fiziksel
+    metin: >-
+      Şu ağacın, lâakal on bin meyvesi var. Herbir meyvesinin, lâakal yüzer kanatlı çekirdeği var. Bütün on bin meyve
+      ve bir milyon çekirdek, bir ânda, beraber, bir san'at ve icâda mazhardırlar. Hâlbuki; şu ağacın çekirdek‑i
+      aslîsinde ve kökünde ve gövdesinde, cüz'î ve müşahhas ve ukde-i hayatiye tâbir edilen bir cilve-i irâde-i
+      İlâhiye ve bir nüve-i emr-i Rabbânî ile, şu ağacın kavânîn-i teşkiliyesinin merkeziyeti, her dalın başında,
+      herbir meyvenin içinde, herbir çekirdeğin yanında bulunur ki; hiçbirinin bir şeyini noksan bırakmayarak,
+      birbirine mâni olmayarak, onunla yapılır.
+    metin_id: sozler/32/mevkif-02/maksad-02/temsil-02/c004..c007
+    cozum: >-
+      Mâdem bilmüşâhede Zât‑ı Ehad-i Samed’in, “irâde” gibi bir sıfatının bir tek cilve‑i cüz'îsi, bilmüşâhede
+      milyon yerde, milyonlar işe, vâsıtasız medâr olur; elbette Zât-ı Zülcelâl’in tecellî-i kudret ve irâdesiyle,
+      şecere-i hilkati bütün eczâ ve zerrâtıyla beraber tasarruf edebilmesine şühûd derecesinde yakìn etmek lâzım
+      gelir.
+    cozum_id: sozler/32/mevkif-02/maksad-02/temsil-02/c017
+    esleme:
+      - {temsilde: "şu ağacın", hakikatte: "şecere-i hilkati", metin_id: sozler/32/mevkif-02/maksad-02/temsil-02/c017}
+      - {temsilde: "on bin meyve ve bir milyon çekirdek", hakikatte: "bütün eczâ ve zerrâtıyla", metin_id: sozler/32/mevkif-02/maksad-02/temsil-02/c017}
+      - {temsilde: "bir cilve-i irâde-i İlâhiye", hakikatte: "tecellî-i kudret ve irâdesiyle", metin_id: sozler/32/mevkif-02/maksad-02/temsil-02/c017}
+    esma: [{isimler: [ehad, samed], ifade: "Zât‑ı Ehad-i Samed’in", metin_id: sozler/32/mevkif-02/maksad-02/temsil-02/c017}]
+    olgular: [agacin-tek-kanunla-teskili, uzaktan-haberlesme]
 
 olgular:
   - {olgu: gunesin-aksi, metin_id: sozler/16/sua-01/c013..c016, ozellik: "Tek güneş şeffaf şeyler vasıtasıyla küllî hükmüne geçer; her damla ve parlak zerrede harareti, ziyası ve yedi rengiyle bulunur.", rol: dayanak}
   - {olgu: isigin-renkleri, metin_id: sozler/16/sua-01/c031, ozellik: "Güneşin ziyasındaki yedi renk her âyinedeki akiste de bulunur; güneş zîşuur farz edilse yedi rengi yedi sıfatı olurdu.", rol: ornek}
+  - {olgu: gunesin-aksi, metin_id: sozler/32/mevkif-02/maksad-02/temsil-01/c004..c007, ozellik: "Müşahhas bir cüz'î olan güneş her katre suya ve cam zerresine kabiliyetine göre misalî bir güneş verir; hararet, ziya ve yedi rengi her parlak cisimde bulunur, şuuru olsa her âyineyle bizzat temas ederdi.", rol: dayanak, esma: [{isimler: [nur], ifade: "“Nur” isminin", metin_id: sozler/32/mevkif-02/maksad-02/temsil-01/c011}]}
+  - {olgu: agacin-tek-kanunla-teskili, metin_id: sozler/32/mevkif-02/maksad-02/temsil-02/c004..c011, ozellik: "On bin meyve ve bir milyon çekirdek bir anda yapılır; ağacın kökündeki ukde-i hayatiye ve kanun-u emrî ziya, hararet ve hava gibi dağılmadan, aradaki mesafelerde iz bırakmadan her dalın başında, her meyvenin içinde bulunur.", rol: dayanak, esma: [{isimler: [ehad, samed], ifade: "Zât‑ı Ehad-i Samed’in", metin_id: sozler/32/mevkif-02/maksad-02/temsil-02/c017}]}
+  - {olgu: uzaktan-haberlesme, metin_id: sozler/32/mevkif-02/maksad-02/temsil-02/c015, ozellik: "Ağacın her cüz'ü kanun-u emrînin duygularına bir merkez gibidir; uzun vasıtalar perde olmaz, telefon telleri gibi kolaylaştırır ve yaklaştırır.", rol: ornek}
 
 vecheler:
   - id: kurbiyet-ve-budiyet
@@ -134,7 +160,8 @@ yer:
   bolum: Onaltıncı Söz › Birinci Şuâ
   metin_id: sozler/16/sua-01/c049
 
-yerler: []
+yerler:
+  - {bolum: "Otuzikinci Söz › İkinci Mevkıf › İkinci Maksad", metin_id: sozler/32/mevkif-02/maksad-02/temsil-02/c020}
 
 kuran_atiflari:
   - {sure: 36, ayet: '82-83', metin_id: sozler/16/c002}
@@ -148,6 +175,8 @@ kuran_atiflari:
   - {sure: 2, ayet: '32', metin_id: sozler/16/sua-04/c017}
   - {sure: 2, ayet: '286', metin_id: sozler/16/sua-04/c018}
   - {sure: 3, ayet: '8', metin_id: sozler/16/sua-04/c019}
+  - {sure: 112, ayet: '1', metin_id: sozler/32/mevkif-02/maksad-02/c003}
+  - {sure: 112, ayet: '2', metin_id: sozler/32/mevkif-02/maksad-02/c003}
 
 kaynaklar: [nursi_kulliyat, erisale]
 
@@ -168,3 +197,9 @@ dogrulama_notlari:
   - >-
     Maksatlar: Ehadiyet (tevhid, Birinci Şuâ'nın suâli) ve namaz (Dördüncü Şuâ). Üçüncü Şuâ'nın andığı "yetmiş bin
     hicâb" hadisi Türkçe anılıyor, eklentide Arapça metni ve dipnot kaynağı yok; hadis kartı açılmadı.
+  - >-
+    Otuzikinci Söz, İkinci Mevkıf, İkinci Maksad aynı hakikati (Onaltıncı Söz'e göndererek) iki temsille anlatır:
+    Birinci Temsîl güneşin akisleri (kart düzeyinde olgu atıfı), İkinci Temsîl çınar ağacının ukde-i hayatiyesi ve
+    kanun-u emrîsi (yeni temsil). Hakikat cümlesi (temsil-02/c020) Birinci Şuâ c049 ile hemen aynı olduğu için yeni
+    kart açılmadı, yer `yerler`e yazıldı. Kanun-u emrînin "dağılmadan her yerde bulunması" Faz 2'de genetik bilginin
+    her hücrede bulunmasıyla (bilgi ve sinyal, biyoloji) bağ adayı.

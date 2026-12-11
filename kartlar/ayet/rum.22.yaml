@@ -49,6 +49,13 @@ tefsir_notlari:
       ve renklerin farklılığı) anarak aradaki silsileyi okuttuğunu söyler; tesadüfe en açık görünen sîmâlardaki
       intizam gösterilince öteki sahifeler kendiliğinden anlaşılır.
     metin_id: sozler/25/sule-01/sua-02/lema-05/isik-03/c004..c011
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Otuzikinci Söz, İkinci Mevkıf, Birinci Maksad: Kur'an bu nevi ayetlerle yıldızlardan ve semâvâttan zerrelere
+      kadar şirki tard eder; semâvât ve arzı yaratan Kadîr-i Mutlak'ın kabzasında güneş manzumesi, yer küresi,
+      yeryüzünün masnûâtı, canlılar, hücreler ve zerreler vardır ve sîmâlardaki, seslerdeki, dillerdeki farklar
+      O'nun ilim ve hikmetiyledir. Âyet bu silsilenin başını ve sonunu anarak işaret eder.
+    metin_id: sozler/32/mevkif-02/maksad-01/sual-01/c013..c020
 
 # Maddi olgular (K-049): olgu sözlüğündeki kimlikler (olgular/olgular.yaml); olgu, hakikat ile yasa arasında köprüdür.
 olgular:

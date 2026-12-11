@@ -566,6 +566,18 @@ olgular:
     cevsen:
       - {isimler: [rabb], bab: 53, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c122, ifade: "يَا رَبَّ الْاَنْهَارِ وَ الْاَشْجَارِ"}
 
+  - id: agacin-tek-kanunla-teskili
+    ad: {tr: "Ağacın bütün meyvelerinin tek bir kanunla biçimlenmesi", en: "All the fruits of a tree formed by one law"}
+    tanim: Bir ağacın binlerce meyvesinin ve çekirdeğinin, ağacın her yerinde bulunan aynı biçimlendirici düzenle aynı anda ve birbirine engel olmadan oluşması.
+    alan: [biyoloji, bilgi_sinyal]
+    durum: taslak
+
+  - id: budama-ve-asilama
+    ad: {tr: "Budama ve aşılama", en: "Pruning and grafting"}
+    tanim: Ağacın daha iyi meyve vermesi için dallarının budanması, bazı kısımlarının kesilip yenilenmesi ve aşılanması.
+    alan: [biyoloji]
+    durum: taslak
+
   - id: incir-ve-zeytin
     ad: {tr: "İncir ve zeytin", en: "The fig and the olive"}
     tanim: İncir ve zeytin ağaçları ve meyveleri.

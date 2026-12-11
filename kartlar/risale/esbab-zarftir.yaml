@@ -1,0 +1,122 @@
+id: risale.esbab-zarftir
+tur: risale
+
+ad:
+  tr: Sebepler kap ve kılıftır; Rubûbiyetten hisseleri yoktur
+  en: Causes are vessels and wrappings; they have no share in lordship
+
+oz:
+  tr: >-
+    Sebeplerde hakiki icat tesiri yoktur; pâdişahın hediyesini getiren kap, mendil ve nefer onun saltanatına ortak
+    olmadığı gibi, sebepler de Rabbânî eserlerin kılıfı ve Rahmânî hediyelerin tablacısıdır.
+  en: >-
+    Causes have no real creative effect; just as the vessel, the cloth and the soldier who bring a king's gift share
+    nothing of his rule, causes are the wrappings of the Lord's works and the bearers of the Merciful's gifts.
+
+kategori: iman_hakikati
+
+maksad:
+  - {maksadlar: [tevhid], ifade: "meslek-i tevhidi isbât eder", metin_id: sozler/32/mevkif-02/maksad-01/sual-01/c022}
+
+# Köprü düzeni (K-065, K-070): Otuzikinci Söz, İkinci Mevkıf, Birinci Maksad (ehl-i şirkin vekilinin Birinci Suâli).
+# Cevabın iki kolu veçhedir: kâinat silsilesinin semâvâttan zerrelere tevhidi göstermesi (Rûm 22) ve delilsiz
+# ihtimalin kat'î ilmi sarsmaması; şirke emâre sanılan esbâb cevabı kartın hakikatidir. Bütün 'metin', 'cozum' ve
+# 'ifade'ler Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi).
+hakikat:
+  metin: Fakat çok yerlerde ve müteaddid Söz’lerde kat'î isbât etmişiz ki; esbâbda hakîki te'sir-i icâdî yok.
+  metin_id: sozler/32/mevkif-02/maksad-01/sual-01/c048
+  esma: [{isimler: [allah], ifade: "Hikmet‑i İlâhiye", metin_id: sozler/32/mevkif-02/maksad-01/sual-01/c046}]
+
+temsiller:
+  - id: padisahin-hediyesi
+    ad: Pâdişahın hediyesinin kabı, mendili ve neferi
+    tur: beseri
+    metin: >-
+      Elbette bir pâdişahın hediyesinin kabı veya hediyeye sarılan mendil veyâhut hediye eline verilip getiren nefer,
+      o pâdişahın saltanatına şerîk olamazlar ve onları şerîk tevehhüm eden, saçma bir hezeyan eder.
+    metin_id: sozler/32/mevkif-02/maksad-01/sual-01/c063
+    cozum: >-
+      Öyle de; esbâb-ı zâhiriye ve vesâit-i sûriyenin, Rubûbiyet-i İlâhiye’den hiçbir cihette hisseleri olamaz.
+    cozum_id: sozler/32/mevkif-02/maksad-01/sual-01/c064
+    esleme:
+      - {temsilde: "hediyesinin kabı", hakikatte: "esbâb-ı zâhiriye", metin_id: sozler/32/mevkif-02/maksad-01/sual-01/c064}
+      - {temsilde: "o pâdişahın saltanatına", hakikatte: "Rubûbiyet-i İlâhiye’den", metin_id: sozler/32/mevkif-02/maksad-01/sual-01/c064}
+    esma: [{isimler: [rabb, rahman], ifade: "masnûât‑ı Rabbâniye’ye birer kılıftırlar ve hedâyâ-yı Rahmâniye’ye birer tablacıdırlar", metin_id: sozler/32/mevkif-02/maksad-01/sual-01/c062}]
+
+olgular: []
+
+vecheler:
+  - id: silsile-i-kainat
+    ad: Semâvâttan zerrelere silsile
+    hakikat:
+      metin: İşte silsile-i kâinât kadar kuvvetli bürhânlar, meslek-i tevhidi isbât eder ve bir Kadîr-i Mutlak’ı gösterir.
+      metin_id: sozler/32/mevkif-02/maksad-01/sual-01/c022
+      esma: [{isimler: [kadir], ifade: "bir Kadîr-i Mutlak’ı", metin_id: sozler/32/mevkif-02/maksad-01/sual-01/c022}]
+    temsiller: []
+    olgular:
+      - {olgu: yorungeler, metin_id: sozler/32/mevkif-02/maksad-01/sual-01/c012, ozellik: "Güneş seyyareleriyle tanzim, teshir ve tedvir edilir; Güneş'e bağlı Yer küresi de o tedbir ve tedvirin içindedir.", rol: dayanak}
+      - {olgu: degisip-gecme, metin_id: sozler/32/mevkif-02/maksad-01/sual-01/c014, ozellik: "Yeryüzüne serilen masnûât her zaman tazelenir, gelip gider; zemin onlarla dolup boşalır ve hepsi adl ü hikmet mîzanıyla ölçülür.", rol: dayanak}
+      - {olgu: hucre, metin_id: sozler/32/mevkif-02/maksad-01/sual-01/c016, ozellik: "Her canlının vücudunu teşkil eden hücreler, küreyvât, azalar ve sinirler ilim ve kudret kabzasındadır.", rol: dayanak}
+      - {olgu: kan-hucreleri, metin_id: sozler/32/mevkif-02/maksad-01/sual-01/c017, ozellik: "Her hücre ve kandaki her küreyvât O'nun kanunuyla hareket eder.", rol: dayanak}
+      - {olgu: zerrelerin-dolasimi, metin_id: sozler/32/mevkif-02/maksad-01/sual-01/c018, ozellik: "Bütün bunların ana maddesi olan zerreler, san'at nakşına ve nakış dokumasına mekik ve yay hükmündedir; emir ve kuvvetle muntazam hareket edip mükemmel vazife görür.", rol: dayanak}
+      - {olgu: simalarin-farkliligi, metin_id: sozler/32/mevkif-02/maksad-01/sual-01/c019, ozellik: "Herkesin yüzünde onu herkesten ayıracak bir alâmet-i fârika bulunması ilim ve hikmetledir.", rol: dayanak}
+      - {olgu: dil-ve-renk, metin_id: sozler/32/mevkif-02/maksad-01/sual-01/c019, ozellik: "Sîmâlar gibi seslerde ve dillerde ayrı ayrı farklar bulunması; Rûm 22 silsilenin başını ve sonunu anar.", rol: dayanak}
+
+  - id: delilsiz-ihtimal
+    ad: Delilsiz ihtimal
+    hakikat:
+      metin: Bir delilden, bir emâreden neş'et etmeyen bir ihtimalin ehemmiyeti yok. Kat'î ilme şek katmaz, yakìn‑i hükmîyi sarsmaz.
+      metin_id: sozler/32/mevkif-02/maksad-01/sual-01/c034..c035
+      esma_notu: isim bağlamda anılmıyor
+    temsiller:
+      - id: barla-denizi
+        ad: Barla Denizi'nin pekmez olma ihtimali
+        tur: fiziksel
+        metin: >-
+          Meselâ; zâtında Barla Denizi, (yani Eğirdir Gölü) imkân ve ihtimal var ki; pekmez olsun, yağa inkılâb etmiş
+          olsun. Fakat, mâdem bir emâreden, o imkân ve ihtimal neş'et etmiyor; onun vücûduna ve su olduğuna, kat'î
+          ilmimize te'sir etmez, şek ve vesvese vermez.
+        metin_id: sozler/32/mevkif-02/maksad-01/sual-01/c036..c037
+        cozum: Öyle ise, kâinâtın mevcûdâtında bir emâre yok ki, şirk ihtimali, ona bina edilsin.
+        cozum_id: sozler/32/mevkif-02/maksad-01/sual-01/c040
+        esleme:
+          - {temsilde: "pekmez olsun", hakikatte: "şirk ihtimali", metin_id: sozler/32/mevkif-02/maksad-01/sual-01/c040}
+        olgular: [deniz]
+    olgular:
+      - {olgu: deniz, metin_id: sozler/32/mevkif-02/maksad-01/sual-01/c036..c037, ozellik: "Gölün suyu bir sebep ve emâre olmadan kendiliğinden pekmeze ya da yağa dönüşmez; zâtındaki imkân, su olduğuna dair kat'î bilgiyi sarsmaz.", rol: ornek}
+
+  - id: insanin-cuzu
+    ad: Esbâbın en eşrefi insanın payı
+    hakikat:
+      metin: >-
+        Mâdem esbâb içinde en eşrefi ve en ziyâde ihtiyar sâhibi olan insan, böyle hakîki icâddan eli bağlansa; sâir
+        cemâdât ve behîmât ve anâsır ve tabiat, nasıl hakîki mutasarrıf olabilirler!
+      metin_id: sozler/32/mevkif-02/maksad-01/sual-01/c061
+      esma_notu: isim bağlamda anılmıyor
+    temsiller: []
+    olgular:
+      - {olgu: besinin-bedene-donusmesi, metin_id: sozler/32/mevkif-02/maksad-01/sual-01/c054, ozellik: "Yemekten bedenin hücrelerinin beslenmesine ve semerelerin teşekkülüne kadar uzanan silsilede insanın elinde yalnız dişlerin değirmenini işletip çiğnemek vardır.", rol: dayanak}
+      - {olgu: ses, metin_id: sozler/32/mevkif-02/maksad-01/sual-01/c055..c058, ozellik: "Söylemekte insanın payı yalnız havayı harflerin çıkış kalıplarına sokup çıkarmaktır; ağızdaki bir kelime havada milyonlarca aynı kelime olup milyonlarca dinleyenin kulağına girer.", rol: dayanak}
+      - {olgu: tohumun-agaci-tasimasi, metin_id: sozler/32/mevkif-02/maksad-01/sual-01/c056, ozellik: "Ağızdaki tek kelime bir çekirdek gibi iken bir ağaç hükmündedir.", rol: ornek}
+
+yer:
+  eser: Sözler
+  bolum: Otuzikinci Söz › İkinci Mevkıf › Birinci Maksad
+  metin_id: sozler/32/mevkif-02/maksad-01/sual-01/c048
+
+yerler: []
+
+kuran_atiflari:
+  - {sure: 31, ayet: '25', metin_id: sozler/32/mevkif-02/maksad-01/sual-01/c008}
+  - {sure: 30, ayet: '22', metin_id: sozler/32/mevkif-02/maksad-01/sual-01/c020}
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+dogrulama_notlari:
+  - >-
+    Cevap Yirmiikinci Söz'e gönderir (c005); esbâbın tesirsizliği "çok yerlerde ve müteaddid Söz'lerde" ispat
+    edilmiştir. `risale.tevhid-i-hakiki` ile aynı hakikat ailesindendir; birleştirme danışmanın kararına bırakıldı.
+    Veçhelere bölüş ekip okumasıdır.
