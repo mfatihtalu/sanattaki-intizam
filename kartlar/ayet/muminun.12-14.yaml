@@ -41,6 +41,20 @@ tefsir_notlari:
     not: >-
       İkinci Şu'le, Kur'an'ın mahlûkatı bir tertiple anıp içlerindeki nizamı göstererek onlara âyine gibi bir şeffaflık verdiğini, sonra o tertipte cilvesi bulunan Esmâ'yı gösterdiğini söyler: insanın yaratılışının acîb ve muntazam evreleri öyle tertip edilir ki fezleke kendiliğinden görünür; vahiy kâtiplerinden biri o kelime gelmeden onu söylemiştir.
     metin_id: sozler/25/sule-02/nur-02/nukte-04/c001..c008
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Otuzikinci Söz, İkinci Mevkıf, Üçüncü Maksad, Birinci İşâret: 'Ahsenü'l-hàlıkîn' başka yaratıcılar bulunduğuna
+      delâlet etmez; hàlıkıyetin sâir sıfatlar gibi çok mertebesi vardır ve Allah onların en güzel, en son
+      mertebesinde bir Hàlık-ı Zülcelâl'dir. Kur'an baştan başa tevhidi ispat ettiği için bu kelimeler vekilin
+      anladığı gibi değildir.
+    metin_id: sozler/32/mevkif-02/maksad-03/birinci-sik-sual-ve-cevabi/isaret-01/c001..c004
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      İkinci İşâret: Bu tabir yaratıcıların çokluğuna değil, mahlûkıyetin nevilerine bakar: her şeyi, her şeye lâyık
+      bir tarzda en güzel mertebede yaratan bir Hàlık demektir; bu mânâyı Secde 7 gibi ayetler ifade eder. Üçüncü
+      İşâret'e göre bu tabirlerdeki karşılaştırma, ehl-i gafletin nazarında Mün'im-i Hakîkî'ye perde olan zâhirî
+      esbâba göredir.
+    metin_id: sozler/32/mevkif-02/maksad-03/birinci-sik-sual-ve-cevabi/isaret-02/c001..c004
 
 # Maddi olgular (K-049, K-070): bu ayeti anlatan yer Risale kartında (risale.ayet-fezlekeleri); olgular orada.
 olgular: []

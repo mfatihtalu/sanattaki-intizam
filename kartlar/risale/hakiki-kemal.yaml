@@ -1,0 +1,215 @@
+id: risale.hakiki-kemal
+tur: risale
+
+ad:
+  tr: Hakiki kemâl zâtîdir, zıddına muhtaç değildir
+  en: True perfection is essential and needs no opposite
+
+oz:
+  tr: >-
+    Gayra nisbetle olan kemâl nisbî ve zayıftır; Sâni'-i Zülcelâl'in kemâlâtı zâtî ve hakikidir, kâinattaki bütün
+    hüsün ve kemâl onun zayıf bir gölgesidir ve o kemâlâtın lezzeti zıtlara değil, mazharlarına ve rahmetine mazhar
+    olanların saâdetine bakar.
+  en: >-
+    Perfection relative to others is relative and weak; the perfections of the Majestic Maker are essential and real,
+    all beauty and perfection in the universe is a faint shadow of them, and their delight looks not to opposites but
+    to their mirrors and to the happiness of those who receive His mercy.
+
+kategori: iman_hakikati
+
+maksad:
+  - {maksadlar: [tevhid], ifade: "Vâhidiyet ve Ehadiyet dâiresinde", metin_id: sozler/32/mevkif-02/maksad-03/ikinci-sik-sual-ve-cevabi/remiz-04/c036}
+
+# Köprü düzeni (K-065, K-070): Otuzikinci Söz, İkinci Mevkıf, Üçüncü Maksad, İkinci Şık Suâl ve Cevabı ("zıddı
+# olmayanın kemâli olur mu?" suâline Beş Remiz). Kart hakikati Birinci Remiz'in sonucu; remizler veçhe. Bütün 'metin',
+# 'cozum' ve 'ifade'ler Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi).
+hakikat:
+  metin: >-
+    İşte Sâni'‑i Zülcelâl ve Fâtır-ı Zülcemâl ve Hàlık-ı Zülkemâl’in bütün kemâlâtı, hakîkiyedir, zâtiyedir; gayr ve
+    mâsivâ, O’na te'sir etmez; yalnız mezâhir olabilirler.
+  metin_id: sozler/32/mevkif-02/maksad-03/ikinci-sik-sual-ve-cevabi/remiz-01/c011
+  esma: [{isimler: [sani, celil, fatir, cemil, halik], ifade: "Sâni'‑i Zülcelâl ve Fâtır-ı Zülcemâl ve Hàlık-ı Zülkemâl’in", metin_id: sozler/32/mevkif-02/maksad-03/ikinci-sik-sual-ve-cevabi/remiz-01/c011}]
+
+temsiller: []
+
+olgular: []
+
+vecheler:
+  - id: nisbi-kemal
+    ad: Nisbî kemâl
+    hakikat:
+      metin: >-
+        Hâlbuki, gayra bakan ve gayra nisbeten hâsıl olan meziyetler, faziletler, tefevvuklar; hakîki değiller,
+        nisbîdirler, zaîftirler.
+      metin_id: sozler/32/mevkif-02/maksad-03/ikinci-sik-sual-ve-cevabi/remiz-01/c004
+      esma_notu: isim bağlamda anılmıyor
+    temsiller: []
+    olgular:
+      - {olgu: sicaklik-dereceleri, metin_id: sozler/32/mevkif-02/maksad-03/ikinci-sik-sual-ve-cevabi/remiz-01/c006, ozellik: "Sıcaklığın nisbî lezzeti ve fazileti soğuğun tesiriyledir; soğuk gitse o da azalır.", rol: ornek}
+      - {olgu: istah, metin_id: sozler/32/mevkif-02/maksad-03/ikinci-sik-sual-ve-cevabi/remiz-01/c007, ozellik: "Yemeğin nisbî lezzeti açlık eleminin tesiriyledir; açlık gitse o da azalır.", rol: ornek}
+
+  - id: kemal-bizzat-sevilir
+    ad: Kemâl bizzat sevilir
+    hakikat:
+      metin: >-
+        İşte Cenâb‑ı Hakk’ın bütün kemâlâtı ve Esmâ-i Hüsnâ’sının bütün merâtibleri ve bütün faziletleri, hakîki
+        kemâlât olduklarından bizzat sevilirler.
+      metin_id: sozler/32/mevkif-02/maksad-03/ikinci-sik-sual-ve-cevabi/remiz-02/c006
+      esma: [{isimler: [hak], ifade: "Cenâb‑ı Hakk’ın", metin_id: sozler/32/mevkif-02/maksad-03/ikinci-sik-sual-ve-cevabi/remiz-02/c006}]
+    temsiller: []
+    olgular: []
+
+  - id: kainattaki-kemal-golgedir
+    ad: Kâinattaki kemâl zayıf bir gölgedir
+    hakikat:
+      metin: >-
+        Umum kâinâttaki umum kemâlât, bir Zât‑ı Zülcelâl’in kemâlinin âyâtıdır ve cemâlinin işârâtıdır. Belki hakîki
+        kemâline nisbeten bütün kâinâttaki hüsün ve kemâl ve cemâl, zaîf bir gölgedir.
+      metin_id: sozler/32/mevkif-02/maksad-03/ikinci-sik-sual-ve-cevabi/remiz-03/c001..c002
+      esma: [{isimler: [celil], ifade: "bir Zât‑ı Zülcelâl’in", metin_id: sozler/32/mevkif-02/maksad-03/ikinci-sik-sual-ve-cevabi/remiz-03/c001}]
+    temsiller:
+      - id: saray-ve-usta
+        ad: Ustanın kemâlini gösteren saray
+        tur: beseri
+        metin: >-
+          Birinci Hüccet: Nasıl ki; mükemmel, muhteşem, münakkaş, müzeyyen bir saray; mükemmel bir ustalık, bir
+          dülgerliğe bilbedâhe delâlet eder. Ve mükemmel fiil olan o dülgerlik, o nakkàşlık; bizzarûre mükemmel bir
+          fâile, bir ustaya, bir mühendise ve “nakkàş ve musavvir” gibi ünvân ve isimleriyle beraber delâlet eder. Ve
+          mükemmel o isimler dahi şüphesiz o ustanın mükemmel, san'atkârâne sıfâtına delâlet eder.
+        metin_id: sozler/32/mevkif-02/maksad-03/ikinci-sik-sual-ve-cevabi/remiz-03/huccet-01/c001..c003
+        cozum: >-
+          Aynen öyle de: Şu saray‑ı âlem, şu mükemmel, müzeyyen eser; bilbedâhe gayet kemâldeki ef'âle delâlet eder.
+        cozum_id: sozler/32/mevkif-02/maksad-03/ikinci-sik-sual-ve-cevabi/remiz-03/huccet-01/c006
+        esleme:
+          - {temsilde: "bir saray", hakikatte: "Şu saray‑ı âlem", metin_id: sozler/32/mevkif-02/maksad-03/ikinci-sik-sual-ve-cevabi/remiz-03/huccet-01/c006}
+          - {temsilde: "“nakkàş ve musavvir” gibi ünvân ve isimleriyle", hakikatte: "Müdebbir, Musavvir, Hakîm, Rahîm, Müzeyyin gibi isimlerin kemâline", metin_id: sozler/32/mevkif-02/maksad-03/ikinci-sik-sual-ve-cevabi/remiz-03/huccet-01/c008}
+        esma: [{isimler: [mudebbir, musavvir, hakim, rahim], ifade: "Müdebbir, Musavvir, Hakîm, Rahîm, Müzeyyin", metin_id: sozler/32/mevkif-02/maksad-03/ikinci-sik-sual-ve-cevabi/remiz-03/huccet-01/c008}]
+      - id: nehirdeki-kabarciklar
+        ad: Akan nehrin kabarcıklarında parlayan güneş
+        tur: fiziksel
+        metin: >-
+          O nehir, güneşin cilveleriyle parladığı gibi, şu seyl‑i mevcûdât dahi, hüsün ve cemâl ve kemâlin
+          lem'alarıyla muvakkaten parlar, gider. Arkalarından gelenler aynı parlamayı, aynı lem'aları gösterdiklerinden
+          anlaşılıyor ki: Cereyan eden suyun kabarcıklarındaki cilveler, güzellikler, nasıl kendilerinden değil; belki
+          bir güneşin ziyâsının güzellikleri, cilveleridir.
+        metin_id: sozler/32/mevkif-02/maksad-03/ikinci-sik-sual-ve-cevabi/remiz-03/huccet-04/c004..c005
+        cozum: >-
+          Öyle de, şu seyl‑i kâinâttaki muvakkat parlayan mehâsin ve kemâlât, bir Şems-i Sermedî’nin lemeât-ı cemâl-i
+          esmâsıdır.
+        cozum_id: sozler/32/mevkif-02/maksad-03/ikinci-sik-sual-ve-cevabi/remiz-03/huccet-04/c006
+        esleme:
+          - {temsilde: "suyun kabarcıklarındaki cilveler", hakikatte: "şu seyl‑i kâinâttaki muvakkat parlayan mehâsin ve kemâlât", metin_id: sozler/32/mevkif-02/maksad-03/ikinci-sik-sual-ve-cevabi/remiz-03/huccet-04/c006}
+          - {temsilde: "bir güneşin ziyâsının", hakikatte: "bir Şems-i Sermedî’nin lemeât-ı cemâl-i esmâsıdır", metin_id: sozler/32/mevkif-02/maksad-03/ikinci-sik-sual-ve-cevabi/remiz-03/huccet-04/c006}
+        olgular: [gunesin-aksi]
+    olgular:
+      - {olgu: gunesin-aksi, metin_id: sozler/32/mevkif-02/maksad-03/ikinci-sik-sual-ve-cevabi/remiz-03/huccet-04/c003..c005, ozellik: "Akan nehrin kabarcıkları güneşin cilveleriyle parlayıp gider; arkadan gelenler aynı parlamayı gösterdiği için parıltı kabarcıkların değil, güneşin ziyasınındır.", rol: dayanak}
+      - {olgu: isik-kaynagi, metin_id: sozler/32/mevkif-02/maksad-03/ikinci-sik-sual-ve-cevabi/remiz-03/huccet-04/c001..c002, ozellik: "Ziyayı veren ziyadar, tenvir eden nurani olmalıdır; ışık güneşi gösterdiği gibi kâinata verilen hüsün ve cemal de bir Cemâl-i Sermedî'yi gösterir.", rol: dayanak}
+
+  - id: lezzet-mazhara-bakar
+    ad: Hakiki lezzet zıtlara değil mazharlara bakar
+    hakikat:
+      metin: >-
+        İşte, mâdem evsâf‑ı àliyedeki hakîki lezzet ve hüsün ve saâdet ve kemâl, akran ve ezdâda bakmıyor, belki
+        mezâhir ve müteallikàtına bakıyor; elbette Hayy‑ı Kayyûm ve Hannân-ı Mennân ve Rahîm ve Rahmân olan Zât-ı
+        Zülcemâl ve Kemâl’in rahmetindeki cemâl ise, merhumlara bakar.
+      metin_id: sozler/32/mevkif-02/maksad-03/ikinci-sik-sual-ve-cevabi/remiz-04/c007
+      esma: [{isimler: [hay, kayyum, rahim, rahman, cemil], ifade: "Hayy‑ı Kayyûm ve Hannân-ı Mennân ve Rahîm ve Rahmân olan Zât-ı Zülcemâl", metin_id: sozler/32/mevkif-02/maksad-03/ikinci-sik-sual-ve-cevabi/remiz-04/c007}]
+    temsiller:
+      - id: ziyafet-gemisi
+        ad: Fakirlere gemisinde ziyafet seren cömert zât
+        tur: beseri
+        metin: >-
+          Meselâ: Nasıl ki; sehàvetli, âlîcenâb, müşfik bir zât; güzel bir ziyâfeti, gayet fakir ve aç ve muhtaç
+          olanlara vermek için, seyahat eden güzel bir gemisine serer. Kendi de üstünde seyreder.
+        metin_id: sozler/32/mevkif-02/maksad-03/ikinci-sik-sual-ve-cevabi/remiz-04/c011..c012
+        cozum: >-
+          cin ve insi ve hayvanatı, fezâ‑yı âlem denizinde seyr ve seyahat ettiren ve bir sefîne-i Rabbâniye olan koca
+          zeminin üstüne bindirip, yüzünde hadsiz envâ'-ı mat'ûmâtı câmi' bir sofrayı serip, bütün zîhayatı küçük bir
+          kahvaltı nev'inde o ziyâfete dâvet etmekle beraber
+        cozum_id: sozler/32/mevkif-02/maksad-03/ikinci-sik-sual-ve-cevabi/remiz-04/c014
+        esleme:
+          - {temsilde: "seyahat eden güzel bir gemisine", hakikatte: "bir sefîne-i Rabbâniye olan koca zeminin", metin_id: sozler/32/mevkif-02/maksad-03/ikinci-sik-sual-ve-cevabi/remiz-04/c014}
+          - {temsilde: "güzel bir ziyâfeti", hakikatte: "hadsiz envâ'-ı mat'ûmâtı câmi' bir sofrayı", metin_id: sozler/32/mevkif-02/maksad-03/ikinci-sik-sual-ve-cevabi/remiz-04/c014}
+        esma: [{isimler: [rahman, rahim], ifade: "bir Rahmân-ı Rahîm’e", metin_id: sozler/32/mevkif-02/maksad-03/ikinci-sik-sual-ve-cevabi/remiz-04/c014}]
+        olgular: [yerkurenin-hareketi, gunluk-ihtiyaclar]
+      - id: fonograf
+        ad: Fonoğrafının iyi işlemesiyle sevinen usta
+        tur: beseri
+        metin: >-
+          Hem meselâ: Mâhir bir san'at‑perver, mehâretini göstermeyi sever bir usta; güzel, plaksız konuşan fonoğraf
+          gibi bir san'atı icâd ettikten sonra, onu kurup tecrübe ediyor, gösteriyor. O san'atkârın düşündüğü ve
+          istediği neticeleri en mükemmel bir tarzda gösterse, onun mûcidi, ne kadar iftihar eder, ne kadar memnun
+          olur, ne derece hoşuna gider; kendi kendine “Bârekallâh” der.
+        metin_id: sozler/32/mevkif-02/maksad-03/ikinci-sik-sual-ve-cevabi/remiz-04/c015..c016
+        cozum: >-
+          bir Sâni'‑i Zülcelâl, koca kâinâtı, bir mûsikî, bir fonoğraf hükmünde icâd ettiği gibi, zemini ve zemin
+          içindeki bütün zîhayatı ve bilhassa zîhayat içinde insanın başını öyle bir fonoğraf-ı Rabbânî ve bir musîka-i
+          İlâhî tarzında yapmış ki, hikmet-i beşer, o san'at karşısında hayretinden parmağını ısırıyor
+        cozum_id: sozler/32/mevkif-02/maksad-03/ikinci-sik-sual-ve-cevabi/remiz-04/c017
+        esleme:
+          - {temsilde: "plaksız konuşan fonoğraf", hakikatte: "insanın başını öyle bir fonoğraf-ı Rabbânî", metin_id: sozler/32/mevkif-02/maksad-03/ikinci-sik-sual-ve-cevabi/remiz-04/c017}
+        esma: [{isimler: [sani, celil], ifade: "bir Sâni'‑i Zülcelâl", metin_id: sozler/32/mevkif-02/maksad-03/ikinci-sik-sual-ve-cevabi/remiz-04/c017}]
+        olgular: [hafiza]
+      - id: adil-hakim
+        ad: Mazlumun hakkını vermekten zevk alan hâkim
+        tur: beseri
+        metin: >-
+          Hem meselâ: Adâlet‑perver, ihkàk-ı hakkı sever ve ondan zevk alır bir hâkim, mazlumların haklarını vermekten
+          ve mazlumların teşekkürlerinden ve zâlimleri tecziye etmekle mazlumların intikamlarını almaktan nasıl memnun
+          olur, bir zevk alır…
+        metin_id: sozler/32/mevkif-02/maksad-03/ikinci-sik-sual-ve-cevabi/remiz-04/c019
+        cozum: >-
+          Hakîm‑i Mutlak ve Âdil-i Bilhak ve Kahhâr-ı Zülcelâl, değil yalnız cin ve inste, belki bütün mevcûdâtta
+          ihkàk-ı haktan, yani herşeye hakk-ı vücûdu ve hakk-ı hayatı vermekten
+        cozum_id: sozler/32/mevkif-02/maksad-03/ikinci-sik-sual-ve-cevabi/remiz-04/c020
+        esleme:
+          - {temsilde: "mazlumların haklarını vermekten", hakikatte: "herşeye hakk-ı vücûdu ve hakk-ı hayatı vermekten", metin_id: sozler/32/mevkif-02/maksad-03/ikinci-sik-sual-ve-cevabi/remiz-04/c020}
+        esma: [{isimler: [hakim, adl, celil], ifade: "Hakîm‑i Mutlak ve Âdil-i Bilhak ve Kahhâr-ı Zülcelâl", metin_id: sozler/32/mevkif-02/maksad-03/ikinci-sik-sual-ve-cevabi/remiz-04/c020}]
+    olgular:
+      - {olgu: annelerin-sefkati, metin_id: sozler/32/mevkif-02/maksad-03/ikinci-sik-sual-ve-cevabi/remiz-04/c005..c006, ozellik: "Annenin evladının saadet ve rahatından şefkatle aldığı lezzet onun için canını feda ettirecek kadar kuvvetlidir; o lezzet tavuğu civcivlerini korumak için arslana saldırtır.", rol: dayanak}
+      - {olgu: yerkurenin-hareketi, metin_id: sozler/32/mevkif-02/maksad-03/ikinci-sik-sual-ve-cevabi/remiz-04/c014, ozellik: "Zemin cin, ins ve hayvanatı fezâ-yı âlem denizinde gezdiren bir sefîne-i Rabbâniyedir.", rol: dayanak, esma: [{isimler: [rahman, rahim], ifade: "bir Rahmân-ı Rahîm’e", metin_id: sozler/32/mevkif-02/maksad-03/ikinci-sik-sual-ve-cevabi/remiz-04/c014}]}
+      - {olgu: gunluk-ihtiyaclar, metin_id: sozler/32/mevkif-02/maksad-03/ikinci-sik-sual-ve-cevabi/remiz-04/c014, ozellik: "Zeminin yüzüne hadsiz çeşit yiyeceği câmi bir sofra serilip bütün canlılar küçük bir kahvaltı gibi o ziyafete davet edilir.", rol: dayanak, esma: [{isimler: [rahman, rahim], ifade: "bir Rahmân-ı Rahîm’e", metin_id: sozler/32/mevkif-02/maksad-03/ikinci-sik-sual-ve-cevabi/remiz-04/c014}]}
+      - {olgu: hafiza, metin_id: sozler/32/mevkif-02/maksad-03/ikinci-sik-sual-ve-cevabi/remiz-04/c017, ozellik: "İnsanın başı plaksız konuşan bir fonoğraf gibi, bir fonoğraf-ı Rabbânî ve musîka-i İlâhî tarzında yapılmıştır; hikmet-i beşer o san'at karşısında hayretinden parmağını ısırır.", rol: dayanak, esma: [{isimler: [sani, celil], ifade: "bir Sâni'‑i Zülcelâl", metin_id: sozler/32/mevkif-02/maksad-03/ikinci-sik-sual-ve-cevabi/remiz-04/c017}]}
+
+  - id: dunyanin-uc-yuzu
+    ad: Dünyanın üç yüzü
+    hakikat:
+      metin: >-
+        İşte hadîste vârid olan tahkîr ve ehl-i hakikatin ettiği nefret, bu yüzdedir. Kur'ân‑ı Hakîm’in kâinâttan ve
+        mevcûdâttan ehemmiyetkârâne, istihsânkârâne bahsi ise, evvelki iki yüze bakar.
+      metin_id: sozler/32/mevkif-02/maksad-03/ikinci-sik-sual-ve-cevabi/remiz-05/nokta-01/c020..c021
+      esma: [{isimler: [hak], ifade: "Cenâb‑ı Hakk’ın esmâsına bakar", metin_id: sozler/32/mevkif-02/maksad-03/ikinci-sik-sual-ve-cevabi/remiz-05/nokta-01/c005}]
+    temsiller:
+      - id: yusufa-nisbet
+        ad: Hazret-i Yûsuf'a nisbet edilen güzel adam
+        tur: beseri
+        metin: Evet, Hazret-i Yûsuf Aleyhisselâm’a güzel bir adam nisbet edilse, yine çirkin göründüğü gibi
+        metin_id: sozler/32/mevkif-02/maksad-03/ikinci-sik-sual-ve-cevabi/remiz-05/nokta-01/c026
+        cozum: dünyanın ne kadar kıymetdâr mehâsini varsa, Cennet’in mehâsinine nisbet edilse, hiç hükmündedir.
+        cozum_id: sozler/32/mevkif-02/maksad-03/ikinci-sik-sual-ve-cevabi/remiz-05/nokta-01/c026
+        esleme:
+          - {temsilde: "güzel bir adam", hakikatte: "dünyanın ne kadar kıymetdâr mehâsini", metin_id: sozler/32/mevkif-02/maksad-03/ikinci-sik-sual-ve-cevabi/remiz-05/nokta-01/c026}
+    olgular: []
+
+yer:
+  eser: Sözler
+  bolum: Otuzikinci Söz › İkinci Mevkıf › Üçüncü Maksad › İkinci Şık › Birinci Remiz
+  metin_id: sozler/32/mevkif-02/maksad-03/ikinci-sik-sual-ve-cevabi/remiz-01/c011
+
+yerler: []
+
+kuran_atiflari: []
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+dogrulama_notlari:
+  - >-
+    İkinci Remiz, Cenâb-ı Hakk'ın kemâlâtını sevmesiyle o kemâlâtın âyinesi olan Habîb'ini (Seyyidü'l-Mürselîn)
+    sevdiğini anlatır (c008–c015); maksad sözlüğünün anış sözleriyle eşleşen bir ifade olmadığı için nübüvvet
+    yazılmadı. Dördüncü Remiz'de Vedûd ismine mazhar evliyanın "bütün mevcûdâttaki incizab ve cezbe ve câzibe
+    kanunları muhabbettendir" sözü (c022–c024) Faz 2'de câzibe kanunu için not edildi; Vedûd, Hannân, Mennân ve
+    Kahhâr isimleri Esmâ sözlüğünde yok. "Cennet'te bir dakika rü'yet-i cemâl-i İlâhî" hadisi geçerken anılıyor; kart
+    açılmadı. Beşinci Remiz yalnız Birinci Nokta'yı içeriyor. Veçhelere bölüş ekip okumasıdır.

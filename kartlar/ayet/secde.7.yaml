@@ -45,6 +45,12 @@ tefsir_notlari:
     not: >-
       İnsan zâhire bakıp yalnız kendine dönük netice ile hükmeder; hâlbuki eşyanın insana ait gayesi bir ise Sâni'in esmâsına ait gayeleri binlerdir: muzır sanılan dikenler bitkilerin silahlı kahramanlarıdır, atmacanın serçeye musallat edilmesi serçenin istidadını açar, soğuk ve tatsız sanılan kar perdesi altında tatlı neticeler vardır.
     metin_id: sozler/18/makam-01/nokta-02/c015..c021
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Otuzikinci Söz, İkinci Mevkıf, Üçüncü Maksad, İkinci İşâret: 'Ahsenü'l-hàlıkîn' tabiri 'Her şeyi, her şeye
+      lâyık bir tarzda, en güzel bir mertebede halkeder bir Hàlık' demektir; Risale bu mânâyı bu ayetin ifade
+      ettiğini söyler.
+    metin_id: sozler/32/mevkif-02/maksad-03/birinci-sik-sual-ve-cevabi/isaret-02/c001..c004
 
 # Maddi olgular (K-049, K-070): bu ayeti anlatan yer Risale kartında (risale.her-seyde-husun); olgular orada.
 olgular: []

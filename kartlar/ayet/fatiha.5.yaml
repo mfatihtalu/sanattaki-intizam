@@ -43,6 +43,13 @@ tefsir_notlari:
     not: >-
       Beşinci Dal, İkinci Meyve: bir zabitin bütün neferlerinin hizmetlerini kendi namına padişaha takdim etmesi gibi, mahlûkata zabitlik eden ve kendi hususi âleminde kendini herkese vekil telakki eden insan 'iyyâke na'büdü ve iyyâke neste'în' der; bütün halkın ibâdetlerini ve istiânelerini kendi namına Ma'bûd-u Zülcelâl'e takdim eder.
     metin_id: sozler/24/dal-05/meyve-02/c045..c046
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Otuzikinci Söz, İkinci Mevkıf, Üçüncü Maksad, Beşinci İşâret: Sultan-ı Ezel ve Ebed olan Hàlık-ı Kâinât vesâit
+      ve esbâbı icraatına perde yapıp haşmet-i Rubûbiyetini göstermiş, fakat ibâdının kalbinde hususî bir telefon
+      bırakmıştır; esbâbı arkada bırakıp doğrudan O'na teveccüh etmek için onları ubûdiyet-i hâssa ile mükellef edip
+      bu ayeti söyleterek yüzlerini kâinattan kendine çevirir.
+    metin_id: sozler/32/mevkif-02/maksad-03/birinci-sik-sual-ve-cevabi/isaret-05/c008
 
 # Maddi olgular (K-049, K-070): bu ayeti anlatan yer Risale kartında (risale.ubudiyet-hayt-i-vuslat); olgular orada.
 olgular: []
