@@ -454,6 +454,12 @@ olgular:
     alan: [biyoloji]
     durum: taslak
 
+  - id: meyvenin-kurumasi
+    ad: {tr: "Meyvenin kuruması", en: "Fruit drying out"}
+    tanim: Koparılan meyvenin zamanla tazeliğini ve suyunu kaybedip kuruması.
+    alan: [biyoloji, kimya]
+    durum: taslak
+
   - id: meyvenin-aksamasi
     ad: {tr: "Ağacın bir yıl meyve verip öbür yıl vermemesi", en: "Fruit trees bearing one year and not the next"}
     tanim: Bazı meyveli ağaçların bir yıl meyve verip ertesi yıl, dış şartlar hazırken az meyve vermesi ya da hiç vermemesi.

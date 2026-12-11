@@ -81,6 +81,7 @@ de kart olur. Bilim kanadı aynı toplamayı yasalar için yapar; iki düğüm b
 | Yirmialtıncı Söz (Zeyl) | `risale.dort-hatve` (acz, fakr, şefkat ve tefekkür tarîki; acz ubûdiyetle mahbûbiyete, fakr Rahmân'a, şefkat Rahîm'e, tefekkür Hakîm'e; veçhe: Dördüncü Hatve, mânâ-yı ismiyle fânî mânâ-yı harfiyle mevcut (yıldız böceği örnek)) | `ayet.necm.32`, `ayet.hasr.19`, `ayet.nisa.79`, `ayet.kasas.88` (yeni: dört hatvenin âyetleri) | — | — | — | Furkān 43, Şems 9 |
 | Yirmiyedinci Söz (altı mâni) | `risale.ictihad-kapisi` (ictihâd kapısı açık, girmeye altı mâni var; veçheler: fırtına ve selde duvara delik açılmaz, içten büyüme tekemmül dıştan zorlama tahrip (büyümede biçimlenme örnek), şeriat ve ictihâdı semâvîdir, sahâbe asrında sıdk ile kizb arasındaki mesafe) | `ayet.nisa.83` (yeni: Söz onunla açılır) | — ("zaruret haramı helal kılar" kaidesi geçerken) | — | — | — |
 | Yirmiyedinci Söz (Hâtime) | `risale.mezheplerin-hakkaniyeti` (Şerîat-ı Kübrâ her asra kâfi, teferruatta mezhepler; temsiller: mevsime göre değişen elbise (mevsimler örnek), beş hastaya suyun beş hükmü) | — | — | — | — | Bakara 32 |
+| Yirmiyedinci Söz (Zeyl: sahâbeler) | `risale.sahabenin-fazileti` (enbiyâdan sonra en faziletli insanlar sahâbedir; temsiller: Güneşin kendisi ve aynalardaki misâli (nübüvvet ve velâyet; güneşin aksi örnek), sultanın hizmetkârı ve şah; veçheler: mübarek kelimeler sahâbeye taze, sonrakilere kurumuş meyve gibi (yeni olgu `meyvenin-kurumasi`), amellerin faziletinde yetişilmez (nöbetçi asker)) | `ayet.fetih.29` (yeni: Zeyl onunla açılır) | — ("Ashabım yıldızlar gibidir", "Ashabıma sövmeyin" salavat içinde geçerken) | — | — | İsrâ 44, Bakara 32 |
 
 Not (K-051): "zevâl tazelenmedir" hakikati (Yedinci Söz'de aynaların ve sinema perdelerinin tazelenmesiyle) Risale'de
 tekrar ediyor; metin onu bir olgunun işleyişine dayandırdığı yere gelince kart açılır, bu yer de o karta eklenir.
@@ -132,4 +133,4 @@ hayatın peygamberlere işâreti). Dördüncü Parça Yâsîn 77-83 ile Tekvîr 
 taslak): Mürettib, Müdebbir, Mürebbî, Latîf. Elektrik, bahar ve sinekler metinde "misâl" diye anılıyor; dayanak okundu
 (danışman gözden geçirecek).
 
-Sıradaki: Yirmiyedinci Söz'ün Zeyli (sahâbeler).
+Sıradaki: Yirmisekizinci Söz.
