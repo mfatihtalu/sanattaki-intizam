@@ -516,6 +516,12 @@ olgular:
     yerler:
       - {bolum: "Sözler › Onuncu Söz › On iki Sûret › Altıncı Sûret › Hâşiye", metin_id: sozler/10/on-iki-suret/suret-06/c002/h1/c002, ozellik: "Hayatı korumak için dikenli ağaç ve bitkiler süngülerini takınca yeryüzü süngü takmış bir ordugâha benzer.", esma: [{isimler: [kadir, hakim], ifade: "nihâyetsiz Kadîr bir Sultan’ın, nihâyet derecede Hakîm bir Hâkim’in", metin_id: sozler/10/on-iki-suret/suret-06/c002/h1/c004}]}
 
+  - id: agacin-dallanmasi
+    ad: {tr: "Ağacın dallanması", en: "The branching of a tree"}
+    tanim: Bir ağacın gövdeden büyük dallara, küçük dallara, çiçeklere ve püsküllere doğru tekrar eden bir düzenle dallanması.
+    alan: [biyoloji]
+    durum: taslak
+
   - id: agaclarin-atiksiz-beslenmesi
     ad: {tr: "Ağaçların kazuratsız beslenmesi", en: "Trees feeding without excrement"}
     tanim: Ağaçların bol beslendikleri hâlde hayvanlar gibi dışkı çıkarmaması.
