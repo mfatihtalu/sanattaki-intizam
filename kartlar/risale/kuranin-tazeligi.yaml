@@ -1,0 +1,105 @@
+id: risale.kuranin-tazeligi
+tur: risale
+
+ad:
+  tr: Kur'an'ın gaybî haberleri ve tazeliği
+  en: The Qur'an's tidings of the unseen and its freshness
+
+oz:
+  tr: >-
+    Kur'an'ın i'câzı gaybdan verdiği haberlerden, her asırda gençliğini korumasından ve her tabakaya uygun gelmesinden
+    doğar; beşerin kanunları ihtiyarlarken onun hükümleri asırlar geçtikçe güçlenir.
+  en: >-
+    The Qur'an's miraculousness arises from its tidings of the unseen, from keeping its youth in every age and from
+    suiting every level of people; while human laws grow old, its rulings grow stronger as the centuries pass.
+
+kategori: iman_hakikati
+
+maksad:
+  - {maksadlar: [nubuvvet], ifade: "Resûl-i Ekrem Aleyhissalâtü Vesselâm’a der", metin_id: sozler/25/sule-01/sua-03/cilve-01/savk-02/c010}
+  - {maksadlar: [adalet-ibadet], ifade: "adâlet-i Kur'âniye böyle iktiza eder", metin_id: sozler/25/sule-01/sua-03/cilve-02/esas-03/c006}
+
+# Köprü düzeni (K-065, K-070): Yirmibeşinci Söz'ün Birinci Şu'lesi'nin Üçüncü Şuâ'ı tek kart; üç cilve hakikatin
+# parçaları. Kendi olgusu olan İkinci Cilve (şebâbet) veçhe. Şuâ'ın açıkladığı ayetler hafif ayet kartlarında
+# (K-069). Bütün 'metin' ve 'ifade'ler Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi).
+hakikat:
+  metin: >-
+    Kur'ân‑ı Mu'cizü'l-Beyân’ın ihbarât-ı gaybiyesi ve her asırda şebâbiyetini muhâfaza etmesi ve her tabaka insana
+    muvâfık gelmesiyle hâsıl olan i'câzdır.
+  metin_id: sozler/25/sule-01/sua-03/c001
+  esma_notu: isim bağlamda anılmıyor
+  parcalar:
+    - ihbarât-ı gaybiyesi
+    - her asırda şebâbiyetini muhâfaza etmesi
+    - her tabaka insana muvâfık gelmesiyle
+
+temsiller: []
+
+olgular: []
+
+vecheler:
+  - id: sebabet
+    ad: Kur'an'ın şebâbeti
+    hakikat:
+      metin: >-
+        Beşerin âsâr ve kanunları beşer gibi ihtiyar oluyor, değişiyor, tebdil ediliyor. Fakat Kur'ân’ın hükümleri ve
+        kanunları, o kadar sâbit ve râsihtir ki, asırlar geçtikçe daha ziyâde kuvvetini gösteriyor.
+      metin_id: sozler/25/sule-01/sua-03/cilve-02/c004..c005
+      esma_notu: isim bağlamda anılmıyor
+    temsiller: []
+    olgular:
+      - {olgu: erkek-ve-disi, metin_id: sozler/25/sule-01/sua-03/cilve-02/esas-02/c004..c005, ozellik: "Bütün hayvanların ve eşleşen bitkilerin şehadetiyle çiftleşmenin hikmeti ve gayesi nesildir; lezzet bu vazifeyi gördürmek için rahmetle verilen cüz'î bir ücrettir.", rol: dayanak, esma_notu: isim bağlamda anılmıyor}
+      - {olgu: dogum-ve-nesil, metin_id: sozler/25/sule-01/sua-03/cilve-02/esas-02/c006..c007, ozellik: "Çiftleşme neslin ve türün bekası içindir; kadın yılda bir kez doğurabilir, ayın yarısında gebe kalabilir ve elli yaşlarında doğurganlığını yitirir, erkek ise çoğu zaman çok ileri yaşa kadar dölleyebilir.", rol: dayanak, esma_notu: isim bağlamda anılmıyor}
+
+yerler: []
+
+yer:
+  eser: Sözler
+  bolum: Yirmibeşinci Söz › Birinci Şu'le › Üçüncü Şuâ
+  metin_id: sozler/25/sule-01/sua-03/c001
+
+kuran_atiflari:
+  - {sure: 30, ayet: '1', metin_id: sozler/25/sule-01/sua-03/cilve-01/savk-02/c004}
+  - {sure: 30, ayet: '60', metin_id: sozler/25/sule-01/sua-03/cilve-01/savk-02/c010}
+  - {sure: 48, ayet: '27', metin_id: sozler/25/sule-01/sua-03/cilve-01/savk-02/c010}
+  - {sure: 48, ayet: '28', metin_id: sozler/25/sule-01/sua-03/cilve-01/savk-02/c010}
+  - {sure: 30, ayet: '3', metin_id: sozler/25/sule-01/sua-03/cilve-01/savk-02/c010}
+  - {sure: 68, ayet: '5', metin_id: sozler/25/sule-01/sua-03/cilve-01/savk-02/c010}
+  - {sure: 52, ayet: '30', metin_id: sozler/25/sule-01/sua-03/cilve-01/savk-02/c010}
+  - {sure: 5, ayet: '67', metin_id: sozler/25/sule-01/sua-03/cilve-01/savk-02/c010}
+  - {sure: 2, ayet: '24', metin_id: sozler/25/sule-01/sua-03/cilve-01/savk-02/c010}
+  - {sure: 2, ayet: '95', metin_id: sozler/25/sule-01/sua-03/cilve-01/savk-02/c010}
+  - {sure: 41, ayet: '53', metin_id: sozler/25/sule-01/sua-03/cilve-01/savk-02/c010}
+  - {sure: 17, ayet: '88', metin_id: sozler/25/sule-01/sua-03/cilve-01/savk-02/c010}
+  - {sure: 5, ayet: '54', metin_id: sozler/25/sule-01/sua-03/cilve-01/savk-02/c010}
+  - {sure: 27, ayet: '93', metin_id: sozler/25/sule-01/sua-03/cilve-01/savk-02/c010}
+  - {sure: 67, ayet: '29', metin_id: sozler/25/sule-01/sua-03/cilve-01/savk-02/c010}
+  - {sure: 24, ayet: '55', metin_id: sozler/25/sule-01/sua-03/cilve-01/savk-02/c010}
+  - {sure: 3, ayet: '64', metin_id: sozler/25/sule-01/sua-03/cilve-02/c006}
+  - {sure: 17, ayet: '88', metin_id: sozler/25/sule-01/sua-03/cilve-02/c009}
+  - {sure: 2, ayet: '43', metin_id: sozler/25/sule-01/sua-03/cilve-02/c038}
+  - {sure: 2, ayet: '275', metin_id: sozler/25/sule-01/sua-03/cilve-02/c038}
+  - {sure: 17, ayet: '88', metin_id: sozler/25/sule-01/sua-03/cilve-02/esas-04/c026}
+  - {sure: 112, ayet: '3', metin_id: sozler/25/sule-01/sua-03/cilve-03/c009}
+  - {sure: 16, ayet: '60', metin_id: sozler/25/sule-01/sua-03/cilve-03/c023}
+  - {sure: 33, ayet: '40', metin_id: sozler/25/sule-01/sua-03/cilve-03/misal-02/c001}
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+dogrulama_notlari:
+  - >-
+    Birinci Cilve (gaybî haberler) ve Üçüncü Cilve (her tabakaya hitap) kendi temsili ya da olgusu olmadığından veçhe
+    değil, hakikatin parçası. İkinci Şavk'ın gaybî haber olarak saydığı ayetleri Risale açıklamadan sayar (hâşiye
+    bunu söyler); atıfta kaldılar. Üçüncü Şavk Onbirinci ve Onuncu Söz'e gönderir.
+  - >-
+    İkinci Cilve'nin İkinci Derecesi (medeniyetin ve Hikmet-i Kur'âniye'nin düsturları) Onikinci Söz'e gönderir;
+    `risale.iki-hikmet` kartına yer olarak eklendi. Üçüncü Cilve'nin hakikati `risale.kuranin-camiiyeti` kartının lafız
+    veçhesiyle aynı; oraya yer olarak eklendi.
+  - >-
+    İkinci Cilve'nin İkinci, Üçüncü ve Dördüncü Esâs'ı (taaddüd-i zevcât, kadının mirastaki payı, tesettür ve sûret)
+    Kur'an'ın hükümlerini ayet anmadan savunur; ayet kartı açılmadı. İkinci Esâs'taki olgular (çiftleşmenin gayesi
+    nesil) veçheye yazıldı; Dördüncü Esâs'taki beşerî temsil (cenaze ve sûret) veçhenin hakikatine değil bir alt hükme
+    uygulandığı için kart temsili yapılmadı.

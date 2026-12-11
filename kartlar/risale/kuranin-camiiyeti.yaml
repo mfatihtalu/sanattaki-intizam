@@ -146,6 +146,9 @@ vecheler:
       - {olgu: surtunmeyle-ates, metin_id: sozler/25/sule-01/sua-02/lema-05/isik-03/c031, ozellik: "Bedevîlerin kibrit yerine kullandığı meşhur ağacın yeşil iki dalı birbirine sürtülünce, rutubetle harâret gibi iki zıt tabiat birleşip ateş doğar.", rol: dayanak, esma_notu: isim bağlamda anılmıyor}
       - {olgu: pinar, metin_id: sozler/25/sule-01/sua-02/lema-05/isik-04/misal-01/c003, ozellik: "Toprak tabakası altındaki taş tabakası su damarlarına hazinedarlık, toprağa analık eder; taştan su çıkar, çay akar.", rol: ornek, esma_notu: isim bağlamda anılmıyor}
 
+yerler:
+  - {bolum: "Sözler › Yirmibeşinci Söz › Birinci Şu'le › Üçüncü Şuâ › Üçüncü Cilve", metin_id: sozler/25/sule-01/sua-03/cilve-03/c001..c005}
+
 yer:
   eser: Sözler
   bolum: Yirmibeşinci Söz › Birinci Şu'le › İkinci Şuâ

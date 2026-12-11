@@ -43,6 +43,13 @@ tefsir_notlari:
     not: >-
       Yirmibeşinci Söz (Mu'cizât-ı Kur'âniye Risalesi) bu ayetle açılır; mucizeler hazinesi ve Peygamber'in en büyük mucizesi olan Kur'an'ın hadsiz i'câz vecihlerinden kırka yakınına başka risalelerde işaret edildiğini, burada beşinin bir derece beyan edileceğini söyler.
     metin_id: sozler/25/mucizat-i-kuraniye-risalesi/c002..c004
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Üçüncü Şuâ, ayetin ifade ettiği büyük hakikatin mübalağa değil vâki bir belâgat olduğunu söyler ve iki vechini
+      gösterir: Kur'an'dan süzülmeyen ins ve cinnin bütün güzel sözleri toplansa onun benzerini getiremez; ins ve
+      cinnin, hatta şeytanların fikir neticesi olan medeniyet, felsefe ve yabancı edebiyat Kur'an'ın hüküm, hikmet
+      ve belâgatına karşı âcizdir.
+    metin_id: sozler/25/sule-01/sua-03/cilve-02/esas-04/c026..c031
 
 # Maddi olgular (K-049, K-070): bu ayeti anlatan yer Risale kartında (risale.belagat-i-kuraniye); olgular orada.
 olgular: []

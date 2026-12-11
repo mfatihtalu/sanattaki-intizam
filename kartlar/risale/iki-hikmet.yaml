@@ -67,6 +67,7 @@ yer:
 yerler:
   - {bolum: "Ondokuzuncu Söz › Ondördüncü Reşha", metin_id: sozler/19/resha-14/c038..c043}
   - {bolum: "Ondokuzuncu Söz › Ondördüncü Reşha", metin_id: sozler/19/resha-14/c047..c054}
+  - {bolum: "Sözler › Yirmibeşinci Söz › Birinci Şu'le › Üçüncü Şuâ › İkinci Cilve", metin_id: sozler/25/sule-01/sua-03/cilve-02/c022..c026}
 
 kuran_atiflari:
   - {sure: 2, ayet: '269', metin_id: sozler/12/c002}
