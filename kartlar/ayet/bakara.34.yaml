@@ -43,6 +43,12 @@ tefsir_notlari:
     not: >-
       Yirminci Söz'ün Birinci Makamı bu ayetle açılır; Birinci Nükte: Kur'ân'daki cüz'î hâdiselerin her birinin arkasında küllî bir düstur saklıdır. Meleklerin Âdem'e secdesi ve şeytanın secde etmemesi gaybî, cüz'î bir hâdise iken geniş ve müşahede edilen bir düsturun ucudur: kâinatın maddi türleri ve onların manevi müekkelleri insana musahhardır; insanın istidadını bozan şerli maddeler ve temsilcileri ise kemal yolunda büyük bir düşmandır.
     metin_id: sozler/20/makam-01/nukte-01/c001..c006
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      İkinci Şuâ, Âdem'e esmânın öğretilmesi ve meleklerin secdesi hâdisesinin, insana bütün ilim ve fenlerin ilham
+      edildiğini, balıktan meleğe kadar çoğu mevcûdâtın insana musahhar olduğunu, yılandan şeytana kadar zararlı
+      mahlûkatın ise ona düşmanlık ettiğini ifade ettiğini söyler.
+    metin_id: sozler/25/sule-01/sua-02/lema-05/isik-04/misal-01/c001
 
 # Maddi olgular (K-049, K-070): bu ayeti anlatan yer Risale kartında (risale.cuzi-hadise-kulli-dustur); olgular orada.
 olgular: []

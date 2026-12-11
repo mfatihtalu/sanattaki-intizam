@@ -43,6 +43,12 @@ tefsir_notlari:
     not: >-
       Dördüncü Sır: Kur'an göklerin ve yerin yaratılışından söz ederken birden insanın sesine ve yüzüne iner; böylece en büyük dairede ve en küçük cüzde Ehadiyet mührünü gösterir, fikir dağılmaz.
     metin_id: sozler/1/makam-02/sir-04/c005..c008
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      İkinci Şuâ, ayetin Vahdâniyet delilleri silsilesinin başını (göklerin ve yerin yaratılışı) ve sonunu (dillerin
+      ve renklerin farklılığı) anarak aradaki silsileyi okuttuğunu söyler; tesadüfe en açık görünen sîmâlardaki
+      intizam gösterilince öteki sahifeler kendiliğinden anlaşılır.
+    metin_id: sozler/25/sule-01/sua-02/lema-05/isik-03/c004..c011
 
 # Maddi olgular (K-049): olgu sözlüğündeki kimlikler (olgular/olgular.yaml); olgu, hakikat ile yasa arasında köprüdür.
 olgular:
@@ -54,7 +60,7 @@ kaynaklar: [quran_ai, diyanet_meali, erisale]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-08'
+son_guncelleme: '2026-12-11'
 
 dogrulama_notlari:
   - >-

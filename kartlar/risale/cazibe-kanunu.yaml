@@ -61,6 +61,7 @@ olgular:
   - {olgu: yorungeler, metin_id: sozler/33/pencere-21/c003, ozellik: "Büyüklük, uzaklık ve hızları farklı on iki seyyare Güneş'e câzibe kanunuyla bağlanıp kemâl-i intizam ve mîzanla, bir saniye şaşmadan döner.", rol: dayanak}
   - {olgu: yorungeler, metin_id: sozler/25/sule-01/sua-02/lema-01/c027, ozellik: "Câzibe-i umumiye seyyâreleri Güneş'e bağlar, muhtelif fakat muntazam hareketle döndürür; Sâni'-i Hakîm sebepleri işine perde eder.", rol: dayanak, esma: [{isimler: [sani, hakim], ifade: "Sâni'‑i Hakîm", metin_id: sozler/25/sule-01/sua-02/lema-01/c027}]}
   - {olgu: sapan-tasi, metin_id: sozler/25/sule-01/sua-02/lema-01/c027, ozellik: "Seyyâreler sapan taşları gibi Güneş'e bağlı döner.", rol: ornek, esma: [{isimler: [sani, hakim], ifade: "Sâni'‑i Hakîm", metin_id: sozler/25/sule-01/sua-02/lema-01/c027}]}
+  - {olgu: gunes, metin_id: sozler/25/sule-01/sua-02/lema-01/c027..c029, ozellik: "Kendi merkezindeki hareketi, seyyâreleri bağlayan câzibeye zâhirî bir sebeptir; hareket harâreti, harâret kuvveti, kuvvet câzibeyi doğurur gibi bir âdet-i İlâhiye vardır.", rol: dayanak, esma: [{isimler: [rabb], ifade: "bir kanun-u Rabbânî’dir", metin_id: sozler/25/sule-01/sua-02/lema-01/c029}]}
 
 yer:
   eser: Sözler
@@ -75,7 +76,7 @@ kaynaklar: [nursi_kulliyat, erisale]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-10'
+son_guncelleme: '2026-12-11'
 dogrulama_notlari:
   - >-
     Yirmibeşinci Söz aynı yerde câzibenin doğmasına Güneş'in kendi merkezindeki hareketini "zâhirî bir sebeb" olarak gösterir (lema-01/c027, c029). Bugünkü fizikte kütle çekimi kütleden doğar. Bilim bağlantıları yalnız metnin câzibeyi kanun-u İlâhî diye anmasına dayanır; mekanizma iddiası bağlantıya taşınmaz.

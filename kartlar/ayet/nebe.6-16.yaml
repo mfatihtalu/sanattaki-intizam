@@ -53,6 +53,18 @@ tefsir_notlari:
     not: >-
       Ardından kıyamette dağların dağılmasına, göklerin parçalanmasına, Cehennem'in hazırlanmasına ve Cennet ehline bağ ve bostan verilmesine gizlice işaret eder: gözünüz önünde dağ ve zeminde bu işleri yapan âhirette de benzerlerini yapar; sûrenin başındaki dağ kıyametteki dağlara, bağ âhiretteki bahçeye bakar.
     metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-03/c022..c025
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      İkinci Şuâ, dağları kazık yaptık kelâmının herkese ayrı bir hisse verdiğini gösterir: âmî yere çakılmış
+      kazıklar gibi duran dağların menfaatini düşünür; şâir gök kubbesi çadırının kazıklarını, çadır ehli edip
+      toprak örtüsünü kaldıran direkleri, coğrafyacı edip havada yüzen yer gemisinin muvâzene direklerini görür.
+    metin_id: sozler/25/sule-01/sua-02/lema-01/c004..c011
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Medeniyet hakîmi dağları suyun mahzeni, havanın tarağı ve toprağın hâmîsi olarak hayatın direği bilir; tabiat
+      feylesofu zelzelelerin dağların zuhuruyla dindiğini ve zeminin mihverdeki istikrarına dağların sebep olduğunu
+      anlar.
+    metin_id: sozler/25/sule-01/sua-02/lema-01/c012..c016
 
 # Maddi olgular (K-049, K-070): bu ayeti anlatan yer Risale kartında (risale.belagat-i-kuraniye); olgular orada.
 olgular: []

@@ -93,6 +93,7 @@ yer:
 
 yerler:
   - {bolum: "Yirminci Söz › Birinci Makam › İkinci Nükte", metin_id: sozler/20/makam-01/nukte-02/c005..c006}
+  - {bolum: "Sözler › Yirmibeşinci Söz › Birinci Şu'le › İkinci Şuâ › Beşinci Lem'a › Dördüncü Işık", metin_id: sozler/25/sule-01/sua-02/lema-05/isik-04/c001..c003}
 
 kuran_atiflari:
   - {sure: 2, ayet: '34', metin_id: sozler/20/makam-01/c002}

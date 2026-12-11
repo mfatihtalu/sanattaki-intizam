@@ -89,7 +89,8 @@ yer:
   bolum: Onbeşinci Söz › Zeyl (Yirmialtıncı Mektûb, Birinci Mebhas)
   metin_id: sozler/15/zeyl/huccetul-kurani-ales-seytani-ve-hizbihi/c135
 
-yerler: []
+yerler:
+  - {bolum: "Sözler › Yirmibeşinci Söz › Birinci Şu'le › İkinci Şuâ › Dördüncü Lem'a", metin_id: sozler/25/sule-01/sua-02/lema-04/c014..c016}
 
 kuran_atiflari:
   - {sure: 17, ayet: '44', metin_id: sozler/15/zeyl/c003}
@@ -107,7 +108,7 @@ kaynaklar: [nursi_kulliyat, erisale]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-10'
+son_guncelleme: '2026-12-11'
 dogrulama_notlari:
   - >-
     Zeyl Yirmialtıncı Mektûb'un Birinci Mebhasıdır; tarama Mektubat'a gelince bu kart orada `yerler`e yazılır, yeni

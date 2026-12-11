@@ -99,6 +99,12 @@ olgular:
     cevsen:
       - {isimler: [musahhir], bab: 61, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c140, ifade: "يَا مَنْ سَخَّرَ الشَّمْسَ وَ الْقَمَرَ"}
 
+  - id: gunes-sisteminin-olusumu
+    ad: {tr: "Güneş sisteminin oluşumu", en: "Formation of the solar system"}
+    tanim: Yerkürenin ve öteki gezegenlerin, başlangıçta Güneş'le karışık bir kütleden ayrılıp yörüngelerine yerleşmesi.
+    alan: [yer_uzay, mekanik]
+    durum: taslak
+
   - id: sapan-tasi
     ad: {tr: "Sapanla döndürülen taş", en: "A stone whirled in a sling"}
     tanim: İpe bağlı taşın döndürülürken merkeze bağlı kalarak dairesel yolda dolanması.
@@ -113,6 +119,12 @@ olgular:
     cevsen:
       - {isimler: [bedi], bab: 25, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c057, ifade: "يَا بَد۪يعَ السَّمٰوَاتِ"}
       - {isimler: [rafi], bab: 63, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c145, ifade: "يَا رَافِعَ السَّمَٓاءِ"}
+
+  - id: goklerle-yerin-ayrilmasi
+    ad: {tr: "Göklerle yerin ayrılması", en: "Separation of the heavens and the earth"}
+    tanim: Göklerin ve yerin, başlangıçta bitişik ve şekilsiz bir kütle iken birbirinden ayrılıp şekil alması.
+    alan: [yer_uzay]
+    durum: taslak
 
   - id: gece-gunduz
     ad: {tr: "Gece ile gündüzün ardışması", en: "The alternation of night and day"}
@@ -332,6 +344,12 @@ olgular:
     ad: {tr: "Ateşin yanması ve sönmesi", en: "Fire burning and going out"}
     tanim: Ateşin yakıtı ve havası oldukça yanıp bunlar kesilince sönmesi.
     alan: [kimya, termodinamik]
+    durum: taslak
+
+  - id: surtunmeyle-ates
+    ad: {tr: "Sürtünmeyle ateş çıkması", en: "Fire from friction"}
+    tanim: İki ağaç dalının birbirine sürtülünce ısınıp ateş çıkarması.
+    alan: [termodinamik, mekanik]
     durum: taslak
 
   - id: yanki
