@@ -824,6 +824,36 @@ olgular:
     alan: [kimya, biyoloji]
     durum: taslak
 
+  - id: zerrelerin-dolasimi
+    ad: {tr: "Zerrelerin yapılar arasında dolaşması", en: "Particles passing between structures"}
+    tanim: Maddenin en küçük parçalarının bir yapıdan ötekine geçip her birinde o yapının düzenine uygun işlemesi.
+    alan: [kimya, biyoloji]
+    durum: taslak
+
+  - id: kan-hucreleri
+    ad: {tr: "Kırmızı ve beyaz kan hücreleri", en: "Red and white blood cells"}
+    tanim: Kandaki kırmızı yuvarların hücrelere besin taşıması, akyuvarların hastalıklara karşı savunma yapması.
+    alan: [biyoloji]
+    durum: taslak
+
+  - id: hucre
+    ad: {tr: "Hücre", en: "The cell"}
+    tanim: Canlı bedeninin, damarlarla, sinirlerle ve bedenin bütünüyle bağlantılı küçük yapı birimleri olan hücrelerden oluşması.
+    alan: [biyoloji]
+    durum: taslak
+
+  - id: kan-dolasimi
+    ad: {tr: "Kan dolaşımı", en: "Blood circulation"}
+    tanim: Kanın atardamarlarla temiz olarak dağıtılıp toplardamarlarla kirli olarak akciğere getirilmesi.
+    alan: [biyoloji, mekanik]
+    durum: taslak
+
+  - id: solunum
+    ad: {tr: "Solunum ve vücut ısısı", en: "Respiration and body heat"}
+    tanim: Solunan havadaki oksijenin kandaki karbonla birleşip karbondioksit olması, bu birleşmenin vücut ısısını sağlaması ve kanı temizlemesi.
+    alan: [kimya, biyoloji, termodinamik]
+    durum: taslak
+
   - id: besinin-bedene-donusmesi
     ad: {tr: "Besinin bedene dönüşmesi", en: "Food turning into the body"}
     tanim: Yenen besinlerin sindirilip canlının kendine özgü doku ve organlarına dönüşmesi.

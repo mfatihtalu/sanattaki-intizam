@@ -1,0 +1,203 @@
+id: risale.serik-yoktur
+tur: risale
+
+ad:
+  tr: Bütün yıldızları elinde tutmayan bir zerreye Rab olamaz
+  en: One who does not hold all the stars cannot be lord of a single particle
+
+oz:
+  tr: >-
+    Ortaklar namına Rab olmak isteyen bir müddeiyi zerre, kırmızı yuvar, hücre, beden, insan nev'i, yeryüzünün canlı
+    örtüsü, yer küresi, Güneş ve yıldızlar sırayla reddeder; her biri bir üsttekine bağlı olduğu için bütün kâinatı
+    tutmayan bir zerreye bile Rab olamaz.
+  en: >-
+    A claimant who wishes to be lord in the name of partners is refused in turn by the particle, the red cell, the
+    cell, the body, mankind, the living cover of the earth, the globe, the Sun and the stars; since each is bound to the
+    one above it, none who does not hold the whole universe can be lord even of a particle.
+
+kategori: iman_hakikati
+
+maksad:
+  - {maksadlar: [tevhid], ifade: "birer tevhid mertebesi", metin_id: sozler/32/mevkif-01/c004}
+
+# Köprü düzeni (K-065, K-070): Otuzikinci Söz, Birinci Mevkıf (Enbiyâ 22 ile açılır; "lâ şerîke leh" mânâsı bir
+# muhâvere-i temsîliye ile). Zerreden yıldızlara her mertebe bir veçhedir (hâşiye c085/h1/c002 bu zinciri sayar).
+# Mevkıfın Zeyli (Yıldıznâme) `risale.goklerin-sukuneti` kartında. Bütün 'metin', 'cozum' ve 'ifade'ler Risale-i Nur
+# eklentisinden birebir (e-Risale; cite ile denetlendi).
+hakikat:
+  metin: Demek; bütün yıldızları elinde tutmayan, bir tek zerreye Rab olamaz.
+  metin_id: sozler/32/mevkif-01/c013/h1/c006
+  esma: [{isimler: [samed], ifade: "sikke‑i Samediyet ile vahdeti gösterdikleri gibi", metin_id: sozler/32/mevkif-01/c013/h1/c001}]
+
+temsiller: []
+
+olgular: []
+
+vecheler:
+  - id: zerre
+    ad: Zerre
+    hakikat:
+      metin: >-
+        Hem bana rab olmadığın gibi müdâhale dahi edemezsin. Çünkü vezâifimizde ve harekâtımızda o kadar mükemmel bir
+        intizam var ki; nihâyetsiz bir hikmet ve muhît bir ilim sâhibi olmayan bize parmak karıştıramaz.
+      metin_id: sozler/32/mevkif-01/c016..c017
+      esma: [{isimler: [hak], ifade: "beni Cenâb-ı Hak’tan başkasına isnâd et", metin_id: sozler/32/mevkif-01/c015}]
+    temsiller: []
+    olgular:
+      - {olgu: zerrelerin-dolasimi, metin_id: sozler/32/mevkif-01/c010..c015, ozellik: "Zerre ayrı ayrı her yapıya girip hadsiz vazife görür; hesapsız zerreler içinde beraber gezip iş görür ve kandaki kırmızı yuvarlar gibi cüz'ü olduğu yapılara kemal-i intizamla katılır.", rol: dayanak}
+
+  - id: kirmizi-yuvar
+    ad: Kırmızı yuvar
+    hakikat:
+      metin: >-
+        Çünkü; bizdeki intizam o kadar mükemmeldir ki; ancak herşeyi görür ve işitir ve bilir ve yapar bir Zât bize
+        hükmedebilir.
+      metin_id: sozler/32/mevkif-01/c029
+      esma_notu: isim bağlamda anılmıyor
+    temsiller: []
+    olgular:
+      - {olgu: kan-hucreleri, metin_id: sozler/32/mevkif-01/c026..c027, ozellik: "Kırmızı yuvarlar, sikkeleri, memuriyetleri ve nizamları bir olan bir kan ordusudur; kemal-i hikmetle bütün beden hücrelerinde gezip istihdam olunurlar.", rol: dayanak}
+      - {olgu: kan-hucreleri, metin_id: sozler/32/mevkif-01/c046/h1/c004..c007, ozellik: "Kırmızı yuvarlar bir İlâhî kanunla hücrelere erzak yetiştirir; sayıca az olan akyuvarlar hastalıklara karşı asker gibi müdafaa eder.", rol: dayanak}
+
+  - id: hucre
+    ad: Hücre
+    hakikat:
+      metin: >-
+        Çünkü; bizde o derece ince ve nâzik ve mükemmel bir intizam var ki; eğer bize hükmeden bir Hakîm‑i Mutlak ve
+        Kadîr-i Mutlak ve Alîm-i Mutlak olmazsa, intizamımız bozulur, nizâmımız karışır.
+      metin_id: sozler/32/mevkif-01/c046
+      esma: [{isimler: [hakim, kadir, alim], ifade: "bir Hakîm‑i Mutlak ve Kadîr-i Mutlak ve Alîm-i Mutlak", metin_id: sozler/32/mevkif-01/c046}]
+    temsiller: []
+    olgular:
+      - {olgu: hucre, metin_id: sozler/32/mevkif-01/c037..c043, ozellik: "Küçücük hücrenin bedenin bütün hücrelerine, atardamar ve toplardamarlara, his ve hareket sinirlerine ve çekici, itici, üretici, şekillendirici kuvvetlere karşı derin vazifeleri vardır; kırmızı yuvarlar ona erzak getirir, akyuvarlar hastalıklara karşı korur.", rol: dayanak}
+
+  - id: beden
+    ad: İnsan bedeni
+    hakikat:
+      metin: >-
+        Hem bendeki intizam-ı ekmelin şehâdetiyle ve yüzümdeki sikke-i vahdet’in delâletiyle, benim Sâni'im, herşeye
+        Kadîr, herşeye Alîm, herşeyi görür ve herşeyi işitir bir Zât’tır.
+      metin_id: sozler/32/mevkif-01/c055
+      esma: [{isimler: [kadir, alim], ifade: "herşeye Kadîr, herşeye Alîm", metin_id: sozler/32/mevkif-01/c055}]
+    temsiller: []
+    olgular:
+      - {olgu: kan-dolasimi, metin_id: sozler/32/mevkif-01/c046/h1/c008..c011, ozellik: "Kan hücrelerin tahribatını tamir eder, enkazını toplayıp bedeni temizler; atardamarlar saf kanı getirip dağıtır, toplardamarlar enkazı toplayan bulanık kanı akciğere getirir.", rol: dayanak, esma: [{isimler: [sani, hakim], ifade: "Sâni'‑i Hakîm, beden-i insanı, gayet muntazam bir şehir hükmünde halketmiştir", metin_id: sozler/32/mevkif-01/c046/h1/c001}]}
+      - {olgu: solunum, metin_id: sozler/32/mevkif-01/c046/h1/c012..c019, ozellik: "Solunan havadaki oksijen kanı kirleten karbonu kehribar gibi kendine çeker, birleşip karbondioksit olur; bu birleşme bir nevi yanma olduğundan vücut ısısını sağlar ve kanı temizler; oksijenle karbona 'kimyevi aşk' denen şiddetli bir yakınlık verilmiştir.", rol: dayanak, esma: [{isimler: [sani, hakim], ifade: "Sâni'‑i Hakîm; havada iki unsur halketmiştir", metin_id: sozler/32/mevkif-01/c046/h1/c012}]}
+      - {olgu: solunum, metin_id: sozler/32/mevkif-01/c046/h1/c020..c027, ozellik: "Birleşmeden önce iki unsurun zerrelerinin ayrı hareketleri vardır; birleşince tek hareketle hareket ederler, açıkta kalan hareket bir kanunla ısıya döner; 'Hareket harareti doğurur' yerleşmiş bir kanundur.", rol: dayanak, esma: [{isimler: [sani, hakim], ifade: "Sâni'‑i Hakîm’in bir kanunu ile harârete inkılâb eder", metin_id: sozler/32/mevkif-01/c046/h1/c025}]}
+
+  - id: insan-nevi
+    ad: İnsan nev'i
+    hakikat:
+      metin: >-
+        O karmakarışık zannettiğin vaziyetler, kudretin kader kitabına göre kemâl-i intizam ile bir istinsahtır. Çünkü;
+        bizden çok aşağı olan ve bizim taht-ı nezâretimizde bulunan hayvanat ve nebâtâtın kemâl-i intizamları gösteriyor
+        ki; bizdeki karışıklıklar bir nev'i kitabettir.
+      metin_id: sozler/32/mevkif-01/c066..c067
+      esma_notu: isim bağlamda anılmıyor
+    temsiller: []
+    olgular: []
+
+  - id: arzin-gomlegi
+    ad: Yeryüzünün canlı örtüsü
+    hakikat:
+      metin: >-
+        Hem bizde öyle bir sikke-i Vahdet ve öyle bir tuğrâ-i Ehadiyet vardır ki; bütün kâinât kabza-i tasarrufunda
+        olmayan ve bütün eşyayı, bütün şuûnâtıyla birden görmeyen ve nihâyetsiz işleri beraber yapamayan ve her yerde
+        hâzır ve nâzır bulunmayan ve mekândan münezzeh olmayan ve nihâyetsiz hikmet ve ilim ve kudrete mâlik olmayan
+        bize sâhib olamaz ve müdâhale edemez.
+      metin_id: sozler/32/mevkif-01/c083
+      esma_notu: isim bağlamda anılmıyor
+    temsiller: []
+    olgular:
+      - {olgu: baharda-canlanma, metin_id: sozler/32/mevkif-01/c080/h1/c001..c003, ozellik: "Yeryüzüne serilen canlı halı hayatlıdır ve intizamlı bir titreşim içindedir; nakışları her vakit hikmet ve intizamla değişir.", rol: dayanak}
+
+  - id: kure-i-arz
+    ad: Yer küresi
+    hakikat:
+      metin: >-
+        Hem bizlerdeki haşmetli intizamât ve dehşetli harekât ve hikmetli teshìrat gösteriyor ki, bizim ustamız öyle bir
+        Zât’tır ki; bütün mevcûdât, zerrelerden yıldızlara ve güneşlere kadar emirber nefer hükmünde O’na mutî' ve
+        musahhardırlar.
+      metin_id: sozler/32/mevkif-01/c093
+      esma: [{isimler: [hakim, celil, haakim], ifade: "bir Hakîm-i Zülcelâl ve Hâkim-i Mutlak’tır", metin_id: sozler/32/mevkif-01/c094}]
+    temsiller: []
+    olgular:
+      - {olgu: yerkurenin-hareketi, metin_id: sozler/32/mevkif-01/c090/h1/c001, ozellik: "Yarıçapı yaklaşık yüz seksen milyon kilometre olan bir daire yaklaşık yirmi beş bin senelik mesafedir; yer küresi bu daireyi bir senede dolaşır.", rol: dayanak}
+      - {olgu: yorungeler, metin_id: sozler/32/mevkif-01/c090, ozellik: "Yer küresi yıllık hareketiyle büyük bir daireyi kemal-i mizan ve hikmetle dolaşır; Güneş, kardeş gezegenleri câzibe-i rahmetle kendine bağlayıp sapan taşı gibi kemal-i intizamla döndürür.", rol: dayanak}
+
+  - id: gunes
+    ad: Güneş
+    hakikat:
+      metin: >-
+        Ben musahhar bir memurum. Seyyidim’in misâfirhânesinde bir mumdârım. Bir sineğe, belki bir sineğin kanadına
+        dahi hakîki mâlik olamam.
+      metin_id: sozler/32/mevkif-01/c098..c100
+      esma_notu: isim bağlamda anılmıyor
+    temsiller: []
+    olgular:
+      - {olgu: gunes, metin_id: sozler/32/mevkif-01/c097..c101, ozellik: "Güneş musahhar bir memur ve misafirhanede bir mumdardır; bir sineğin kanadına bile malik olamaz.", rol: dayanak}
+      - {olgu: sinekler, metin_id: sozler/32/mevkif-01/c101, ozellik: "Sineğin vücudunda göz ve kulak gibi Güneş'in dükkânında bulunmayan, iktidar dairesinin dışındaki antika sanatlar vardır.", rol: dayanak}
+
+  - id: yildizlar
+    ad: Yıldızlar
+    hakikat:
+      metin: >-
+        Bizler öyle bir Zât’ın san'atıyız ve hizmetkârlarıyız ki; bizim denizimiz olan semâvâtı ve şeceremiz olan
+        kâinâtı ve mesîregâhımız olan nihâyetsiz fezâ-yı âlemi kabza-i tasarrufunda tutan bir Vâhid-i Ehad’dir.
+      metin_id: sozler/32/mevkif-01/c109
+      esma: [{isimler: [vahid, ehad], ifade: "bir Vâhid-i Ehad’dir", metin_id: sozler/32/mevkif-01/c109}]
+    temsiller: []
+    olgular:
+      - {olgu: yildizlar, metin_id: sozler/32/mevkif-01/c110..c112, ozellik: "Yıldızlar topluca sükûnet içinde bir sessizlik, hikmet içinde bir hareket, intizam içinde bir güzellik ve ölçülülük içinde bir kemal-i san'at taşır; Rubûbiyet'in nurani şahitleridir.", rol: dayanak}
+      - {olgu: elektrik-lambalari, metin_id: sozler/32/mevkif-01/c110, ozellik: "Yıldızlar donanma elektrik lambaları gibi Rubûbiyet'in kemalini gösteren nurani şahitlerdir.", rol: ornek}
+
+  - id: tabiat-fitri-seriattir
+    ad: Tabiat, Kàdir-i Zülcelâl'in fıtrî şerîatıdır
+    hakikat:
+      metin: >-
+        Hakîki vazifesi, te'sir ve fiil olmadığını, belki kabûl ve infiâl olduğunu anladı. Ve kendisi Kader‑i İlâhî’nin
+        bir nev'i defteri – fakat, tebeddül ve tağayyüre kàbil bir defteri – ve kudret-i Rabbâniye’nin bir nev'i
+        programı ve Kàdir-i Zülcelâl’in bir nev'i fıtrî şerîatı ve bir nev'i mecmua-i kavânîni olduğunu bildi.
+      metin_id: sozler/32/mevkif-01/c114/h1/c002..c003
+      esma: [{isimler: [kadir, celil], ifade: "Kàdir-i Zülcelâl’in bir nev'i fıtrî şerîatı", metin_id: sozler/32/mevkif-01/c114/h1/c003}]
+    temsiller: []
+    olgular: []
+
+  - id: cicekli-agac
+    ad: Arabî Fıkra · çiçek açmış ağaç bir kasidedir
+    hakikat:
+      metin: >-
+        Yani: Güyâ, çiçek açmış herbir ağaç, güzel yazılmış manzûm bir kasidedir ki; o kaside, Fâtır‑ı Zülcelâl’in
+        medâyih-i bâhiresini inşâd edip, şâirâne lisân-ı hâl ile söylüyor.
+      metin_id: sozler/32/mevkif-01/arabi-fikra/c016
+      esma: [{isimler: [fatir, celil], ifade: "Fâtır‑ı Zülcelâl’in medâyih-i bâhiresini", metin_id: sozler/32/mevkif-01/arabi-fikra/c016}]
+    temsiller: []
+    olgular:
+      - {olgu: baharda-canlanma, metin_id: sozler/32/mevkif-01/arabi-fikra/c018..c019, ozellik: "Çiçek açan her ağaç baharın içindeki hususi bayramında bir anda yeşillenip süslenir; incecik dallarında ne kadar hazineler bulunduğunu göstererek İlâhî kudretin kemalini gösterir.", rol: dayanak}
+
+yer:
+  eser: Sözler
+  bolum: Otuzikinci Söz › Birinci Mevkıf
+  metin_id: sozler/32/mevkif-01/c004
+
+yerler: []
+
+kuran_atiflari:
+  - {sure: 21, ayet: '22', metin_id: sozler/32/mevkif-01/c002}
+  - {sure: 30, ayet: '50', metin_id: sozler/32/mevkif-01/arabi-fikra/c002}
+  - {sure: 50, ayet: '9', metin_id: sozler/32/mevkif-01/arabi-fikra/c014}
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+dogrulama_notlari:
+  - >-
+    Beden hâşiyesindeki "Hareket, harâreti tevlîd eder" kanunu ve oksijenle karbonun "aşk-ı kimyevî" ile birleşip ısı
+    vermesi (c046/h1/c012–c027) metnin kendi andığı kanunlardır; Faz 2'de yasa kartlarıyla (enerjinin korunumu,
+    termodinamik) bağ için not edildi. Hâşiye c114/h1'deki "tabiat ... Kàdir-i Zülcelâl'in bir nev'i fıtrî şerîatı ve
+    bir nev'i mecmua-i kavânîni" ifadesi projenin çerçevesinin (K-008) metindeki dayanağıdır.
+  - >-
+    Zerrenin, kırmızı yuvarın, hücrenin ve diğer mertebelerin cevaplarındaki öz cümleler veçhe hakikati olarak seçildi;
+    seçim ekip okumasıdır.
