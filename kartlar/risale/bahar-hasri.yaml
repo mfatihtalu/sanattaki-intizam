@@ -91,6 +91,7 @@ olgular:
   - {olgu: sapan-tasi, metin_id: sozler/10/on-iki-hakikat/hakikat-09/c035, ozellik: "Küre-i arzı bir sapan taşı gibi çeviren Kadîr, âhirete giden misafirlerin yolunda arzı kaldırıp dağıtabilir.", rol: ornek, esma: [{isimler: [kadir], ifade: "Zât-ı Kadîr", metin_id: sozler/10/on-iki-hakikat/hakikat-09/c035}]}
   - {olgu: yerkurenin-hareketi, metin_id: sozler/10/on-iki-hakikat/hakikat-09/c035, ozellik: "Küre-i arz bir sapan taşı gibi çevrilir; onu çeviren Kadîr için âhirete giden yolda arzı kaldırmak ağır değildir.", rol: dayanak, esma: [{isimler: [kadir], ifade: "Zât-ı Kadîr", metin_id: sozler/10/on-iki-hakikat/hakikat-09/c035}]}
   - {olgu: tohumun-agaci-tasimasi, metin_id: sozler/10/on-iki-hakikat/hakikat-09/c034, ozellik: "En büyük ağacın rûh programı bir nokta gibi en küçük çekirdekte saklanır; ölenlerin rûhlarını muhâfaza da böyle kolaydır.", rol: dayanak, esma: [{isimler: [hakim, hafiz], ifade: "Zât‑ı Hakîm-i Hafîz", metin_id: sozler/10/on-iki-hakikat/hakikat-09/c034}]}
+  - {olgu: bedenin-yenilenmesi, metin_id: sozler/29/maksad-02/esas-02/medar-04/c004..c005, ozellik: "İnsan her gece bir nevi ölüp her sabah dirilir; beş-altı senede bütün zerrelerini değiştirerek tedricî bir haşir taklidi görür.", rol: dayanak}
 
 yer:
   eser: Sözler
@@ -109,6 +110,7 @@ yerler:
   - {bolum: "Onuncu Söz › Zeylin Dördüncü Parçası", metin_id: sozler/10/parca-04/c004..c009}
   - {bolum: "Onuncu Söz › Zeylin Beşinci Parçası", metin_id: sozler/10/parca-05/c001}
   - {bolum: "Yirmiikinci Söz › İkinci Makam › Altıncı Lem'a", metin_id: sozler/22/makam-02/lema-06/c006..c011}
+  - {bolum: "Yirmidokuzuncu Söz › İkinci Maksad › İkinci Esâs › Dördüncü Medâr", metin_id: sozler/29/maksad-02/esas-02/medar-04/c001..c008}
 
 kuran_atiflari:
   - {sure: 30, ayet: '50', metin_id: sozler/10/on-iki-hakikat/hakikat-09/c041}

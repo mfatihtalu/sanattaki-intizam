@@ -73,6 +73,7 @@ yerler:
   - {bolum: "Onuncu Söz › Zeylin Dördüncü Parçası (neşr-i suhuf)", metin_id: sozler/10/parca-04/c046}
   - {bolum: "Yirmibeşinci Söz › Onuncu Mes'ele › İkinci Hâşiye › İkinci kısım", metin_id: sozler/25/mesele-10/hasiye/hasiye-02/kisim-02/c003..c004}
   - {bolum: "Yirmialtıncı Söz › Üçüncü Mebhas › Mukaddime", metin_id: sozler/26/mebhas-03/mukaddime/c019..c023}
+  - {bolum: "Yirmidokuzuncu Söz › İkinci Maksad › Birinci Esâs › Mukaddime", metin_id: sozler/29/maksad-02/esas-01/mukaddime/c006..c011}
 
 kuran_atiflari: []
 

@@ -108,6 +108,8 @@ yer:
 yerler:
   - {bolum: "Onuncu Söz › Zeylin Birinci Parçası › İkinci Nokta", metin_id: sozler/10/parca-01/nokta-02/c044}
   - {bolum: "Onuncu Söz › Zeylin Beşinci Parçası", metin_id: sozler/10/parca-05/c001}
+  - {bolum: "Yirmidokuzuncu Söz › İkinci Maksad › İkinci Esâs › Altıncı Medâr", metin_id: sozler/29/maksad-02/esas-02/medar-06/c001..c005}
+  - {bolum: "Yirmidokuzuncu Söz › İkinci Maksad › İkinci Esâs › Onuncu Medâr", metin_id: sozler/29/maksad-02/esas-02/medar-10/c046}
 
 kuran_atiflari: []
 
@@ -115,7 +117,7 @@ kaynaklar: [nursi_kulliyat, erisale]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-10'
+son_guncelleme: '2026-12-11'
 dogrulama_notlari:
   - >-
     Veçhe seçimi ve isimleri ekip okumasıdır (K-045): isim cümlede anılmıyorsa aynı Hakikat'in içinden okundu

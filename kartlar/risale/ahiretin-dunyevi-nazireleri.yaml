@@ -70,6 +70,9 @@ vecheler:
         olgular: [agacin-meyveye-yonelmesi]
     olgular:
       - {olgu: insanin-sekillenmesi, metin_id: sozler/10/parca-04/c014, ozellik: "Nutfeden alakaya, alakadan mudğaya, oradan insan hilkatine kadar olan neş'e-i ûlâ gözle görülür; neş'e-i uhrâ onun misli, belki daha kolayıdır.", rol: dayanak, esma: [{isimler: [kadir, alim], ifade: "bir Zât-ı Kadîr-i Alîm", metin_id: sozler/10/parca-04/c007}]}
+      - {olgu: insanin-sekillenmesi, metin_id: sozler/29/maksad-02/esas-02/medar-10/c006..c008, ozellik: "Vücut nutfeden insan sûretine tavırdan tavıra geçerken her tavrın kendine has kanunları ve muttarid hareketleri vardır; cam gibi altında bir kasd ve hikmet görünür.", rol: dayanak, esma: [{isimler: [sani, hakim], ifade: "Sâni'‑i Hakîm", metin_id: sozler/29/maksad-02/esas-02/medar-10/c009}]}
+      - {olgu: bedenin-yenilenmesi, metin_id: sozler/29/maksad-02/esas-02/medar-10/c009..c011, ozellik: "Vücut her sene bir libas gibi değiştirilir; kanunla yıkılan hücrelerin yerini rızık adlı latif madde kanunla tamir eder.", rol: dayanak, esma: [{isimler: [sani, hakim], ifade: "Sâni'‑i Hakîm", metin_id: sozler/29/maksad-02/esas-02/medar-10/c009}]}
+      - {olgu: besinin-bedene-donusmesi, metin_id: sozler/29/maksad-02/esas-02/medar-10/c012..c019, ozellik: "Havada, toprakta, suda dağılmış rızık zerreleri bir kafile gibi toplanır, bedende pişirilip süzülür ve her uzvun ihtiyacına göre muntazam kanunlarla dağıtılır.", rol: dayanak, esma: [{isimler: [rezzak, hakim], ifade: "O Rezzâk‑ı Hakîm’in", metin_id: sozler/29/maksad-02/esas-02/medar-10/c012}]}
       - {olgu: yanma, metin_id: sozler/10/parca-04/c017, ozellik: "Yemyeşil ağaçtan ateş çıkarılması insana yapılan büyük ihsânlardandır; böyle nimet veren Zât insanı kabre girip kalkmamak üzere başıboş bırakmaz.", rol: dayanak, esma: [{isimler: [hak], ifade: "Cenâb‑ı Hak", metin_id: sozler/10/parca-04/c017}]}
       - {olgu: baharda-canlanma, metin_id: sozler/10/parca-04/c018, ozellik: "Ölmüş ağaçların dirilip yeşillenmesi gözle görülür; odun gibi kemiklerin hayat bulması ona kıyas edilir.", rol: dayanak, esma: [{isimler: [kadir, alim], ifade: "bir Zât-ı Kadîr-i Alîm", metin_id: sozler/10/parca-04/c007}]}
       - {olgu: agacin-meyveye-yonelmesi, metin_id: sozler/10/parca-04/c020, ozellik: "Koca ağacı idare eden onun meyvesini terk etmez; semâvât ve arzın meyvesi olan insan da başıboş bırakılmaz.", rol: ornek}
@@ -136,6 +139,7 @@ yer:
 
 yerler:
   - {bolum: "Sözler › Yirmibeşinci Söz › İkinci Şu'le › İkinci Nur › Sekizinci Meziyet", metin_id: sozler/25/sule-02/nur-02/nukte-06/sir-07/c026}
+  - {bolum: "Yirmidokuzuncu Söz › İkinci Maksad › İkinci Esâs › Onuncu Medâr", metin_id: sozler/29/maksad-02/esas-02/medar-10/c022..c029}
 
 kuran_atiflari:
   - {sure: 36, ayet: '78-79', metin_id: sozler/10/parca-04/c001}

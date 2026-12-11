@@ -770,6 +770,12 @@ olgular:
     alan: [biyoloji]
     durum: taslak
 
+  - id: bedenin-yenilenmesi
+    ad: {tr: "Bedenin yenilenmesi", en: "The renewal of the body"}
+    tanim: Canlı bedenini oluşturan maddenin ömür boyunca tedricen değişip yenilenmesi.
+    alan: [biyoloji]
+    durum: taslak
+
   - id: besinin-bedene-donusmesi
     ad: {tr: "Besinin bedene dönüşmesi", en: "Food turning into the body"}
     tanim: Yenen besinlerin sindirilip canlının kendine özgü doku ve organlarına dönüşmesi.

@@ -110,6 +110,13 @@ tefsir_notlari:
       Sonra kışta ölmüş ağaçların baharda dirilmesini, ağaç gibi kesif bir maddeden ateş gibi latif bir maddenin
       çıkmasını ve yeşil iki dalın sürtülünce ateş vermesini haşre delil gösterir.
     metin_id: sozler/25/sule-01/sua-02/lema-05/isik-03/c027..c033
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Yirmidokuzuncu Söz, İkinci Maksad, İkinci Esâs, Onuncu Medâr: 79. âyet kıyâs-ı temsîlî taşır. Vücudu tavırdan
+      tavıra muntazam geçiren, her sene bir libas gibi değiştiren ve rızık zerrelerini muntazam bir sevkle her
+      hücreye dağıtan Sâni'-i Zülcelâl neş'e-i uhrâyı yapamaz denilemez; âyet hikmetli neş'e-i ûlâyı gösterip
+      haşirdeki neş'e-i uhrâyı ona temsil ederek istib'âdı giderir.
+    metin_id: sozler/29/maksad-02/esas-02/medar-10/c022..c024
 
 # Maddi olgular (K-049, K-070): bu ayeti anlatan yer Risale kartında; olgular orada (site kartı bağlar).
 olgular: []
