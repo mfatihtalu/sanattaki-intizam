@@ -1,0 +1,83 @@
+id: risale.mezheplerin-hakkaniyeti
+tur: risale
+
+ad:
+  tr: Hak taaddüd eder, mezheplerin hepsi haktır
+  en: Truth can be manifold; every school of law is right
+
+oz:
+  tr: >-
+    Hâtemü'l-Enbiyâ'nın Şerîat-ı Kübrâ'sı her asra kâfi geldiğinden ayrı şeriatlara ihtiyaç kalmamış, teferruatta ise
+    ahvâl-i beşeriyeye göre mezhepler taaddüd etmiştir; bir suyun mizaca göre beş hüküm alması gibi her birinin hükmü
+    haktır.
+  en: >-
+    Since the Supreme Law of the Seal of the Prophets suffices for every age, no separate laws are needed, but in the
+    details the schools have multiplied according to human conditions; just as water takes five rulings according to
+    temperament, the ruling of each is right.
+
+kategori: iman_hakikati
+
+maksad:
+  - {maksadlar: [nubuvvet], ifade: "Âhirzaman Peygamberi’nin gelmesiyle", metin_id: sozler/27/hatime/c009}
+
+# Köprü düzeni (K-065, K-070): Yirmiyedinci Söz'ün Hâtimesi; kendi temsilleriyle yeni bir hakikat olduğu için ayrı
+# kart. Bütün 'metin', 'cozum' ve 'ifade'ler Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi).
+hakikat:
+  metin: >-
+    Hâtemü'l‑Enbiyâ’dan sonra, Şerîat-ı Kübrâ’sı her asırda, her kavme kâfî geldiğinden, muhtelif şerîatlara
+    ihtiyaç kalmamıştır. Fakat teferruâtta, bir derece ayrı ayrı mezheblere ihtiyaç kalmıştır.
+  metin_id: sozler/27/hatime/c003..c004
+  esma: [{isimler: [hakim, allah], ifade: "Hikmet-i İlâhiye’nin sevkiyle", metin_id: sozler/27/hatime/c022}]
+
+temsiller:
+  - id: mevsim-ve-elbise
+    ad: Mevsime göre değişen elbise
+    tur: fiziksel
+    metin: nasıl ki mevsimlerin değişmesiyle elbiseler değişir, mizâclara göre ilâçlar tebeddül eder
+    metin_id: sozler/27/hatime/c005
+    cozum: öyle de, asırlara göre şerîatlar değişir, milletlerin isti'dâdına göre ahkâm tahavvül eder.
+    cozum_id: sozler/27/hatime/c005
+    esleme:
+      - {temsilde: "mevsimlerin değişmesiyle", hakikatte: "asırlara göre", metin_id: sozler/27/hatime/c005}
+      - {temsilde: elbiseler, hakikatte: şerîatlar, metin_id: sozler/27/hatime/c005}
+    olgular: [mevsimler]
+  - id: bes-hastaya-su
+    ad: Beş ayrı mizaçtaki hastaya suyun beş hükmü
+    tur: beseri
+    metin: >-
+      Bir su, beş muhtelif mizâclı hastalara göre nasıl beş hüküm alır‥ şöyleki: Birisine hastalığının mizâcına göre
+      su, ilâçtır; tıbben vâcibdir. Diğer birisine hastalığı için zehir gibi muzırdır; tıbben ona haramdır. Diğer
+      birisine az zarar verir; tıbben ona mekruhtur. Diğer birisine zararsız menfaat verir; tıbben ona sünnettir.
+      Diğer birisine ne zarardır, ne menfaattir, âfiyetle içsin; tıbben ona mübâhtır.
+    metin_id: sozler/27/hatime/c014..c018
+    cozum: >-
+      İşte bunun gibi, ahkâm‑ı İlâhiye – mezheblere, Hikmet-i İlâhiye’nin sevkiyle ittibâ' edenlere göre –
+      değişir; hem hak olarak değişir ve herbirisi de hak olur, maslahat olur.
+    cozum_id: sozler/27/hatime/c022
+    esleme:
+      - {temsilde: "beş muhtelif mizâclı hastalara", hakikatte: "mezheblere, Hikmet-i İlâhiye’nin sevkiyle ittibâ' edenlere", metin_id: sozler/27/hatime/c022}
+
+olgular:
+  - {olgu: mevsimler, metin_id: sozler/27/hatime/c005, ozellik: "Mevsimler değiştikçe elbiseler değişir; asırlara ve milletlerin istidadına göre şeriatlar ve ahkâm da değişir.", rol: ornek}
+
+vecheler: []
+
+yer:
+  eser: Sözler
+  bolum: Yirmiyedinci Söz › Hâtime
+  metin_id: sozler/27/hatime/c003..c004
+
+yerler: []
+
+kuran_atiflari:
+  - {sure: 2, ayet: '32', metin_id: sozler/27/hatime/c043}
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+dogrulama_notlari:
+  - >-
+    Metnin iki misâli (imam arkasında Fâtiha; kadına temas ve az necâset hükümlerinde Şâfiî ile Hanefî, amele ve
+    efendi; c023–c039) kartta ayrıca yazılmadı. Mevsim olgusu temsilin örneğidir (rol: ornek).

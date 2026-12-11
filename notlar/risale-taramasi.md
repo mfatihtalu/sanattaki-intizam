@@ -79,6 +79,8 @@ de kart olur. Bilim kanadı aynı toplamayı yasalar için yapar; iki düğüm b
 | Yirmialtıncı Söz (Dördüncü Mebhas) | `risale.vucud-hayr-i-mahz` (vücûd hayr-ı mahz, adem şerr-i mahz; hayatın başına gelen her şey hasendir; temsil: modele giydirilip kesilen murassa gömlek; olgusuz) | — | — | — | — | — |
 | Yirmialtıncı Söz (Hâtime: beş fıkra) | — (yeni kart yok) | — | — (Üçüncü Fıkra'daki "Allah bu dini fâcir adamla te'yid eder" hadisi geçerken) | `risale.kader-ve-cuz-i-ihtiyari` (İkinci Fıkra: salkımlarını kendi takmayan üzüm asması temsili ve olgusu), `risale.tevhid-i-hakiki` (Birinci Fıkra: her şey birinin olsa kolay olur), `risale.mucizat-i-enbiya` (Dördüncü Fıkra: her şeyin hakikati bir isme dayanır), `risale.dunyadan-firak` (Dördüncü Fıkra: "Fânîyim, fânî olanı istemem") | — | — |
 | Yirmialtıncı Söz (Zeyl) | `risale.dort-hatve` (acz, fakr, şefkat ve tefekkür tarîki; acz ubûdiyetle mahbûbiyete, fakr Rahmân'a, şefkat Rahîm'e, tefekkür Hakîm'e; veçhe: Dördüncü Hatve, mânâ-yı ismiyle fânî mânâ-yı harfiyle mevcut (yıldız böceği örnek)) | `ayet.necm.32`, `ayet.hasr.19`, `ayet.nisa.79`, `ayet.kasas.88` (yeni: dört hatvenin âyetleri) | — | — | — | Furkān 43, Şems 9 |
+| Yirmiyedinci Söz (altı mâni) | `risale.ictihad-kapisi` (ictihâd kapısı açık, girmeye altı mâni var; veçheler: fırtına ve selde duvara delik açılmaz, içten büyüme tekemmül dıştan zorlama tahrip (büyümede biçimlenme örnek), şeriat ve ictihâdı semâvîdir, sahâbe asrında sıdk ile kizb arasındaki mesafe) | `ayet.nisa.83` (yeni: Söz onunla açılır) | — ("zaruret haramı helal kılar" kaidesi geçerken) | — | — | — |
+| Yirmiyedinci Söz (Hâtime) | `risale.mezheplerin-hakkaniyeti` (Şerîat-ı Kübrâ her asra kâfi, teferruatta mezhepler; temsiller: mevsime göre değişen elbise (mevsimler örnek), beş hastaya suyun beş hükmü) | — | — | — | — | Bakara 32 |
 
 Not (K-051): "zevâl tazelenmedir" hakikati (Yedinci Söz'de aynaların ve sinema perdelerinin tazelenmesiyle) Risale'de
 tekrar ediyor; metin onu bir olgunun işleyişine dayandırdığı yere gelince kart açılır, bu yer de o karta eklenir.
@@ -130,4 +132,4 @@ hayatın peygamberlere işâreti). Dördüncü Parça Yâsîn 77-83 ile Tekvîr 
 taslak): Mürettib, Müdebbir, Mürebbî, Latîf. Elektrik, bahar ve sinekler metinde "misâl" diye anılıyor; dayanak okundu
 (danışman gözden geçirecek).
 
-Sıradaki: Yirmiyedinci Söz.
+Sıradaki: Yirmiyedinci Söz'ün Zeyli (sahâbeler).
