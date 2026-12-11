@@ -310,6 +310,12 @@ olgular:
     alan: [optik_dalgalar, biyoloji]
     durum: taslak
 
+  - id: fezadaki-latif-akislar
+    ad: {tr: "Fezada yayılan ışık, elektrik ve ısı", en: "Light, electricity and heat spreading through space"}
+    tanim: Işık, elektrik, ısı ve çekim gibi latif etkilerin boşlukta yayılması.
+    alan: [optik_dalgalar, elektromanyetizma]
+    durum: taslak
+
   - id: isik-kaynagi
     ad: {tr: "Işık saçan cisimler", en: "Light-emitting objects"}
     tanim: Bazı cisimlerin kendiliğinden ışık yayması.
@@ -781,6 +787,12 @@ olgular:
     durum: taslak
     yerler:
       - {bolum: "Sözler › Yirmiüçüncü Söz › İkinci Mebhas › Üçüncü Nükte", metin_id: sozler/23/mebhas-02/nukte-03/c040, ozellik: "İnsanın dili taamların bütün çeşitli tatlarını ayırt eder, gözü güzelliğin bütün mertebelerini fark eder; hayvanın âletleri ise bir-iki mertebe gelişmiştir.", esma: [{isimler: [kerim], ifade: "öyle bir Kerîm’e misâfir olmuş", metin_id: sozler/23/mebhas-02/nukte-03/c006}]}
+
+  - id: ruya
+    ad: {tr: "Rüya", en: "Dreaming"}
+    tanim: Uykuda, kısa bir sürede uzun hâllerin yaşandığı ve uyanıkken yaşananların başka suretlerde görüldüğü rüya görme.
+    alan: [biyoloji]
+    durum: taslak
 
   - id: hafiza
     ad: {tr: "Hafızanın sûretleri saklaması", en: "Memory keeping images"}

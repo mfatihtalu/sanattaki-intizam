@@ -1,0 +1,86 @@
+id: risale.sakk-i-kamer
+tur: risale
+
+ad:
+  tr: Şakk-ı Kamer, nübüvvet davasını işitenlere gösterilmiş bir mu'cizedir
+  en: The splitting of the Moon was a miracle shown to those who heard the claim of prophethood
+
+oz:
+  tr: >-
+    Ay'ın yarılması, nübüvvet davasını işitip inkâr eden cemaate iknâ için gece, gaflet vaktinde ve ansızın
+    gösterildi; ayın doğuş farkı, sis ve bulut gibi mânilerle bütün dünyaya gösterilmemesi aklı icbar etmeyip teklif
+    sırrını koruyan hikmettir.
+  en: >-
+    The splitting of the Moon was shown at night, at a moment of heedlessness and suddenly, to persuade the people who
+    heard and denied the claim of prophethood; that it was not shown to the whole world, veiled by differing moonrise,
+    mist and cloud, is the wisdom that does not compel reason and preserves the mystery of moral responsibility.
+
+kategori: iman_hakikati
+
+maksad:
+  - {maksadlar: [nubuvvet], ifade: "da'vâ-yı Nübüvvet’e delil olmak için", metin_id: sozler/31/zeyl/c004}
+
+# Köprü düzeni (K-065, K-070): Ondokuzuncu ve Otuzbirinci Söz'lerin Zeyli (Şakk-ı Kamer; Kamer 1-2 ile açılır).
+# Bütün 'metin', 'cozum' ve 'ifade'ler Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi).
+hakikat:
+  metin: >-
+    İnşikak‑ı Kamer; da'vâ-yı Nübüvvet’e delil olmak için o da'vâyı işiten ve inkâr eden hazır bir cemâate, gecede,
+    vakt-i gaflette, ânî olarak gösterildiğinden; hem ihtilâf-ı metâli' ve sis ve bulutlar gibi rü'yete mâni esbâbın
+    vücûdu ile beraber, o zamanda medeniyet taammüm etmediğinden ve hususî kaldığından ve tarassudât-ı semâviye pek az
+    olduğundan; bütün etraf-ı âlemde görülmek, umum tarihlere geçmek, elbette lâzım değildir.
+  metin_id: sozler/31/zeyl/c004
+  esma: [{isimler: [halik, hakim], ifade: "şems ve kamerin Hàlık-ı Hakîm’i", metin_id: sozler/31/zeyl/nokta-05/c002}]
+
+temsiller: []
+
+olgular:
+  - {olgu: gunun-vakitleri, metin_id: sozler/31/zeyl/nokta-04/c006, ozellik: "O vakit İngiltere ve İspanya'da güneş yeni batmış, Amerika'da gündüz, Çin ve Japonya'da sabahtı; ayın doğuş farkı yüzünden hadise her yerde görülemezdi.", rol: dayanak}
+  - {olgu: bulut-ve-yagmur, metin_id: sozler/31/zeyl/nokta-03/c008, ozellik: "Sis ve bulut gibi mâniler perde edilerek hadise bütün âleme gösterilmedi.", rol: dayanak}
+  - {olgu: ay, metin_id: sozler/31/zeyl/nokta-05/c001..c002, ozellik: "Ayın yarılması kendi sebepleriyle olmuş tesadüfi, tabii bir hadise değildir ki tabii kanunlara tatbik edilsin; Güneş ve Ay'ın Hâlık-ı Hakîm'i onu harikulade olarak gösterdi.", rol: dayanak}
+  - {olgu: kuyruklu-yildiz, metin_id: sozler/31/zeyl/nokta-02/c001..c003, ozellik: "Şakk-ı Kamer, Halley gibi meşhur bir kuyruklu yıldızın bin sene önce çıkması gibi mütevatirdir.", rol: ornek}
+  - {olgu: yerin-ici-ates, metin_id: sozler/31/zeyl/nokta-02/c007, ozellik: "Şakk-ı Kamer, bir volkanla yarılan bir dağ gibi mümkündür.", rol: ornek}
+
+vecheler:
+  - id: teklif-sirri
+    ad: Üçüncü Nokta · mu'cize iknâ içindir, icbar için değil
+    hakikat:
+      metin: >-
+        Mu'cize; da'vâ‑yı Nübüvvet’in isbâtı için, münkirleri iknâ etmek içindir, icbar için değildir.
+      metin_id: sozler/31/zeyl/nokta-03/c001
+      esma: [{isimler: [hakim, celil], ifade: "Hakîm-i Zülcelâl’in hikmetine münâfî olduğu gibi", metin_id: sozler/31/zeyl/nokta-03/c003}]
+    temsiller: []
+    olgular: []
+
+  - id: iki-kanat
+    ad: Beşinci Nokta · Mi'râc ve Şakk-ı Kamer, velâyet ve risalet kanatları
+    hakikat:
+      metin: >-
+        Öyle de: Arz’a bağlı, semâya asılı olan Kamer’i, bir arzlının işâretiyle iki parça ederek arzın sekenesine, O
+        arzlının Risalet’ine öyle bir mu'cize gösterildi ki: Zât‑ı Ahmediye (asm) Kamer’in açılmış iki nurânî kanadı
+        gibi; risalet ve velâyet gibi iki nurânî kanadıyla, iki ziyâdâr cenâh ile, evc-i kemâlâta uçmuş; tâ Kàb-ı
+        Kavseyn’e çıkmış.
+      metin_id: sozler/31/zeyl/nokta-05/c026
+      esma_notu: isim bağlamda anılmıyor
+    temsiller: []
+    olgular: []
+
+yer:
+  eser: Sözler
+  bolum: Otuzbirinci Söz › Ondokuzuncu ve Otuzbirinci Söz'lerin Zeyli
+  metin_id: sozler/31/zeyl/c004
+
+yerler: []
+
+kuran_atiflari:
+  - {sure: 54, ayet: '1-2', metin_id: sozler/31/zeyl/c002}
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+dogrulama_notlari:
+  - >-
+    Şakk-ı Kamer, Ondokuzuncu Mektûb'un (Mu'cizât-ı Ahmediye) hadis tema kartlarında ayrı bir veçhe olarak yok;
+    hadis kartıyla ilişkisi Faz 2'de ya da Ondokuzuncu Mektûb yeniden ele alınınca değerlendirilecek. Kart Kamer 1-2'yi
+    açıklayan Zeyl için açıldı; tefsir notları `ayet.kamer.1` kartında.

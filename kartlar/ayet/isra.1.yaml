@@ -45,6 +45,19 @@ tefsir_notlari:
     not: >-
       Zamir Cenâb-ı Hakk'a dönerse, bütün kâinata taalluk eden bir emanet, kâinatın rengini değiştirecek bir nur ve saadet-i ebediyenin kapısını açacak bir anahtar taşıyan bir abdi huzuruna davet ettiği için kendini 'her şeyi işiten ve gören' sıfatıyla anar.
     metin_id: sozler/25/sule-02/nur-02/nukte-09/c015..c019
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Otuzbirinci Söz bu âyetle açılır. 'İnnehû hüve's-semîu'l-basîr'deki zamir Peygamber'e râci' ise: bu cüz'î
+      seyahatte Sidretü'l-Müntehâ'ya, Kâb-ı Kavseyn'e kadar esmâ mertebelerinde rastladığı Rabbânî âyetleri ve İlâhî
+      san'atın acaiplerini işitmiş ve görmüştür; küçük seyahat küllî bir seyahatin anahtarıdır.
+    metin_id: sozler/31/c013..c016
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Zamir Cenâb-ı Hakk'a râci' ise: bir abdini huzuruna davet edip Mescid-i Aksâ'da enbiyâ ile görüştürmüş, bütün
+      enbiyânın dinlerine vâris olduğunu gösterdikten sonra mülk ve melekûtunda gezdirmiştir; o abdin beraberinde
+      kâinata dair bir emanet, bir nur ve saadet-i ebediyenin anahtarı bulunduğu için Cenâb-ı Hak kendini 'her şeyi
+      işitir ve görür' sıfatıyla tavsif eder.
+    metin_id: sozler/31/c017..c023
 
 # Maddi olgular (K-049, K-070): bu ayeti anlatan yer Risale kartında (risale.ayet-fezlekeleri); olgular orada.
 olgular: []
