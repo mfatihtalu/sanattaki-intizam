@@ -304,6 +304,12 @@ olgular:
     alan: [optik_dalgalar, kimya]
     durum: taslak
 
+  - id: isigin-karanlikla-fark-edilmesi
+    ad: {tr: "Işığın karanlıkla fark edilmesi", en: "Light being noticed through darkness"}
+    tanim: Hiç kesilmeyen, karanlıksız bir ışığın fark edilmeyip ancak karanlıkla bir sınırı çizilince bilinmesi.
+    alan: [optik_dalgalar, biyoloji]
+    durum: taslak
+
   - id: isik-kaynagi
     ad: {tr: "Işık saçan cisimler", en: "Light-emitting objects"}
     tanim: Bazı cisimlerin kendiliğinden ışık yayması.
@@ -380,6 +386,12 @@ olgular:
       - {bolum: "Sözler › Sekizinci Söz", metin_id: sozler/8/c177, ozellik: "Okunan her kelime havanın dalgalanmalarında aynalardaki gibi çoğalarak temessül eder; bu, Rahmân'ın izniyledir.", esma: [{isimler: [rahman], ifade: "بِاِذْنِ الرَّحْمٰنِ", metin_id: sozler/8/c177}]}
     cevsen:
       - {isimler: [hamid], bab: 66, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c152, ifade: "يَا مَنْ يُسَبِّحُ الرَّعْدُ بِحَمْدِه۪"}
+
+  - id: olcu-aletleri
+    ad: {tr: "Termometre ve barometre", en: "Thermometer and barometer"}
+    tanim: Termometre ve barometre gibi ölçü aletlerinin sıcaklığın ve havanın derecelerini göstermesi.
+    alan: [termodinamik]
+    durum: taslak
 
   - id: maddenin-miktari
     ad: {tr: "Yiyecek ve suyun miktarı", en: "The amount of food and water"}

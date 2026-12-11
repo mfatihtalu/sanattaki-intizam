@@ -83,6 +83,12 @@ tefsir_notlari:
       Söz'ün sonunda sûredeki kasem ve cevab-ı kasem, geçen temsil ve hakikate remzeden ayetler olarak anılır: insan
       hayatını fânî lezzetlere harcamamak için onları düşünüp amel etmelidir.
     metin_id: sozler/11/c175..c177
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Otuzuncu Söz, Birinci Maksad, Mukaddime: enenin başkasının mânâsını gösteren harfî mahiyetini bilen ve ona
+      göre hareket eden 9. âyetin müjdesine dahil olur ve emaneti hakkıyla eda eder; hikmet-i hilkatini unutup
+      kendine mânâ-yı ismiyle bakan ve kendini mâlik sayan emanette hıyanet eder ve 10. âyetin altına girer.
+    metin_id: sozler/30/maksad-01/mukaddime/c040..c046
 
 # Maddi olgular (K-049, K-070): güneş, ay, gece-gündüz, gök ve yer Onbirinci Söz'ün Risale kartında
 # (risale.alem-sarayi); burada yalnız Risale'nin o yerde değinmediği olgu kalır.
@@ -93,7 +99,7 @@ kaynaklar: [quran_ai, diyanet_meali, erisale]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-10'
+son_guncelleme: '2026-12-11'
 
 dogrulama_notlari:
   - Yemin edilenlerin anlamları (anahtar kelimeler) Risale'de anılıyorsa onunla karşılaştırılacak (K-044).
