@@ -53,6 +53,12 @@ tefsir_notlari:
     not: >-
       Yirmibeşinci Söz: Kur'an bu ve benzeri ayetlerle dünyaya şeffafiyet verir.
     metin_id: sozler/25/sule-03/ziya-02/c030
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Yirmibeşinci Söz, Birinci Şuâ, Beşinci Nokta: Kâf Sûresi haşri baharın gelmesi gibi kat'î bir surette isbat
+      eder; çürümüş kemiklerin dirilmesini 'acîbdir' diye inkâr edenlere cevaben göğün nasıl bina edilip
+      süslendiğine bakmaya davet eder ve 'Kezâlike'l-hurûc'a kadar fermân eder.
+    metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-05/c029..c032
 
 # Maddi olgular (K-049): olgu sözlüğündeki kimlikler (olgular/olgular.yaml); olgu, hakikat ile yasa arasında köprüdür.
 olgular:
@@ -62,7 +68,7 @@ kaynaklar: [quran_ai, diyanet_meali, erisale]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-10'
+son_guncelleme: '2026-12-11'
 
 dogrulama_notlari:
   - >-

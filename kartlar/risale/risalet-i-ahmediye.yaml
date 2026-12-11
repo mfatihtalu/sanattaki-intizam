@@ -120,6 +120,7 @@ yer:
 yerler:
   - {bolum: "Yirmiikinci Söz › İkinci Makam › Onbirinci Lem'a", metin_id: sozler/22/makam-02/lema-11/c001..c002}
   - {bolum: "Yirmiikinci Söz › İkinci Makam › Onikinci Lem'a", metin_id: sozler/22/makam-02/lema-12/c007..c010}
+  - {bolum: "Yirmibeşinci Söz › Mukaddime › Birinci Cüz'", metin_id: sozler/25/mukaddime/cuz-01/c003..c010}
 
 kuran_atiflari:
   - {sure: 53, ayet: '4', metin_id: sozler/19/resha-09/c004}

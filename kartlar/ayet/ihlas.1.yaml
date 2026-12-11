@@ -45,6 +45,12 @@ tefsir_notlari:
     not: >-
       "Hû"nun lafzında, havasında parlak bir bürhân ve Vâhidiyet lem'ası, mânâsında ve işaretinde bir Ehadiyet cilvesi ve kuvvetli bir tevhid hücceti vardır; bu yüzden Kur'ân ve ehl-i zikir makam-ı tevhidde bu kelimeyi çok tekrar eder.
     metin_id: sozler/13/makam-02/huve-nuktesi/c018
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Yirmibeşinci Söz, Birinci Şuâ, Birinci Nokta: İhlâs Sûresi'nde üçü müsbet, üçü menfi altı cümle vardır; altı
+      mertebe tevhidi isbat edip şirkin altı nevini reddeder; her cümlenin iki manası olup bir manayla netice, bir
+      manayla delil olduğundan sûrede birbirini isbat eden otuz İhlâs Sûresi kadar sûre vardır.
+    metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-01/misal-02/c025..c031
 
 # Maddi olgular (K-049, K-070): bu ayeti anlatan yer Risale kartında (risale.hava-sahifesi); olgular orada.
 olgular: []
@@ -53,7 +59,7 @@ kaynaklar: [quran_ai, diyanet_meali, erisale]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-10'
+son_guncelleme: '2026-12-11'
 
 dogrulama_notlari:
   - >-

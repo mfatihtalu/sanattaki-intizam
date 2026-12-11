@@ -92,6 +92,13 @@ tefsir_notlari:
       bu'diyeti birlikte gösterir: Zât-ı Zülcelâl her şeye her şeyden yakındır, her şey O'ndan nihayetsiz uzaktır;
       vâsıtalar O'nun yardımcısı değil, izzet ve azamet perdesidir.
     metin_id: sozler/16/sua-03/c023..c029
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Yirmibeşinci Söz, Birinci Şuâ, Beşinci Nokta: ayet isbat makamının îcazlı ve i'cazlı misalidir. Bir günde
+      yeniden büyük bir ordu kuran zatın, dağılmış bir taburu boruyla toplayabileceğini inkâr etmek divaneliktir;
+      her baharda yeryüzünde yüz binlerce canlı türünü hiçten icat eden Kadîr-i Alîm, bir cesedin asli zerrelerini
+      Sûr-u İsrâfil ile nasıl toplayabilir denilemez.
+    metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-05/c041..c047
 
 # Maddi olgular (K-049, K-070): bu ayeti anlatan yer Risale kartında; olgular orada (site kartı bağlar).
 olgular: []
@@ -100,7 +107,7 @@ kaynaklar: [quran_ai, diyanet_meali, erisale]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-10'
+son_guncelleme: '2026-12-11'
 
 dogrulama_notlari:
   - >-

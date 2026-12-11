@@ -78,7 +78,8 @@ yer:
   bolum: Onikinci Söz › Dördüncü Esâs
   metin_id: sozler/12/esas-04/temsil-02/c016
 
-yerler: []
+yerler:
+  - {bolum: "Yirmibeşinci Söz › Mukaddime › İkinci Cüz'", metin_id: sozler/25/mukaddime/cuz-02/c001..c008}
 
 kuran_atiflari:
   - {sure: 31, ayet: '27', metin_id: sozler/12/esas-04/temsil-02/c014}
@@ -99,7 +100,7 @@ kaynaklar: [nursi_kulliyat, erisale]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-10'
+son_guncelleme: '2026-12-11'
 dogrulama_notlari:
   - >-
     Dördüncü Esâs kendi iki temsiliyle (sultanın iki hitabı; âyine ve pencere) Birinci Esâs'tan ayrı bir hakikat

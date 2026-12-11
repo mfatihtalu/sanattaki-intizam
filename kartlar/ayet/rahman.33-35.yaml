@@ -43,6 +43,13 @@ tefsir_notlari:
     not: >-
       Onbeşinci Söz, Altıncı Basamak: bu ayet "emirlerime itaat etmezseniz hudud-u mülkümden çıkınız" meseline işaret eden azametli bir inzardır; ins ve cinnin mağrur temerrüdünü kırar, Rubûbiyet'in genişliği karşısında acizlerini gösterir. Mülk 5 ile birlikte, yıldızları emirber nefer gibi itaat ettiren bir Sultan'a karşı isyan edildiğini söyler.
     metin_id: sozler/15/basamak-06/c004..c009
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Yirmibeşinci Söz, Birinci Şuâ, İkinci Nokta: Onbeşinci Söz'de isbat edilen bu ayetler manasındaki belâgatin
+      misalidir; ins ve cine 'Emirlerime itaat etmezseniz elinizden gelirse mülkümün hudutlarından çıkınız' der;
+      yıldızlar, aylar, güneşler emirber neferler gibi itaat eden bir Sultan'ın askerleri, dayanabilseler şeytanları
+      dağ gibi güllelerle recmedebilir.
+    metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-02/c005..c011
 
 # Maddi olgular (K-049, K-070): bu ayeti anlatan yer Risale kartında (risale.recm-i-seyatin); olgular orada.
 olgular: []
@@ -51,7 +58,7 @@ kaynaklar: [quran_ai, diyanet_meali, erisale]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-10'
+son_guncelleme: '2026-12-11'
 
 dogrulama_notlari:
   - >-

@@ -1,0 +1,68 @@
+id: ayet.nebe.6-16
+tur: ayet
+
+ad:
+  tr: "Beşik yer, direk dağlar"
+  en: "The earth a cradle, the mountains pegs"
+
+oz:
+  tr: >-
+    Yeryüzü beşik, dağlar direk, gece örtü, gündüz geçim vakti kılınmış; Güneş lamba yapılmış, bulutlardan yağmur indirilip taneler, bitkiler, bahçeler yetiştirilmiştir.
+  en: >-
+    The earth was made a cradle, the mountains pegs, night a covering and day for livelihood; the sun a lamp, and rain sent from the clouds to raise grain, plants and gardens.
+
+sure:
+  numara: 78
+  ad: Nebe'
+
+ayetler:
+  baslangic: 6
+  bitis: 16
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [diger]
+
+# Vurgu: Üçüncü Nokta'nın kıyamete delil olarak açıkladığı nimetler (K-027); mealde ve Arapçada aynı renk.
+vurgu:
+  - meal: "yeryüzünü bir beşik"
+    arapca: ['78:6:3-4']
+  - meal: "dağları da onun için birer direk"
+    arapca: ['78:7:1-2']
+  - meal: "Geceyi bir örtü"
+    arapca: ['78:10:2-3']
+  - meal: "Parlak ışık veren güneşi"
+    arapca: ['78:13:2-3']
+  - meal: "yoğunlaşmış bulutlardan bol yağmur yağdırdık"
+    arapca: ['78:14:1-5']
+
+konu: [nazar, yer, ahiret]
+
+# Tefsir yalnız Risale-i Nur (K-044): Risale'nin bu ayeti anlattığı yer; not ekip özetidir.
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Birinci Şuâ, Üçüncü Nokta: Nebe' Sûresi'nin başı kıyamet gününü isbat için der: size zemini serilmiş bir beşik, dağları hayatınıza hazineli direk, sizi çift, geceyi örtü, gündüzü geçim meydanı, Güneş'i ısıtıcı bir lamba yaptım, bulutlardan su akıttım, basit sudan bütün erzakınızı kolayca icat ederiz; öyleyse yevm-i fasl sizi bekliyor, onu getirmek bize ağır gelmez.
+    metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-03/c015..c021
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Ardından kıyamette dağların dağılmasına, göklerin parçalanmasına, Cehennem'in hazırlanmasına ve Cennet ehline bağ ve bostan verilmesine gizlice işaret eder: gözünüz önünde dağ ve zeminde bu işleri yapan âhirette de benzerlerini yapar; sûrenin başındaki dağ kıyametteki dağlara, bağ âhiretteki bahçeye bakar.
+    metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-03/c022..c025
+
+# Maddi olgular (K-049, K-070): bu ayeti anlatan yer Risale kartında (risale.belagat-i-kuraniye); olgular orada.
+olgular: []
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+
+dogrulama_notlari:
+  - >-
+    Kart Risale'nin açıkladığı ayet için açıldı (K-069, K-070: Yirmibeşinci Söz'ün Birinci Şuâ'ı ayeti açıklar).

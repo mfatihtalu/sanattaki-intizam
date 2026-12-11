@@ -55,6 +55,12 @@ tefsir_notlari:
     not: >-
       'Kendisinden ırmaklar fışkıran' fıkrası Nil, Dicle ve Fırat gibi dağlardan çıkan ırmakları hatırlatır: dağlar tamamen su olsa bu nehirlere birkaç ay ancak dayanır, yağmur da yetmez; demek bu ırmakları Fâtır-ı Zülcelâl onları hazine-i gaybdan akıtır.
     metin_id: sozler/20/makam-01/nukte-03/c039..c046
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Yirmibeşinci Söz, Birinci Şuâ, Beşinci Nokta: ayet irşad makamının misalidir; Mûsâ'nın asâsı gibi bir mucizeye
+      karşı sert taş on iki gözünden çeşme gibi yaş akıtırken İsrâiloğulları'nın bütün mucizelere karşı gözlerinin
+      kuru, kalplerinin katı durmasını kınar. Söz bu manayı Yirminci Söz'e havale eder.
+    metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-05/c051..c053
 
 # Maddi olgular (K-049, K-070): bu ayeti anlatan yer Risale kartında (risale.cuzi-hadise-kulli-dustur); olgular orada.
 olgular: []

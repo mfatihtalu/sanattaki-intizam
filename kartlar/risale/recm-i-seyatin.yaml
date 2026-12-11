@@ -145,6 +145,7 @@ yer:
 
 yerler:
   - {bolum: "Yirmidördüncü Söz › Üçüncü Dal › Onikinci Asıl", metin_id: sozler/24/dal-03/asil-12/c016..c018}
+  - {bolum: "Yirmibeşinci Söz › Birinci Şu'le › Birinci Şuâ › İkinci Nokta", metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-02/c005..c011}
 
 kuran_atiflari:
   - {sure: 67, ayet: '5', metin_id: sozler/15/c002}

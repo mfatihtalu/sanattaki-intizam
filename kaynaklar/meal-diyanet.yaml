@@ -20,6 +20,8 @@ alinma_tarihi: '2026-12-07'
 
 ayetler:
   '1:5': "Ancak Sana kulluk eder ve yalnız Senden yardım dileriz."
+  '2:3': "Onlar, gaybe inanırlar, namazı kılarlar, kendilerine verdiğimiz rızıktan yerli yerince sarfederler."
+  '2:23': "Kulumuza indirdiğimiz Kuran'dan şüphe ediyorsanız, siz de onun benzeri bir sure meydana getirin; eğer doğru sözlü iseniz, Allah'tan başka, güvendiklerinizi de yardıma çağırın."
   '2:31': "Ve Adem'e bütün isimleri öğretti, sonra eşyayı meleklere gösterdi. \"Eğer sözünüzde samimi iseniz bunların isimlerini bana söyleyin\" dedi."
   '2:34': "Meleklere, \"Adem'e secde edin\" demiştik, İblis müstesna hepsi secde ettiler, o ise kaçındı, büyüklük tasladı ve inkar edenlerden oldu."
   '2:60': "Musa, milleti için su aramıştı; \"Asanla taşa vur\" dedik; ondan on iki pınar fışkırdı, herkes içeceği yeri bildi. Allah'ın rızkından yiyin, için, yalnız yeryüzünde bozgunculuk yaparak karışıklık çıkarmayın."
@@ -29,6 +31,7 @@ ayetler:
   '2:269': "Hikmeti dilediğine verir. Kime hikmet verilmişse şüphesiz ona çokça hayır verilmiştir. Bundan ancak akıl sahipleri ibret alır."
   '3:31': "De ki: \"Allah'ı seviyorsanız bana uyun. Allah da sizi sevsin ve günahlarınızı bağışlasın. Allah affeder ve merhamet eder\"."
   '3:49': "Ona Kitabı, hikmeti, Tevrat'ı ve İncil'i öğretecek, İsrailoğullarına şöyle diyen bir peygamber kılacak: \"Ben size Rabbinizden bir ayet getirdim. Ben size çamurdan kuş gibi bir şey yapıp ona üfleyeceğim, Allah'ın izniyle, hemen kuş olacaktır; anadan doğma körleri, alacalıları iyi edeceğim; Allah'ın izniyle, ölüleri dirilteceğim; yediklerinizi ve evlerinizde sakladıklarınızı da size haber vereceğim. İnanmışsanız bunda size delil vardır\"."
+  '3:154': "Kederden sonra, bir takımınızı kendinden geçirecek şekilde size huzur ve emniyet indirdi; oysa bir takımınız da kendi derdlerine düşmüşlerdi. Haksız yere Allah hakkında, cahiliye devrinde olduğu gibi inanıyorlar. \"Bu işte bizim bir fikrimiz var mı?\" diyorlardı; De ki: \"Buyruğun hepsi Allah'ındır\". Sana açmadıklarını içlerinde gizliyorlar. \"Bu işte bizim fikrimiz alınsaydı, burada öldürülmezdik\" diyorlar. De ki: Evlerinizde olsaydınız, haklarında ölüm yazılı olan kimseler, yine de devrilecekleri yere varırlardı. Bu, Allah'ın içinizde olanı denemesi, kalblerinizde olanı arıtması içindir. Allah gönüllerde olanı bilir."
   '3:188': "Ettiklerine sevinen ve yapmadıklarıyla övülmekten hoşlananların, sakın onların azabdan kurtulacaklarını sanma; elem verici azab onlaradır."
   '4:103': "Namazı kıldıktan başka, Allah'ı ayakta iken, otururken, yan yatarken de anın. Emniyete kavuştuğunuzda, namazı gereğince kılın. Namaz şüphesiz, inananlara belirli vakitlerde farz kılınmıştır."
   '6:32': "Dünya hayatı sadece oyun ve oyalanmadır; ahiret yurdu, sakınanlar için daha iyidir. Düşünmüyor musunuz?"
@@ -37,12 +40,16 @@ ayetler:
   '7:54': "Rabbiniz, gökleri ve yeri altı günde yaratan ve sonra arşa hükmeden, gündüzü durmadan kovalayan gece ile bürüyen; güneşi, ayı, yıldızları, hepsini buyruğuna baş eğdirerek var eden Allah'tır. Bilin ki yaratma da emir de O'nun hakkıdır. Alemlerin Rabbiolan Allah Yüce'dir."
   '7:185': "Göklerin ve yerin hükümranlığını, Allah'ın yarattığı her şeyi ve ecellerinin yaklaşmış olması ihtimalini düşünmüyorlar mı? Bundan sonra hangi söze inanacaklar?"
   '11:1': "Elif, Lam, Ra. Bu Kitap, hakim ve haberdar olan Allah tarafından, Allah'tan başkasına kulluk etmeyesiniz diye ayetleri kesin kılınmış, sonra da uzun uzadıya açıklanmış bir Kitap'dır. Ben size, O'nun tarafından gönderilmiş bir uyarıcı ve müjdeciyim. Rabbinizden mağfiret dileyin ve O'na tevbe edin ki, belli bir süreye kadar sizi güzelce geçindirsin ve her fazilet sahibine faziletinin karşılığını versin. Eğer yüz çevirirseniz o zaman ben doğrusu hakkınızda büyük günün azabından korkarım."
+  '11:44': "Yere, \"Suyunu çek!\", göğe, \"Ey gök sen de tut!\" denildi. Su çekildi, iş de bitti; gemi Cudi'ye oturdu. \"Haksızlık yapan millet Allah'ın rahmetinden uzak olsun\" denildi."
   '14:25': "Allah'ın, hoş bir sözü; kökü sağlam, dalları göğe doğru olan, Rabbinin izniyle her zaman meyve veren hoş bir ağaca benzeterek nasıl misal verdiğini görmüyor musun? İnsanlar ibret alsın diye Allah onlara misal gösteriyor."
   '16:77': "Göklerin ve yerin gaybı Allah'a aittir, kıyamet saatinin kopuşu bir göz kırpması kadar veya daha çabuk bir zaman içinde olur. Şüphesiz Allah her şeye Kadir'dir."
   '17:82': "Kuran'dan inananlara rahmet ve şifa olan şeyler indiriyoruz. O, zalimlerin ise sadece kaybını artırır."
+  '17:88': "De ki: \"İnsanlar ve cinler, birbirine yardımcı olarak bu Kuran'ın bir benzerini ortaya koymak için bir araya gelseler, and olsun ki, yine de benzerini ortaya koyamazlar.\""
   '18:7': "İnsanların hangisinin daha iyi iş işlediğini ortaya koyalım diye, yeryüzünde olan şeyleri, yeryüzünün süsü yaptık."
   '18:8': "Şüphesiz Biz, yeryüzünde olanları kupkuru bir toprak haline getirebiliriz."
+  '20:5': "Rahman arşa hükmetmektedir."
   '20:8': "Allah'tan başka tanrı yoktur, en güzel isimler O'nundur."
+  '21:46': "Rabbinin azabından onlara bir esinti dokunsa: \"Vah bize! Doğrusu biz haksızdık\" derler."
   '21:69': "Biz: \"Ey ateş! İbrahim'e karşı serin ve zararsız ol\" dedik."
   '22:18': "Göklerde ve yerde olanların, güneş, ay, yıldızlar, dağlar, ağaçlar, hayvanların ve insanların birçoğunun Allah'a secde ettiklerini görmüyor musun? İnsanların birçoğu da azabı hak etmiştir. Allah'ın alçalttığı kimseyi yükseltebilecek yoktur. Doğrusu Allah ne dilerse yapar."
   '23:97': "De ki: \"Rabbim! Şeytanların kışkırtmalarından Sana sığınırım.\""
@@ -53,7 +60,11 @@ ayetler:
   '32:27': "Kuru yerlere suyu gönderip onunla hayvanlarının ve kendilerinin yedikleri ekinleri çıkardığımızı görmezler mi? Görmüyorlar mı?"
   '34:10': "\"Ey dağlar ve kuşlar! Davud tesbih ettikçe siz de onu tekrarlayın\" diyerek and olsun ki, ona katımızdan lütufta bulunduk; \"geniş zırhlar yap, dokumasını sağlam tut\" diye ona demiri yumuşak kıldık. Yararlı iş işleyin; doğrusu Ben yaptıklarınızı görenim."
   '34:12': "Gündüz estiğinde bir aylık mesafeye gidip, akşam da bir aylık mesafeden gelen rüzgarı Süleyman'ın buyruğu altına verdik. Onun için su gibi erimiş bakır akıttık. Rabbinin izniyle, yanında iş gören cinleri onun buyruğu altına verdik ki, bunlar içinde buyruğumuzdan çıkan olursa ona alevli ateşin azabını tattırırdık."
+  '36:1': "Ya, Sin."
+  '36:2': &c362 "Kuran'ı Hakim'e and olsun ki, sen doğru yol üzere gönderilmiş peygamberlerdensin."
+  '36:3': *c362
   '36:38': "Güneş de yörüngesinde yürüyüp gitmektedir. Bu, güçlü ve bilgin olan Allah'ın kanunudur."
+  '36:39': "Ay için de sonunda kuru bir hurma dalına döneceği konaklar tayin etmişizdir."
   '36:69': "Biz ona şiir öğretmedik, zaten ona gerekmezdi. Bu bir öğüt ve apaçık Kuran'dır."
   '36:77': &s36 "İnsan kendisini bir nutfeden yarattığımızı görmez mi ki hemen apaçık bir hasım kesilir ve kendi yaratılışını unutur da; \"Çürümüş kemikleri kim yaratacak\" diyerek, Bize misal vermeye kalkar?"
   '36:78': *s36
@@ -67,6 +78,7 @@ ayetler:
   '39:62': "Allah her şeyin yaratanıdır. O her şeye Vekil'dir."
   '39:63': "Göklerin ve yerin kilitleri O'nundur. Allah'ın ayetlerini inkar edenler, işte onlar hüsrandadırlar."
   '40:60': "Rabbiniz: \"Bana dua edin ki duanıza icabet edeyim. Bana kulluk etmeyi büyüklüklerine yediremeyenler alçalmış olarak cehenneme gireceklerdir\" buyurmuştur."
+  '49:12': "Ey inananlar! Zannın çoğundan sakının, zira zannın bir kısmı günahtır. Birbirinizin suçunu araştırmayın; kimse kimseyi çekiştirmesin; hangi biriniz ölü kardeşinin etini yemekten hoşlanır? Ondan tiksinirsiniz; Allah'tan sakının, şüphesiz Allah tevbeleri daima kabul edendir, acıyandır."
   '50:6': "Onlar, üstlerindeki göğü nasıl yapmışız, süslemişizdir bir bakmazlar mı? Onda hiçbir çatlak da yoktur."
   '50:18': "Sağında ve solunda, onunla beraber oturan iki alıcı melek, yanında hazır birer gözcü olarak söylediği her sözü zaptederler."
   '50:19': "Ölüm sarhoşluğu gerçekten gelir, ey insan, işte bu senin öteden beri korkup kaçtığın şeydir."
@@ -92,6 +104,21 @@ ayetler:
   '52:6': *s52
   '52:7': *s52
   '52:8': *s52
+  '52:29': "Öğüt ver; Rabbinin nimetiyle sen, ne kahinsin ne de delisin."
+  '52:30': "Yoksa senin için şöyle mi derler: \"Şairdir, zamanın onun aleyhine dönmesini gözlüyoruz.\""
+  '52:31': "De ki: \"Gözleyin, doğrusu ben de sizinle beraber gözlemekteyim.\""
+  '52:32': "Bunu onlara akılları mı buyuruyor? Yoksa onlar azgın bir millet midirler?"
+  '52:33': "Yahut: \"Onu kendi uydurdu\" diyorlar öyle mi? Hayır, inanmıyorlar."
+  '52:34': "Eğer iddialarında samimi iseler Kuran'ın benzeri bir söz meydana getirsinler."
+  '52:35': "Onlar, yaratan olmaksızın mı yaratıldılar yoksa yaratanlar kendileri midir?"
+  '52:36': "Yoksa gökleri ve yeri kendileri mi yarattılar? Hayır, Allah'a kesin olarak inanmıyorlar."
+  '52:37': "Yoksa Rabbinin hazineleri onların yanında mıdır? Yoksa onlar mı işe hakimdirler?"
+  '52:38': "Yoksa, üzerine çıkıp vahiy dinledikleri bir merdivenleri mi var? Öyleyse, dinleyenleri açık bir delil getirsin."
+  '52:39': "Demek kızlar Allah'ın, oğullar sizin öyle mi?"
+  '52:40': "Yahut sen onlardan bir ücret istiyorsun da onlar ağır bir borç altında mı kalıyorlar?"
+  '52:41': "Veya, görülmeyeni bilmek kendilerine aittir de, onlar mı yazıyorlar?"
+  '52:42': "Yoksa bir tuzak mı kurmak istiyorlar? Ama o tuzağa yakalanacak olanlar inkar edenlerdir."
+  '52:43': "Yoksa Allah'tan başka bir tanrıları mı vardır? Allah, onların ortak koşmalarından münezzehtir."
   '53:1': "Batmakta olan yıldıza and olsun ki,"
   '53:2': "Arkadaşınız (Muhammed) sapmamış ve azmamıştır."
   '53:3': "O, kendiliğinden konuşmamaktadır."
@@ -106,6 +133,7 @@ ayetler:
   '56:75': &s56 "Hayır; yıldızların yerleri üzerine yemin ederim; ki bunun ne büyük yemin olduğunu bir bilseniz!"
   '56:76': *s56
   '56:77': "Doğrusu bu Kitap, sadece arınmış olanların dokunabileceği, saklı bir Kitap'da mevcutken Alemlerin Rabbi tarafından indirilmiş olan Kuranı Kerim'dir."
+  '57:1': "Göklerde ve yerde olanlar Allah'ı tesbih ederler. O güçlüdür, Hakim'dir."
   '67:3': "Gökleri yedi kat üzerine yaratan O'dur. Rahman'ın bu yaratmasında bir düzensizlik bulamazsın. Gözünü bir çevir bak, bir çatlak görebilir misin?"
   '67:4': "Bir aksaklık bulmak için gözünü tekrar tekrar çevir bak; ama göz umduğunu bulamayıp bitkin ve yorgun düşer."
   '67:5': "And olsun ki, yakın göğü kandillerle donattık, onları şeytanlar için taşlamalar yaptık ve şeytanlara çılgın alev azabını hazırladık."
@@ -114,6 +142,17 @@ ayetler:
   '74:33': *s74
   '74:34': *s74
   '74:35': *s74
+  '78:6': &c786 "Biz yeryüzünü bir beşik, dağları da onun için birer direk kılmadık mı?"
+  '78:7': *c786
+  '78:8': "Sizi çift çift yarattık;"
+  '78:9': "Uykunuzu dinlenme vakti kıldık;"
+  '78:10': "Geceyi bir örtü yaptık;"
+  '78:11': "Gündüzü geçimi sağlama vakti kıldık;"
+  '78:12': "Üstünüze yedi kat sağlam gök bina ettik;"
+  '78:13': "Parlak ışık veren güneşi varettik;"
+  '78:14': &c7814 "Taneler, bitkiler, ağaçları sarmaş dolaş bahçeler yetiştirmek için, yoğunlaşmış bulutlardan bol yağmur yağdırdık."
+  '78:15': *c7814
+  '78:16': *c7814
   '81:1': "Güneş dürülüp ışığı kalmadığı zaman;"
   '81:10': "Amel defterleri açıldığı zaman;"
   '81:15': &s81 "Gündüz sinip geceleri gözüken gezegenlere and olsun;"
@@ -121,6 +160,11 @@ ayetler:
   '81:17': "Kararmaya başlayan geceye and olsun;"
   '81:18': "Ağarmaya başlayan sabaha and olsun ki,"
   '81:19': "Bu Kuran, arşın sahibi katında değerli, güçlü, sözü dinlenen ve güvenilen şerefli bir elçinin getirdiği sözdür."
+  '84:1': &c841 "Gök yarılıp Rabbine boyun eğdiği zaman, ki gök boyun eğecektir."
+  '84:2': *c841
+  '84:3': &c843 "Yer düzeltilip, içinde olanları dışarı atarak boşaldığı zaman ve yer Rabbine boyun eğdiği zaman, ki yer boyun eğecektir"
+  '84:4': *c843
+  '84:5': *c843
   '84:16': "Akşamın alaca karanlığına and olsun;"
   '84:17': "Geceye ve gecenin içinde olan şeylere and olsun;"
   '84:18': "Dolunay halindeki aya and olsun ki:"

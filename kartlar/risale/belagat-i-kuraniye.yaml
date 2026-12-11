@@ -1,0 +1,276 @@
+id: risale.belagat-i-kuraniye
+tur: risale
+
+ad:
+  tr: Kur'an'ın belâgati
+  en: The eloquence of the Qur'an
+
+oz:
+  tr: >-
+    Kur'an'ın nazmındaki sağlamlık, manasındaki belâgat, üslubundaki yenilik, lafzındaki fesahat ve beyanındaki
+    üstünlük i'câz derecesindedir; hiç kimse ona nazire yapamadı.
+  en: >-
+    The soundness of the Qur'an's composition, the eloquence of its meaning, the novelty of its style, the purity of its
+    wording and the excellence of its exposition are miraculous; no one could produce its like.
+
+kategori: iman_hakikati
+
+maksad:
+  - {maksadlar: [nubuvvet], ifade: "Risalet’in hücceti o derece yakìnî ve haktır", metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-05/c036}
+  - {maksadlar: [hasir], ifade: "haşri isbât ve istib'âdı izâle için", metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-05/c025}
+
+# Köprü düzeni (K-065, K-070): Yirmibeşinci Söz'ün Birinci Şu'lesi'nin Birinci Şuâ'ı tek kart; Birinci Sûret ve İkinci
+# Sûret'in beş noktası veçhe. Şuâ'ın açıkladığı ayetler hafif ayet kartlarında (K-069). Bütün 'metin', 'cozum' ve
+# 'ifade'ler Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi).
+hakikat:
+  metin: >-
+    Derece‑i i'câzda belâğat-ı Kur'âniye’dir. O belâğat ise, nazmın cezâletinden ve hüsn-ü metânetinden ve üslûblarının
+    bedâatından, garîb ve müstahsenliğinden ve beyânının berâatından, fâik ve safvetinden ve maânîsinin kuvvet ve
+    hakkâniyetinden ve lafzının fesâhatinden, selâsetinden tevellüd eden bir belâğat-ı hàrikulâdedir ki; benî Âdem’in en
+    dâhî edîblerini, en hàrika hatîblerini, en mütebahhir ulemâsını muârazaya dâvet edip bin üç yüz senedir meydân
+    okuyor.
+  metin_id: sozler/25/sule-01/sua-01/c001..c002
+  esma: [{isimler: [halik, celil], ifade: "Kur'ân, bu kâinât Hàlık‑ı Zülcelâl’inin kelâmı olarak", metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-05/misal-02/c094}]
+  parcalar:
+    - nazmın cezâletinden ve hüsn-ü metânetinden
+    - üslûblarının bedâatından, garîb ve müstahsenliğinden
+    - beyânının berâatından, fâik ve safvetinden
+    - maânîsinin kuvvet ve hakkâniyetinden
+    - lafzının fesâhatinden, selâsetinden
+
+temsiller:
+  - id: dag-ve-sinek-kulagi
+    ad: Dağın mağarası ve sineğin kulağı
+    tur: fiziksel
+    metin: >-
+      Elhâsıl: Nasıl “Elhamdülillâh” gibi bir lafz‑ı Kur'ânî okunduğu zaman, dağın kulağı olan mağarasını doldurduğu
+      gibi aynı lafız, sineğin küçücük kulakçığına da tamamen yerleşir;
+    metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-05/misal-02/c095
+    cozum: >-
+      aynen öyle de: Kur'ân’ın mânâları, dağ gibi akılları işbâ' ettiği gibi, sinek gibi küçücük basit akılları dahi
+      aynı sözlerle ta'lim eder, tatmin eder.
+    cozum_id: sozler/25/sule-01/sua-01/suret-02/nokta-05/misal-02/c095
+    esleme:
+      - {temsilde: "dağın kulağı olan mağarasını", hakikatte: "dağ gibi akılları", metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-05/misal-02/c095}
+      - {temsilde: "sineğin küçücük kulakçığına", hakikatte: "sinek gibi küçücük basit akılları", metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-05/misal-02/c095}
+    olgular: [ses]
+
+olgular:
+  - olgu: ses
+    metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-05/misal-02/c095
+    ozellik: "Okunan bir söz dağın mağarasını doldurduğu gibi aynı söz sineğin küçücük kulağına da tamamen yerleşir."
+    rol: ornek
+
+vecheler:
+  - id: muaraza-muhal
+    ad: Muâraza mümkün değildi
+    hakikat:
+      metin: >-
+        Demek, muâraza‑i bilhurûf mümkün değildi, muhâldi. Onun için muhârebe-i bi's-süyûfa mecbur oldular.
+      metin_id: sozler/25/sule-01/sua-01/suret-01/c027..c028
+      esma_notu: isim bağlamda anılmıyor
+    temsiller: []
+    olgular: []
+
+  - id: manadaki-belagat
+    ad: Manasındaki belâgat
+    hakikat:
+      metin: >-
+        Nasıl ki, o ölmüş veya yatmış olan mevcûdât‑ı âlem; سَبَّحَ ، تُسَبِّحُ sadâsıyla işitenlerin zihninde nasıl
+        diriliyorlar, hüşyâr oluyorlar, kıyâm edip zikrediyorlar.
+      metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-02/c003
+      esma: [{isimler: [haakim, celil], ifade: "Hâkim‑i Zülcelâl’e", metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-02/c009}]
+    temsiller: []
+    olgular:
+      - olgu: yildizlar
+        metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-02/c004
+        ozellik: "Karanlık gökte birer cansız ateş parçası görünen yıldızlar tesbih sadâsıyla birer hikmet kelimesi ve hakikat nuru olur."
+        rol: ornek
+
+  - id: uslubun-bedaati
+    ad: Üslubundaki yenilik
+    hakikat:
+      metin: >-
+        Evet Kur'ân’ın üslûbları hem garîbdir, hem bedî'dir, hem acîbdir, hem mukni'dir. Hiçbir şeyi, hiçbir kimseyi
+        taklid etmemiş.
+      metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-03/c002..c003
+      esma: [{isimler: [halik, celil], ifade: "Hàlık-ı Zülcelâl’in hikmetini i'lâm eder", metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-03/c075}]
+    temsiller:
+      - id: iki-daire
+        ad: Kumandanın iki dairesi
+        tur: beseri
+        metin: >-
+          Nasıl bir kumandan‑ı a'zam, mücâhede ve manevra ve ahz-ı asker şûbeleri gibi mücâhedeye lâzım işler için iki
+          dâireyi teşkil edip açmış. O mücâhede, o muâmele işi bittikten sonra, o iki dâireyi başka işlerde kullanmak ve
+          tebdil ederek isti'mâl etmek için o kumandan-ı a'zam o iki dâireye müteveccih olur. O dâireler, herbirisi
+          hademeleri lisânıyla veya nutka gelip kendi lisânıyla der ki: “Ey kumandanım! Bir parça mühlet ver ki; eski
+          işlerin ufak-tefeklerini, pırtı-mırtılarını temizleyip dışarı atayım, sonra teşrîf ediniz. İşte atıp senin
+          emrine hazır duruyoruz. Buyurun, ne yaparsanız yapınız. Senin emrine münkàdız. Senin yaptığın işler bütün hak,
+          güzel, maslahattır.”
+        metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-03/c030..c037
+        cozum: >-
+          Öyle de: Semâvât ve arz, böyle iki dâire‑i teklif ve tecrübe ve imtihan için açılmıştır. Müddet bittikten sonra
+          semâvât ve arz, dâire-i teklife ait eşyayı emr-i İlâhi’yle bertaraf eder. Derler: “Yâ Rabbenâ! Buyurun, ne için
+          bizi istihdam edersen et. Hakkımız sana itâattir. Her yaptığın şey de haktır.”
+        cozum_id: sozler/25/sule-01/sua-01/suret-02/nokta-03/c038..c043
+        esleme:
+          - {temsilde: "iki dâireyi", hakikatte: "Semâvât ve arz, böyle iki dâire‑i teklif ve tecrübe ve imtihan için açılmıştır", metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-03/c038}
+        olgular: []
+      - id: ates-kes
+        ad: Zaferden sonra "Ateş kes!" diyen kumandan
+        tur: beseri
+        metin: >-
+          Nasıl bir harb-i umumî’de, bir kumandan, zaferden sonra ateş eden bir ordusuna “Ateş kes!” ve hücum eden diğer
+          bir ordusuna “Dur!” der, emreder. O ânda ateş kesilir, hücum durur. “İş bitti, istilâ ettik. Bayrağımız
+          düşmanın merkezlerinde yüksek kalelerinin başında dikildi. Esfelü's-sâfilîne giden o edebsiz zâlimler
+          cezalarını buldular!” der.
+        metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-03/c047..c051
+        cozum: >-
+          Aynen öyle de: Pâdişah‑ı Bî-misâl, kavm-i Nuh’un mahvı için semâvât ve arza emir vermiş. Vazifelerini yaptıktan
+          sonra fermân ediyor: “Ey arz! Suyunu yut. Ey semâ! Dur, işin bitti. Su çekildi. Dağın başında memur-u İlâhî’nin
+          çadır vazifesini gören gemisi kuruldu. Zâlimler cezalarını buldular.”
+        cozum_id: sozler/25/sule-01/sua-01/suret-02/nokta-03/c052..c059
+        esleme:
+          - {temsilde: "ateş eden bir ordusuna", hakikatte: "Ey semâ! Dur, işin bitti", metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-03/c055..c056}
+          - {temsilde: "Bayrağımız düşmanın merkezlerinde yüksek kalelerinin başında dikildi", hakikatte: "Dağın başında memur-u İlâhî’nin çadır vazifesini gören gemisi kuruldu", metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-03/c058}
+        olgular: []
+    olgular:
+      - olgu: daglar
+        metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-03/c022..c024
+        ozellik: "Dağları gözümüz önünde hânemize ve hayatımıza hazineli direk yapan, âhirette dağları dağıtır; sûrenin başındaki dağ kıyametteki dağların hâline bakar."
+        rol: dayanak
+      - olgu: gunes
+        metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-03/c076..c078
+        ozellik: "Müşriklerin en parlak mabud saydığı Güneş insana ve canlıya hazırlanmış âlem sarayında musahhar bir lamba, cansız bir mahlûktur."
+        rol: dayanak
+      - olgu: gece-gunduz
+        metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-03/c079..c080
+        ozellik: "Güneş'in akışı gece ile gündüzün, kış ile yazın dönmesindeki muntazam tasarrufları hatırlatır ve o sahifelerde yazılan hâdiselere dikkati çeker."
+        rol: dayanak
+      - olgu: ay
+        metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-03/c069..c072
+        ozellik: "Ay hilâl vaktinde eskimiş beyaz hurma dalına benzer; Süreyyâ yıldızlarının dairesi onun bir menzilidir."
+        rol: ornek
+
+  - id: lafzin-fesahati
+    ad: Lafzındaki fesahat
+    hakikat:
+      metin: >-
+        Evet Kur'ân, ma'nen üslûb‑u beyân cihetiyle fevkalâde belîğ olduğu gibi, lafzında gayet selîs bir fesâhati
+        vardır.
+      metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-04/c002
+      esma_notu: isim bağlamda anılmıyor
+    temsiller:
+      - id: ekmek-ve-meyve
+        ad: Her gün yenen ekmek ve meyve
+        tur: fiziksel
+        metin: >-
+          Her gün ekmek yeriz, usanmayız. Fakat en güzel bir meyveyi her gün yesek, usandıracak.
+        metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-04/c011..c012
+        cozum: >-
+          Demek Kur'ân, hak ve hakikat ve sıdk ve hidayet ve hàrika bir fesâhat olduğundandır ki, usandırmıyor.
+        cozum_id: sozler/25/sule-01/sua-01/suret-02/nokta-04/c013
+        esleme:
+          - {temsilde: "Her gün ekmek yeriz, usanmayız", hakikatte: "Kur'ân, hak ve hakikat ve sıdk ve hidayet ve hàrika bir fesâhat olduğundandır ki, usandırmıyor", metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-04/c013}
+        olgular: [gunluk-ihtiyaclar]
+    olgular:
+      - olgu: gunluk-ihtiyaclar
+        metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-04/c011..c012
+        ozellik: "Her gün yenen ekmek usandırmaz; en güzel meyve her gün yenince usandırır."
+        rol: ornek
+
+  - id: beyanin-beraati
+    ad: Beyanındaki üstünlük
+    hakikat:
+      metin: >-
+        Nasıl ki; nazmında cezâlet, lafzında fesâhat, mânâsında belâğat, üslûbunda bedâat var; beyânında dahi fâik bir
+        berâat vardır. Evet terğîb ve terhîb, medh ve zemm, isbât ve irşad, ifhàm ve ifhâm gibi bütün aksâm‑ı kelâmiyede
+        ve tabakàt-ı hitâbiyede beyânât-ı Kur'âniye en yüksek mertebededir.
+      metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-05/c003..c004
+      esma: [{isimler: [vahid, ehad], ifade: "bir tek Vâhid-i Ehad’in sikkesi", metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-05/c027}]
+    temsiller:
+      - id: ordu-ve-tabur
+        ad: Bir günde ordu kuran ve taburu boruyla toplayan
+        tur: beseri
+        metin: >-
+          Onuncu Söz’ün Dokuzuncu Hakikati’nin üçüncü temsîlinde tasvir edildiği gibi; bir zât, göz önünde bir günde
+          yeniden büyük bir orduyu teşkil ettiği hâlde, biri dese: “Şu zât, efrâdı, istirahat için dağılmış olan bir
+          taburu bir boru ile toplar. Tabur nizâmı altına getirebilir.” Sen ey insan, desen: “İnanmam.” ne kadar dîvânece
+          bir inkâr olduğunu bilirsin.
+        metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-05/c044..c046
+        cozum: >-
+          Aynen onun gibi; hiçten, yeniden ordu‑misâl bütün hayvanat ve sâir zîhayatın tabur-misâl cesedlerini kemâl-i
+          intizamla ve mîzan-ı hikmetle o bedenlerin zerrâtını ve letâifini emr-i “kün feyekûn” ile kaydedip yerleştiren
+          ve her karnda hattâ her baharda rû‑yi zeminde yüz binler ordu-misâl zevi'l-hayat envâ'larını, tâifelerini icâd
+          eden bir Zât-ı Kadîr-i Alîm, tabur-misâl bir cesedin nizâmı altına girmekle birbiriyle tanışmış zerrât-ı
+          esâsiye ve eczâ-yı asliyeyi bir sayha ile Sûr-u İsrâfil’in borusu ile nasıl toplayabilir? İstib'âd sûretinde
+          denilir mi! Denilse, eblehçesine bir dîvâneliktir.
+        cozum_id: sozler/25/sule-01/sua-01/suret-02/nokta-05/c047..c049
+        esleme:
+          - {temsilde: "büyük bir orduyu teşkil ettiği", hakikatte: "her baharda rû‑yi zeminde yüz binler ordu-misâl zevi'l-hayat envâ'larını, tâifelerini icâd eden", metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-05/c047}
+          - {temsilde: "bir boru ile toplar", hakikatte: "bir sayha ile Sûr-u İsrâfil’in borusu ile", metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-05/c047}
+        esma: [{isimler: [kadir, alim], ifade: "bir Zât-ı Kadîr-i Alîm", metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-05/c047}]
+        olgular: [baharda-canlanma]
+    olgular:
+      - olgu: baharda-canlanma
+        metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-05/c026..c027
+        ozellik: "Her baharda yeryüzünün dirilişinde üç yüz bin türde haşrin örnekleri iç içe ve karışık olduğu hâlde kusursuz bir düzen ve ayrımla gösterilir; bunu yapana haşir ağır gelmez."
+        rol: dayanak
+        esma: [{isimler: [vahid, ehad], ifade: "bir tek Vâhid-i Ehad’in sikkesi", metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-05/c027}]
+
+yer:
+  eser: Sözler
+  bolum: Yirmibeşinci Söz › Birinci Şu'le › Birinci Şuâ
+  metin_id: sozler/25/sule-01/sua-01/c001..c002
+
+yerler: []
+
+kuran_atiflari:
+  - {sure: 17, ayet: '88', metin_id: sozler/25/mucizat-i-kuraniye-risalesi/c002}
+  - {sure: 2, ayet: '23', metin_id: sozler/25/sule-01/sua-01/suret-01/c014}
+  - {sure: 21, ayet: '46', metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-01/c006}
+  - {sure: 2, ayet: '3', metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-01/misal-02/c001}
+  - {sure: 112, ayet: '1', metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-01/misal-02/c025}
+  - {sure: 2, ayet: '1', metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-01/misal-02/c035}
+  - {sure: 57, ayet: '1', metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-02/c002}
+  - {sure: 17, ayet: '44', metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-02/c002}
+  - {sure: 55, ayet: '33', metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-02/c005}
+  - {sure: 67, ayet: '5', metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-02/c005}
+  - {sure: 78, ayet: '1', metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-03/c015}
+  - {sure: 3, ayet: '26', metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-03/c026}
+  - {sure: 84, ayet: '1', metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-03/c029}
+  - {sure: 11, ayet: '44', metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-03/c045}
+  - {sure: 36, ayet: '39', metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-03/c069}
+  - {sure: 36, ayet: '38', metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-03/c073}
+  - {sure: 71, ayet: '16', metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-03/c076}
+  - {sure: 15, ayet: '94', metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-03/c088}
+  - {sure: 3, ayet: '154', metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-04/c023}
+  - {sure: 76, ayet: '1', metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-05/c006}
+  - {sure: 88, ayet: '1', metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-05/c007}
+  - {sure: 67, ayet: '8', metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-05/c008}
+  - {sure: 49, ayet: '12', metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-05/c010}
+  - {sure: 30, ayet: '50', metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-05/c025}
+  - {sure: 50, ayet: '6', metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-05/c030}
+  - {sure: 36, ayet: '1', metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-05/c033}
+  - {sure: 36, ayet: '78', metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-05/c041}
+  - {sure: 2, ayet: '74', metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-05/c051}
+  - {sure: 11, ayet: '13', metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-05/misal-01/c013}
+  - {sure: 52, ayet: '29', metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-05/misal-02/c001}
+  - {sure: 36, ayet: '69', metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-05/misal-02/c008}
+  - {sure: 21, ayet: '22', metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-05/misal-02/c009}
+  - {sure: 20, ayet: '5', metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-05/misal-02/c093}
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+dogrulama_notlari:
+  - >-
+    Hakikatin beş parçası metnin saydığı beş vasıftır; İkinci Sûret onları beş noktada açar (nazım, mana, üslup, lafız,
+    beyan). Nazmın cezâleti (Birinci Nokta) yalnız ayet tahlilleriyle anlatıldığı ve ayrıntısı İşârâtü'l-İ'câz'a
+    havale edildiği için veçhe yapılmadı; metnin açıkladığı ayetler ayet kartlarındadır.
+  - >-
+    İkinci Nokta'daki Rahmân 33-36 ve Mülk 5 açıklaması (yıldızlarla recm) Onbeşinci Söz'e gönderir;
+    `risale.recm-i-seyatin` kartına yer olarak eklendi. Mukaddime'nin Birinci ve İkinci Cüz'ü Ondokuzuncu ve Onikinci
+    Söz'e gönderir; `risale.risalet-i-ahmediye` ve `risale.kuranin-ulviyeti` kartlarına yer olarak eklendi.
