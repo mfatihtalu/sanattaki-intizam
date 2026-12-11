@@ -82,6 +82,7 @@ de kart olur. Bilim kanadı aynı toplamayı yasalar için yapar; iki düğüm b
 | Yirmiyedinci Söz (altı mâni) | `risale.ictihad-kapisi` (ictihâd kapısı açık, girmeye altı mâni var; veçheler: fırtına ve selde duvara delik açılmaz, içten büyüme tekemmül dıştan zorlama tahrip (büyümede biçimlenme örnek), şeriat ve ictihâdı semâvîdir, sahâbe asrında sıdk ile kizb arasındaki mesafe) | `ayet.nisa.83` (yeni: Söz onunla açılır) | — ("zaruret haramı helal kılar" kaidesi geçerken) | — | — | — |
 | Yirmiyedinci Söz (Hâtime) | `risale.mezheplerin-hakkaniyeti` (Şerîat-ı Kübrâ her asra kâfi, teferruatta mezhepler; temsiller: mevsime göre değişen elbise (mevsimler örnek), beş hastaya suyun beş hükmü) | — | — | — | — | Bakara 32 |
 | Yirmiyedinci Söz (Zeyl: sahâbeler) | `risale.sahabenin-fazileti` (enbiyâdan sonra en faziletli insanlar sahâbedir; temsiller: Güneşin kendisi ve aynalardaki misâli (nübüvvet ve velâyet; güneşin aksi örnek), sultanın hizmetkârı ve şah; veçheler: mübarek kelimeler sahâbeye taze, sonrakilere kurumuş meyve gibi (yeni olgu `meyvenin-kurumasi`), amellerin faziletinde yetişilmez (nöbetçi asker)) | `ayet.fetih.29` (yeni: Zeyl onunla açılır) | — ("Ashabım yıldızlar gibidir", "Ashabıma sövmeyin" salavat içinde geçerken) | — | — | İsrâ 44, Bakara 32 |
+| Yirmisekizinci Söz (Cennet'e dair; Cehennem Zeyli) | `risale.cennet-cismani-lezzet` (Cennet cismani lezzetlere de medardır; temsil: kesif iken bütün eserlerin menşei olan toprak; tat alma dayanak; veçheler: gelir-gider dengesi ve ebedî cisim (yaşlanma, günlük ihtiyaçlar dayanak; besinin bedene dönüşmesi örnek), küfür Cehennem'in tohumu (çekirdek; edepsiz için hapishane kuran küçük hâkim)) | `ayet.bakara.25` (yeni: Söz onunla açılır) | `hadis.cennete-dair` (yeni tema kartı: kişi sevdiğiyle (dağın etrafındaki daireler), kazuratsızlık (yeni olgu `agaclarin-atiksiz-beslenmesi` dayanak), dünya kadar mülk (arı ve serçe, Güneş'in aynalarda aksi)) | — | — | Ankebût 64, Zuhruf 71, Bakara 32 ve 286, Âl-i İmrân 191 |
 
 Not (K-051): "zevâl tazelenmedir" hakikati (Yedinci Söz'de aynaların ve sinema perdelerinin tazelenmesiyle) Risale'de
 tekrar ediyor; metin onu bir olgunun işleyişine dayandırdığı yere gelince kart açılır, bu yer de o karta eklenir.
@@ -133,4 +134,4 @@ hayatın peygamberlere işâreti). Dördüncü Parça Yâsîn 77-83 ile Tekvîr 
 taslak): Mürettib, Müdebbir, Mürebbî, Latîf. Elektrik, bahar ve sinekler metinde "misâl" diye anılıyor; dayanak okundu
 (danışman gözden geçirecek).
 
-Sıradaki: Yirmisekizinci Söz.
+Sıradaki: Yirmidokuzuncu Söz.

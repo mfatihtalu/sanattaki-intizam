@@ -1,0 +1,124 @@
+id: risale.cennet-cismani-lezzet
+tur: risale
+
+ad:
+  tr: Cennet cismânî lezzetlere de medardır
+  en: Paradise is also the source of bodily pleasures
+
+oz:
+  tr: >-
+    Cismâniyet esmânın en câmi' aynası ve rahmet hazinelerini tartan aletlerin yeri olduğundan, Sâni'-i Hakîm ve
+    Âdil-i Rahîm cismânî aletlerin vazifelerine ücret olarak Cennet'te onlara lâyık lezzetleri verecektir.
+  en: >-
+    Since corporeality is the most comprehensive mirror of the Names and the seat of the instruments that weigh the
+    treasuries of mercy, the All-Wise Maker and Just, Compassionate One will give the bodily faculties in Paradise
+    pleasures fit for them as wages for their duties.
+
+kategori: iman_hakikati
+
+maksad:
+  - {maksadlar: [hasir], ifade: "bir haşr-i cismânî neden icâb ediyor", metin_id: sozler/28/1/c003}
+  - {maksadlar: [adalet-ibadet], ifade: "kemâl-i adâletine uygun değildir", metin_id: sozler/28/1/c013}
+
+# Köprü düzeni (K-065, K-070): Yirmisekizinci Söz (Cennet'e dair); Söz Bakara 25 ile açılır (ayet.bakara.25).
+# Rivayetleri açıklayan Üçüncü, Dördüncü ve Beşinci Suâl `hadis.cennete-dair` kartında. Bütün 'metin', 'cozum' ve
+# 'ifade'ler Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi).
+hakikat:
+  metin: Evet, Cennet bütün lezâiz-i maneviyeye medâr olduğu gibi, bütün lezâiz-i cismâniyeye de medârdır.
+  metin_id: sozler/28/c011
+  esma: [{isimler: [sani, hakim, adl, rahim], ifade: "O Sâni'‑i Hakîm ve O Âdil-i Rahîm", metin_id: sozler/28/1/c012}]
+
+temsiller:
+  - id: toprak
+    ad: Kesif ve karanlık iken bütün eserlerin menşei olan toprak
+    tur: fiziksel
+    metin: >-
+      nasıl toprak; suya, havaya, ziyâya nisbeten kesâfetli, karanlıklıdır; fakat, masnûât‑ı İlâhiye’nin bütün
+      envâ'ına menşe' ve medâr olduğundan bütün anâsır-ı sâirenin ma'nen fevkıne çıktığı gibi
+    metin_id: sozler/28/1/c004
+    cozum: öyle de, cismâniyet; en câmi', en muhît, en zengin bir âyine-i tecelliyât-ı Esmâ-i İlâhiye’dir.
+    cozum_id: sozler/28/1/c004
+    esleme:
+      - {temsilde: toprak, hakikatte: cismâniyet, metin_id: sozler/28/1/c004}
+    olgular: [topraktan-bitkiler]
+
+olgular:
+  - {olgu: topraktan-bitkiler, metin_id: sozler/28/1/c004, ozellik: "Toprak su, hava ve ışığa göre kesif ve karanlıktır; fakat bütün sanatlı eserlerin menşei olduğundan öteki unsurların üstüne çıkar.", rol: ornek}
+  - {olgu: tat-alma, metin_id: sozler/28/1/c006, ozellik: "Dildeki tat alma kuvveti yiyeceklerin çeşitleri sayısınca ölçüye menşe olmasaydı her birini ayrı ayrı tanıyıp tadamazdı; rahmet hazinelerini tartan aletler cismaniyettedir.", rol: dayanak}
+
+vecheler:
+  - id: vucudun-muvazenesi
+    ad: Gelir ile giderin dengesi ve ebedî cisim
+    hakikat:
+      metin: >-
+        Âlem-i ebediyette ise; zerrât-ı cisim sâbit kalıp terkîb ve tahlile ma'rûz değil. Veyâhut muvâzene sâbit
+        kalır ; vâridât ile masârif muvâzenettedir. Devr‑i dâimî gibi, cism-i zîhayat; telezzüzat için, hayat-ı
+        cismâniye tezgâhının işlettirilmesiyle beraber ebedîleşir.
+      metin_id: sozler/28/2/c007..c009
+      esma_notu: isim bağlamda anılmıyor
+    temsiller: []
+    olgular:
+      - {olgu: yaslanma, metin_id: sozler/28/2/c005..c006, ozellik: "Çocukluktan olgunluk çağına kadar bedenin geliri gideri aşar; sonra harcama artar, denge kaybolur ve canlı ölür.", rol: dayanak}
+      - {olgu: besinin-bedene-donusmesi, metin_id: sozler/28/2/c008/h1/c001, ozellik: "Beden, cansız zerrelerin girip hayata lâyık olarak çıktığı bir misafirhane, kışla ve mektep gibidir.", rol: ornek}
+      - {olgu: gunluk-ihtiyaclar, metin_id: sozler/28/2/c010, ozellik: "Yeme içme bir ihtiyaçtan gelip bir vazifeye gider; o vazifeye peşin ücret olarak içine çeşit çeşit lezzet konmuştur.", rol: dayanak}
+
+  - id: kufur-cehennemin-tohumu
+    ad: Küfür Cehennem'in tohumu
+    hakikat:
+      metin: >-
+        Nasıl ki küfür, Cehennem’in bir çekirdeğidir; öyle de, Cehennem onun bir meyvesidir. Nasıl küfür, Cehennem’e
+        duhûlüne sebebdir; öyle de, Cehennem’in vücûduna ve icâdına dahi sebebdir.
+      metin_id: sozler/28/zeyl/c003..c004
+      esma: [{isimler: [kadir], ifade: "nihâyetsiz Kadîr bir Zâtı", metin_id: sozler/28/zeyl/c007}]
+    temsiller:
+      - id: cekirdek-ve-meyve
+        ad: Cennet ve Cehennem'in çekirdeği
+        tur: fiziksel
+        metin: >-
+          İkinci ve Sekizinci Söz’lerde isbât edildiği gibi îmân, manevî bir Cennet’in çekirdeğini taşıyor. Küfür
+          dahi, manevî bir Cehennem’in tohumunu saklıyor.
+        metin_id: sozler/28/zeyl/c001..c002
+        olgular: [tohumun-agaci-tasimasi]
+      - id: kucuk-hakim
+        ad: Edepsiz için hapishane kuran küçük hâkim
+        tur: beseri
+        metin: >-
+          Zîra küçük bir hâkimin küçük bir izzeti, küçük bir gayreti, küçük bir celâli bulunsa, bir edebsiz ona
+          serkeşâne dese: “Beni te'dib etmezsin ve edemezsin!” Herhalde, o yerde hapishâne yoksa da, tek o edebsiz
+          için bir hapishâne teşkil edecek, onu içine atacaktır.
+        metin_id: sozler/28/zeyl/c005..c006
+        cozum: >-
+          Elbette, farz-ı muhâl olarak, Cehennem’in hiçbir sebeb-i vücûdu bulunmazsa da şu derece tekzîb ve isnâd-ı
+          aczi tazammun eden küfür için bir Cehennem halkedilecek, o kâfir içine atılacaktır.
+        cozum_id: sozler/28/zeyl/c008
+        esleme:
+          - {temsilde: "küçük bir hâkimin", hakikatte: "nihâyetsiz Kadîr bir Zâtı", metin_id: sozler/28/zeyl/c007}
+          - {temsilde: hapishâne, hakikatte: Cehennem, metin_id: sozler/28/zeyl/c008}
+    olgular:
+      - {olgu: tohumun-agaci-tasimasi, metin_id: sozler/28/zeyl/c001..c002, ozellik: "Çekirdek ağacı taşır; iman manevi bir Cennet'in, küfür manevi bir Cehennem'in tohumunu taşır.", rol: ornek}
+
+yer:
+  eser: Sözler
+  bolum: Yirmisekizinci Söz
+  metin_id: sozler/28/c011
+
+yerler: []
+
+kuran_atiflari:
+  - {sure: 2, ayet: '25', metin_id: sozler/28/c006}
+  - {sure: 29, ayet: '64', metin_id: sozler/28/2/c012}
+  - {sure: 43, ayet: '71', metin_id: sozler/28/4/c008}
+  - {sure: 2, ayet: '32', metin_id: sozler/28/5/c018}
+  - {sure: 2, ayet: '286', metin_id: sozler/28/5/c019}
+  - {sure: 3, ayet: '191', metin_id: sozler/28/zeyl/c009}
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+dogrulama_notlari:
+  - >-
+    Metin Cennet'in varlığının ispatını Onuncu Söz'e ve bu Söz'ün İkinci Makamı'na havale ediyor (c003); bu kart
+    Birinci Makam'ın suâl ve cevaplarından birinci ve ikinci suâli ve Cehennem'e dair Zeyl'i taşır. Zeyl'in tohum
+    temsili İkinci ve Sekizinci Söz'e dayanıyor.
