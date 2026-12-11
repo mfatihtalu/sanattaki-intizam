@@ -1,0 +1,150 @@
+id: risale.kader-ve-cuz-i-ihtiyari
+tur: risale
+
+ad:
+  tr: Kader gururdan, cüz'-i ihtiyarî mes'ûliyetsizlikten kurtarır
+  en: Destiny saves from pride, the will from evading responsibility
+
+oz:
+  tr: >-
+    Kader insanı iyiliklerinden gururlanmaktan, cüz'-i ihtiyarî de kötülüklerinin mes'ûliyetinden kaçmaktan kurtarmak
+    için îmâna girmiştir; şerri kesbetmek şerdir, yaratmak şer değildir.
+  en: >-
+    Destiny entered belief to save man from pride in his good deeds, and the partial will to keep him from escaping
+    responsibility for his evil deeds; acquiring evil is evil, creating it is not.
+
+kategori: iman_hakikati
+
+maksad:
+  - {maksadlar: [adalet-ibadet], ifade: "hakîki illetlere bakar, adâlet eder", metin_id: sozler/26/mebhas-01/c037}
+
+# Köprü düzeni (K-065, K-070): Yirmialtıncı Söz'ün (Kader Risalesi) Birinci Mebhası. Bütün 'metin', 'cozum' ve
+# 'ifade'ler Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi).
+hakikat:
+  metin: >-
+    Demek kader mes'elesi, teklif ve mes'ûliyetten kurtarmak için değil, belki fahr ve gururdan kurtarmak içindir ki;
+    îmâna girmiş. Cüz'‑i ihtiyarî, seyyiâta merci' olmak içindir ki, akîdeye dâhil olmuş.
+  metin_id: sozler/26/mebhas-01/c013..c014
+  esma: [{isimler: [allah, rabb], ifade: "Rahmet‑i İlâhiye ve icâd eden, kudret-i Rabbâniye’dir", metin_id: sozler/26/mebhas-01/c021}]
+
+temsiller: []
+
+olgular: []
+
+vecheler:
+  - id: halk-i-ser
+    ad: Şerri kesbetmek şerdir, yaratmak şer değildir
+    hakikat:
+      metin: "İşte şu sırdandır ki: Kisb‑i şer, şerdir; halk-ı şer, şer değildir."
+      metin_id: sozler/26/mebhas-01/c029
+      esma: [{isimler: [allah, hak], ifade: "kanun‑u İlâhî ile icâd eden yine Hak’tır", metin_id: sozler/26/mebhas-01/c026}]
+    temsiller:
+      - id: gunesin-ziyasi
+        ad: Güneş ışığından kararan maddeler
+        tur: fiziksel
+        metin: >-
+          Nasıl ki beyaz, güzel Güneş’in ziyâsından bazı maddeler siyahlık ve taaffün alır. O siyahlık, onun
+          isti'dâdına aittir.
+        metin_id: sozler/26/mebhas-01/c024..c025
+        cozum: >-
+          Fakat o seyyiâtı, çok mesâlihi tazammun eden bir kanun‑u İlâhî ile icâd eden yine Hak’tır. Demek sebebiyet
+          ve suâl, nefistendir ki; mes'ûliyeti o çeker.
+        cozum_id: sozler/26/mebhas-01/c026..c027
+        esleme:
+          - {temsilde: siyahlık, hakikatte: "seyyiâtı isteyen, nefs‑i insaniyedir", metin_id: sozler/26/mebhas-01/c024}
+        olgular: [isikta-kararma]
+      - id: yagmurdan-zarar
+        ad: Yağmurdan zarar gören tembel adam
+        tur: fiziksel
+        metin: >-
+          Nasıl ki, pek çok mesâlihi tazammun eden bir yağmurdan zarar gören tenbel bir adam diyemez: “Yağmur rahmet
+          değil.”
+        metin_id: sozler/26/mebhas-01/c030
+        cozum: >-
+          Evet halk ve icâdda bir şerr‑i cüz'î ile beraber hayr-ı kesîr vardır. Bir şerr-i cüz'î için hayr-ı kesîri
+          terketmek, şerr-i kesîr olur. Onun için o şerr-i cüz'î, hayır hükmüne geçer.
+        cozum_id: sozler/26/mebhas-01/c031..c033
+        esleme:
+          - {temsilde: "bir yağmurdan zarar gören", hakikatte: "bir şerr‑i cüz'î ile beraber hayr-ı kesîr", metin_id: sozler/26/mebhas-01/c031}
+        olgular: [bulut-ve-yagmur]
+    olgular:
+      - {olgu: isikta-kararma, metin_id: sozler/26/mebhas-01/c024..c025, ozellik: "Beyaz ve güzel Güneş ışığından bazı maddeler siyahlık ve kokuşma alır; siyahlık ışığa değil maddenin istidadına aittir.", rol: ornek}
+      - {olgu: bulut-ve-yagmur, metin_id: sozler/26/mebhas-01/c030, ozellik: "Pek çok faydayı içine alan yağmurdan zarar gören tembel adam yağmurun rahmet olmadığını diyemez; az zarar çok hayrın yanında hayır hükmüne geçer.", rol: ornek}
+
+  - id: kaderin-adaleti
+    ad: Kader hakiki illete bakar, adâlet eder
+    hakikat:
+      metin: >-
+        Hem nasıl kader‑i İlâhî, netice ve meyveler itibariyle şerden ve çirkinlikten münezzehtir, öyle de: İllet ve
+        sebeb itibariyle dahi, zulümden ve kubuhtan mukaddestir. Çünkü; kader, hakîki illetlere bakar, adâlet eder.
+      metin_id: sozler/26/mebhas-01/c036..c037
+      esma: [{isimler: [allah], ifade: "kader‑i İlâhî", metin_id: sozler/26/mebhas-01/c036}]
+    temsiller:
+      - id: hakim-ve-gizli-katil
+        ad: Hırsızlıkla hapseden hâkim ve gizli katil
+        tur: beseri
+        metin: >-
+          Meselâ: Hâkim, seni sirkatle mahkûm edip hapsetti. Hâlbuki sen sârık değilsin. Fakat, kimse bilmez gizli
+          bir katlin var.
+        metin_id: sozler/26/mebhas-01/c039..c041
+        cozum: >-
+          İşte, kader-i İlâhî dahi seni o hapisle mahkûm etmiş. Fakat kader, o gizli katlin için mahkûm edip adâlet
+          etmiş. Hâkim ise, sen ondan masûm olduğun sirkate binâen mahkûm ettiği için zulmetmiştir.
+        cozum_id: sozler/26/mebhas-01/c042..c044
+        esleme:
+          - {temsilde: "gizli bir katlin", hakikatte: "hakîki illetlere", metin_id: sozler/26/mebhas-01/c037}
+          - {temsilde: sirkatle, hakikatte: "zâhirî gördükleri illetlere", metin_id: sozler/26/mebhas-01/c038}
+    olgular: []
+
+  - id: kufrun-tahribi
+    ad: Küfür ve isyan tahriptir, küçük bir sebeple büyük yıkım olur
+    hakikat:
+      metin: >-
+        Elcevab: Çünkü; küfür ve isyan ve seyyie, tahribdir, ademdir. Hâlbuki, azîm tahribât ve hadsiz ademler, bir
+        tek emr‑i itibarîye ve ademîye terettüb edebilir.
+      metin_id: sozler/26/mebhas-01/c050..c051
+      esma: [{isimler: [allah, hak], ifade: "Esmâ-i İlâhiye nâmına Cenâb-ı Hak", metin_id: sozler/26/mebhas-01/c055}]
+    temsiller:
+      - id: dumenci
+        ad: Vazifesini yapmayan dümenci
+        tur: beseri
+        metin: >-
+          Nasıl ki, bir azîm sefînenin dümencisi, vazifesinin adem-i îfâsıyla, sefîne gark olup bütün hademelerin
+          netice-i sa'yleri ibtal olur. Bütün o tahribât, bir ademe terettüb ediyor.
+        metin_id: sozler/26/mebhas-01/c052..c053
+        cozum: >-
+          Öyle de: Küfür ve ma'siyet, adem ve tahrib nev'inden olduğu için, cüz'-i ihtiyarî, bir emr-i itibarî ile
+          onları tahrîk edip müdhiş netâice sebebiyet verebilir.
+        cozum_id: sozler/26/mebhas-01/c054
+        esleme:
+          - {temsilde: dümencisi, hakikatte: "cüz'-i ihtiyarî", metin_id: sozler/26/mebhas-01/c054}
+      - id: kibrit
+        ad: Bir kibritle yanan ev
+        tur: fiziksel
+        metin: Bir kibrit ile bir evi yakmak gibi
+        metin_id: sozler/26/mebhas-01/c019
+        olgular: [yanma]
+    olgular:
+      - {olgu: yanma, metin_id: sozler/26/mebhas-01/c019, ozellik: "Bir kibrit bir evi yakabilir; tahrip kolaydır, küçük bir sebep büyük bir yıkıma yol açar.", rol: ornek}
+
+yer:
+  eser: Sözler
+  bolum: Yirmialtıncı Söz › Birinci Mebhas
+  metin_id: sozler/26/mebhas-01/c013..c014
+
+yerler: []
+
+kuran_atiflari: []
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+dogrulama_notlari:
+  - >-
+    Kartın olguları temsillerin örneğidir (rol: ornek); kart özlü hakikat ve temsilleri için açıldı (K-067). Güneş
+    ışığından kararan maddeler için yeni olgu açıldı (`isikta-kararma`).
+  - >-
+    Hâkim temsilinde metin, hâkimin zâhirî illete (hırsızlık), kaderin hakiki illete (gizli katil) baktığını kendisi
+    söylüyor (c037–c038, c042–c044); eşleme oradan.

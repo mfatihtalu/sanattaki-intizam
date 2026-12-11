@@ -1,0 +1,110 @@
+id: risale.kader-ihtiyari-teyid-eder
+tur: risale
+
+ad:
+  tr: Kader ihtiyarı te'yid eder
+  en: Destiny confirms free choice
+
+oz:
+  tr: >-
+    Kader bir nevi ilm-i İlâhî olup ilim ihtiyarımıza taalluk ettiğinden cüz'-i ihtiyarîyi iptal etmez, te'yid eder;
+    ezel her şeyi birden tutan yüksek bir ayna gibidir.
+  en: >-
+    Since destiny is a kind of Divine knowledge and that knowledge is attached to our choice, it does not cancel the
+    partial will but confirms it; pre-eternity is like a high mirror that holds everything at once.
+
+kategori: iman_hakikati
+
+maksad:
+  - {maksadlar: [adalet-ibadet], ifade: "hikmet ve adâletine şehâdet ettiği", metin_id: sozler/26/mebhas-02/c003}
+
+# Köprü düzeni (K-065, K-070): Yirmialtıncı Söz'ün İkinci Mebhası (kader ile cüz'-i ihtiyarînin yedi vecihle
+# tevfiki). Kendi temsilleri olan Dördüncü ve Yedinci vecih veçhe. Bütün 'metin', 'cozum' ve 'ifade'ler
+# Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi).
+hakikat:
+  metin: >-
+    Cüz'‑i ihtiyarî, kadere münâfî değil. Belki kader ihtiyarı te'yid eder. Çünkü; kader, ilm-i İlâhî’nin bir
+    nev'idir. İlm-i İlâhî, ihtiyarımıza taalluk etmiş. Öyle ise; ihtiyarı te'yid ediyor, ibtal etmiyor.
+  metin_id: sozler/26/mebhas-02/c012..c016
+  esma: [{isimler: [allah], ifade: "ilm-i İlâhî’nin bir nev'idir", metin_id: sozler/26/mebhas-02/c014}]
+
+temsiller: []
+
+olgular: []
+
+vecheler:
+  - id: ezel-ayine
+    ad: Ezel her şeyi birden tutan yüksek bir ayna
+    hakikat:
+      metin: Belki ezel; mâzi ve hâl ve istikbâli birden tutar, yüksekten bakar bir âyine‑misâldir.
+      metin_id: sozler/26/mebhas-02/c024
+      esma: [{isimler: [allah], ifade: "ilm-i İlâhî’nin bir nev'idir", metin_id: sozler/26/mebhas-02/c014}]
+    temsiller:
+      - id: yukselen-ayine
+        ad: Yükseldikçe daha geniş tutan ayna
+        tur: fiziksel
+        metin: >-
+          Şu sırrın keşfi için şu misâle bak: Senin elinde bir âyine bulunsa, sağ tarafındaki mesâfe, mâzi; sol
+          tarafındaki mesâfe, müstakbel farzedilse, o âyine yalnız mukâbilini tutar. Sonra o iki tarafı bir tertib ile
+          tutar, çoğunu tutamaz. O âyine ne kadar aşağı ise, o kadar az görür. Fakat o âyine ile yükseğe çıktıkça, o
+          âyinenin mukâbil dâiresi genişlenir. Gitgide, bütün iki taraf mesâfeyi birden bir ânda tutar.
+        metin_id: sozler/26/mebhas-02/c026..c030
+        cozum: >-
+          İşte kader, ilm‑i ezelîden olduğu için; ilm‑i ezelî, hadîsin tâbiriyle: Manzar-ı a'lâdan, ezelden ebede
+          kadar herşey, olmuş ve olacak, birden tutar, ihâta eder bir makam-ı a'lâdadır. Biz ve muhâkemâtımız, onun
+          haricinde olamaz ki, mâzi mesâfesinde bir âyine tarzında olsun.
+        cozum_id: sozler/26/mebhas-02/c032..c033
+        esleme:
+          - {temsilde: "yükseğe çıktıkça", hakikatte: "Manzar-ı a'lâdan", metin_id: sozler/26/mebhas-02/c032}
+        olgular: [aynalarda-aks]
+    olgular:
+      - {olgu: aynalarda-aks, metin_id: sozler/26/mebhas-02/c026..c030, ozellik: "Aşağıdaki ayna yalnız karşısını ve iki yanı sırayla tutar; yükseldikçe karşıladığı daire genişler ve iki yandaki mesafeyi birden tutar.", rol: ornek}
+
+  - id: cocugu-omuza-almak
+    ad: Cüz'î irade, külli iradenin taallukuna âdi bir şart
+    hakikat:
+      metin: >-
+        Cenâb-ı Hak ve Hakîm-i Mutlak, o zaîf, cüz'î irâdeyi, irâde-i külliyesinin taallukuna bir şart-ı âdi
+        yapmıştır.
+      metin_id: sozler/26/mebhas-02/c074
+      esma: [{isimler: [hak, hakim], ifade: "Cenâb-ı Hak ve Hakîm-i Mutlak", metin_id: sozler/26/mebhas-02/c074}]
+    temsiller:
+      - id: omuzdaki-cocuk
+        ad: Omuza alınıp istediği yere götürülen çocuk
+        tur: beseri
+        metin: >-
+          Teşbihte hatâ olmasın, sen bir iktidarsız çocuğu omuzuna alsan. Onu muhayyer bırakıp “Nereyi istersen seni
+          oraya götüreceğim.” desen‥ O çocuk, yüksek bir dağı istedi, götürdün. Çocuk üşüdü yâhut düştü. Elbette “Sen
+          istedin!” diyerek itâb edip üstünde bir tokat vuracaksın.
+        metin_id: sozler/26/mebhas-02/c078..c082
+        cozum: >-
+          İşte Cenâb‑ı Hak, Ahkemü'l-Hâkimîn, nihâyet zaafda olan abdin irâdesini, bir şart-ı âdi yapıp, irâde-i
+          külliyesi ona nazar eder.
+        cozum_id: sozler/26/mebhas-02/c083
+        esleme:
+          - {temsilde: "iktidarsız çocuğu", hakikatte: "nihâyet zaafda olan abdin irâdesini", metin_id: sozler/26/mebhas-02/c083}
+        esma: [{isimler: [hak, haakim], ifade: "Cenâb‑ı Hak, Ahkemü'l-Hâkimîn", metin_id: sozler/26/mebhas-02/c083}]
+    olgular: []
+
+yer:
+  eser: Sözler
+  bolum: Yirmialtıncı Söz › İkinci Mebhas
+  metin_id: sozler/26/mebhas-02/c012..c016
+
+yerler: []
+
+kuran_atiflari: []
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+dogrulama_notlari:
+  - >-
+    Metin yedi vecih sayıyor (c002); kendi temsili olan Dördüncü (ayna) ve Yedinci (omuzdaki çocuk) vecih veçhe
+    oldu, ötekiler (bilinmezlik, vicdânî ihtiyar, sebeb-müsebbeb ve tüfek misâli, meyelânın emr-i itibarî oluşu)
+    kartta ayrıca yazılmadı. Ayna veçhesinde metin ayrıca bir hadise işaret ediyor ("hadîsin tâbiriyle", c032);
+    hadis kaydı açılmadı.
+  - >-
+    Ayna olgusu temsilin örneğidir (rol: ornek); kart özlü hakikat ve temsili için açıldı (K-067).

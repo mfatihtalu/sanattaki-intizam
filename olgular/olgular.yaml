@@ -298,6 +298,12 @@ olgular:
     cevsen:
       - {isimler: [mulevvin], bab: 17, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c040, ifade: "يَا مُلَوِّنُ"}
 
+  - id: isikta-kararma
+    ad: {tr: "Işıkta kararma", en: "Darkening in light"}
+    tanim: Güneş ışığı alan bazı maddelerin kararması ya da kokuşması.
+    alan: [optik_dalgalar, kimya]
+    durum: taslak
+
   - id: isik-kaynagi
     ad: {tr: "Işık saçan cisimler", en: "Light-emitting objects"}
     tanim: Bazı cisimlerin kendiliğinden ışık yayması.
