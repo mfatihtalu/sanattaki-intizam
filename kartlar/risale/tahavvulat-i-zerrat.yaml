@@ -1,0 +1,202 @@
+id: risale.tahavvulat-i-zerrat
+tur: risale
+
+ad:
+  tr: Zerrelerin hareketi tekvînî âyetlerin yazılışıdır
+  en: The motion of particles is the writing of the signs of creation
+
+oz:
+  tr: >-
+    Zerrelerin değişimi tesadüf oyuncağı değil, kudret kaleminin kâinat kitabına tekvînî âyetleri yazarken
+    titreşmesidir; her zerre ancak bütün kâinatı elinde tutan bir Zât'ın emriyle girdiği her yapının nizamına uyar.
+  en: >-
+    The transformation of particles is no plaything of chance but the vibration of the pen of power as it writes the
+    signs of creation in the book of the universe; each particle fits the order of every structure it enters only by
+    the command of One who holds the whole universe.
+
+kategori: iman_hakikati
+
+maksad:
+  - {maksadlar: [tevhid], ifade: "Vâcibü'l‑Vücûd’un vücûduna ve vahdetine iki şâhid-i sâdık vardır", metin_id: sozler/30/maksad-02/nokta-02/c001}
+  - {maksadlar: [hasir], ifade: "bütün eczâsıyla hayatdâr olan dâr-ı âhirete zerrât olmak için", metin_id: sozler/30/maksad-02/nokta-03/c006}
+
+# Köprü düzeni (K-065, K-070): Otuzuncu Söz, İkinci Maksad (tahavvülât-ı zerrât; Sebe' 3 ile açılır). Birinci Nokta
+# Onuncu Söz Birinci İşâret ve Yirmiikinci Söz'e gönderir. Bütün 'metin', 'cozum' ve 'ifade'ler Risale-i Nur
+# eklentisinden birebir (e-Risale; cite ile denetlendi).
+hakikat:
+  metin: >-
+    Tahavvülât‑ı zerrât; Nakkàş-ı Ezelî’nin kalem-i kudreti, kitab-ı kâinâtta yazdığı âyât-ı tekvîniyenin
+    hengâmındaki ihtizâzâtı ve cevelânıdır. Yoksa; maddiyûn ve tabîiyyûnların tevehhüm ettikleri gibi tesâdüf
+    oyuncağı ve karışık, mânâsız bir hareket değildir.
+  metin_id: sozler/30/maksad-02/mukaddime/c001..c002
+  esma: [{isimler: [sani, celil], ifade: "Sâni'-i Zülcelâl’in medâyihine", metin_id: sozler/30/maksad-02/mukaddime/c006}]
+
+temsiller: []
+
+olgular:
+  - {olgu: tohumun-agaci-tasimasi, metin_id: sozler/30/maksad-02/mukaddime/c004, ozellik: "Buğday tanesi kadar bir çekirdek koca bir çam ağacı gibi bir yükü omzuna alır; zerre kuvvetinden fazla yükü 'Bismillah' ile kaldırır.", rol: dayanak}
+
+vecheler:
+  - id: iki-nur-u-tevhid
+    ad: Birinci Nokta · her zerrede iki nur-u tevhid
+    hakikat:
+      metin: Her zerrede; hem hareketinde, hem sükûnetinde; iki güneş gibi iki nur‑u tevhid parlıyor.
+      metin_id: sozler/30/maksad-02/nokta-01/mebhas-01/c001
+      esma: [{isimler: [sani, hakim, celil, fatir, kerim, cemil], ifade: "bir Sâni'-i Hakîm-i Zülcelâl’in, bir Fâtır-ı Kerîm-i Zülcemâl’in", metin_id: sozler/30/maksad-02/nokta-01/mebhas-01/c020}]
+    temsiller:
+      - id: avrupada-kor-adam
+        ad: Avrupa fabrikalarında işleyen kör adam
+        tur: beseri
+        metin: >-
+          Evet, nasıl ki bir acemî, ham, âmî, âdi, hem kör bir adam; Avrupa’ya gitse, bütün fabrikalara, tezgâhlara
+          girse, üstadâne kemâl‑i intizam ile herbir san'atta, herbir binada işler, öyle eserler yapar ki; nihâyet
+          derecede hikmetli, san'atlı, herkesi hayrette bırakıyor. Zerre mikdar şuûru olan bilir ki: O adam, kendi başı
+          ile işlemiyor; belki bir üstad-ı küll, ona ders verir, işlettirir.
+        metin_id: sozler/30/maksad-02/nokta-01/mebhas-01/c015..c016
+        cozum: >-
+          Aynen öyle de: Havanın zerreleri, herbiri birer Mektûbat‑ı Samedâniye, birer antika-i san'at-ı Rabbâniye,
+          birer mu'cize-i kudret, birer hàrika-i hikmet olan nebâtât ve eşcâr, ezhâr ve esmârdaki harekât ve
+          hidemâtları; bir Sâni'-i Hakîm-i Zülcelâl’in, bir Fâtır-ı Kerîm-i Zülcemâl’in emir ve irâdesiyle hareket
+          ettiğini
+        cozum_id: sozler/30/maksad-02/nokta-01/mebhas-01/c020
+        esleme:
+          - {temsilde: "kör bir adam", hakikatte: "Havanın zerreleri", metin_id: sozler/30/maksad-02/nokta-01/mebhas-01/c020}
+          - {temsilde: "bir üstad-ı küll", hakikatte: "bir Sâni'-i Hakîm-i Zülcelâl’in", metin_id: sozler/30/maksad-02/nokta-01/mebhas-01/c020}
+      - id: kulubecik
+        ad: Kulübecikten çıkan şeker, çuha ve mücevherler
+        tur: beseri
+        metin: >-
+          Hem nasıl ki bir kör, âciz, yerinden kalkamıyor, basit bir kulübeciğinde oturmuş bir adam bulunuyor. Hâlbuki o
+          kulübeciğe bir dirhem gibi küçük bir taş, kemik ve pamuk gibi birer madde veriliyor. Hâlbuki o kulübecikten
+          batmanlarla şeker, toplarla çuha, binlerle mücevherât, gayet san'atlı murassaâtlı libâslar, lezzetli taamlar
+          çıkıp gelse, zerre mikdar aklı olan demeyecek mi ki: “O adam, gayet mu'cizekâr bir zâtın menşe'-i mu'cizâtı
+          olan fabrikasının bir mandalı veyâhut miskin bir kapıcısıdır.”
+        metin_id: sozler/30/maksad-02/nokta-01/mebhas-01/c017..c019
+        cozum: >-
+          toprağın zerreleri dahi, herbiri birer ayrı makine ve tezgâh, birer ayrı matbaa, birer ayrı hazine, birer
+          ayrı antika ve Sâni'-i Zülcelâl’in esmâsını ilân eden birer ayrı ilânnâme ve kemâlâtını söyleyen birer ayrı
+          kaside hükmünde olan o tohumcuklarının, o çekirdeklerinin sünbüllerine, ağaçlarına menşe' ve medâr olmaları
+        cozum_id: sozler/30/maksad-02/nokta-01/mebhas-01/c020
+        esleme:
+          - {temsilde: "kulübeciğinde oturmuş bir adam", hakikatte: "toprağın zerreleri", metin_id: sozler/30/maksad-02/nokta-01/mebhas-01/c020}
+    olgular:
+      - {olgu: havanin-zerreleri, metin_id: sozler/30/maksad-02/nokta-01/mebhas-01/c008..c013, ozellik: "Havanın her zerresi her canlının cismine, her meyveye ve yaprağın binasına girip birbirinden farklı nizamlarına göre yanlışsız işleyebilir, vazifesi bitince çıkıp gider.", rol: dayanak}
+      - {olgu: topraktan-bitkiler, metin_id: sozler/30/maksad-02/nokta-01/mebhas-01/c014, ozellik: "Bir avuç toprak, gelen her tohuma kendine has fabrikasını ve bütün cihazlarını bulmuşçasına bütün çiçekli bitkilere ve meyveli ağaçlara menşe olabilir.", rol: dayanak, esma: [{isimler: [kadir, alim], ifade: "bir Kadîr‑i Mutlak, bir Alîm-i Külli Şey’in emir ve izniyle", metin_id: sozler/30/maksad-02/nokta-01/mebhas-01/c014}]}
+
+  - id: zerratin-hikmetleri
+    ad: Birinci Nokta · zerrelerin hareketindeki hikmetler
+    hakikat:
+      metin: >-
+        Şimdi; Kur'ân‑ı Hakîm’in hikmeti nokta-i nazarında tahavvülât-ı zerrâtın pek çok gayeleri, hikmetleri ve
+        vazifeleri vardır.
+      metin_id: sozler/30/maksad-02/nokta-01/mebhas-02/c004
+      esma: [{isimler: [fatir, celil], ifade: "Fâtır-ı Zülcelâl, kudretiyle, zerrâtı tahrîk ve tavzif etmiştir", metin_id: sozler/30/maksad-02/nokta-01/mebhas-02/c007}]
+    temsiller: []
+    olgular:
+      - {olgu: baharda-canlanma, metin_id: sozler/30/maksad-02/nokta-01/mebhas-02/c014..c020, ozellik: "Geçen senenin ve bu senenin mahsulleri mahiyetçe birdir, mânâları başkadır; bir ağacın geçen bahardaki yaprak, çiçek ve meyveleri bu bahardakilerle hakikatçe aynıdır, yalnız itibari hususiyetleri farklıdır.", rol: dayanak}
+
+  - id: iki-sahid
+    ad: İkinci Nokta · her zerrede vücûd ve vahdete iki şâhid
+    hakikat:
+      metin: Herbir zerrede, Vâcibü'l‑Vücûd’un vücûduna ve vahdetine iki şâhid-i sâdık vardır.
+      metin_id: sozler/30/maksad-02/nokta-02/c001
+      esma: [{isimler: [rezzak, kerim, halik, rahim], ifade: "bir Rezzâk-ı Kerîm, bir Hallâk-ı Rahîm’dir", metin_id: sozler/30/maksad-02/nokta-02/c010}]
+    temsiller:
+      - id: nefer
+        ad: Her dairede vazifesini bilen nefer
+        tur: beseri
+        metin: >-
+          Evet, nasıl ki bir nefer; takımında, bölüğünde, taburunda, alayında, fırkasında ve hâkezâ‥ herbir dâirede
+          birer nisbeti ve o nisbete göre birer vazifesi olduğunu ve o nisbetleri, o vazifeleri bilmekle tevfik‑i
+          hareket etmek; nizâmât-ı askeriye tahtında ta'lim ve ta'limât görmekle bütün o dâirelere kumanda eden bir tek
+          kumandan-ı a'zamın emrine ve kanununa tebaiyetle oluyor.
+        metin_id: sozler/30/maksad-02/nokta-02/c006
+        cozum: >-
+          Öyle de; herbir zerre, birbiri içindeki mürekkebâtta birer münâsib vaziyeti, ayrı ayrı maslahatlı birer
+          nisbeti, ayrı ayrı muntazam birer vazifesi, ayrı ayrı hikmetli neticeleri bulunduğundan, elbette o zerreyi; o
+          mürekkebâtta bütün nisbet ve vazifelerini muhâfaza edip netice ve hikmetleri bozmayacak bir tarzda
+          yerleştirmek; bütün kâinât kabza‑i tasarrufunda olan bir Zât’a mahsûstur.
+        cozum_id: sozler/30/maksad-02/nokta-02/c007
+        esleme:
+          - {temsilde: nefer, hakikatte: "herbir zerre", metin_id: sozler/30/maksad-02/nokta-02/c007}
+          - {temsilde: "kumandan-ı a'zamın", hakikatte: "bütün kâinât kabza‑i tasarrufunda olan bir Zât’a", metin_id: sozler/30/maksad-02/nokta-02/c007}
+      - id: ayasofya
+        ad: Ayasofya kubbesinin taşları
+        tur: beseri
+        metin: >-
+          Nasıl ki, meselâ: Ayasofya kubbesindeki taşlar, eğer mimarının emrine ve san'atına tâbi olmazlarsa; herbir
+          taşı, Mimar Sinan gibi dülgerlik san'atında bir mehâreti ve sâir taşlara hem mahkûm, hem hâkim olmak, yani
+          “Geliniz, düşmemek, sukùt etmemek için baş başa vereceğiz.” diye bir hüküm sâhibi olması lâzımdır.
+        metin_id: sozler/30/maksad-02/nokta-02/c013
+        cozum: >-
+          Öyle de: Binler defa Ayasofya kubbesinden daha san'atlı, daha hayretli ve hikmetli olan masnûâttaki zerreler,
+          kâinât ustasının emrine tâbi olmazlarsa; herbirine Sâni'‑i Kâinât’ın evsâfı kadar evsâf-ı kemâl verilmesi
+          lâzım gelir.
+        cozum_id: sozler/30/maksad-02/nokta-02/c014
+        esleme:
+          - {temsilde: "Ayasofya kubbesindeki taşlar", hakikatte: "masnûâttaki zerreler", metin_id: sozler/30/maksad-02/nokta-02/c014}
+          - {temsilde: "mimarının emrine", hakikatte: "kâinât ustasının emrine", metin_id: sozler/30/maksad-02/nokta-02/c014}
+    olgular:
+      - {olgu: uzuvlarin-tenasubu, metin_id: sozler/30/maksad-02/nokta-02/c008, ozellik: "Göz bebeğine yerleşen zerre, gözün hareket ve his sinirlerine, atardamar ve toplardamarlara, sonra yüze, başa, gövdeye ve bütün bedene karşı hikmetle bir nispet ve vazife alır.", rol: dayanak}
+      - {olgu: besinin-bedene-donusmesi, metin_id: sozler/30/maksad-02/nokta-02/c009..c010, ozellik: "Rızık zerreleri binlerce menzilden şaşmadan geçer, bedende dört süzgeçten süzülür ve kandaki kırmızı yuvarlara yüklenip muhtaç uzuv ve hücrelerin imdadına yetişir.", rol: dayanak}
+
+  - id: zerreler-nurlanir
+    ad: Üçüncü Nokta · canlı cisimler zerrelere mekteptir
+    hakikat:
+      metin: >-
+        Tahavvülât‑ı zerrâtın ve zîhayat cisimlerde zerrât harekâtının binler hikmetlerinden bir hikmeti dahi,
+        zerreleri nurlandırmaktır ve âlem-i uhreviye binasına lâyık zerreler olmak için, hayatdâr ve mânidâr olmaktır.
+      metin_id: sozler/30/maksad-02/nokta-03/c003
+      esma: [{isimler: [sani, hakim], ifade: "Sâni'‑i Hakîm; anâsırı tahrîk edip tavzif ederek", metin_id: sozler/30/maksad-02/nokta-03/c011}]
+    temsiller: []
+    olgular:
+      - {olgu: besinin-bedene-donusmesi, metin_id: sozler/30/maksad-02/nokta-03/c011, ozellik: "Unsurlar maden derecesine, madenler bitki hayatına, bitkiler rızık olarak hayvan mertebesine, hayvanlardaki zerreler insan hayatına çıkarılır; insandaki zerreler süzülerek dimağın ve kalbin en latif yerine ulaşır.", rol: dayanak}
+
+  - id: yedi-kanun
+    ad: Üçüncü Nokta · ucu görünen yedi muazzam kanun
+    hakikat:
+      metin: >-
+        Netice‑i Kelâm: Geçmiş yedi kanun, yani; Kanun‑u Rubûbiyet, Kanun-u Kerem, Kanun-u Cemâl, Kanun-u Rahmet,
+        Kanun-u Hikmet, Kanun-u Adl, Kanun-u İhâta-i İlmî gibi pek çok muazzam kanunların görünen uçları arkalarında
+        birer İsm‑i A'zam ve o İsm-i A'zamın tecellî-i a'zamını gösteriyorlar.
+      metin_id: sozler/30/maksad-02/nokta-03/c043
+      parcalar: ["Kanun‑u Rubûbiyet", "Kanun-u Kerem", "Kanun-u Cemâl", "Kanun-u Rahmet", "Kanun-u Hikmet", "Kanun-u Adl", "Kanun-u İhâta-i İlmî"]
+      esma: [{isimler: [rabb, kerim, cemil, rahim, hakim, adl, alim], ifade: "Kanun‑u Rubûbiyet, Kanun-u Kerem, Kanun-u Cemâl, Kanun-u Rahmet, Kanun-u Hikmet, Kanun-u Adl, Kanun-u İhâta-i İlmî", metin_id: sozler/30/maksad-02/nokta-03/c043}]
+    temsiller: []
+    olgular:
+      - {olgu: degerli-taslarin-olusumu, metin_id: sozler/30/maksad-02/nokta-03/c014, ozellik: "Her şeye bir kemal noktası ve ona sevk eden bir istidat verilmiştir; bu kanun cansızlarda da işler, sıradan toprağı elmas ve değerli taşlar mertebesine çıkarır; bunda Rubûbiyet kanununun ucu görünür.", rol: dayanak, esma: [{isimler: [sani, hakim], ifade: "Mâdem Sâni'‑i Hakîm herşey için", metin_id: sozler/30/maksad-02/nokta-03/c014}]}
+      - {olgu: dogum-ve-nesil, metin_id: sozler/30/maksad-02/nokta-03/c015..c017, ozellik: "Üreme kanununda çalıştırılan hayvanlara ücret olarak birer cüz'î lezzet, arı ve bülbül gibi hizmetkârlara şevk ve lezzet makamı verilir; bunda Kerem kanununun ucu görünür.", rol: dayanak, esma: [{isimler: [halik, kerim], ifade: "O Hàlık‑ı Kerîm", metin_id: sozler/30/maksad-02/nokta-03/c015}]}
+      - {olgu: tohumun-agaci-tasimasi, metin_id: sozler/30/maksad-02/nokta-03/c012..c013, ozellik: "Çekirdek ve tohumdaki bazı zerreler ağacın hayatında çok devir ve vazife gördükten sonra koca ağaca bir ruh ve sultan hükmüne geçer.", rol: dayanak, esma: [{isimler: [sani, hakim], ifade: "Sâni'‑i Hakîm’in emriyle", metin_id: sozler/30/maksad-02/nokta-03/c013}]}
+      - {olgu: maddenin-dongusu, metin_id: sozler/30/maksad-02/nokta-03/c027..c028, ozellik: "Güzün vazifesi bitip ölen mahlukların maddi enkazı bahar masnuatında kullanılıp yapılarına katılır; israf yoktur; bunda Hikmet kanununun ucu görünür.", rol: dayanak, esma: [{isimler: [halik], ifade: "Hallâk‑ı Bî-misâl isrâf etmiyor", metin_id: sozler/30/maksad-02/nokta-03/c027}]}
+      - {olgu: canlilarin-ortak-elementleri, metin_id: sozler/30/maksad-02/nokta-03/c038/h1/c001..c004, ozellik: "Yumurtalar, nutfeler, çekirdekler ve tohumlar hidrojen, oksijen, azot ve karbon gibi aynı unsurlardan oluşur; maddece bir sayılır, farkları kaderin manevi yazısındadır.", rol: dayanak}
+
+yer:
+  eser: Sözler
+  bolum: Otuzuncu Söz › İkinci Maksad
+  metin_id: sozler/30/maksad-02/mukaddime/c001
+
+yerler: []
+
+kuran_atiflari:
+  - {sure: 34, ayet: '3', metin_id: sozler/30/maksad-02/c002}
+  - {sure: 17, ayet: '44', metin_id: sozler/30/maksad-02/nokta-01/mebhas-02/c005}
+  - {sure: 14, ayet: '48', metin_id: sozler/30/maksad-02/nokta-03/c029}
+  - {sure: 29, ayet: '64', metin_id: sozler/30/maksad-02/nokta-03/c029}
+  - {sure: 10, ayet: '10', metin_id: sozler/30/maksad-02/nokta-03/c054}
+  - {sure: 2, ayet: '32', metin_id: sozler/30/maksad-02/nokta-03/c055}
+  - {sure: 3, ayet: '8', metin_id: sozler/30/maksad-02/nokta-03/c056}
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+dogrulama_notlari:
+  - >-
+    Üçüncü Nokta'nın yedi "Kanun"u (Rubûbiyet, Kerem, Cemâl, Rahmet, Hikmet, Adl, İhâta-i İlmî) ve hâşiyedeki
+    "Kanun-u Kayyûmiyet" metnin kendi adlandırdığı kanunlardır; Risale'de işaret edilen kanunlar arasında Faz 2 için
+    not edildi. Hâşiyede canlıların hidrojen, oksijen, azot ve karbondan oluşup farklarının kaderin manevi yazısında
+    olduğu (c038/h1) genetik bilgiyle bağ için ayrıca not edildi; bağ kurmak ekip yorumu olur.
+  - >-
+    Kanunlarla isimlerin eşlemesi (Rahmet → Rahîm gibi) ekip okumasıdır. Mukaddime hâşiyesindeki İmâm-ı Mübîn (kader
+    defteri) ve Kitâb-ı Mübîn (kudret defteri) açıklaması `ayet.sebe.3` tefsir notunda.

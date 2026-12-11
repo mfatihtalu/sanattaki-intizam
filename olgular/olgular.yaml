@@ -353,6 +353,12 @@ olgular:
     alan: [termodinamik]
     durum: taslak
 
+  - id: degerli-taslarin-olusumu
+    ad: {tr: "Toprağın elmas ve değerli taşlara dönüşmesi", en: "Earth becoming diamond and gems"}
+    tanim: Sıradan toprak maddesinin elmas ve değerli taşlar mertebesine dönüşmesi.
+    alan: [yer_uzay, kimya]
+    durum: taslak
+
   - id: madenlerin-erimesi
     ad: {tr: "Madenlerin ateşle yumuşayıp erimesi", en: "Metals softening and melting in fire"}
     tanim: Demir, bakır ve altın gibi madenlerin ateşte yumuşayıp erimesi ve cevherin topraktan ayrılması.
@@ -792,6 +798,18 @@ olgular:
     ad: {tr: "Bedenin yenilenmesi", en: "The renewal of the body"}
     tanim: Canlı bedenini oluşturan maddenin ömür boyunca tedricen değişip yenilenmesi.
     alan: [biyoloji]
+    durum: taslak
+
+  - id: maddenin-dongusu
+    ad: {tr: "Maddenin döngüsü", en: "The cycling of matter"}
+    tanim: Ölen canlıların maddesinin çözülüp yeni canlıların yapısında yeniden kullanılması.
+    alan: [biyoloji, kimya]
+    durum: taslak
+
+  - id: canlilarin-ortak-elementleri
+    ad: {tr: "Canlıların ortak elementleri", en: "The common elements of living things"}
+    tanim: Bütün canlıların ve tohumların hidrojen, oksijen, azot ve karbon gibi aynı birkaç elementten oluşması.
+    alan: [kimya, biyoloji]
     durum: taslak
 
   - id: besinin-bedene-donusmesi
