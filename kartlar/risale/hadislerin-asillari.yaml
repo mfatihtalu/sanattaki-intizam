@@ -1,0 +1,188 @@
+id: risale.hadislerin-asillari
+tur: risale
+
+ad:
+  tr: Hadislere dair on iki asıl
+  en: Twelve principles concerning hadiths
+
+oz:
+  tr: >-
+    Akla hilaf görünen bir hadisi inkâr etmek bu asılları çürütmeyi gerektirir; o hadisin ya bir tefsiri, ya bir
+    te'vili, ya bir tabiri vardır.
+  en: >-
+    To deny a hadith that seems contrary to reason one would have to refute these principles; such a hadith has either
+    a commentary, an interpretation or a reading.
+
+kategori: iman_hakikati
+
+maksad:
+  - {maksadlar: [nubuvvet], ifade: "Resûl-i Ekrem Aleyhissalâtü Vesselâm’ın mertebe-i ismetine", metin_id: sozler/24/dal-03/asil-10/c052}
+  - {maksadlar: [hasir], ifade: "Kıyâmet alâmetlerinden ve âhirzaman vukûâtından", metin_id: sozler/24/dal-03/c001}
+
+# Köprü düzeni (K-065, K-070): Yirmidördüncü Söz'ün Üçüncü Dalı tek kart; kendi hakikati, temsili ya da olgusu olan
+# asıllar veçhe. Üçüncü Dal'ın açıkladığı rivayetlerden maddi olgusu olanlar `hadis.muskil-rivayetler` kartında
+# (K-046, K-069). Bütün 'metin', 'cozum' ve 'ifade'ler Risale-i Nur eklentisinden birebir (e-Risale; cite ile
+# denetlendi).
+hakikat:
+  metin: >-
+    Elhâsıl: İnkâr ve redde gitmek için, şu “On Asıl”ı tekzîb ve ibtal etmek lâzım gelir. Şimdi insafın varsa, bu “On
+    Usûl”ü kemâl‑i dikkatle düşündükten sonra, o aklın hilâf-ı hakikat gördüğü bir hadîsin inkârına kalkışma! “Ya bir
+    tefsiri, ya bir te'vili, ya bir tâbiri vardır.” de, ilişme.
+  metin_id: sozler/24/dal-03/asil-10/c056..c058
+  esma: [{isimler: [hakim], ifade: "Cenâb‑ı Hakîm-i Mutlak", metin_id: sozler/24/dal-03/asil-08/c001}]
+
+temsiller: []
+
+olgular: []
+
+vecheler:
+  - id: gizli-tutulanlar
+    ad: Mühim şeyler kesret içinde saklıdır
+    hakikat:
+      metin: >-
+        Sekizinci Asıl: Cenâb‑ı Hakîm-i Mutlak, şu dâr-ı tecrübe ve meydân-ı imtihanda çok mühim şeyleri, kesretli eşya
+        içinde saklıyor. O saklamakla çok hikmetler, çok maslahatlar bağlıdır.
+      metin_id: sozler/24/dal-03/asil-08/c001..c002
+      esma: [{isimler: [hakim], ifade: "Cenâb‑ı Hakîm-i Mutlak", metin_id: sozler/24/dal-03/asil-08/c001}]
+    temsiller: []
+    olgular:
+      - olgu: olum
+        metin_id: sozler/24/dal-03/asil-08/c003..c006
+        ozellik: "Ecel ömür içinde saklıdır; her dakika hem ölmek hem yaşamak mümkün olduğu için insan korku ile ümit arasında kalır."
+        rol: dayanak
+
+  - id: sevabin-sunbullenmesi
+    ad: Harflerin sevabı sünbüllenir
+    hakikat:
+      metin: >-
+        Elcevab: Hakikati şudur ki: Kur'ân‑ı Hakîm’in herbir harfinin bir sevâbı var, bir hasenedir. Fazl-ı İlâhî’den o
+        harflerin sevâbı sünbüllenir; bazen on tane verir, bazen yetmiş, bazen yedi yüz (Âyete'l-Kürsî harfleri gibi),
+        bazen bin beş yüz (Sûre-i İhlâs’ın harfleri gibi), bazen on bin (Leyle-i Berât’ta okunan âyetler ve makbûl
+        vakitlere tesâdüf edenler gibi) ve bazen otuz bin, meselâ; haşhaş tohumunun kesreti misillû (Leyle-i Kadir’de
+        okunan âyetler gibi) ve “O gece bin aya mukâbil” işâretiyle bir harfinin o gecede otuz bin sevâbı olur
+        anlaşılır.
+      metin_id: sozler/24/dal-03/asil-09/c022..c023
+      esma: [{isimler: [allah], ifade: "Fazl-ı İlâhî’den", metin_id: sozler/24/dal-03/asil-09/c023}]
+    temsiller:
+      - id: misir-tarlasi
+        ad: Bin dane ekilmiş mısır tarlası
+        tur: fiziksel
+        metin: >-
+          Meselâ: İçinde mısır ekilmiş bir tarla farzedelim ki, bin dâne ekilmiş. Bazı habbeleri yedi sünbül vermiş
+          farzetsek, herbir sünbülde yüzer dâne olmuş ise; o vakit tek bir habbe bütün tarlanın iki sülüsüne mukâbil
+          oluyor. Meselâ: Birisi de on sünbül vermiş, herbirinde iki yüz dâne vermiş; o vakit bir tek habbe asıl
+          tarladaki habbelerin iki misli kadardır. Ve hâkezâ kıyâs et.
+        metin_id: sozler/24/dal-03/asil-09/c026..c029
+        cozum: >-
+          Şimdi Kur'ân‑ı Hakîm’i, nurânî, mukaddes bir mezraa-i semâviye tasavvur ediyoruz. İşte herbir harfi, asıl
+          sevâbıyla birer habbe hükmündedir. Onların sünbülleri nazara alınmayacak. Sûre-i Yâsîn, İhlâs, Fâtiha, Kul yâ
+          Eyyühe'l-kâfirûn, İzâ Zülzileti'l-ardu gibi sâir faziletlerine dair rivâyet edilen sûre ve âyetlerle muvâzene
+          edilebilir.
+        cozum_id: sozler/24/dal-03/asil-09/c030..c033
+        esleme:
+          - {temsilde: "mısır ekilmiş bir tarla", hakikatte: "nurânî, mukaddes bir mezraa-i semâviye", metin_id: sozler/24/dal-03/asil-09/c030}
+          - {temsilde: "Bazı habbeleri", hakikatte: "herbir harfi, asıl sevâbıyla birer habbe hükmündedir", metin_id: sozler/24/dal-03/asil-09/c031}
+        olgular: [tohumun-curuyup-filizlenmesi]
+    olgular:
+      - olgu: tohumun-curuyup-filizlenmesi
+        metin_id: sozler/24/dal-03/asil-09/c026..c028
+        ozellik: "Ekilen bir habbe yedi ya da on başak verir, her başakta yüzlerce dane olur; tek habbe bütün tarlaya denk gelebilir."
+        rol: ornek
+
+  - id: sevabin-mahiyeti
+    ad: Ebedî âlemin şeyleri dünya ölçüsüyle tartılmaz
+    hakikat:
+      metin: >-
+        Hem de şu âlemin mikyâsıyla, âlem‑i ebedînin şeyleri tartılmaz. Buranın en büyüğü, oranın en küçüğüne muvâzi
+        gelemez. Sevâb-ı a'mâl o âleme baktığı için dünyevî nazarımız ona dar geliyor, aklımıza sığıştıramıyoruz.
+      metin_id: sozler/24/dal-03/asil-10/c021..c023
+      esma: [{isimler: [rahim], ifade: "Rahîm-i Mutlak", metin_id: sozler/24/dal-03/asil-10/c027}]
+    temsiller:
+      - id: bedevi-ve-padisah
+        ad: Padişahı hiç görmemiş bedevî
+        tur: beseri
+        metin: >-
+          Meselâ: Bedevî, vahşî bir adam hiç pâdişahı görmemiş. Saltanat haşmetini bilmiyor. Bir köyde bir ağayı nasıl
+          tasavvur eder, o mahdûd fikriyle bir pâdişahı ondan büyükçe bir ağa kadar bilir. Hattâ bizde sâde‑dil bir
+          tâife var ki, eskiden diyorlardı ki: “Pâdişah, kendi ocağı yanında ve tenceresinin başında pişirdiği bulgur
+          çorbası yanında ne yapıyor, bizim ağamız onu biliyor.” Demek onlar, pâdişahı o kadar dar bir vaziyette ve âdi
+          bir sûrette tahayyül ediyorlar ki; kendi bulgur çorbasını kendi pişiriyor, âdeta bir yüzbaşı haşmetinde
+          farzediyorlar. Şimdi biri o adamlardan birisine dese: “Sen bugün benim için bu işi yapsan, senin bildiğin
+          pâdişah haşmeti kadar sana bir haşmetlik vereceğim, yani bir yüzbaşı kadar bir rütbe vereceğim.” O söz
+          hakikattir. Çünkü; haşmet-i pâdişahîden onun dar dâire-i fikrine giren ancak bir yüzbaşılık kadar bir
+          şevkettir.
+        metin_id: sozler/24/dal-03/asil-10/c028..c035
+        cozum: >-
+          İşte dünya nazarıyla, dar fikrimizle âhirete müteveccih hakàik‑ı sevâbiyeyi o bedevî adam kadar da
+          düşünemiyoruz. Hazret-i Mûsa (as) ve Hârun’un (as) mechûlümüz olan hakîki sevâbları ile muvâzene değil –
+          çünkü; teşbih kaidesi, mechûlü ma'lûma kıyâs eder – belki muvâzene edilen; ma'lûmumuz olan ve tahminimize
+          giren sevâblarıyla, bir abd-i mü'minin bir virdine mukâbil mechûlümüz olan hakîki sevâbıdır.
+        cozum_id: sozler/24/dal-03/asil-10/c036..c037
+        esleme:
+          - {temsilde: "Bedevî, vahşî bir adam", hakikatte: "dünya nazarıyla, dar fikrimizle", metin_id: sozler/24/dal-03/asil-10/c036}
+          - {temsilde: "senin bildiğin pâdişah haşmeti kadar", hakikatte: "ma'lûmumuz olan ve tahminimize giren sevâblarıyla", metin_id: sozler/24/dal-03/asil-10/c037}
+        olgular: []
+      - id: deniz-ve-katre
+        ad: Deniz yüzü ve damlanın gözbebeği
+        tur: fiziksel
+        metin: >-
+          Hem de, deniz yüzü ile katrenin gözbebeği Güneş’in tamam aksini tutmakta müsâvîdirler. Fark, keyfiyettedir.
+        metin_id: sozler/24/dal-03/asil-10/c038..c039
+        cozum: >-
+          Hazret‑i Mûsa (as) ve Hârun’un (as) deniz-misâl âyine-i rûhlarına in'ikâs eden mâhiyet-i sevâb, bir katre
+          hükmünde bir abd-i mü'minin bir âyetten aldığı aynı mâhiyet-i sevâbdır. Mâhiyetçe, kemiyetçe birdirler.
+          Keyfiyet ise, kàbiliyete tâbidir.
+        cozum_id: sozler/24/dal-03/asil-10/c040..c042
+        esleme:
+          - {temsilde: "deniz yüzü", hakikatte: "Hazret‑i Mûsa (as) ve Hârun’un (as) deniz-misâl âyine-i rûhlarına", metin_id: sozler/24/dal-03/asil-10/c040}
+          - {temsilde: "katrenin gözbebeği", hakikatte: "bir katre hükmünde bir abd-i mü'minin", metin_id: sozler/24/dal-03/asil-10/c040}
+        olgular: [gunesin-aksi]
+    olgular:
+      - olgu: gunesin-aksi
+        metin_id: sozler/24/dal-03/asil-10/c038..c039
+        ozellik: "Deniz yüzü ile damlanın gözbebeği Güneş'in aksini tam tutmakta eşittir; fark keyfiyettedir."
+        rol: ornek
+
+  - id: iki-nazar
+    ad: Bir şeye iki nazarla bakılır
+    hakikat:
+      metin: >-
+        Hem bir şey iki nazar ile bakıldığı vakit, iki muhtelif hakikati gösteriyor. İkisi de hakikat olabilir. Fennin
+        hiçbir hakikat‑i kat'iyyesi, Kur'ân’ın hakàik-ı kudsiyesine ilişemez.
+      metin_id: sozler/24/dal-03/asil-12/c009..c011
+      esma: [{isimler: [rabb], ifade: "رَبُّ السَّمٰوَاتِ وَالْاَرْضِ", metin_id: sozler/24/dal-03/asil-12/c018}]
+    temsiller: []
+    olgular:
+      - olgu: yerkurenin-hareketi
+        metin_id: sozler/24/dal-03/asil-12/c014..c015
+        ozellik: "Ehl-i hikmet nazarıyla Yerküre, Güneş etrafında orta bir gezegen gibi sayısız yıldız içinde döner ve yıldızlara nisbeten küçük bir mahlûktur."
+        rol: dayanak
+
+yer:
+  eser: Sözler
+  bolum: Yirmidördüncü Söz › Üçüncü Dal
+  metin_id: sozler/24/dal-03/asil-10/c056..c058
+
+yerler: []
+
+kuran_atiflari:
+  - {sure: 54, ayet: '1', metin_id: sozler/24/dal-03/asil-08/c010}
+  - {sure: 67, ayet: '26', metin_id: sozler/24/dal-03/asil-08/c044}
+  - {sure: 53, ayet: '17', metin_id: sozler/24/dal-03/asil-11/c008}
+  - {sure: 13, ayet: '16', metin_id: sozler/24/dal-03/asil-12/c018}
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+dogrulama_notlari:
+  - >-
+    Birinci Asıl (din bir imtihandır) Yirminci Söz'e gönderir; `risale.mucizat-i-enbiya` kartının din-imtihandir
+    veçhesine yer olarak eklendi. Onikinci Asıl'daki arzın kâinatın kalbi oluşu Onbeşinci Söz'e gönderir;
+    `risale.recm-i-seyatin` kartına yer olarak eklendi.
+  - >-
+    İkinci–Yedinci ve Onbirinci Asıllar temsilsiz ya da olgusuz olduğundan veçhe yapılmadı (Onbirinci Asıl'daki uyuyan
+    adamı sineğin ısırması temsili de yalnız kıyas).
+  - >-
+    Asılların ilk on tanesine metin kendisi "On Asıl" diyor (asil-10/c051–c057); başlık on iki asıl sayıyor.

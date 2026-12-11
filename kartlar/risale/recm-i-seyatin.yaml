@@ -143,7 +143,8 @@ yer:
   bolum: Onbeşinci Söz
   metin_id: sozler/15/basamak-04/c025
 
-yerler: []
+yerler:
+  - {bolum: "Yirmidördüncü Söz › Üçüncü Dal › Onikinci Asıl", metin_id: sozler/24/dal-03/asil-12/c016..c018}
 
 kuran_atiflari:
   - {sure: 67, ayet: '5', metin_id: sozler/15/c002}
@@ -159,7 +160,7 @@ kaynaklar: [nursi_kulliyat, erisale]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-10'
+son_guncelleme: '2026-12-11'
 dogrulama_notlari:
   - >-
     Bölüm başına bir kart (K-070). Söz Mülk 5'i yedi basamakla tefsir eder; özlü hakikat Dördüncü Basamak'ın kanun-u

@@ -1,0 +1,145 @@
+id: risale.kainatin-ibadeti
+tur: risale
+
+ad:
+  tr: Kâinatın ibâdeti
+  en: The worship of the universe
+
+oz:
+  tr: >-
+    Arş'tan ferşe her şey Cenâb-ı Hakk'a secde ve ibâdet eder; ibâdetleri mazhar oldukları isimlere ve
+    kabiliyetlerine göre çeşit çeşittir.
+  en: >-
+    From the Throne to the earth all things prostrate to God and worship Him, their worship varying according to the
+    Names they reflect and their capacities.
+
+kategori: iman_hakikati
+
+maksad:
+  - {maksadlar: [adalet-ibadet], ifade: "herşey, Cenâb-ı Hakk’a secde ve ibâdet ve hamd ve tesbih eder", metin_id: sozler/24/dal-04/c004}
+
+# Köprü düzeni (K-065, K-070): Yirmidördüncü Söz'ün Dördüncü Dalı tek kart (Hac 18 ile açılır); dört nevi amelenin
+# kendi hakikati ve olgusu olan üçü veçhe. Bütün 'metin', 'cozum' ve 'ifade'ler Risale-i Nur eklentisinden birebir
+# (e-Risale; cite ile denetlendi).
+hakikat:
+  metin: >-
+    Kur'ân‑ı Hakîm tasrîh ediyor ki: Arş’tan ferşe, yıldızlardan sineklere, meleklerden semeklere, seyyârâttan
+    zerrelere kadar herşey, Cenâb-ı Hakk’a secde ve ibâdet ve hamd ve tesbih eder. Fakat ibâdetleri, mazhar oldukları
+    esmâlara ve kàbiliyetlerine göre ayrı ayrıdır, çeşit çeşittir.
+  metin_id: sozler/24/dal-04/c004..c005
+  esma: [{isimler: [hak], ifade: "Cenâb-ı Hakk’a", metin_id: sozler/24/dal-04/c004}]
+
+temsiller:
+  - id: dort-nevi-amele
+    ad: Sarayda çalışan dört nevi amele
+    tur: beseri
+    metin: >-
+      Meselâ: وَلِلّٰهِ الْمَثَلُ الْاَعْلٰى azîm bir Mâlikü'l‑Mülk büyük bir şehri veya muhteşem bir sarayı bina
+      ettiği vakit, O Zât dört nev'i ameleyi onun binasında istihdam ve isti'mâl eder.
+    metin_id: sozler/24/dal-04/c007
+    cozum: >-
+      Aynen bunun gibi, semâvât ve arzın Mâlik‑i Zülcelâl’i ve dünya ve âhiretin Bânî-i Zülcemâl’i olan Rabbü'l-Âlemîn,
+      değil ihtiyaç için, çünkü “Herşeyin Hàlık’ı O’dur.” belki izzet ve azamet ve Rubûbiyet’in şuûnâtı gibi bazı
+      hikmetler için, şu kâinât sarayında şu dâire-i esbâb içinde hem melâikeyi, hem hayvanatı, hem cemâdât ve
+      nebâtâtı, hem insanları istihdam ediyor; onlara ibâdet ettiriyor. Şu dört nev'i, ayrı ayrı vezâif‑i ubûdiyetle
+      mükellef etmiştir.
+    cozum_id: sozler/24/dal-04/kisim-04/c004..c005
+    esleme:
+      - {temsilde: "azîm bir Mâlikü'l‑Mülk", hakikatte: "semâvât ve arzın Mâlik‑i Zülcelâl’i ve dünya ve âhiretin Bânî-i Zülcemâl’i olan Rabbü'l-Âlemîn", metin_id: sozler/24/dal-04/kisim-04/c004}
+      - {temsilde: "muhteşem bir sarayı", hakikatte: "şu kâinât sarayında", metin_id: sozler/24/dal-04/kisim-04/c004}
+      - {temsilde: "dört nev'i ameleyi", hakikatte: "hem melâikeyi, hem hayvanatı, hem cemâdât ve nebâtâtı, hem insanları", metin_id: sozler/24/dal-04/kisim-04/c004}
+    esma: [{isimler: [malik, celil, cemil, rabb], ifade: "semâvât ve arzın Mâlik‑i Zülcelâl’i ve dünya ve âhiretin Bânî-i Zülcemâl’i olan Rabbü'l-Âlemîn", metin_id: sozler/24/dal-04/kisim-04/c004}]
+    olgular: []
+
+olgular: []
+
+vecheler:
+  - id: melekler
+    ad: Meleklerin ibâdeti
+    hakikat:
+      metin: >-
+        Fakat onların nefs‑i amellerinde bir zevk-i mahsûsaları var. Nefs-i ibâdetlerinde derecâtlarına göre
+        tefeyyüzleri var. Demek o hizmetkârlarının mükâfâtı hizmetlerinin içindedir.
+      metin_id: sozler/24/dal-04/kisim-01/c004..c006
+      esma: [{isimler: [halik, celil], ifade: "Hàlık-ı Zülcelâl’in emriyle", metin_id: sozler/24/dal-04/kisim-01/c018}]
+    temsiller: []
+    olgular:
+      - olgu: gunluk-ihtiyaclar
+        metin_id: sozler/24/dal-04/kisim-01/c007..c008
+        ozellik: "İnsan su, hava, ışık ve gıdayla beslenip lezzet aldığı gibi melekler de zikir, tesbih ve marifet nurlarıyla beslenir."
+        rol: ornek
+
+  - id: hayvanlar
+    ad: Hayvanların ibâdeti ve maaşı
+    hakikat:
+      metin: >-
+        Hayvanat dahi iştihâ sâhibi bir nefis ve bir cüz'‑i ihtiyarîleri olduğundan, amelleri “hàlisen-livechillâh”
+        olmuyor. Bir derece nefislerine de bir hisse çıkarıyorlar. Onun için Mâlikü'l-Mülk-i Zülcelâl-i ve'l-İkram,
+        Kerîm olduğundan onların nefislerine bir hisse vermek için amellerinin zımnında onlara bir maaş ihsân ediyor.
+      metin_id: sozler/24/dal-04/kisim-01/c036..c038
+      esma:
+        - {isimler: [malik, celil], ifade: "Mâlikü'l-Mülk-i Zülcelâl-i ve'l-İkram", metin_id: sozler/24/dal-04/kisim-01/c038}
+        - {isimler: [kerim], ifade: "Kerîm olduğundan", metin_id: sozler/24/dal-04/kisim-01/c038}
+    temsiller:
+      - id: dumenci-nefer
+        ad: Sultanın gemisinde dümenci nefer
+        tur: beseri
+        metin: "Nasıl ki, bir sefîne-i Sultaniye’de bir nefer dümencilik edip bir cüz'î maaş alır;"
+        metin_id: sozler/24/dal-04/kisim-01/c062
+        cozum: "öyle de, hizmet-i Sübhâniye’de bulunan bu hayvanatın birer cüz'î maaşları vardır."
+        cozum_id: sozler/24/dal-04/kisim-01/c062
+        esleme:
+          - {temsilde: "bir nefer dümencilik edip bir cüz'î maaş alır", hakikatte: "bu hayvanatın birer cüz'î maaşları vardır", metin_id: sozler/24/dal-04/kisim-01/c062}
+        olgular: []
+    olgular:
+      - olgu: hayvan-davranisi
+        metin_id: sozler/24/dal-04/kisim-01/c039..c045
+        ozellik: "Bülbül gül çiçeklerine karşı öterek hayvanların bitkilere ihtiyacını ve gönderilen rızık hediyelerine sevincini ilan eder; maaşı gülleri seyretmekten aldığı zevktir."
+        rol: dayanak
+        esma:
+          - {isimler: [fatir, hakim], ifade: "Fâtır‑ı Hakîm istihdam ediyor", metin_id: sozler/24/dal-04/kisim-01/c039}
+          - {isimler: [rezzak, kerim], ifade: "Rezzâk-ı Kerîm tarafından gönderilen hediyeleri", metin_id: sozler/24/dal-04/kisim-01/c042}
+      - olgu: hayvan-davranisi
+        metin_id: sozler/24/dal-04/kisim-01/c058..c061
+        ozellik: "Arı, örümcek, karınca ve küçük hayvanların amellerinde de çok gaye vardır; birer cüz'î maaş hükmünde birer zevk hizmetlerinin içine konmuştur."
+        rol: dayanak
+
+  - id: bitkiler-ve-cansizlar
+    ad: Bitkilerin ve cansızların ibâdeti
+    hakikat:
+      metin: >-
+        Onların cüz'‑i ihtiyarîleri olmadığı için, maaşları yoktur. Amelleri “hàlisen-livechillâh”tır ve Cenâb-ı
+        Hakk’ın irâdesiyle ve ismiyle ve hesabıyla ve havl ve kuvvetiyledir.
+      metin_id: sozler/24/dal-04/kisim-03-2/c002..c003
+      esma: [{isimler: [hak], ifade: "Cenâb-ı Hakk’ın irâdesiyle", metin_id: sozler/24/dal-04/kisim-03-2/c003}]
+    temsiller: []
+    olgular:
+      - olgu: tohumlarin-yayilmasi
+        metin_id: sozler/24/dal-04/kisim-03-2/c011..c018
+        ozellik: "Bitkilerin lisan-ı hâl duasına karşılık bir kısmının tohumlarına kıldan kanatçıklar, bir kısmına insanın ya da hayvanın taşıyacağı et, bir kısmına çengelcikler verilir; tohumlar her tarafa yayılıp türlerinin bayrağını diker."
+        rol: dayanak
+        esma: [{isimler: [fatir, hakim], ifade: "Fâtır‑ı Hakîm onların manevî duâlarını kabûl edip", metin_id: sozler/24/dal-04/kisim-03-2/c011}]
+
+yer:
+  eser: Sözler
+  bolum: Yirmidördüncü Söz › Dördüncü Dal
+  metin_id: sozler/24/dal-04/c004..c005
+
+yerler: []
+
+kuran_atiflari:
+  - {sure: 22, ayet: '18', metin_id: sozler/24/dal-04/c001}
+  - {sure: 16, ayet: '60', metin_id: sozler/24/dal-04/c007}
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+dogrulama_notlari:
+  - >-
+    Dördüncü nevi amele (insan) temsilsiz ve olgusuzdur; metin insanın iki maaşını Onbirinci ve Yirmiüçüncü Söz'e
+    havale eder. Veçheler temsildeki dört nev'e göre ekip okumasıdır.
+  - >-
+    Bülbül ve küçük hayvanlar hayvanların maaşının, tohumların yayılması bitkilerin duasının kabulünün misalleridir
+    ("Meselâ"); dayanak okundu. Acı düğelek tohumlarının fırlaması (kisim-03-2/c020) aynı olgunun öteki örneğidir.

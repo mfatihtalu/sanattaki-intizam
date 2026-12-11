@@ -19,6 +19,7 @@ yazar: Diyanet İşleri Başkanlığı
 alinma_tarihi: '2026-12-07'
 
 ayetler:
+  '1:5': "Ancak Sana kulluk eder ve yalnız Senden yardım dileriz."
   '2:31': "Ve Adem'e bütün isimleri öğretti, sonra eşyayı meleklere gösterdi. \"Eğer sözünüzde samimi iseniz bunların isimlerini bana söyleyin\" dedi."
   '2:34': "Meleklere, \"Adem'e secde edin\" demiştik, İblis müstesna hepsi secde ettiler, o ise kaçındı, büyüklük tasladı ve inkar edenlerden oldu."
   '2:60': "Musa, milleti için su aramıştı; \"Asanla taşa vur\" dedik; ondan on iki pınar fışkırdı, herkes içeceği yeri bildi. Allah'ın rızkından yiyin, için, yalnız yeryüzünde bozgunculuk yaparak karışıklık çıkarmayın."
@@ -41,7 +42,9 @@ ayetler:
   '17:82': "Kuran'dan inananlara rahmet ve şifa olan şeyler indiriyoruz. O, zalimlerin ise sadece kaybını artırır."
   '18:7': "İnsanların hangisinin daha iyi iş işlediğini ortaya koyalım diye, yeryüzünde olan şeyleri, yeryüzünün süsü yaptık."
   '18:8': "Şüphesiz Biz, yeryüzünde olanları kupkuru bir toprak haline getirebiliriz."
+  '20:8': "Allah'tan başka tanrı yoktur, en güzel isimler O'nundur."
   '21:69': "Biz: \"Ey ateş! İbrahim'e karşı serin ve zararsız ol\" dedik."
+  '22:18': "Göklerde ve yerde olanların, güneş, ay, yıldızlar, dağlar, ağaçlar, hayvanların ve insanların birçoğunun Allah'a secde ettiklerini görmüyor musun? İnsanların birçoğu da azabı hak etmiştir. Allah'ın alçalttığı kimseyi yükseltebilecek yoktur. Doğrusu Allah ne dilerse yapar."
   '23:97': "De ki: \"Rabbim! Şeytanların kışkırtmalarından Sana sığınırım.\""
   '23:98': "\"Rabbim! Yanımda bulunmalarından da Sana sığınırım.\""
   '27:16': "Süleyman Davud'a varis oldu: \"Ey insanlar! Bize kuş dili öğretildi ve bize herşeyden bolca verildi. Doğrusu bu apaçık bir lütuftur\" dedi."
@@ -93,6 +96,7 @@ ayetler:
   '53:2': "Arkadaşınız (Muhammed) sapmamış ve azmamıştır."
   '53:3': "O, kendiliğinden konuşmamaktadır."
   '53:4': "Onun konuşması ancak, bildirilen bir vahy iledir."
+  '54:1': "Kıyamet saati yaklaşır, ay yarılır; onlar bir delil görünce hala yüz çevirirler ve: \"Süregelen bir sihir\" derler."
   '55:7': "O, göğü yükseltmiştir; tartıyı koymuştur."
   '55:8': "Artık tartıda tecavüz etmeyin."
   '55:9': "Tartmayı doğru yapın, tartıyı eksik tutmayın."
@@ -187,3 +191,6 @@ ayetler:
   '30:50': "Allah'ın rahmetinin belirtilerine bir bak, yeryüzünü ölümünden sonra nasıl diriltiyor? Şüphesiz ölüleri O diriltir. O her şeye Kadir'dir."
   '30:22': "Gökleri ve yeri yaratması, dillerinizin ve renklerinizin değişik olması, O'nun varlığının belgelerindendir. Doğrusu bunlarda, bilenler için dersler vardır."
   '112:1': "De ki: O Allah bir tektir."
+  '114:1': &c1141 "De ki: \"İnsanlardan ve cinlerden ve insanların gönüllerine vesvese veren o sinsi vesvesecinin şerrinden, insanların Tanrısı, insanların Hükümranı ve insanların Rabbi olan Allah'a sığınırım.\""
+  '114:2': *c1141
+  '114:3': *c1141

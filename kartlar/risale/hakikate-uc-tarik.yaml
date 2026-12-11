@@ -1,0 +1,129 @@
+id: risale.hakikate-uc-tarik
+tur: risale
+
+ad:
+  tr: Hakikate üç tarik
+  en: Three paths to the truth
+
+oz:
+  tr: >-
+    İnsan bütün esmâya mazhar olduğu hâlde cüz'î iktidar ve muhtelif istidatla perdeler ardında hakikati aradığından
+    üç ayrı yolla kemâle gider; şühudun tafsilinde ayrılır, neticede ve hakikati tasdikte birleşir.
+  en: >-
+    Though man reflects all the Names, he seeks the truth behind veils with partial power and differing capacities, so
+    he reaches perfection by three different paths that differ in the details of witnessing yet agree in the outcome
+    and in affirming the truth.
+
+kategori: iman_hakikati
+
+maksad:
+  - {maksadlar: [nubuvvet], ifade: "Şu yol, Nübüvvet’in tarîkini temsîl eder.", metin_id: sozler/24/dal-02/sir-02/c046}
+  - {maksadlar: [hasir], ifade: "Haşr-i A'zamı ve Kıyâmet-i Kübrâyı taklidî olarak kabûl eder", metin_id: sozler/24/dal-02/sir-02/c142}
+
+# Köprü düzeni (K-065, K-070): Yirmidördüncü Söz'ün İkinci Dalı tek kart (Birinci Sır yalnız suâllerdir). Bütün
+# 'metin', 'cozum' ve 'ifade'ler Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi).
+hakikat:
+  metin: >-
+    İşte şu hakikatle karışık temsîlde, böyle başka başka üç tarîk ile kemâle gidilir. Ve o kemâlâtın mezâyâsında ve
+    mertebe‑i şühûdun tafsilâtında başka başkadırlar. Fakat neticede ve Hakk’a iz'ân ve hakikati tasdikte ittifak
+    ederler.
+  metin_id: sozler/24/dal-02/sir-02/c135..c137
+  esma: [{isimler: [hak], ifade: "Hakk’a iz'ân", metin_id: sozler/24/dal-02/sir-02/c137}]
+
+temsiller:
+  - id: zuhre-katre-resha
+    ad: Zühre, Katre ve Reşha
+    tur: fiziksel
+    metin: >-
+      Meselâ: Zühre nâmıyla nakışlı bir çiçek ve Kamer’e âşık hayatlı bir katre ve Güneş’e bakan safvetli bir reşhayı
+      farzediyoruz ki; herbirisinin bir şuûru, bir kemâli var ve o kemâle bir iştiyakı bulunuyor.
+    metin_id: sozler/24/dal-02/sir-02/c023
+    cozum: >-
+      Şu üç şeyde çok hakikatlere işâret etmekle beraber nefis ve akıl ve kalbin sülûklerine işâret eder ve üç tabaka
+      ehl‑i hakikate misâldir. Birincisi: Ehl‑i fikir, ehl-i velâyet, ehl-i nübüvvetin işârâtıdır.
+    cozum_id: sozler/24/dal-02/sir-02/c024..c025
+    esleme:
+      - {temsilde: "nakışlı bir çiçek", hakikatte: "ey dünyayı unutmayan ve maddiyâta tevağğul eden ve nefsi kesâfet peydâ eden arkadaş", metin_id: sozler/24/dal-02/sir-02/c067}
+      - {temsilde: "Kamer’e âşık hayatlı bir katre", hakikatte: "şu esbâba dalmış Eski Said gibi mektebli feylesof", metin_id: sozler/24/dal-02/sir-02/c071}
+      - {temsilde: "Güneş’e bakan safvetli bir reşhayı", hakikatte: "şu herşeyi doğrudan doğruya Cenâb‑ı Hak’tan bilir, esbâbı bir perde telâkki eder fakir adam", metin_id: sozler/24/dal-02/sir-02/c075}
+    olgular: [gunes, isigin-renkleri, ay, gunesin-aksi]
+  - id: gece-adami
+    ad: Güneşi hiç görmemiş gece adamı
+    tur: beseri
+    metin: >-
+      İşte, nasıl bir gece adamı ki, hiç Güneş’i görmemiş. Yalnız Kamer âyinesinde bir gölgesini görüyor. Güneş’e
+      mahsûs haşmetli ziyâyı, dehşetli câzibeyi aklına sığıştıramıyor. Belki görenlere teslîm olup taklid ediyor.
+    metin_id: sozler/24/dal-02/sir-02/c138..c141
+    cozum: >-
+      Öyle de: Veraset‑i Ahmediye (asm) ile Kadîr ve Muhyî gibi isimlerin mertebe-i uzmâsına yetişmeyen, Haşr-i A'zamı
+      ve Kıyâmet-i Kübrâyı taklidî olarak kabûl eder, “Aklî bir mes'ele değildir.” der. Çünkü; hakikat-i Haşir ve
+      Kıyâmet, İsm-i A'zamın ve bazı esmânın derece-i a'zamının mazharıdır. Kimin nazarı oraya çıkmazsa taklide
+      mecburdur. Kimin fikri oraya girse, Haşir ve Kıyâmet’i, gece-gündüz, kış ve bahar derecesinde kolay görür,
+      itmi'nân-ı kalb ile kabûl eder.
+    cozum_id: sozler/24/dal-02/sir-02/c142..c145
+    esleme:
+      - {temsilde: "hiç Güneş’i görmemiş", hakikatte: "Kadîr ve Muhyî gibi isimlerin mertebe-i uzmâsına yetişmeyen", metin_id: sozler/24/dal-02/sir-02/c142}
+      - {temsilde: "görenlere teslîm olup taklid ediyor", hakikatte: "Haşr-i A'zamı ve Kıyâmet-i Kübrâyı taklidî olarak kabûl eder", metin_id: sozler/24/dal-02/sir-02/c142}
+    esma: [{isimler: [kadir, muhyi], ifade: "Kadîr ve Muhyî gibi isimlerin mertebe-i uzmâsına", metin_id: sozler/24/dal-02/sir-02/c142}]
+    olgular: [gece-gunduz, mevsimler]
+
+olgular:
+  - olgu: gunes
+    metin_id: sozler/24/dal-02/sir-02/c033
+    ozellik: "Güneş çiçeklere, Ay'a ve gezegenlere, cam ve su gibi parlaklara üç çeşit tecelli, aksetme ve feyiz verir."
+    rol: ornek
+    esma: [{isimler: [halik], ifade: "kendi Hàlık’ının izniyle ve emriyle", metin_id: sozler/24/dal-02/sir-02/c033}]
+  - olgu: gunes
+    metin_id: sozler/24/dal-02/sir-02/c104..c105
+    ozellik: "Bir çiçek Güneş'in küçücük aynası olduğu gibi koca Güneş de Nur isminden bir parıltının damla gibi aynasıdır."
+    rol: ornek
+    esma: [{isimler: [nur], ifade: "Şems‑i Ezelî’nin “NUR” isminden", metin_id: sozler/24/dal-02/sir-02/c105}]
+  - olgu: isigin-renkleri
+    metin_id: sozler/24/dal-02/sir-02/c038
+    ozellik: "Çiçeklerin süslü renkleri Güneş ışığındaki yedi rengin değişerek aksetmesinden doğar; çiçekler de Güneş'in bir çeşit aynasıdır."
+    rol: ornek
+  - olgu: ay
+    metin_id: sozler/24/dal-02/sir-02/c039..c041
+    ozellik: "Ay, Güneş'ten aldığı ışığın gölgesi hükmündeki nuru denizlere, havaya ve parlak toprağa verir."
+    rol: ornek
+    esma: [{isimler: [fatir, hakim], ifade: "Fâtır‑ı Hakîm’in izniyle", metin_id: sozler/24/dal-02/sir-02/c039}]
+  - olgu: gunesin-aksi
+    metin_id: sozler/24/dal-02/sir-02/c042..c043
+    ozellik: "Güneş havayı ve denizlerin yüzünü ayna edip saf ve gölgesiz akseder; deniz kabarcıklarına, su damlalarına ve kar tanelerine birer küçük timsalini verir."
+    rol: ornek
+    esma: [{isimler: [allah], ifade: "emr‑i İlâhî ile", metin_id: sozler/24/dal-02/sir-02/c042}]
+  - olgu: gece-gunduz
+    metin_id: sozler/24/dal-02/sir-02/c145
+    ozellik: "Haşir ve Kıyâmet, nazarı oraya çıkan için gece ile gündüzün gelişi kadar kolay görünür."
+    rol: ornek
+    esma: [{isimler: [kadir, muhyi], ifade: "Kadîr ve Muhyî gibi isimlerin mertebe-i uzmâsına", metin_id: sozler/24/dal-02/sir-02/c142}]
+  - olgu: mevsimler
+    metin_id: sozler/24/dal-02/sir-02/c145
+    ozellik: "Haşir ve Kıyâmet, nazarı oraya çıkan için kış ile baharın gelişi kadar kolay görünür."
+    rol: ornek
+    esma: [{isimler: [kadir, muhyi], ifade: "Kadîr ve Muhyî gibi isimlerin mertebe-i uzmâsına", metin_id: sozler/24/dal-02/sir-02/c142}]
+
+vecheler: []
+
+yer:
+  eser: Sözler
+  bolum: Yirmidördüncü Söz › İkinci Dal
+  metin_id: sozler/24/dal-02/sir-02/c135..c137
+
+yerler: []
+
+kuran_atiflari: []
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+dogrulama_notlari:
+  - >-
+    Zühre, Katre ve Reşha'nın kimlere misal olduğunu metin "Sen “Zühre” ol" hitaplarıyla kendisi kuruyor (c067, c071,
+    c075); hâşiyeye göre üç misal her tabakadaki üç tâifeye bakar. Temsilin iki tarîki (berzahsız: nübüvvet; berzahlı:
+    velâyet, c045–c049) ayrıca anılıyor.
+  - >-
+    Kartın bütün olguları fiziksel temsilin ya da kıyasın örneğidir (rol: ornek); kart özlü hakikat ve temsili için
+    açıldı (K-067).

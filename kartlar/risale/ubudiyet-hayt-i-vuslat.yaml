@@ -1,0 +1,187 @@
+id: risale.ubudiyet-hayt-i-vuslat
+tur: risale
+
+ad:
+  tr: Ubûdiyet, kavuşma ipi
+  en: Worship, the thread of union
+
+oz:
+  tr: >-
+    Ubûdiyet insanın yüzünü fenâdan bekâya, halktan Hakk'a, kesretten vahdete çeviren bir kavuşma ipidir.
+  en: >-
+    Worship is a thread of union that turns man's face from transience to permanence, from creation to God, from
+    multiplicity to unity.
+
+kategori: iman_hakikati
+
+maksad:
+  - {maksadlar: [adalet-ibadet], ifade: "Ubûdiyet ise, onun yüzünü fenâdan bekàya, halktan Hakk’a", metin_id: sozler/24/dal-05/meyve-05/c003}
+  - {maksadlar: [nubuvvet], ifade: "Hazret‑i Peygamber Aleyhissalâtü Vesselâm, onun kalbinde o büyük elektrik lambasıdır.", metin_id: sozler/24/dal-05/meyve-04/c017}
+
+# Köprü düzeni (K-065, K-070): Yirmidördüncü Söz'ün Beşinci Dalı (beş meyve) tek kart; kartın hakikati Beşinci
+# Meyve'den, kendi hakikati, temsili ya da olgusu olan meyveler veçhe. Bütün 'metin', 'cozum' ve 'ifade'ler
+# Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi).
+hakikat:
+  metin: >-
+    Ubûdiyet ise, onun yüzünü fenâdan bekàya, halktan Hakk’a, kesretten vahdete, müntehâdan mebde'e çeviren bir
+    hayt-ı vuslat, yâhut mebde' ve müntehâ ortasında bir nokta-i ittisaldir.
+  metin_id: sozler/24/dal-05/meyve-05/c003
+  esma: [{isimler: [hak], ifade: "halktan Hakk’a", metin_id: sozler/24/dal-05/meyve-05/c003}]
+
+temsiller:
+  - id: meyve-ve-cekirdek
+    ad: Tohum olacak şuurlu meyve
+    tur: fiziksel
+    metin: >-
+      Nasıl ki, tohum olacak kıymetdâr bir meyve‑i zîşuûr, ağacın altındaki zîrûhlara baksa, güzelliğine güvense,
+      kendini onların ellerine atsa veya gaflet edip düşse, onların ellerine düşecek, parçalanacak, âdi bir tek meyve
+      gibi zâyi' olacak. Eğer o meyve, nokta-i istinâdını bulsa, içindeki çekirdek, bütün ağacın cihetü'l-vahdetini
+      tutmakla beraber ağacın bekàsına ve hakikatinin devamına vâsıta olacağını düşünebilse, o vakit o tek meyve içinde
+      bir tek çekirdek, bir hakikat-i külliye-i dâimeye, bir ömr-ü bâkî içinde mazhar oluyor.
+    metin_id: sozler/24/dal-05/meyve-05/c004..c005
+    cozum: >-
+      Öyle de; insan, eğer kesrete dalıp, kâinât içinde boğulup, dünyanın muhabbetiyle sersem olarak fânîlerin
+      tebessümlerine aldansa, onların kucaklarına atılsa, elbette nihâyetsiz bir hasârete düşer. Hem fenâ, hem fânî,
+      hem ademe düşer. Hem ma'nen kendini i'dâm eder. Eğer lisân‑ı Kur'ân’dan kalb kulağıyla îmân derslerini işitip
+      başını kaldırsa, vahdete müteveccih olsa, ubûdiyetin mi'râcıyla arş-ı kemâlâta çıkabilir. Bâkî bir insan olur.
+    cozum_id: sozler/24/dal-05/meyve-05/c006..c010
+    esleme:
+      - {temsilde: "kendini onların ellerine atsa", hakikatte: "fânîlerin tebessümlerine aldansa, onların kucaklarına atılsa", metin_id: sozler/24/dal-05/meyve-05/c006}
+      - {temsilde: "nokta-i istinâdını bulsa", hakikatte: "vahdete müteveccih olsa", metin_id: sozler/24/dal-05/meyve-05/c009}
+    olgular: [tohumun-agaci-tasimasi]
+
+olgular:
+  - olgu: tohumun-agaci-tasimasi
+    metin_id: sozler/24/dal-05/meyve-05/c005
+    ozellik: "Meyvenin içindeki çekirdek bütün ağacın birliğini tutar, ağacın bekasına ve hakikatinin devamına vasıta olur."
+    rol: ornek
+
+vecheler:
+  - id: muhabbetin-sahibi
+    ad: Muhabbeti hakiki sahibine vermek
+    hakikat:
+      metin: >-
+        Aklın varsa, bütün o muhabbetleri topla, hakîki sâhibine ver, şu belâlardan kurtul! Şu nihâyetsiz muhabbetler,
+        nihâyetsiz bir kemâl ve cemâl sâhibine mahsûstur. Ne vakit hakîki sâhibine verdin, o vakit bütün eşyayı O’nun
+        nâmıyla ve O’nun âyinesi olduğu cihetle ızdırâbsız sevebilirsin.
+      metin_id: sozler/24/dal-05/meyve-01/c040..c042
+      esma: [{isimler: [halik, celil], ifade: "Hàlık‑ı Zülcelâl’inden havf etmek", metin_id: sozler/24/dal-05/meyve-01/c022}]
+    temsiller: []
+    olgular:
+      - olgu: annelerin-sefkati
+        metin_id: sozler/24/dal-05/meyve-01/c024..c027
+        ozellik: "Anne yavrusunu korkutup şefkatle göğsüne çeker; o korku yavruya lezzetlidir; bütün annelerin şefkati İlâhî rahmetin bir parıltısıdır."
+        rol: dayanak
+        esma: [{isimler: [allah], ifade: "Rahmet-i İlâhiye’nin bir lem'asıdır", metin_id: sozler/24/dal-05/meyve-01/c027}]
+      - olgu: atesbocegi-isigi
+        metin_id: sozler/24/dal-05/meyve-01/c058..c059
+        ozellik: "Yıldız böceği bütün sevdiklerini karanlığa gömer, kendindeki küçük bir ışıkla yetinir."
+        rol: ornek
+
+  - id: ubudiyet-netice-i-nimet
+    ad: Ubûdiyet geçmiş nimetin neticesidir
+    hakikat:
+      metin: >-
+        Ubûdiyet, mukaddime‑i mükâfât-ı lâhika değil, belki netice-i ni'met-i sâbıkadır. Evet, biz ücretimizi almışız.
+        Ona göre hizmetle ve ubûdiyetle muvazzafız.
+      metin_id: sozler/24/dal-05/meyve-02/c002..c004
+      esma:
+        - {isimler: [halik, celil], ifade: "Hayr‑ı mahz olan vücûdu sana giydiren Hàlık-ı Zülcelâl", metin_id: sozler/24/dal-05/meyve-02/c006}
+        - {isimler: [rezzak], ifade: "Rezzâk ismiyle", metin_id: sozler/24/dal-05/meyve-02/c006}
+    temsiller:
+      - id: bes-kurusluk-hediye
+        ad: Padişaha beş kuruşluk hediye
+        tur: beseri
+        metin: >-
+          Meselâ: Nasıl ki, bir adam beş kuruş kıymetinde bir hediye ile, bir pâdişahın huzuruna girer ve görür ki,
+          herbiri milyonlara değer hediyeler, makbûl adamlardan gelmiş, orada dizilmiş. Onun kalbine gelir: “Benim
+          hediyem hiçtir, ne yapayım?” Birden der: “Ey Seyyidim! Bütün şu kıymetdâr hediyeleri kendi nâmıma sana takdim
+          ediyorum. Çünkü; sen onlara lâyıksın. Eğer benim iktidarım olsaydı, bunların bir mislini sana hediye ederdim.”
+          İşte hiç ihtiyacı olmayan ve raiyetinin derece‑i sadâkat ve hürmetlerine alâmet olarak hediyelerini kabûl eden
+          o pâdişah, o bîçârenin o büyük ve küllî niyetini ve arzusunu ve o güzel ve yüksek i'tikàd liyâkatini, en büyük
+          bir hediye gibi kabûl eder.
+        metin_id: sozler/24/dal-05/meyve-02/c027..c033
+        cozum: >-
+          Aynen öyle de: Âciz bir abd, namazında “Ettehiyyâtü lillâh” der. Yani: Bütün mahlûkatın hayatlarıyla sana
+          takdim ettikleri hediye‑i ubûdiyetlerini, ben kendi hesabıma, umumunu sana takdim ediyorum. Eğer elimden
+          gelseydi onlar kadar tahiyeler sana takdim edecektim. Hem sen onlara, hem daha fazlasına lâyıksın. İşte şu
+          niyet ve i'tikàd, pek geniş bir şükr‑ü küllîdir.
+        cozum_id: sozler/24/dal-05/meyve-02/c034..c038
+        esleme:
+          - {temsilde: "herbiri milyonlara değer hediyeler", hakikatte: "Bütün mahlûkatın hayatlarıyla sana takdim ettikleri hediye‑i ubûdiyetlerini", metin_id: sozler/24/dal-05/meyve-02/c035}
+          - {temsilde: "Bütün şu kıymetdâr hediyeleri kendi nâmıma sana takdim ediyorum", hakikatte: "ben kendi hesabıma, umumunu sana takdim ediyorum", metin_id: sozler/24/dal-05/meyve-02/c035}
+          - {temsilde: "o büyük ve küllî niyetini", hakikatte: "şu niyet ve i'tikàd, pek geniş bir şükr‑ü küllîdir", metin_id: sozler/24/dal-05/meyve-02/c038}
+        olgular: []
+    olgular:
+      - olgu: tohumun-agaci-tasimasi
+        metin_id: sozler/24/dal-05/meyve-02/c039..c042
+        ozellik: "Bitkilerin tohum ve çekirdekleri onların niyetleridir; kavun kalbinde çekirdekler suretinde bin niyet eder."
+        rol: dayanak
+        esma: [{isimler: [halik], ifade: "Yâ Hàlık’ım", metin_id: sozler/24/dal-05/meyve-02/c040}]
+
+  - id: buyuk-lamba
+    ad: Kalbin büyük lambası
+    hakikat:
+      metin: >-
+        Ehl‑i dünyaya, hususan ehl-i sefâhete, hususan ehl-i küfre bakıp sûrî zînet ve aldatıcı gayr-ı meşrû
+        lezzetlerine aldanıp taklid etme. Çünkü; sen onları taklid etsen, onlar gibi olamazsın. Pek çok sukùt
+        edeceksin.
+      metin_id: sozler/24/dal-05/meyve-04/c002..c004
+      esma: [{isimler: [rabb], ifade: "Rabbini de tanımaz", metin_id: sozler/24/dal-05/meyve-04/c020}]
+    temsiller:
+      - id: iki-saray
+        ad: Lambaları ana lambaya bağlı ve bağsız iki saray
+        tur: fiziksel
+        metin: >-
+          Meselâ: Nasıl ki; bir saray bulunsa, büyük bir dâiresinde büyük bir elektrik lambası bulunur. O elektrikten
+          teşa'ub etmiş ve onunla bağlı küçük küçük elektrikler, küçük menzillere taksim edilmiş. Şimdi birisi o büyük
+          elektrik lambasının düğmesini çevirip ziyâyı kapatsa, bütün menziller derin bir karanlık içine ve bir vahşete
+          düşer. Ve başka sarayda büyük elektrik lambasıyla merbût olmayan küçük elektrik lambaları her menzilde
+          bulunuyor. O saray sâhibi, büyük elektrik lambasının düğmesini çevirerek kapatsa, sâir menzillerde ışıklar
+          bulunabilir. Onunla işini görebilir. Hırsızlar istifade edemezler.
+        metin_id: sozler/24/dal-05/meyve-04/c008..c014
+        cozum: >-
+          Birinci saray, bir Müslümandır. Hazret‑i Peygamber Aleyhissalâtü Vesselâm, onun kalbinde o büyük elektrik
+          lambasıdır. Eğer O’nu unutsa – El-iyâzü Billâh – kalbinden O’nu çıkarsa, hiçbir peygamberi daha kabûl edemez.
+          Belki hiçbir kemâlâtın yeri, rûhunda kalamaz. Hattâ Rabbini de tanımaz. Mâhiyetindeki bütün menziller ve
+          latîfeler, karanlığa düşer ve kalbinde müdhiş bir tahribât ve vahşet oluyor.
+        cozum_id: sozler/24/dal-05/meyve-04/c016..c021
+        esleme:
+          - {temsilde: "bir saray bulunsa", hakikatte: "Birinci saray, bir Müslümandır", metin_id: sozler/24/dal-05/meyve-04/c016}
+          - {temsilde: "büyük bir elektrik lambası", hakikatte: "Hazret‑i Peygamber Aleyhissalâtü Vesselâm, onun kalbinde o büyük elektrik lambasıdır", metin_id: sozler/24/dal-05/meyve-04/c017}
+          - {temsilde: "küçük menzillere", hakikatte: "Mâhiyetindeki bütün menziller ve latîfeler", metin_id: sozler/24/dal-05/meyve-04/c021}
+          - {temsilde: "başka sarayda", hakikatte: "ecnebîler, o ikinci saraya benzerler", metin_id: sozler/24/dal-05/meyve-04/c024}
+        olgular: [elektrik-lambalari]
+    olgular:
+      - olgu: elektrik-lambalari
+        metin_id: sozler/24/dal-05/meyve-04/c008..c014
+        ozellik: "Ana lambaya bağlı küçük lambalar ana lamba kapanınca hep birden söner; ona bağlı olmayan lambalar yanmaya devam eder."
+        rol: ornek
+
+yer:
+  eser: Sözler
+  bolum: Yirmidördüncü Söz › Beşinci Dal
+  metin_id: sozler/24/dal-05/meyve-05/c003
+
+yerler: []
+
+kuran_atiflari:
+  - {sure: 3, ayet: '31', metin_id: sozler/24/dal-05/meyve-01/c071}
+  - {sure: 10, ayet: '58', metin_id: sozler/24/dal-05/meyve-02/c024}
+  - {sure: 1, ayet: '5', metin_id: sozler/24/dal-05/meyve-02/c046}
+  - {sure: 7, ayet: '158', metin_id: sozler/24/dal-05/meyve-03/c012}
+  - {sure: 7, ayet: '179', metin_id: sozler/24/dal-05/meyve-04/c033}
+  - {sure: 6, ayet: '76', metin_id: sozler/24/dal-05/meyve-05/c012}
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+dogrulama_notlari:
+  - >-
+    Kartın hakikati Beşinci Meyve'den alındı; beş meyvenin hepsi nefse hitapla ubûdiyete yönelttiği için ekip okuması.
+    Üçüncü Meyve (Sünnet'e ittiba) temsilsiz ve olgusuzdur, veçhe yapılmadı.
+  - >-
+    Beşinci Meyve'nin Fârisî beyitleri Onyedinci Söz'ün İkinci Makamı'na havale ediliyor; Birinci Meyve'nin sonundaki
+    Âl-i İmrân 31 ve Beşinci Meyve'deki En'âm 76 geçerken anıldığından ayet kartlarına not eklenmedi.

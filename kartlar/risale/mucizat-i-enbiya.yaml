@@ -103,7 +103,8 @@ yer:
   bolum: Yirminci Söz › İkinci Makam › Mukaddime
   metin_id: sozler/20/makam-02/mukaddime/c010..c013
 
-yerler: []
+yerler:
+  - {bolum: "Yirmidördüncü Söz › Üçüncü Dal › Birinci Asıl", metin_id: sozler/24/dal-03/asil-01/c003..c008}
 
 kuran_atiflari:
   - {sure: 6, ayet: '59', metin_id: sozler/20/makam-02/c007}

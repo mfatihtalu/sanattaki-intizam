@@ -465,6 +465,12 @@ olgular:
     alan: [biyoloji, termodinamik]
     durum: taslak
 
+  - id: tohumlarin-yayilmasi
+    ad: {tr: "Tohumların yayılması", en: "Seed dispersal"}
+    tanim: Bitki tohumlarının kanatçık, etli meyve, çengel ya da patlayarak fırlama gibi yollarla ana bitkiden uzaklara taşınması.
+    alan: [biyoloji]
+    durum: taslak
+
   - id: dikenler
     ad: {tr: "Bitkilerin dikenleri", en: "Thorns of plants"}
     tanim: Bazı ağaç ve bitkilerin dikenlerle donanarak kendilerini koruması.
@@ -530,6 +536,18 @@ olgular:
     durum: taslak
     cevsen:
       - {isimler: [rabb], bab: 53, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c122, ifade: "يَا رَبَّ الصِّغَارِ وَ الْكِبَارِ"}
+
+  - id: cekirge-surusu
+    ad: {tr: "Çekirge sürüleri", en: "Locust swarms"}
+    tanim: Çekirgelerin bazı mevsimlerde çok büyük sürüler hâlinde ortaya çıkması, öteki zamanlarda az sayıda bireyde kalması.
+    alan: [biyoloji]
+    durum: taslak
+
+  - id: atesbocegi-isigi
+    ad: {tr: "Ateşböceğinin ışığı", en: "The firefly's light"}
+    tanim: Ateşböceğinin karanlıkta kendi bedeninden küçük bir ışık yayması.
+    alan: [biyoloji, optik_dalgalar]
+    durum: taslak
 
   - id: gunluk-ihtiyaclar
     ad: {tr: "Yeme, içme ve solumanın her gün tekrarı", en: "The daily repetition of eating, drinking and breathing"}
