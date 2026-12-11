@@ -59,6 +59,7 @@ yer:
 yerler:
   - {bolum: "İkinci Söz", metin_id: sozler/2/c044}
   - {bolum: "Yedinci Söz", metin_id: sozler/7/c073}
+  - {bolum: "Yirmibeşinci Söz › Onuncu Mes'ele › İkinci Hâşiye", metin_id: sozler/25/mesele-10/hasiye/hasiye-02/c009}
 
 kuran_atiflari: []
 
@@ -66,7 +67,7 @@ kaynaklar: [nursi_kulliyat, erisale]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-10'
+son_guncelleme: '2026-12-11'
 dogrulama_notlari:
   - >-
     Yedinci Esâs'taki "îkazât‑ı Sübhâniye" (c003) isim olarak alınmadı (danışman kararı, K-064); isim, mevsimlerin

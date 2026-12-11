@@ -135,6 +135,8 @@ vecheler:
       - {olgu: irmaklarin-kaynagi, metin_id: sozler/25/sule-02/nur-02/nukte-06/c009, ozellik: "Irmaklar ve büyük nehirler insanın fıtrî taşıtları hükmünde musahhar kılınır.", rol: dayanak, esma: [{isimler: [hak], ifade: "Cenâb‑ı Hakk’ın insana karşı", metin_id: sozler/25/sule-02/nur-02/nukte-06/c007}]}
       - {olgu: mevsimler, metin_id: sozler/25/sule-02/nur-02/nukte-06/c009, ozellik: "Güneş ile Ay seyrettirilip mevsimler ve mevsimlerde değişen renk renk nimetler getirilir; ikisi o büyük dolabı çeviren iki dümenci gibidir.", rol: dayanak, esma: [{isimler: [hak], ifade: "Cenâb‑ı Hakk’ın insana karşı", metin_id: sozler/25/sule-02/nur-02/nukte-06/c007}]}
       - {olgu: gece-gunduz, metin_id: sozler/25/sule-02/nur-02/nukte-06/c010, ozellik: "Gece uyku için bir örtü, gündüz geçim için bir ticaret yeri olarak musahhar kılınır.", rol: dayanak, esma: [{isimler: [hak], ifade: "Cenâb‑ı Hakk’ın insana karşı", metin_id: sozler/25/sule-02/nur-02/nukte-06/c007}]}
+      - {olgu: gunes, metin_id: sozler/25/mesele-10/c039, ozellik: "Kur'ân bir zerreyi göz bebeğine yerleştirdiği gibi aynı âyetle Güneş'i de göğün göz bebeğine yerleştirir ve göğe bir göz yapar.", rol: ornek, esma: [{isimler: [ehad, vahid], ifade: "Ehadiyet içinde Vâhidiyet’i ifâde eder", metin_id: sozler/25/mesele-10/c038}]}
+      - {olgu: gece-gunduz, metin_id: sozler/25/mesele-10/c040..c041, ozellik: "Gecenin gündüze, gündüzün geceye geçirilmesi göklerle yerin haşmetli yaratılışıyla ve kalplerin hatıralarını bilmekle bir arada anılır.", rol: ornek}
 
   - id: sebeb-ve-musebbeb
     ad: Sebep ile müsebbep arasındaki manevi mesafe
@@ -196,7 +198,8 @@ vecheler:
       - {olgu: canli-turleri, metin_id: sozler/25/sule-02/nur-02/nukte-10/c006, ozellik: "Zemin hayvan ve bitki denilen hayatlı kelimeleriyle Hâlık'ını tesbih eder.", rol: ornek, esma: [{isimler: [halik, celil], ifade: "Hàlık-ı Zülcelâl’ini tesbih ve tevhid etmekle", metin_id: sozler/25/sule-02/nur-02/nukte-10/c006}]}
       - {olgu: agacin-meyveye-yonelmesi, metin_id: sozler/25/sule-02/nur-02/nukte-10/c006, ozellik: "Her ağaç yaprak, çiçek ve meyvelerinin kelimeleriyle tesbih edip birliğine şahitlik eder.", rol: ornek, esma: [{isimler: [halik, celil], ifade: "Hàlık-ı Zülcelâl’ini tesbih ve tevhid etmekle", metin_id: sozler/25/sule-02/nur-02/nukte-10/c006}]}
 
-yerler: []
+yerler:
+  - {bolum: "Yirmibeşinci Söz › Onuncu Mes'ele (Medenî âyetlerin fezlekeleri)", metin_id: sozler/25/mesele-10/c035..c041}
 
 yer:
   eser: Sözler

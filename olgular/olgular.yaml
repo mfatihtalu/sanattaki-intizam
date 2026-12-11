@@ -197,6 +197,7 @@ olgular:
     durum: taslak
     yerler:
       - {bolum: "Sözler › Onyedinci Söz › Zeyl › Barla Yaylası", metin_id: sozler/17/zeyl/barla-yaylasi-cam-katran-ardic/c062..c065, ozellik: "Rüzgâr dağ başındaki ağaçları sallar; binlerce yaprak havanın dokunmasıyla dil olup Hû zikrini tekrar eder, hayatlarıyla Sâni'lerini ilan eder.", esma: [{isimler: [hay, kayyum], ifade: "Hayy‑ı Kayyûm", metin_id: sozler/17/zeyl/barla-yaylasi-cam-katran-ardic/c065}]}
+      - {bolum: "Sözler › Yirmibeşinci Söz › Onuncu Mes'ele › İkinci Hâşiye", metin_id: sozler/25/mesele-10/hasiye/hasiye-02/c002, ozellik: "Havanın dokunmasıyla kavak ağaçları, dalları ve yaprakları bir zikir halkası gibi hareket eder; gaflet nazarı bu hareketi yokluktan titreyiş sanar, iman nuru her yaprağa hikmet ve vazife gösterir.", esma: [{isimler: [sani, celil], ifade: "Sâni'‑i Zülcelâl’in esmâsına bakar", metin_id: sozler/25/mesele-10/hasiye/hasiye-02/kisim-01/c001}]}
     cevsen:
       - {isimler: [mursil], bab: 66, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c152, ifade: "يَا مَنْ يُرْسِلُ الرِّيَاحَ بُشْرًا بَيْنَ يَدَىْ رَحْمَتِه۪"}
 
