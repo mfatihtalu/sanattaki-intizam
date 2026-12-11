@@ -1,0 +1,193 @@
+id: risale.kelamin-dort-menbai
+tur: risale
+
+ad:
+  tr: Kelâmın dört kaynağı
+  en: The four sources of speech
+
+oz:
+  tr: >-
+    Bir sözün yüceliği ve kuvveti söyleyene, muhataba, maksada ve makama bakar; bu dört kaynaktan bakılınca Kur'an
+    başka hiçbir kelâmla kıyas edilemez.
+  en: >-
+    The loftiness and force of speech depend on the speaker, the addressee, the purpose and the occasion; seen from
+    these four sources the Qur'an cannot be compared with any other speech.
+
+kategori: iman_hakikati
+
+maksad:
+  - {maksadlar: [hasir], ifade: "neticesi olan haşri", metin_id: sozler/25/sule-02/nur-03/c040}
+
+# Köprü düzeni (K-065, K-070): Yirmibeşinci Söz'ün İkinci Şu'lesi'nin Üçüncü Nur'u tek kart; üç veçhe: söyleyenin
+# irade ve kudretini taşıyan emir, söz ile fiilin birleşmesi (Kâf 6-11) ve Kur'an'ın hakiki makamı. Bütün 'metin',
+# 'cozum' ve 'ifade'ler Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi).
+hakikat:
+  metin: >-
+    Kur'ân, başka kelâmlarla kàbil‑i kıyâs olamaz. Çünkü; kelâmın tabakaları, ulviyet ve kuvvet ve hüsn-ü cemâl
+    cihetinden dört menba'ı var. Biri mütekellim, biri muhâtab, biri maksad, biri makam’dır.
+  metin_id: sozler/25/sule-02/nur-03/c002..c004
+  esma: [{isimler: [halik, celil], ifade: "Şems ve Kamer’in Hàlık-ı Zülcelâl’inin kelâmı", metin_id: sozler/25/sule-02/nur-03/c067}]
+  parcalar:
+    - Biri mütekellim
+    - biri muhâtab
+    - biri maksad
+    - biri makam
+
+temsiller: []
+
+olgular: []
+
+vecheler:
+  - id: emrin-kuvveti
+    ad: Söyleyenin irade ve kudretini taşıyan emir
+    hakikat:
+      metin: >-
+        Evet, mâdem kelâm, mütekellime bakıyor. Eğer o kelâm emir ve nehiy ise; mütekellimin derecesine göre irâde ve
+        kudreti de tazammun eder. O vakit söz mukâvemet‑sûz olur, maddî elektrik gibi te'sir eder, kelâmın ulviyet ve
+        kuvveti o nisbette tezâyüd eder.
+      metin_id: sozler/25/sule-02/nur-03/c013..c015
+      esma_notu: isim bağlamda anılmıyor
+    temsiller:
+      - id: amir-ve-nefer
+        ad: Ordusuna "Arş!" diyen kumandan ile sıradan nefer
+        tur: beseri
+        metin: >-
+          Evet, emri nâfiz, büyük bir âmirin mutî' ve büyük bir ordusuna “Arş!” emri nerede!‥ Ve şöyle bir emir, âdi
+          bir neferden işitilse, iki emir sûreten bir iken ma'nen bir neferle bir ordu kumandanı kadar farkı var.
+        metin_id: sozler/25/sule-02/nur-03/c030..c031
+        cozum: >-
+          Evet, temennîden neş'et eden arzular ve o arzulardan neş'et eden fuzûliyâne emirler nerede! Hakikat-i
+          âmiriyetle muttasıf bir âmirin iş başında hakikat-i emri nerede!‥
+        cozum_id: sozler/25/sule-02/nur-03/c028..c029
+        esleme:
+          - {temsilde: "büyük bir âmirin", hakikatte: "Hakikat-i âmiriyetle muttasıf bir âmirin", metin_id: sozler/25/sule-02/nur-03/c029}
+          - {temsilde: "âdi bir neferden", hakikatte: "fuzûliyâne emirler", metin_id: sozler/25/sule-02/nur-03/c028}
+        olgular: []
+      - id: yildiz-bocegi-ve-gunes
+        ad: Yıldız böceği ile Güneş
+        tur: fiziksel
+        metin: >-
+          Acaba yıldız böceğinin Güneş’e nisbeti gibi kalmıyorlar mı?
+        metin_id: sozler/25/sule-02/nur-03/c034
+        cozum: >-
+          Şu iki âyette iki emrin kuvvet ve ulviyetine bak, sonra beşerin emirler nev'indeki kelâmına bak.
+        cozum_id: sozler/25/sule-02/nur-03/c033
+        esleme:
+          - {temsilde: "yıldız böceğinin", hakikatte: "beşerin emirler nev'indeki kelâmına", metin_id: sozler/25/sule-02/nur-03/c033}
+          - {temsilde: "Güneş’e", hakikatte: "iki emrin kuvvet ve ulviyetine", metin_id: sozler/25/sule-02/nur-03/c033}
+        olgular: [atesbocegi-isigi, gunes]
+    olgular:
+      - {olgu: atesbocegi-isigi, metin_id: sozler/25/sule-02/nur-03/c034, ozellik: "Yıldız böceğinin küçük ışığı Güneş'in yanında kıyasa gelmez.", rol: ornek, esma_notu: isim bağlamda anılmıyor}
+      - {olgu: gunes, metin_id: sozler/25/sule-02/nur-03/c034, ozellik: "Güneş'in ışığı yıldız böceğinin ışığıyla kıyas kabul etmez.", rol: ornek, esma_notu: isim bağlamda anılmıyor}
+      - {olgu: bulut-ve-yagmur, metin_id: sozler/25/sule-02/nur-03/c016..c019, ozellik: "Vazifesi biten yerin suyunu yutması ve göğün yağmuru kesmesi irade ve kudret taşıyan bir emre itaatle olur.", rol: dayanak, esma_notu: isim bağlamda anılmıyor}
+      - {olgu: goklerle-yerin-ayrilmasi, metin_id: sozler/25/sule-02/nur-03/c020..c025, ozellik: "Gök ve yer ister istemez emre gelip yokluktan varlığa, sanat sergisine çıkar ve kendilerine gösterilen vazifeyi O'nun kuvvetiyle görür.", rol: dayanak, esma_notu: isim bağlamda anılmıyor}
+
+  - id: soz-ve-fiil
+    ad: Sözün fiille birleşmesi
+    hakikat:
+      metin: >-
+        hakîki bir mâlikin iş başındaki bir tasviri ve hakîki bir san'atkârın işlediği vakit san'atına dair verdiği
+        beyânâtı ve hakîki bir mün'imin ihsân başında iken beyân ettiği ihsânatı, yani kavl ile fiili birleştirmek,
+        kendi fiilini hem göze, hem kulağa tasvir etmek
+      metin_id: sozler/25/sule-02/nur-03/c035
+      esma_notu: isim bağlamda anılmıyor
+    temsiller: []
+    olgular:
+      - {olgu: gok, metin_id: sozler/25/sule-02/nur-03/c047, ozellik: "Gök muntazam ve muhteşem bir surette bina edilmiştir.", rol: dayanak}
+      - {olgu: yildizlar, metin_id: sozler/25/sule-02/nur-03/c048, ozellik: "Gök yıldızlarla, Ay ve Güneş ile süslenmiş, hiçbir kusur ve noksan bırakılmamıştır.", rol: dayanak}
+      - {olgu: yer, metin_id: sozler/25/sule-02/nur-03/c049, ozellik: "Zemin insana hikmetle serilip döşenmiştir.", rol: dayanak}
+      - {olgu: daglar, metin_id: sozler/25/sule-02/nur-03/c050, ozellik: "Yerde dağlar sabit kılınmış, yer denizin istilâsından korunmuştur.", rol: dayanak}
+      - {olgu: topraktan-bitkiler, metin_id: sozler/25/sule-02/nur-03/c051..c052, ozellik: "Yerde her cinsten çift ve rengârenk bitkiler yaratılıp yerin her tarafı onlarla güzelleştirilmiştir.", rol: dayanak}
+      - {olgu: bulut-ve-yagmur, metin_id: sozler/25/sule-02/nur-03/c053..c054, ozellik: "Gökten bereketli bir su gönderilip onunla bağlar, bostanlar, taneler ve yüksek hurma ağaçları yaratılır, rızık onunla yetiştirilir.", rol: dayanak}
+      - {olgu: baharda-canlanma, metin_id: sozler/25/sule-02/nur-03/c055..c057, ozellik: "O suyla ölmüş memleket diriltilir, binlerce dünyevî haşir yapılır; bitkilerin ölü yerden çıkarılması gibi haşirde insanların çıkışı da böyledir.", rol: dayanak}
+
+  - id: hakiki-makam
+    ad: Kur'an'ın muvazeneye gelmez makamı
+    hakikat:
+      metin: >-
+        Şimdi ise; tahkîk nâmına değil, hakikat nâmına bir-iki söz ile Kur'ân’ın muvâzeneye gelmez hakîki makamına
+        işâret edeceğiz:
+      metin_id: sozler/25/sule-02/nur-03/c063
+      esma_notu: isim bağlamda anılmıyor
+    temsiller:
+      - id: siselerdeki-yildizlar
+        ad: Şişelerde görünen yıldız akisleri
+        tur: fiziksel
+        metin: >-
+          Evet, sâir kelâmların Kur'ân’ın âyâtına nisbeti, şişelerdeki görünen yıldızların küçücük akisleriyle
+          yıldızların aynına nisbeti gibidir.
+        metin_id: sozler/25/sule-02/nur-03/c064
+        cozum: >-
+          Evet herbiri birer hakikat‑i sâbiteyi tasvir eden, gösteren Kur'ân’ın kelimâtı nerede! Beşerin fikri ve
+          duygularının âyineciklerinde kelimâtıyla tersîm ettikleri mânâlar nerede!‥
+        cozum_id: sozler/25/sule-02/nur-03/c065..c066
+        esleme:
+          - {temsilde: "yıldızların aynına", hakikatte: "Kur'ân’ın kelimâtı", metin_id: sozler/25/sule-02/nur-03/c065}
+          - {temsilde: "şişelerdeki görünen yıldızların küçücük akisleri", hakikatte: "Beşerin fikri ve duygularının âyineciklerinde kelimâtıyla tersîm ettikleri mânâlar", metin_id: sozler/25/sule-02/nur-03/c066}
+        olgular: [aynalarda-aks, yildizlar]
+      - id: secere-i-tuba
+        ad: Şecere-i tûbâ
+        tur: fiziksel
+        metin: >-
+          Kur'ân bir şecere‑i tûbâ hükmüne geçip şu Âlem-i İslâmiye’yi bütün maneviyatıyla, şeâir ve kemâlâtıyla,
+          desâtir ve ahkâmıyla yapraklar sûretinde neşredip, asfiyâ ve evliyâsını birer çiçek hükmünde o ağacın
+          âb-ı hayatıyla taze, güzel gösterip, bütün kemâlât ve hakàik-ı kevniye ve İlâhiye’yi semere verip,
+          meyvelerindeki çok çekirdekleri amelî birer düstur, birer program hükmüne geçip yine meyvedâr ağaç hükmünde
+          müteselsil hakàikı gösteren
+        metin_id: sozler/25/sule-02/nur-03/c074
+        esleme:
+          - {temsilde: "yapraklar", hakikatte: "şeâir ve kemâlâtıyla, desâtir ve ahkâmıyla", metin_id: sozler/25/sule-02/nur-03/c074}
+          - {temsilde: "birer çiçek", hakikatte: "asfiyâ ve evliyâsını", metin_id: sozler/25/sule-02/nur-03/c074}
+          - {temsilde: "çekirdekleri", hakikatte: "amelî birer düstur, birer program", metin_id: sozler/25/sule-02/nur-03/c074}
+        olgular: [tohumun-agaci-tasimasi]
+      - id: saray-ustasi
+        ad: Muhteşem sarayın nakışlarını bozan âdi usta
+        tur: beseri
+        metin: >-
+          o sarayın bütün cevâhir ve zînetlerinden bî-behre bir âdi adam, âdi hânelerin bir ustası, o saraya girip o
+          kıymetdâr taşlardaki ulvî nakışları bozup, çocukça hevesine göre âdi bir hânenin vaziyetine göre bir intizam,
+          bir sûret verse
+        metin_id: sozler/25/sule-02/nur-03/c081
+        cozum: >-
+          Şimdi biri çıksa Kur'ân’ın getirdiği hakàiktan bir kısmına kendi hevesince çocukça bir intizam verse,
+          Kur'ân’ın bazı âyâtına muâraza için nisbet etse, “Kur'ân’a yakın bir kelâm söyledim.” dese, öyle ahmakàne bir
+          sözdür ki…
+        cozum_id: sozler/25/sule-02/nur-03/c080
+        esleme:
+          - {temsilde: "kıymetdâr taşlardaki ulvî nakışları", hakikatte: "Kur'ân’ın getirdiği hakàiktan bir kısmına", metin_id: sozler/25/sule-02/nur-03/c080}
+          - {temsilde: "çocukça hevesine göre", hakikatte: "kendi hevesince çocukça bir intizam verse", metin_id: sozler/25/sule-02/nur-03/c080}
+        olgular: []
+    olgular:
+      - {olgu: aynalarda-aks, metin_id: sozler/25/sule-02/nur-03/c064, ozellik: "Şişelerde görünen yıldızların küçücük akisleri yıldızların aslıyla kıyas kabul etmez.", rol: ornek, esma_notu: isim bağlamda anılmıyor}
+      - {olgu: yildizlar, metin_id: sozler/25/sule-02/nur-03/c064, ozellik: "Yıldızların aslı, şişelerdeki küçücük akislerinin çok üstündedir.", rol: ornek, esma_notu: isim bağlamda anılmıyor}
+      - {olgu: tohumun-agaci-tasimasi, metin_id: sozler/25/sule-02/nur-03/c074, ozellik: "Ağacın meyvelerindeki çekirdekler birer program hükmüne geçip yine meyveli ağaç olarak birbirini takip eden bir silsileyi gösterir.", rol: ornek, esma_notu: isim bağlamda anılmıyor}
+
+yerler: []
+
+yer:
+  eser: Sözler
+  bolum: Yirmibeşinci Söz › İkinci Şu'le › Üçüncü Nur
+  metin_id: sozler/25/sule-02/nur-03/c002..c004
+
+kuran_atiflari:
+  - {sure: 11, ayet: '44', metin_id: sozler/25/sule-02/nur-03/c016}
+  - {sure: 41, ayet: '11', metin_id: sozler/25/sule-02/nur-03/c020}
+  - {sure: 36, ayet: '82', metin_id: sozler/25/sule-02/nur-03/c032}
+  - {sure: 2, ayet: '34', metin_id: sozler/25/sule-02/nur-03/c033}
+  - {sure: 50, ayet: '6', metin_id: sozler/25/sule-02/nur-03/c039}
+  - {sure: 50, ayet: '11', metin_id: sozler/25/sule-02/nur-03/c040}
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+dogrulama_notlari:
+  - >-
+    Dört kaynaktan mütekellim (emrin kuvveti) ve söz ile fiilin birleşmesi metnin kendi misalleriyle (Hûd 44, Fussilet
+    11, Kâf 6-11) açıldığı için veçhe yapıldı; muhatap, maksat ve makam ayrıca açılmadığından hakikatin parçası kaldı.
+    Üçüncü Nur'un sonundaki "ülfet ve zaman Kur'an'ı ihtiyarlatmadı" kısmı `risale.kuranin-tazeligi` kartına yer olarak
+    eklendi.
+  - >-
+    "Haşerât ile melâike" (c069) ve "çiçek resmi ile hakiki çiçek" (c042) benzetmeleri tek cümlelik ve olgusuz
+    olduğundan temsil olarak alınmadı.

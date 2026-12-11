@@ -53,6 +53,12 @@ tefsir_notlari:
     not: >-
       Üslup yer ve göğün iki mutî asker gibi emir dinlediğini, insanın isyanından kâinatın kızdığını ve böyle bir Zât'a isyan edilmemesi gerektiğini ifade eder; tufan gibi umumi bir hâdiseyi bütün neticeleriyle birkaç cümlede beyan eder.
     metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-03/c060..c066
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      İkinci Şu'le, söz emir ve nehiy ise söyleyenin derecesine göre irade ve kudret taşıdığını, o zaman karşı
+      konulmaz olup maddi elektrik gibi tesir ettiğini söyler; ayetteki emri 'Ey yer, vazifen bitti, suyunu yut; ey
+      gök, hacet kalmadı, yağmuru kes' diye açıklar.
+    metin_id: sozler/25/sule-02/nur-03/c013..c019
 
 # Maddi olgular (K-049, K-070): bu ayeti anlatan yer Risale kartında (risale.belagat-i-kuraniye); olgular orada.
 olgular: []

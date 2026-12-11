@@ -51,7 +51,8 @@ vecheler:
       - {olgu: erkek-ve-disi, metin_id: sozler/25/sule-01/sua-03/cilve-02/esas-02/c004..c005, ozellik: "Bütün hayvanların ve eşleşen bitkilerin şehadetiyle çiftleşmenin hikmeti ve gayesi nesildir; lezzet bu vazifeyi gördürmek için rahmetle verilen cüz'î bir ücrettir.", rol: dayanak, esma_notu: isim bağlamda anılmıyor}
       - {olgu: dogum-ve-nesil, metin_id: sozler/25/sule-01/sua-03/cilve-02/esas-02/c006..c007, ozellik: "Çiftleşme neslin ve türün bekası içindir; kadın yılda bir kez doğurabilir, ayın yarısında gebe kalabilir ve elli yaşlarında doğurganlığını yitirir, erkek ise çoğu zaman çok ileri yaşa kadar dölleyebilir.", rol: dayanak, esma_notu: isim bağlamda anılmıyor}
 
-yerler: []
+yerler:
+  - {bolum: "Sözler › Yirmibeşinci Söz › İkinci Şu'le › Üçüncü Nur", metin_id: sozler/25/sule-02/nur-03/c077..c079}
 
 yer:
   eser: Sözler
