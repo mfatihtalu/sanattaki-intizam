@@ -105,6 +105,7 @@ yer:
 
 yerler:
   - {bolum: "Yirmidördüncü Söz › Üçüncü Dal › Birinci Asıl", metin_id: sozler/24/dal-03/asil-01/c003..c008}
+  - {bolum: "Yirmialtıncı Söz › Hâtime › Dördüncü Fıkra", metin_id: sozler/26/hatime/fikra-04/c001..c005}
 
 kuran_atiflari:
   - {sure: 6, ayet: '59', metin_id: sozler/20/makam-02/c007}

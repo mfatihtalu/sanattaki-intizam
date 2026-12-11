@@ -351,7 +351,8 @@ yer:
   bolum: Yirmiikinci Söz › İkinci Makam › Birinci Lem'a
   metin_id: sozler/22/makam-02/lema-01/c010
 
-yerler: []
+yerler:
+  - {bolum: "Yirmialtıncı Söz › Hâtime › Birinci Fıkra", metin_id: sozler/26/hatime/fikra-01/c001..c005}
 
 kuran_atiflari:
   - {sure: 14, ayet: '25', metin_id: sozler/22/makam-01/c002}

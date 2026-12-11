@@ -149,6 +149,7 @@ yer:
 yerler:
   - {bolum: "Onyedinci Söz › İkinci Makam › Siyah Dutun Bir Meyvesi", metin_id: sozler/17/makam-02/siyah-dutun-bir-meyvesi/c017..c022}
   - {bolum: "Onyedinci Söz › Zeyl › Esmâ-i Hüsnâ ile Bir Münâcât", metin_id: sozler/17/zeyl/esma-i-husna-ile-bir-munacat/c021}
+  - {bolum: "Yirmialtıncı Söz › Hâtime › Dördüncü Fıkra", metin_id: sozler/26/hatime/fikra-04/c013..c016}
 
 kuran_atiflari:
   - {sure: 18, ayet: '7-8', metin_id: sozler/17/c002}

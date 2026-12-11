@@ -27,9 +27,18 @@ hakikat:
   metin_id: sozler/26/mebhas-01/c013..c014
   esma: [{isimler: [allah, rabb], ifade: "Rahmet‑i İlâhiye ve icâd eden, kudret-i Rabbâniye’dir", metin_id: sozler/26/mebhas-01/c021}]
 
-temsiller: []
+temsiller:
+  - id: uzum-asmasi
+    ad: Salkımlarını kendi takmayan üzüm asması
+    tur: fiziksel
+    metin: Üzüm ağacına benzersin. Fahirlenme, salkımları o ağaç kendi takmamış. Başkası onları ona takmış.
+    metin_id: sozler/26/hatime/fikra-02/c002..c004
+    esleme:
+      - {temsilde: "Üzüm ağacına", hakikatte: "mağrûr nefsim", metin_id: sozler/26/hatime/fikra-02/c001}
+    olgular: [asmanin-salkimlari]
 
-olgular: []
+olgular:
+  - {olgu: asmanin-salkimlari, metin_id: sozler/26/hatime/fikra-02/c002..c004, ozellik: "Asma salkımlarını kendisi takmaz, başkası ona takar; nefis de kendinden çıkan iyiliklerle övünmemelidir.", rol: ornek}
 
 vecheler:
   - id: halk-i-ser
@@ -132,7 +141,8 @@ yer:
   bolum: Yirmialtıncı Söz › Birinci Mebhas
   metin_id: sozler/26/mebhas-01/c013..c014
 
-yerler: []
+yerler:
+  - {bolum: "Yirmialtıncı Söz › Hâtime › İkinci Fıkra", metin_id: sozler/26/hatime/fikra-02/c001..c004}
 
 kuran_atiflari: []
 

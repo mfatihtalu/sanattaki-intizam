@@ -1,0 +1,97 @@
+id: risale.dort-hatve
+tur: risale
+
+ad:
+  tr: Acz, fakr, şefkat ve tefekkür tarîki
+  en: The way of impotence, poverty, compassion and reflection
+
+oz:
+  tr: >-
+    Kur'ân'dan alınan acz, fakr, şefkat ve tefekkür tarîki dört hatvelik kısa, selâmetli ve umumî bir yoldur: acz
+    ubûdiyetle mahbûbiyete, fakr Rahmân'a, şefkat Rahîm'e, tefekkür Hakîm ismine ulaştırır.
+  en: >-
+    The way of impotence, poverty, compassion and reflection, taken from the Qur'an, is a short, safe and broad path of
+    four steps: impotence leads through worship to being loved, poverty to the All-Compassionate, compassion to the
+    All-Merciful, and reflection to the name All-Wise.
+
+kategori: iman_hakikati
+
+maksad:
+  - {maksadlar: [adalet-ibadet], ifade: "ubûdiyet tarîkiyle mahbûbiyete kadar gider", metin_id: sozler/26/zeyl/c008}
+
+# Köprü düzeni (K-065, K-070): Yirmialtıncı Söz'ün Zeyli. Dört hatvenin dördü de bir âyetle işaret edilir ve
+# açıklanır; âyet kartları (Necm 32, Haşr 19, Nisâ 79, Kasas 88) tefsir notlarını taşır. Kendi temsili ve olgusu
+# olan Dördüncü Hatve veçhe. Bütün 'metin' ve 'ifade'ler Risale-i Nur eklentisinden birebir (e-Risale; cite ile
+# denetlendi).
+hakikat:
+  metin: >-
+    O tarîkler içinde, kàsır fehmimle Kur'ân’dan istifade ettiğim “Acz ve fakr ve şefkat ve tefekkür” tarîkidir.
+    Evet, acz dahi aşk gibi, belki daha eslem bir tarîktir ki, ubûdiyet tarîkiyle mahbûbiyete kadar gider. Fakr dahi,
+    Rahmân ismine îsâl eder. Hem şefkat dahi aşk gibi, belki daha keskin ve daha geniş bir tarîktir ki, Rahîm ismine
+    îsâl eder. Hem tefekkür dahi aşk gibi, belki daha zengin, daha parlak, daha geniş bir tarîktir ki, Hakîm ismine
+    îsâl eder.
+  metin_id: sozler/26/zeyl/c007..c011
+  parcalar:
+    - "acz dahi aşk gibi"
+    - "Fakr dahi, Rahmân ismine îsâl eder"
+    - "şefkat dahi aşk gibi"
+    - "tefekkür dahi aşk gibi"
+  esma:
+    - {isimler: [rahman], ifade: "Rahmân ismine îsâl eder", metin_id: sozler/26/zeyl/c009}
+    - {isimler: [rahim], ifade: "Rahîm ismine îsâl eder", metin_id: sozler/26/zeyl/c010}
+    - {isimler: [hakim], ifade: "Hakîm ismine îsâl eder", metin_id: sozler/26/zeyl/c011}
+
+temsiller: []
+
+olgular: []
+
+vecheler:
+  - id: dorduncu-hatve
+    ad: Mânâ-yı ismiyle fânî, mânâ-yı harfiyle mevcut
+    hakikat:
+      metin: >-
+        Herşey nefsinde mânâ‑yı ismiyle fânîdir, mefkûddur, hâdistir, ma'dûmdur. Fakat mânâ-yı harfiyle ve
+        Sâni'-i Zülcelâl’in esmâsına âyinedârlık cihetiyle ve vazifedârlık itibariyle şâhiddir, meşhûddur, vâciddir,
+        mevcûddur.
+      metin_id: sozler/26/zeyl/hatve-04-2/c006..c007
+      esma: [{isimler: [sani, celil], ifade: "Sâni'-i Zülcelâl’in esmâsına", metin_id: sozler/26/zeyl/hatve-04-2/c007}]
+    temsiller:
+      - id: yildiz-bocegi
+        ad: Karanlıklar içinde boğulan yıldız böceğinin ışığı
+        tur: fiziksel
+        metin: >-
+          yıldız böceği gibi bir şahsî ziyâ-yı vücûdu, nihâyetsiz zulümât-ı adem ve firâklar içinde bulunur, boğulur.
+        metin_id: sozler/26/zeyl/hatve-04-2/c010
+        esleme:
+          - {temsilde: "şahsî ziyâ-yı vücûdu", hakikatte: "vücûd-u şahsîsine güvenip", metin_id: sozler/26/zeyl/hatve-04-2/c010}
+        olgular: [atesbocegi-isigi]
+    olgular:
+      - {olgu: atesbocegi-isigi, metin_id: sozler/26/zeyl/hatve-04-2/c010, ozellik: "Yıldız böceğinin küçük şahsî ışığı nihayetsiz karanlıklar içinde boğulur; kendi varlığına güvenip Mûcid-i Hakiki'den gafil olan nefis de öyle.", rol: ornek}
+
+yer:
+  eser: Sözler
+  bolum: Yirmialtıncı Söz › Zeyl
+  metin_id: sozler/26/zeyl/c007..c011
+
+yerler: []
+
+kuran_atiflari:
+  - {sure: 53, ayet: '32', metin_id: sozler/26/zeyl/hatve-01/c001}
+  - {sure: 59, ayet: '19', metin_id: sozler/26/zeyl/hatve-02/c001}
+  - {sure: 4, ayet: '79', metin_id: sozler/26/zeyl/hatve-03/c001}
+  - {sure: 28, ayet: '88', metin_id: sozler/26/zeyl/hatve-04/c001}
+  - {sure: 25, ayet: '43', metin_id: sozler/26/zeyl/hatve-01-2/c008}
+  - {sure: 91, ayet: '9', metin_id: sozler/26/zeyl/hatve-03-2/c003}
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+dogrulama_notlari:
+  - >-
+    Birinci, İkinci ve Üçüncü Hatve'nin kendi temsili ya da olgusu yok; açıklamaları âyet kartlarının tefsir
+    notlarında. Zeyl'in Hâtimesi tarîkin daha kısa, daha eslem ve daha umumî oluşunu Vahdetü'l-vücûd ve
+    Vahdetü'ş-şühûd ile karşılaştırarak anlatıyor (hatime/c004–c015); kartta ayrıca yazılmadı.
+  - >-
+    Yıldız böceği olgusu temsilin örneğidir (rol: ornek); kart özlü hakikat ve temsili için açıldı (K-067).

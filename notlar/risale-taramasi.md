@@ -77,6 +77,8 @@ de kart olur. Bilim kanadı aynı toplamayı yasalar için yapar; iki düğüm b
 | Yirmialtıncı Söz (İkinci Mebhas) | `risale.kader-ihtiyari-teyid-eder` (kader bir nevi ilm-i İlâhî, ihtiyarı te'yid eder; veçheler: ezel yüksek bir ayna (yükseldikçe geniş tutan ayna), cüz'î irade külli iradenin taallukuna âdi şart (omuzdaki çocuk)) | — | — | — | — | — |
 | Yirmialtıncı Söz (Üçüncü Mebhas) | `risale.her-sey-yazilidir` (kudret masdar, kader mistar; temsil: buluttan haber veren katreler, kaynağı gösteren sızıntılar; büyümede biçimlenme dayanak (yeni olgu `buyumede-bicimlenme`); veçheler: her şey vücûdundan evvel yazılı (tohumun ağacı taşıması, büyümede biçimlenme dayanak), kadere îmânın lezzeti (sarayın sahibini tanıyan misafir)) | — | `hadis.kadere-iman` (yeni: "kadere îmân eden kederden emin olur"; sunnah.com'da yok) | `risale.hafiziyet` (Mukaddime: vücûddan sonra yazılış, meyveler ve kuvve-i hâfıza) | — | En'âm 59 |
 | Yirmialtıncı Söz (Dördüncü Mebhas) | `risale.vucud-hayr-i-mahz` (vücûd hayr-ı mahz, adem şerr-i mahz; hayatın başına gelen her şey hasendir; temsil: modele giydirilip kesilen murassa gömlek; olgusuz) | — | — | — | — | — |
+| Yirmialtıncı Söz (Hâtime: beş fıkra) | — (yeni kart yok) | — | — (Üçüncü Fıkra'daki "Allah bu dini fâcir adamla te'yid eder" hadisi geçerken) | `risale.kader-ve-cuz-i-ihtiyari` (İkinci Fıkra: salkımlarını kendi takmayan üzüm asması temsili ve olgusu), `risale.tevhid-i-hakiki` (Birinci Fıkra: her şey birinin olsa kolay olur), `risale.mucizat-i-enbiya` (Dördüncü Fıkra: her şeyin hakikati bir isme dayanır), `risale.dunyadan-firak` (Dördüncü Fıkra: "Fânîyim, fânî olanı istemem") | — | — |
+| Yirmialtıncı Söz (Zeyl) | `risale.dort-hatve` (acz, fakr, şefkat ve tefekkür tarîki; acz ubûdiyetle mahbûbiyete, fakr Rahmân'a, şefkat Rahîm'e, tefekkür Hakîm'e; veçhe: Dördüncü Hatve, mânâ-yı ismiyle fânî mânâ-yı harfiyle mevcut (yıldız böceği örnek)) | `ayet.necm.32`, `ayet.hasr.19`, `ayet.nisa.79`, `ayet.kasas.88` (yeni: dört hatvenin âyetleri) | — | — | — | Furkān 43, Şems 9 |
 
 Not (K-051): "zevâl tazelenmedir" hakikati (Yedinci Söz'de aynaların ve sinema perdelerinin tazelenmesiyle) Risale'de
 tekrar ediyor; metin onu bir olgunun işleyişine dayandırdığı yere gelince kart açılır, bu yer de o karta eklenir.
@@ -128,4 +130,4 @@ hayatın peygamberlere işâreti). Dördüncü Parça Yâsîn 77-83 ile Tekvîr 
 taslak): Mürettib, Müdebbir, Mürebbî, Latîf. Elektrik, bahar ve sinekler metinde "misâl" diye anılıyor; dayanak okundu
 (danışman gözden geçirecek).
 
-Sıradaki: Yirmialtıncı Söz, Hâtime.
+Sıradaki: Yirmiyedinci Söz.
