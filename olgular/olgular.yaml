@@ -422,6 +422,12 @@ olgular:
 
   # --- Canlılar ----------------------------------------------------------------
 
+  - id: buyumede-bicimlenme
+    ad: {tr: "Büyümede biçimlenme", en: "Shaping during growth"}
+    tanim: Canlının büyürken belli sınırlarda durup yön değiştirerek kendine özgü ölçü ve biçimi alması.
+    alan: [biyoloji]
+    durum: taslak
+
   - id: tohumun-agaci-tasimasi
     ad: {tr: "Tohumun ağacı taşıması", en: "The seed bearing the tree"}
     tanim: Küçücük bir tohum ya da çekirdeğin, koca bir ağacın ve canlının programını taşıması.

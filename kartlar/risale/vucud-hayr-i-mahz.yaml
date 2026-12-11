@@ -1,0 +1,70 @@
+id: risale.vucud-hayr-i-mahz
+tur: risale
+
+ad:
+  tr: Vücûd hayr-ı mahz, adem şerr-i mahz
+  en: Existence is pure good, non-existence pure evil
+
+oz:
+  tr: >-
+    Vücûd hayr-ı mahz, adem şerr-i mahz olduğundan hayat musibet ve elemlerle tasaffî edip yeknesaklıktan kurtulur;
+    hayat Esmâ-i Hüsnâ'nın nakışlarını gösterdiği için başına gelen her şey hasendir.
+  en: >-
+    Since existence is pure good and non-existence pure evil, life is purified through pains and calamities and saved
+    from monotony; because life displays the embroideries of the Most Beautiful Names, everything that befalls it is
+    good.
+
+kategori: iman_hakikati
+
+maksad_notu: maksat bağlamda anılmıyor
+
+# Köprü düzeni (K-065, K-070): Yirmialtıncı Söz'ün Dördüncü Mebhası (musibetler kaderin güzelliğini cerh eder mi?).
+# Bütün 'metin', 'cozum' ve 'ifade'ler Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi).
+hakikat:
+  metin: "Elhâsıl: Mâdem hayat, Esmâ‑i Hüsnâ’nın nukùşunu gösterir; hayatın başına gelen herşey hasendir."
+  metin_id: sozler/26/mebhas-04/c012
+  esma: [{isimler: [sani, celil, fatir], ifade: "Sâni'‑i Zülcelâl, Fâtır-ı Bî-misâl", metin_id: sozler/26/mebhas-04/c019}]
+
+temsiller:
+  - id: model-gomlegi
+    ad: Modele giydirilip kesilen, değiştirilen murassa gömlek
+    tur: beseri
+    metin: >-
+      Meselâ: Gayet zengin, nihâyet derecede san'atkâr ve çok san'atlarda mâhir bir zât, âsâr‑ı san'atını, hem
+      kıymetdâr servetini göstermek için âdi bir miskin adamı, modellik vazifesini gördürmek için bir ücrete mukâbil,
+      bir saatte, murassa', musanna' yaptığı gömleği giydirir, onun üstünde işler ve vaziyetler verir, tebdil eder. Hem
+      her nev'i san'atını göstermek için keser, değiştirir, uzaltır, kısaltır.
+    metin_id: sozler/26/mebhas-04/c013..c014
+    cozum: >-
+      İşte onun gibi Sâni'‑i Zülcelâl, Fâtır-ı Bî-misâl, zîhayata göz, kulak, akıl, kalb gibi havâs ve letâif ile
+      murassa' olarak giydirdiği vücûd gömleğini Esmâ-i Hüsnâ’nın nakışlarını göstermek için çok hâlât içinde
+      çevirir, çok vaziyetlerde değiştirir.
+    cozum_id: sozler/26/mebhas-04/c019
+    esleme:
+      - {temsilde: "san'atkâr", hakikatte: "Sâni'‑i Zülcelâl, Fâtır-ı Bî-misâl", metin_id: sozler/26/mebhas-04/c019}
+      - {temsilde: "miskin adamı", hakikatte: zîhayata, metin_id: sozler/26/mebhas-04/c019}
+      - {temsilde: gömleği, hakikatte: "vücûd gömleğini", metin_id: sozler/26/mebhas-04/c019}
+    esma: [{isimler: [sani, celil, fatir], ifade: "Sâni'‑i Zülcelâl, Fâtır-ı Bî-misâl", metin_id: sozler/26/mebhas-04/c019}]
+
+olgular: []
+
+vecheler: []
+
+yer:
+  eser: Sözler
+  bolum: Yirmialtıncı Söz › Dördüncü Mebhas
+  metin_id: sozler/26/mebhas-04/c012
+
+yerler: []
+
+kuran_atiflari: []
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+dogrulama_notlari:
+  - >-
+    Temsilin çözümü yalnız manevi unsurlara (vücûd gömleği, esmânın nakışları) varıyor; olgusu yok, henüz bilime köprü
+    değil (K-066, K-067). "Vâhib-i Hayat" (c008) sözlükte yok.
