@@ -561,6 +561,12 @@ olgular:
     alan: [biyoloji]
     durum: taslak
 
+  - id: kuslarin-ucusu
+    ad: {tr: "Kuşların uçuşu", en: "The flight of birds"}
+    tanim: Kuşların kanatlarını açıp kapayarak havada durması ve uçması.
+    alan: [biyoloji, mekanik]
+    durum: taslak
+
   - id: cekirge-surusu
     ad: {tr: "Çekirge sürüleri", en: "Locust swarms"}
     tanim: Çekirgelerin bazı mevsimlerde çok büyük sürüler hâlinde ortaya çıkması, öteki zamanlarda az sayıda bireyde kalması.

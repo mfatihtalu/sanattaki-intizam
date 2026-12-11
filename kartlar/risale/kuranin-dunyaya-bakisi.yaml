@@ -1,0 +1,111 @@
+id: risale.kuranin-dunyaya-bakisi
+tur: risale
+
+ad:
+  tr: Kur'ân dünyaya geçici bakar
+  en: The Qur'an views the world as transient
+
+oz:
+  tr: >-
+    Felsefe dünyaya sâbit bakıp mevcûdâtın mâhiyetlerinden tafsîlen bahsederken Kur'ân onu geçici ve zelzeleli bir saat
+    gibi görür, mevcûdâtın ubûdiyet vazifelerinden ve Sâni'in isimlerine delâletinden tafsîlen bahseder.
+  en: >-
+    Whereas philosophy views the world as fixed and discusses the natures of beings in detail, the Qur'an sees it as a
+    transient, ever-shaking clock and discusses in detail the duties of worship of beings and how they point to the
+    Maker's Names.
+
+kategori: iman_hakikati
+
+maksad:
+  - {maksadlar: [adalet-ibadet], ifade: "vezâif‑i ubûdiyetkârânelerinden", metin_id: sozler/25/sule-03/ziya-02/c008}
+  - {maksadlar: [hasir], ifade: "Sâni'i ve âhireti unutturuyor", metin_id: sozler/25/sule-03/ziya-02/c028}
+
+# Köprü düzeni (K-065, K-070): Üçüncü Şu'le'nin İkinci Ziyâ'sı. Metin felsefe ile Hikmet-i Kur'âniye'nin
+# muvâzenesini Onikinci Söz'e (risale.iki-hikmet) havale edip "başka bir cihette" (tafsîl ve icmâl) kendi
+# temsiliyle anlatıyor; bu yüzden ayrı kart. Bütün 'metin', 'cozum' ve 'ifade'ler Risale-i Nur eklentisinden
+# birebir (e-Risale; cite ile denetlendi). Olgu atıflarında isim yazılmamışsa hakikatten kalıtılır (K-070).
+hakikat:
+  metin: >-
+    Kur'ân ise, dünyaya geçici, seyyâl, aldatıcı, seyyâr, kararsız, inkılâbcı olarak bakar. Mevcûdâtın
+    mâhiyetlerinden, sûrî ve maddî hâsiyetlerinden icmâlen bahseder. Fakat, Sâni' tarafından tavzif edilen
+    vezâif‑i ubûdiyetkârânelerinden ve Sâni'in isimlerine ne vecihle ve nasıl delâlet ettiklerini ve evâmir-i
+    tekvîniye-i İlâhiye’ye karşı inkıyadlarını tafsîlen zikreder.
+  metin_id: sozler/25/sule-03/ziya-02/c006..c008
+  esma:
+    - {isimler: [sani], ifade: "Sâni'in isimlerine", metin_id: sozler/25/sule-03/ziya-02/c008}
+    - {isimler: [samed], ifade: "kalem‑i kudretin Mektûbat-ı Samedâniye’yi yazması", metin_id: sozler/25/sule-03/ziya-02/c024}
+
+temsiller:
+  - id: dunya-saati
+    ad: Sâbit görünen saat ve zamanı sayan milleri
+    tur: beseri
+    metin: >-
+      İşte, nasıl elimizdeki saat, sûreten sâbit görünüyor; fakat içindeki çarkların harekâtıyla dâimî içinde bir
+      zelzele ve âlet ve çarklarının ızdırâbları vardır…
+    metin_id: sozler/25/sule-03/ziya-02/c010
+    cozum: >-
+      Aynen onun gibi, kudret‑i İlâhiye’nin bir saat-ı kübrâsı olan şu dünya, zâhirî sâbitiyetiyle beraber dâimî
+      zelzele ve tağayyürde, fenâ ve zevâlde yuvarlanıyor. Evet, dünyaya zaman girdiği için, gece ve gündüz, o
+      saat‑ı kübrânın sâniyelerini sayan iki başlı bir mil hükmündedir. Sene, o saatin dakikalarını sayan bir ibre
+      vaziyetindedir. Asır ise, o saatin saatlerini ta'dâd eden bir iğnedir.
+    cozum_id: sozler/25/sule-03/ziya-02/c011..c014
+    esleme:
+      - {temsilde: "elimizdeki saat", hakikatte: "kudret‑i İlâhiye’nin bir saat-ı kübrâsı olan şu dünya", metin_id: sozler/25/sule-03/ziya-02/c011}
+      - {temsilde: "çarkların harekâtıyla dâimî içinde bir zelzele", hakikatte: "dâimî zelzele ve tağayyürde, fenâ ve zevâlde", metin_id: sozler/25/sule-03/ziya-02/c011}
+    esma: [{isimler: [allah], ifade: "kudret‑i İlâhiye’nin bir saat-ı kübrâsı", metin_id: sozler/25/sule-03/ziya-02/c011}]
+    olgular: [gece-gunduz, mevsimler, bulut-ve-yagmur, degisip-gecme, sarsinti, daglar, yorungeler, kuyruklu-yildiz, tutulmalar, sahaplar, gok]
+
+olgular:
+  - {olgu: gece-gunduz, metin_id: sozler/25/sule-03/ziya-02/c012, ozellik: "Gece ile gündüz, dünya saatinin saniyelerini sayan iki başlı mil gibi zamanı ölçer; sabit görünen dünyanın akıp gittiğini gösterir.", rol: dayanak}
+  - {olgu: mevsimler, metin_id: sozler/25/sule-03/ziya-02/c013, ozellik: "Sene, dünya saatinin dakikalarını sayan ibre gibi döner.", rol: dayanak}
+  - {olgu: bulut-ve-yagmur, metin_id: sozler/25/sule-03/ziya-02/c016..c017, ozellik: "Hava bazen bir günde birkaç defa bulutlarla dolup boşalır; dünyanın mekânca en çabuk değişen yüzüdür.", rol: dayanak}
+  - {olgu: degisip-gecme, metin_id: sozler/25/sule-03/ziya-02/c018, ozellik: "Yeryüzünün yüzü ölüm ve hayatla, bitki ve hayvanla pek çabuk değişir; dünyanın bu yüzü geçicidir.", rol: dayanak}
+  - {olgu: sarsinti, metin_id: sozler/25/sule-03/ziya-02/c019, ozellik: "Yerin içindeki değişiklikler ve zelzeleler, saatleri sayan mil gibi ağırca işleyerek dünyanın geçiciliğini gösterir.", rol: dayanak}
+  - {olgu: daglar, metin_id: sozler/25/sule-03/ziya-02/c019, ozellik: "Yerin içindeki değişikliklerin neticesinde dağlar çıkar, çöküntüler olur.", rol: dayanak}
+  - {olgu: yorungeler, metin_id: sozler/25/sule-03/ziya-02/c020, ozellik: "Gök cisimlerinin hareketleri göğün de sabit olmadığını gösterir.", rol: dayanak}
+  - {olgu: kuyruklu-yildiz, metin_id: sozler/25/sule-03/ziya-02/c020, ozellik: "Kuyruklu yıldızların görünmesi gökteki değişikliklerdendir.", rol: dayanak}
+  - {olgu: tutulmalar, metin_id: sozler/25/sule-03/ziya-02/c020, ozellik: "Güneş ve Ay tutulmaları gökteki değişikliklerdendir.", rol: dayanak}
+  - {olgu: sahaplar, metin_id: sozler/25/sule-03/ziya-02/c020, ozellik: "Yıldızların düşmesi göğün de ihtiyarlığa ve harabiyete gittiğini gösterir.", rol: dayanak}
+  - {olgu: gok, metin_id: sozler/25/sule-03/ziya-02/c020..c021, ozellik: "Göğün değişiklikleri haftalık saatte günleri sayan mil gibi ağır ve geç olsa da zevâle doğru gider.", rol: dayanak}
+
+vecheler: []
+
+yer:
+  eser: Sözler
+  bolum: Yirmibeşinci Söz › Üçüncü Şu'le › İkinci Ziyâ
+  metin_id: sozler/25/sule-03/ziya-02/c006..c008
+
+yerler: []
+
+kuran_atiflari:
+  - {sure: 101, ayet: '1-2', metin_id: sozler/25/sule-03/ziya-02/c029}
+  - {sure: 56, ayet: '1', metin_id: sozler/25/sule-03/ziya-02/c029}
+  - {sure: 52, ayet: '1-2', metin_id: sozler/25/sule-03/ziya-02/c029}
+  - {sure: 7, ayet: '185', metin_id: sozler/25/sule-03/ziya-02/c030}
+  - {sure: 50, ayet: '6', metin_id: sozler/25/sule-03/ziya-02/c030}
+  - {sure: 21, ayet: '30', metin_id: sozler/25/sule-03/ziya-02/c030}
+  - {sure: 24, ayet: '35', metin_id: sozler/25/sule-03/ziya-02/c031}
+  - {sure: 6, ayet: '32', metin_id: sozler/25/sule-03/ziya-02/c031}
+  - {sure: 81, ayet: '1', metin_id: sozler/25/sule-03/ziya-02/c032}
+  - {sure: 82, ayet: '1', metin_id: sozler/25/sule-03/ziya-02/c032}
+  - {sure: 84, ayet: '1', metin_id: sozler/25/sule-03/ziya-02/c032}
+  - {sure: 39, ayet: '68', metin_id: sozler/25/sule-03/ziya-02/c032}
+  - {sure: 57, ayet: '4', metin_id: sozler/25/sule-03/ziya-02/c033}
+  - {sure: 27, ayet: '93', metin_id: sozler/25/sule-03/ziya-02/c033}
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+dogrulama_notlari:
+  - >-
+    Metin felsefe ile Hikmet-i Kur'âniye'nin muvâzenesini Onikinci Söz'e havale ediyor (c001; risale.iki-hikmet) ve
+    burada tafsîl-icmâl cihetinden kendi temsiliyle (saat) anlatıyor; ayrı kart açıldı. İki kartın birleştirilmesi
+    danışman kararıdır.
+  - >-
+    Saat temsilinde metin gece-gündüzü, seneyi ve asrı milere; havayı, yeryüzünü, yerin içini ve göğü ayrı millere
+    benzetiyor (c012–c021); eşlemede yalnız temsil cümlesinde geçen unsurlar yazıldı. "Asır" bir olguya bağlanmadı.
+  - >-
+    Kur'ân'ın dünyayı "hallâc eden", şeffaflaştıran, eriten ve gafleti dağıtan âyetleri (c029–c033) birer kelimeyle
+    nitelenerek sayılıyor; tefsir sayılmadı, `kuran_atiflari`nda kaldı (K-069).

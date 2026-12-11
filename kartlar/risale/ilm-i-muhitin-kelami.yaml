@@ -105,7 +105,8 @@ yer:
   bolum: Onüçüncü Söz › Birinci Makam
   metin_id: sozler/13/makam-01/c044
 
-yerler: []
+yerler:
+  - {bolum: "Yirmibeşinci Söz › Üçüncü Şu'le › Birinci Ziyâ", metin_id: sozler/25/sule-03/ziya-01/c010..c011}
 
 kuran_atiflari:
   - {sure: 17, ayet: '82', metin_id: sozler/13/makam-01/c002}
@@ -128,7 +129,7 @@ kaynaklar: [nursi_kulliyat, erisale]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-10'
+son_guncelleme: '2026-12-11'
 dogrulama_notlari:
   - >-
     Bölüm başına bir kart (K-070). Hakikat temsilin vardığı hükümden (c043–c044); Kur'ân şecere-i hilkati ve

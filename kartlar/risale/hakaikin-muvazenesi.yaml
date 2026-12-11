@@ -1,0 +1,134 @@
+id: risale.hakaikin-muvazenesi
+tur: risale
+
+ad:
+  tr: Hakikatlerin muvâzenesi
+  en: The balance of truths
+
+oz:
+  tr: >-
+    Hakikat-i mutlaka mukayyed nazarlarla kuşatılamaz; Kur'ân nazar-ı küllîsiyle bütün hakikatlerin muvâzenesini ve
+    tenâsübünü muhafaza eder, cüz'î nazarlar ise bir-iki dala yapışıp ifrat ve tefritle bu muvâzeneyi bozar.
+  en: >-
+    Absolute truth cannot be encompassed by limited views; the Qur'an, with its universal view, preserves the balance
+    and proportion of all truths, while partial views cling to one or two branches and upset that balance through
+    excess and deficiency.
+
+kategori: iman_hakikati
+
+maksad:
+  - {maksadlar: [tevhid], ifade: "bütün aksâm‑ı tevhidin bütün merâtibini", metin_id: sozler/25/sule-03/ziya-03/c004}
+
+# Köprü düzeni (K-065, K-070): Üçüncü Şu'le'nin Üçüncü Ziyâ'sı. Metin aynı hakikatin Yirmidördüncü Söz'ün
+# İkinci Dalı'nda (risale.hakikate-uc-tarik) başka bir temsille anlatıldığını söylüyor; burada Kur'ân'ın i'câzı
+# cihetinden ve yeni bir temsille (gözü kapalı gavvâslar) anlatıldığı için ayrı kart. Bütün 'metin', 'cozum' ve
+# 'ifade'ler Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi).
+hakikat:
+  metin: >-
+    Kur'ân, bütün aksâm‑ı tevhidin bütün merâtibini, bütün levâzımatıyla muhâfaza ederek beyân edip muvâzenesini
+    bozmamış, muhâfaza etmiş. Hem bütün hakàik-ı àliye-i İlâhiye’nin muvâzenesini muhâfaza etmiş. Hem bütün
+    Esmâ-i Hüsnâ’nın iktiza ettikleri ahkâmları cem'etmiş, o ahkâmın tenâsübünü muhâfaza etmiş. Hem Rubûbiyet ve
+    Ulûhiyet’in şuûnâtını kemâl-i muvâzene ile cem'etmiştir.
+  metin_id: sozler/25/sule-03/ziya-03/c004..c007
+  parcalar:
+    - "bütün aksâm‑ı tevhidin bütün merâtibini"
+    - "bütün hakàik-ı àliye-i İlâhiye’nin muvâzenesini"
+    - "bütün Esmâ-i Hüsnâ’nın iktiza ettikleri ahkâmları"
+    - "Rubûbiyet ve Ulûhiyet’in şuûnâtını"
+  esma: [{isimler: [rabb, allah], ifade: "Rubûbiyet ve Ulûhiyet’in şuûnâtını", metin_id: sozler/25/sule-03/ziya-03/c007}]
+
+temsiller:
+  - id: gozu-kapali-gavvaslar
+    ad: Denizdeki defineyi el yordamıyla arayan gavvâslar
+    tur: beseri
+    metin: >-
+      Meselâ: Bir denizde hesabsız cevherlerin aksâmıyla dolu bir definenin bulunduğunu farzedelim. Gavvâs dalgıçlar,
+      o definenin cevâhirini aramak için dalıyorlar. Gözleri kapalı olduğundan el yordamıyla anlarlar. Bir kısmının
+      eline uzunca bir elmas geçer; o gavvâs hükmeder ki, bütün hazine, uzun direk gibi bir elmastan ibarettir.
+    metin_id: sozler/25/sule-03/ziya-03/c020..c023
+    cozum: >-
+      Bahr‑i hakàik olan Kur'ân’ın âyetleri dahi o deniz içindeki definenin bir gavvâsıdır. Lâkin, onların gözleri
+      açık, defineyi ihâta eder.
+    cozum_id: sozler/25/sule-03/ziya-03/c035..c036
+    esleme:
+      - {temsilde: denizde, hakikatte: "Bahr‑i hakàik olan Kur'ân", metin_id: sozler/25/sule-03/ziya-03/c035}
+      - {temsilde: "Gavvâs dalgıçlar", hakikatte: "Kur'ân’ın âyetleri", metin_id: sozler/25/sule-03/ziya-03/c035}
+
+olgular:
+  - {olgu: insanin-sekillenmesi, metin_id: sozler/25/sule-03/ziya-03/c039, ozellik: "Rahimlerde dilediği gibi suret verilmesi, Kur'ân'ın gösterdiği şümûl-ü rahmettendir.", rol: ornek}
+  - {olgu: zayif-canlilarin-beslenmesi, metin_id: sozler/25/sule-03/ziya-03/c039, ozellik: "Rızkını taşıyamayan nice canlının rızkının verilmesi şümûl-ü rahmeti gösterir.", rol: ornek}
+  - {olgu: baharda-canlanma, metin_id: sozler/25/sule-03/ziya-03/c041, ozellik: "Yerin ölümünden sonra diriltilmesi, Kur'ân'ın gösterdiği azîm bir hakikattir.", rol: ornek}
+  - {olgu: bal-arisi, metin_id: sozler/25/sule-03/ziya-03/c041, ozellik: "Rabbin bal arısına vahyetmesi kerîmâne bir hakikattir.", rol: ornek, esma: [{isimler: [kerim], ifade: "hakikat‑i Kerîmâne’yi", metin_id: sozler/25/sule-03/ziya-03/c041}]}
+  - {olgu: gunes, metin_id: sozler/25/sule-03/ziya-03/c041, ozellik: "Güneş'in emre musahhar olması hâkimâne ve âmirâne azîm bir hakikattir.", rol: ornek, esma: [{isimler: [haakim], ifade: "azîme-i Hâkimâne-i Âmirâneyi", metin_id: sozler/25/sule-03/ziya-03/c041}]}
+  - {olgu: ay, metin_id: sozler/25/sule-03/ziya-03/c041, ozellik: "Ay'ın emre musahhar olması hâkimâne ve âmirâne azîm bir hakikattir.", rol: ornek, esma: [{isimler: [haakim], ifade: "azîme-i Hâkimâne-i Âmirâneyi", metin_id: sozler/25/sule-03/ziya-03/c041}]}
+  - {olgu: yildizlar, metin_id: sozler/25/sule-03/ziya-03/c041, ozellik: "Yıldızların emre musahhar olması hâkimâne ve âmirâne azîm bir hakikattir.", rol: ornek, esma: [{isimler: [haakim], ifade: "azîme-i Hâkimâne-i Âmirâneyi", metin_id: sozler/25/sule-03/ziya-03/c041}]}
+  - {olgu: kuslarin-ucusu, metin_id: sozler/25/sule-03/ziya-03/c042, ozellik: "Kuşların üstlerinde dizi dizi kanat açıp kapaması, onları havada tutanın rahîmâne ve müdebbirâne bir hakikatini gösterir.", rol: ornek, esma: [{isimler: [rahim, mudebbir], ifade: "hakikat‑i Rahîmâne-i Müdebbirâne’yi", metin_id: sozler/25/sule-03/ziya-03/c042}]}
+
+vecheler:
+  - id: asa-yi-musa
+    ad: Her âyet bir Asâ-yı Mûsâ
+    hakikat:
+      metin: >-
+        Âyet‑i kerîme ise, herbirisi birer Asâ-yı Mûsa gibi her yerde suyu çıkarabilir, herşeyden bir pencere açar,
+        Sâni'-i Zülcelâl’i tanıttırır.
+      metin_id: sozler/25/sule-03/ziya-03/c047
+      esma: [{isimler: [sani, celil], ifade: "Sâni'-i Zülcelâl’i tanıttırır", metin_id: sozler/25/sule-03/ziya-03/c047}]
+    temsiller:
+      - id: lagim-ve-asa
+        ad: Uzak dağların altından lağımla su getirenler
+        tur: beseri
+        metin: >-
+          Âdeta onlar, uzak dağların altında lağım yapıp, borularla tâ âlemin nihâyetine kadar silsile-i esbâb ile
+          gidip orada silsileyi keser. Sonra âb-ı hayat hükmünde olan mârifet-i İlâhiye’yi ve vücûd-u
+          Vâcibü'l-Vücûd’u isbât ederler.
+        metin_id: sozler/25/sule-03/ziya-03/c045..c046
+        esleme:
+          - {temsilde: "âb-ı hayat", hakikatte: "mârifet-i İlâhiye", metin_id: sozler/25/sule-03/ziya-03/c046}
+          - {temsilde: borularla, hakikatte: "silsile-i esbâb", metin_id: sozler/25/sule-03/ziya-03/c045}
+        esma: [{isimler: [allah], ifade: "mârifet-i İlâhiye’yi", metin_id: sozler/25/sule-03/ziya-03/c046}]
+    olgular: []
+
+yer:
+  eser: Sözler
+  bolum: Yirmibeşinci Söz › Üçüncü Şu'le › Üçüncü Ziyâ
+  metin_id: sozler/25/sule-03/ziya-03/c004..c007
+
+yerler: []
+
+kuran_atiflari:
+  - {sure: 39, ayet: '67', metin_id: sozler/25/sule-03/ziya-03/c039}
+  - {sure: 21, ayet: '104', metin_id: sozler/25/sule-03/ziya-03/c039}
+  - {sure: 3, ayet: '5-6', metin_id: sozler/25/sule-03/ziya-03/c039}
+  - {sure: 11, ayet: '56', metin_id: sozler/25/sule-03/ziya-03/c039}
+  - {sure: 29, ayet: '60', metin_id: sozler/25/sule-03/ziya-03/c039}
+  - {sure: 6, ayet: '1', metin_id: sozler/25/sule-03/ziya-03/c040}
+  - {sure: 37, ayet: '96', metin_id: sozler/25/sule-03/ziya-03/c040}
+  - {sure: 30, ayet: '50', metin_id: sozler/25/sule-03/ziya-03/c041}
+  - {sure: 16, ayet: '68', metin_id: sozler/25/sule-03/ziya-03/c041}
+  - {sure: 7, ayet: '54', metin_id: sozler/25/sule-03/ziya-03/c041}
+  - {sure: 67, ayet: '19', metin_id: sozler/25/sule-03/ziya-03/c042}
+  - {sure: 2, ayet: '255', metin_id: sozler/25/sule-03/ziya-03/c042}
+  - {sure: 57, ayet: '4', metin_id: sozler/25/sule-03/ziya-03/c042}
+  - {sure: 57, ayet: '3', metin_id: sozler/25/sule-03/ziya-03/c042}
+  - {sure: 50, ayet: '16', metin_id: sozler/25/sule-03/ziya-03/c042}
+  - {sure: 70, ayet: '4', metin_id: sozler/25/sule-03/ziya-03/c042}
+  - {sure: 16, ayet: '90', metin_id: sozler/25/sule-03/ziya-03/c042}
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+dogrulama_notlari:
+  - >-
+    Metin aynı hakikatin Yirmidördüncü Söz'ün İkinci Dalı'nda "acîb bir temsîl ile" anlatıldığını söylüyor (c018;
+    risale.hakikate-uc-tarik); burada Kur'ân'ın i'câzı cihetinden ve yeni bir temsille anlatıldığı için ayrı kart
+    açıldı. Birleştirme danışman kararıdır.
+  - >-
+    Gözü kapalı gavvâsların Hükemâ-i İşrâkıyyûn ve keşfiyâtına i'timâd eden mutasavvifîn olduğu metinde örtülü
+    (c033–c034: "bu hükmümüzü bilâ-şübhe tasdik eder"); eşlemeye yazılmadı.
+  - >-
+    Kartın olguları Kur'ân'ın muvâzeneyle gösterdiği hakikatlerin örnekleridir (rol: ornek); isimler metnin her
+    âyete verdiği sıfattan okundu (Kerîmâne, Hâkimâne, Rahîmâne-i Müdebbirâne); "şümûl-ü rahmet" bir isme
+    indirilmedi, hakikatten kalıtıldı. Kart özlü hakikat ve temsili için açıldı (K-067). Âyetler bir delil
+    listesinde birer sıfatla anıldığından tefsir sayılmadı, `kuran_atiflari`nda kaldı (K-069).
