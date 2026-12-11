@@ -134,7 +134,8 @@ yer:
   bolum: Onuncu Söz › Zeylin Dördüncü Parçası
   metin_id: sozler/10/parca-04/c010
 
-yerler: []
+yerler:
+  - {bolum: "Sözler › Yirmibeşinci Söz › İkinci Şu'le › İkinci Nur › Sekizinci Meziyet", metin_id: sozler/25/sule-02/nur-02/nukte-06/sir-07/c026}
 
 kuran_atiflari:
   - {sure: 36, ayet: '78-79', metin_id: sozler/10/parca-04/c001}
@@ -151,7 +152,7 @@ kaynaklar: [nursi_kulliyat, erisale]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-10'
+son_guncelleme: '2026-12-11'
 dogrulama_notlari:
   - >-
     Parça Yâsîn 78-79 ile açılır ve Yâsîn 77-83'ü, Tekvîr 1 ile 10'u açıklar; üçünün de ayet kartı açıldı (K-069).

@@ -41,6 +41,13 @@ tefsir_notlari:
     not: >-
       Ondördüncü Söz, Birinci Mes'ele: "Altı günde gökleri ve yeri yarattık" ve bin ve elli bin sene gibi uzun olan Kur'ânî günlerle insan ve hayvan âleminin altı günde yaşayacağına işaret eden hakikate kanaat getirmek için, gün hükmündeki her asırda, senede ve günde yaratılan seyyâl âlemler gösterilir; dünyalar da insanlar gibi misafirdir, her mevsimde âlem dolar, boşanır.
     metin_id: sozler/14/bes-mesele/c001..c003
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      İkinci Şu'le, ayetin Güneş'i, Ay'ı ve yıldızları emirber askerler gibi emre hazır, gece ile gündüzü beyaz ve
+      siyah iki şerit gibi birbiri ardınca döndürülmüş gösterdiğini; böylece Arş-ı Rubûbiyet'inde duran bir Kadîr-i
+      Zülcelâl'i gösterdiği için 'Âlemlerin Rabbi Allah ne yücedir' fezlekesinin öncekilerin hülâsası ve meyvesi
+      olduğunu söyler.
+    metin_id: sozler/25/sule-02/nur-02/nukte-04/c009..c011
 
 # Maddi olgular (K-049, K-070): bu ayeti anlatan yer Risale kartında (risale.hakaikin-nazireleri); olgular orada.
 olgular: []
@@ -49,7 +56,7 @@ kaynaklar: [quran_ai, diyanet_meali, erisale]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-10'
+son_guncelleme: '2026-12-11'
 
 dogrulama_notlari:
   - >-

@@ -218,6 +218,35 @@ vecheler:
         rol: dayanak
         esma: [{isimler: [vahid, ehad], ifade: "bir tek Vâhid-i Ehad’in sikkesi", metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-05/c027}]
 
+  - id: nazmin-tenasubu
+    ad: Nazmın selâset ve tenâsübü
+    hakikat:
+      metin: >-
+        İşte O Kur'ân‑ı Mübîn, yirmi senede hâcetlerin mevkileri itibariyle necim necim olarak, müteferrik parça parça
+        nüzûl ettiği hâlde, öyle bir kemâl-i tenâsübü vardır ki; güyâ bir defada nâzil olmuş gibi bir münâsebet
+        gösteriyor.
+      metin_id: sozler/25/sule-02/nur-01/c007
+      esma_notu: isim bağlamda anılmıyor
+    temsiller:
+      - id: agacin-cikintilari
+        ad: Düz bir ağacın gövdesindeki çıkıntılar
+        tur: fiziksel
+        metin: >-
+          Fakat nasıl ki yeknesak, düz bir ağacın gövdesinden bir kısım çıkıntılar, sivricikler çıkar. Lâkin ağacın
+          tenâsübünü bozmak için çıkmıyorlar. Belki, o ağacın zînetli tekemmülüne ve cemâline medâr olan meyveleri
+          vermek için çıkıyorlar.
+        metin_id: sozler/25/sule-02/nur-01/c003..c005
+        cozum: >-
+          Aynen bunun gibi, şu esbâb dahi, Kur'ân’ın selâset-i nazmına kıymetdâr mânâları ifâde için sivri başlarını
+          çıkarıyorlar.
+        cozum_id: sozler/25/sule-02/nur-01/c006
+        esleme:
+          - {temsilde: "bir kısım çıkıntılar, sivricikler", hakikatte: "şu esbâb", metin_id: sozler/25/sule-02/nur-01/c006}
+          - {temsilde: "meyveleri", hakikatte: "kıymetdâr mânâları", metin_id: sozler/25/sule-02/nur-01/c006}
+        olgular: [agacin-meyveye-yonelmesi]
+    olgular:
+      - {olgu: agacin-meyveye-yonelmesi, metin_id: sozler/25/sule-02/nur-01/c003..c005, ozellik: "Düz bir ağacın gövdesinden çıkan çıkıntılar ağacın tenâsübünü bozmak için değil, onu güzelleştiren meyveleri vermek için çıkar.", rol: ornek, esma_notu: isim bağlamda anılmıyor}
+
 yer:
   eser: Sözler
   bolum: Yirmibeşinci Söz › Birinci Şu'le › Birinci Şuâ
@@ -274,3 +303,6 @@ dogrulama_notlari:
     İkinci Nokta'daki Rahmân 33-36 ve Mülk 5 açıklaması (yıldızlarla recm) Onbeşinci Söz'e gönderir;
     `risale.recm-i-seyatin` kartına yer olarak eklendi. Mukaddime'nin Birinci ve İkinci Cüz'ü Ondokuzuncu ve Onikinci
     Söz'e gönderir; `risale.risalet-i-ahmediye` ve `risale.kuranin-ulviyeti` kartlarına yer olarak eklendi.
+  - >-
+    İkinci Şu'le'nin Birinci Nur'u nazmın selâset ve tenâsübünü kendi temsiliyle (düz ağacın meyve veren çıkıntıları)
+    anlattığından bu karta `nazmin-tenasubu` veçhesi olarak eklendi.

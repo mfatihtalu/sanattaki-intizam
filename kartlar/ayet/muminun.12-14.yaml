@@ -1,0 +1,56 @@
+id: ayet.muminun.12-14
+tur: ayet
+
+ad:
+  tr: "İnsanın yaratılış evreleri"
+  en: "The stages of human creation"
+
+oz:
+  tr: >-
+    İnsan süzme çamurdan yaratılır, nutfe, kan pıhtısı, et parçası ve kemik evrelerinden geçirilip başka bir yaratık yapılır; yaratanların en güzeli Allah ne yücedir.
+  en: >-
+    Man is created from an extract of clay and passed through the stages of drop, clot, lump and bone before being made another creation; blessed is God, the best of creators.
+
+sure:
+  numara: 23
+  ad: Mü'minûn
+
+ayetler:
+  baslangic: 12
+  bitis: 14
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [diger]
+
+# Vurgu: Risale'nin âyine gibi tertibin kendiliğinden söylettiğini söylediği fezleke (K-027); mealde ve Arapçada aynı renk.
+vurgu:
+  - meal: "Biçim verenlerin en güzeli olan Allah ne uludur!"
+    arapca: ['23:14:18-21']
+
+konu: [insan ve nefs, hayat]
+
+# Tefsir yalnız Risale-i Nur (K-044): Risale'nin bu ayeti anlattığı yer; not ekip özetidir.
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      İkinci Şu'le, Kur'an'ın mahlûkatı bir tertiple anıp içlerindeki nizamı göstererek onlara âyine gibi bir şeffaflık verdiğini, sonra o tertipte cilvesi bulunan Esmâ'yı gösterdiğini söyler: insanın yaratılışının acîb ve muntazam evreleri öyle tertip edilir ki fezleke kendiliğinden görünür; vahiy kâtiplerinden biri o kelime gelmeden onu söylemiştir.
+    metin_id: sozler/25/sule-02/nur-02/nukte-04/c001..c008
+
+# Maddi olgular (K-049, K-070): bu ayeti anlatan yer Risale kartında (risale.ayet-fezlekeleri); olgular orada.
+olgular: []
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+
+dogrulama_notlari:
+  - >-
+    Kart Risale'nin açıkladığı ayet için açıldı (K-069, K-070: İkinci Nur, Dördüncü Nükte).

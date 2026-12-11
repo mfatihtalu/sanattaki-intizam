@@ -1,0 +1,254 @@
+id: risale.ayet-fezlekeleri
+tur: risale
+
+ad:
+  tr: Âyetlerin fezlekeleri ve Esmâ
+  en: The closing summaries of the verses and the Divine Names
+
+oz:
+  tr: >-
+    Kur'an âyetlerin sonunda fiil ve eserleri Esmâ-i Hüsnâ'ya bağlayan, aklı tefekküre çağıran ya da külli bir kaideyi
+    bildiren fezlekeler getirir; sebep ile müsebbep arasındaki manevi mesafede isimler yıldızlar gibi doğar.
+  en: >-
+    At the close of its verses the Qur'an brings summaries that tie acts and works to the Beautiful Names, call the
+    mind to reflection or state a universal rule; in the spiritual distance between cause and effect the Names rise
+    like stars.
+
+kategori: iman_hakikati
+
+maksad:
+  - {maksadlar: [tevhid, hasir], ifade: "haşir ve tevhid gibi bir makàsıd-ı asliye-i Kur'âniye’yi isbât ediyor", metin_id: sozler/25/sule-02/nur-02/c016}
+
+# Köprü düzeni (K-065, K-070): Yirmibeşinci Söz'ün İkinci Şu'lesi'nin İkinci Nur'u tek kart. On işaretten (meziyet,
+# nükte, sır) kendi olgusu ya da temsili olan dokuzu veçhe; her veçhede fezlekenin çıkardığı isimler olgu atıflarında.
+# Nur'un açıkladığı ayetler hafif ayet kartlarında (K-069). Bütün 'metin', 'cozum' ve 'ifade'ler Risale-i Nur
+# eklentisinden birebir (e-Risale; cite ile denetlendi).
+hakikat:
+  metin: >-
+    İşte Kur'ân‑ı Mu'cizü'l-Beyân, âyetlerin hâtimelerinde gâliben bazı fezlekeleri zikreder ki; o fezlekeler, ya
+    Esmâ-i Hüsnâ’yı veya mânâlarını tazammun ediyor veyâhut aklı tefekküre sevketmek için akla havâle eder veyâhut
+    makàsıd-ı Kur'âniye’den bir kaide-i külliyeyi tazammun eder ki, âyetin te'kid ve te'yidi için fezlekeler yapar.
+  metin_id: sozler/25/sule-02/nur-02/c007
+  esma_notu: isim bağlamda anılmıyor
+  parcalar:
+    - Esmâ-i Hüsnâ’yı veya mânâlarını tazammun ediyor
+    - aklı tefekküre sevketmek için akla havâle eder
+    - makàsıd-ı Kur'âniye’den bir kaide-i külliyeyi tazammun eder
+
+temsiller: []
+
+olgular: []
+
+vecheler:
+  - id: eserden-isme
+    ad: Eserlerden ismin çıkarılması
+    hakikat:
+      metin: >-
+        Kur'ân‑ı Hakîm, i'câzkâr beyânâtıyla Sâni'-i Zülcelâl’in ef'âl ve eserlerini nazara karşı serer, basteder.
+        Sonra o âsâr ve ef'âlinde Esmâ-i İlâhiye’yi istihrâc eder veya haşir ve tevhid gibi bir makàsıd-ı asliye-i
+        Kur'âniye’yi isbât ediyor.
+      metin_id: sozler/25/sule-02/nur-02/c015..c016
+      esma: [{isimler: [sani, celil], ifade: "Sâni'-i Zülcelâl’in ef'âl ve eserlerini", metin_id: sozler/25/sule-02/nur-02/c015}]
+    temsiller: []
+    olgular:
+      - {olgu: gok, metin_id: sozler/25/sule-02/nur-02/c020, ozellik: "Göklerin yedi kat düzenlenmesi, gayeleri ve nizamlarıyla ilim ve kudrete şahitlik eden en büyük eserlerdendir.", rol: dayanak, esma: [{isimler: [alim], ifade: "“Alîm” ismini istihrâc eder", metin_id: sozler/25/sule-02/nur-02/c021}]}
+      - {olgu: yer, metin_id: sozler/25/sule-02/nur-02/c020, ozellik: "Yerde olanların hepsinin insan için yaratılması, ilim ve kudrete şahitlik eden büyük bir eserdir.", rol: dayanak, esma: [{isimler: [alim], ifade: "“Alîm” ismini istihrâc eder", metin_id: sozler/25/sule-02/nur-02/c021}]}
+
+  - id: mensucatin-esmaya-baglanmasi
+    ad: Sanat dokumalarının isimlerde dürülmesi
+    hakikat:
+      metin: >-
+        Kur'ân, beşerin nazarına San'at‑ı İlâhiye’nin mensûcâtını açar, gösterir. Sonra fezlekede, o mensûcâtı Esmâ
+        içinde tayyeder veyâhut akla havâle eder.
+      metin_id: sozler/25/sule-02/nur-02/nukte-02/c001..c002
+      esma: [{isimler: [allah], ifade: "San'at‑ı İlâhiye’nin mensûcâtını", metin_id: sozler/25/sule-02/nur-02/nukte-02/c001}]
+    temsiller: []
+    olgular:
+      - {olgu: bulut-ve-yagmur, metin_id: sozler/25/sule-02/nur-02/nukte-02/c004, ozellik: "Semâ rızka bir hazine gibi hazırlanıp oradan yağmur indirilir.", rol: dayanak, esma: [{isimler: [allah], ifade: "Allah’tan başka koca semâ ve zemini", metin_id: sozler/25/sule-02/nur-02/nukte-02/c005}]}
+      - {olgu: topraktan-bitkiler, metin_id: sozler/25/sule-02/nur-02/nukte-02/c004, ozellik: "Zemin rızka bir hazine gibi hazırlanıp oradan taneler çıkarılır.", rol: dayanak, esma: [{isimler: [allah], ifade: "Allah’tan başka koca semâ ve zemini", metin_id: sozler/25/sule-02/nur-02/nukte-02/c005}]}
+      - {olgu: gorme, metin_id: sozler/25/sule-02/nur-02/nukte-02/fikra-02/c001..c003, ozellik: "A'zânın en kıymetlisi olan göz ve kulak ancak Rab tarafından verilir.", rol: dayanak, esma: [{isimler: [rabb], ifade: "ancak Rabbinizdir", metin_id: sozler/25/sule-02/nur-02/nukte-02/fikra-02/c003}]}
+      - {olgu: baharda-canlanma, metin_id: sozler/25/sule-02/nur-02/nukte-02/fikra-03/c001..c003, ozellik: "Ölmüş yer ve yüz binlerce ölmüş taife diriltilir; bu işi kâinatın Hâlık'ından başkası yapamaz.", rol: dayanak, esma: [{isimler: [hak, halik], ifade: "Hak’tan başka ve bütün kâinâtın Hàlık’ından başka", metin_id: sozler/25/sule-02/nur-02/nukte-02/fikra-03/c002}]}
+      - {olgu: gok, metin_id: sozler/25/sule-02/nur-02/nukte-02/fikra-04/c010, ozellik: "Göklerin ve yerin yaratılışında Ulûhiyet saltanatı tecellî eder.", rol: dayanak, esma: [{isimler: [allah], ifade: "tecellî-i saltanat-ı Ulûhiyet", metin_id: sozler/25/sule-02/nur-02/nukte-02/fikra-04/c010}]}
+      - {olgu: gece-gunduz, metin_id: sozler/25/sule-02/nur-02/nukte-02/fikra-04/c010, ozellik: "Gece ile gündüzün değişmesinde Rubûbiyet tecellî eder.", rol: dayanak, esma: [{isimler: [rabb], ifade: "gece-gündüzün ihtilâfındaki tecellî-i Rubûbiyet", metin_id: sozler/25/sule-02/nur-02/nukte-02/fikra-04/c010}]}
+      - {olgu: gemilerin-yuzmesi, metin_id: sozler/25/sule-02/nur-02/nukte-02/fikra-04/c010, ozellik: "İnsanın içtimaî hayatına en büyük vasıta olan gemi denizde musahhar kılınır; bunda rahmet tecellî eder.", rol: dayanak, esma: [{isimler: [hak], ifade: "Cenâb‑ı Hakk’ın kemâl-i Kudret’ini", metin_id: sozler/25/sule-02/nur-02/nukte-02/fikra-04/c010}]}
+      - {olgu: baharda-canlanma, metin_id: sozler/25/sule-02/nur-02/nukte-02/fikra-04/c010, ozellik: "Semâdan inen hayat suyuyla ölmüş zemin yüz bin taifesiyle diriltilip bir acâib mahşer olur; bunda kudretin azameti tecellî eder.", rol: dayanak, esma: [{isimler: [hak], ifade: "Cenâb‑ı Hakk’ın kemâl-i Kudret’ini", metin_id: sozler/25/sule-02/nur-02/nukte-02/fikra-04/c010}]}
+      - {olgu: canli-turleri, metin_id: sozler/25/sule-02/nur-02/nukte-02/fikra-04/c010, ozellik: "Basit bir topraktan hadsiz muhtelif hayvanlar yaratılır; bunda rahmet ve kudret tecellî eder.", rol: dayanak, esma: [{isimler: [hak], ifade: "Cenâb‑ı Hakk’ın kemâl-i Kudret’ini", metin_id: sozler/25/sule-02/nur-02/nukte-02/fikra-04/c010}]}
+      - {olgu: ruzgar, metin_id: sozler/25/sule-02/nur-02/nukte-02/fikra-04/c010, ozellik: "Rüzgârlar bitki ve hayvanların teneffüsüne ve aşılanmasına hizmet gibi büyük vazifelerle hareket ettirilip idare edilir; bunda rahmet ve hikmet tecellî eder.", rol: dayanak, esma: [{isimler: [hak], ifade: "Cenâb‑ı Hakk’ın kemâl-i Kudret’ini", metin_id: sozler/25/sule-02/nur-02/nukte-02/fikra-04/c010}]}
+      - {olgu: bulut-ve-yagmur, metin_id: sozler/25/sule-02/nur-02/nukte-02/fikra-04/c010, ozellik: "Rahmet vasıtası bulutlar gökle yer arasında asılı tutulup toplanır ve dağıtılır, bir ordu gibi dinlendirilip vazifeye çağrılır.", rol: dayanak, esma: [{isimler: [rabb], ifade: "teshìrindeki tecellî-i Rubûbiyet", metin_id: sozler/25/sule-02/nur-02/nukte-02/fikra-04/c010}]}
+
+  - id: tafsil-ve-icmal
+    ad: Fiillerin tafsili ve fezlekeyle icmali
+    hakikat:
+      metin: >-
+        Bazen Kur'ân, Cenâb‑ı Hakk’ın fiillerini tafsîl ediyor, sonra bir fezleke ile icmâl eder. Tafsîliyle kanâat
+        verir, icmâl ile hıfzettirir, bağlar.
+      metin_id: sozler/25/sule-02/nur-02/nukte-02/fikra-04/c012..c013
+      esma: [{isimler: [hak], ifade: "Cenâb‑ı Hakk’ın fiillerini", metin_id: sozler/25/sule-02/nur-02/nukte-02/fikra-04/c012}]
+    temsiller: []
+    olgular:
+      - {olgu: baharda-canlanma, metin_id: sozler/25/sule-02/nur-02/nukte-02/fikra-04/c024..c025, ozellik: "Rızık yerin hayatına, yerin dirilmesi bahara bağlıdır.", rol: dayanak, esma: [{isimler: [rezzak], ifade: "Rezzâk-ı Hakîki’nin hazine-i rahmetinden", metin_id: sozler/25/sule-02/nur-02/nukte-02/fikra-04/c023}]}
+      - {olgu: mevsimler, metin_id: sozler/25/sule-02/nur-02/nukte-02/fikra-04/c026, ozellik: "Bahar, Güneş'i ve Ay'ı musahhar kılan, gece ile gündüzü çeviren Zât'ın elindedir.", rol: dayanak, esma: [{isimler: [rezzak], ifade: "hakîki Rezzâk olur", metin_id: sozler/25/sule-02/nur-02/nukte-02/fikra-04/c028}]}
+      - {olgu: gunluk-ihtiyaclar, metin_id: sozler/25/sule-02/nur-02/nukte-02/fikra-04/c027, ozellik: "Bir elmayı bir adama hakiki rızık olarak ancak bütün yeryüzünü meyvelerle dolduran Zât verebilir.", rol: dayanak, esma: [{isimler: [rezzak], ifade: "hakîki Rezzâk olur", metin_id: sozler/25/sule-02/nur-02/nukte-02/fikra-04/c028}]}
+
+  - id: ayine-misal-tertib
+    ad: Âyine gibi tertip
+    hakikat:
+      metin: >-
+        Kur'ân, kâh olur, mahlûkat‑ı İlâhiye’yi bir tertible zikreder; sonra o mahlûkat içinde bir nizâm, bir mîzan
+        olduğunu ve onun semereleri olduğunu göstermekle güyâ bir şeffâfiyet, bir parlaklık veriyor ki, sonra o
+        âyine-misâl tertibinden cilvesi bulunan Esmâ-i İlâhiye’yi gösteriyor.
+      metin_id: sozler/25/sule-02/nur-02/nukte-04/c001
+      esma: [{isimler: [allah], ifade: "mahlûkat‑ı İlâhiye’yi bir tertible zikreder", metin_id: sozler/25/sule-02/nur-02/nukte-04/c001}]
+    temsiller: []
+    olgular:
+      - {olgu: insanin-sekillenmesi, metin_id: sozler/25/sule-02/nur-02/nukte-04/c005, ozellik: "İnsanın yaratılışının acîb, garîb, muntazam ve ölçülü evreleri âyine gibi bir tertiple sıralanır.", rol: dayanak}
+      - {olgu: yildizlar, metin_id: sozler/25/sule-02/nur-02/nukte-04/c010, ozellik: "Güneş, Ay ve yıldızlar emirber askerler gibi emre hazırdır.", rol: dayanak, esma: [{isimler: [kadir, celil], ifade: "bir Kadîr-i Zülcelâl’i gösterdiğinden", metin_id: sozler/25/sule-02/nur-02/nukte-04/c010}]}
+      - {olgu: gece-gunduz, metin_id: sozler/25/sule-02/nur-02/nukte-04/c010, ozellik: "Gece ve gündüz beyaz ve siyah iki şerit gibi birbiri ardınca döndürülür.", rol: dayanak, esma: [{isimler: [kadir, celil], ifade: "bir Kadîr-i Zülcelâl’i gösterdiğinden", metin_id: sozler/25/sule-02/nur-02/nukte-04/c010}]}
+
+  - id: cuziyattan-kulliye
+    ad: Değişen cüz'iyâtın küllî isimlerle bağlanması
+    hakikat:
+      metin: >-
+        Kur'ân, bazen tağayyüre ma'rûz ve muhtelif keyfiyâta medâr maddî cüz'iyâtı zikreder. Onları hakàik‑ı sâbite
+        sûretine çevirmek için sâbit, nurânî, küllî esmâ ile icmâl eder, bağlar. Veyâhut tefekküre ve ibrete teşvik
+        eder bir fezleke ile hâtime verir.
+      metin_id: sozler/25/sule-02/nur-02/nukte-04/c012..c014
+      esma_notu: isim bağlamda anılmıyor
+    temsiller: []
+    olgular:
+      - {olgu: sut, metin_id: sozler/25/sule-02/nur-02/nukte-04/c024, ozellik: "Koyun, keçi, inek, manda ve deve gibi hayvanlar insanlara halis, saf ve lezzetli bir süt çeşmesi kılınmıştır.", rol: dayanak, esma: [{isimler: [hak], ifade: "Cenâb‑ı Hakk’ın, koyun, keçi", metin_id: sozler/25/sule-02/nur-02/nukte-04/c024}]}
+      - {olgu: asmanin-salkimlari, metin_id: sozler/25/sule-02/nur-02/nukte-04/c024, ozellik: "Üzüm ve hurma gibi sanatlı eserler insanlara latif, lezzetli ve tatlı birer nimet tablası ve kazanıdır.", rol: dayanak, esma: [{isimler: [hak], ifade: "Cenâb‑ı Hakk’ın, koyun, keçi", metin_id: sozler/25/sule-02/nur-02/nukte-04/c024}]}
+      - {olgu: bal-arisi, metin_id: sozler/25/sule-02/nur-02/nukte-04/c024, ozellik: "Küçük bir kudret mucizesi olan arı, şifalı ve tatlı güzel bir şerbetçi yapılmıştır.", rol: dayanak, esma: [{isimler: [hak], ifade: "Cenâb‑ı Hakk’ın, koyun, keçi", metin_id: sozler/25/sule-02/nur-02/nukte-04/c024}]}
+
+  - id: kesrette-vahdet
+    ad: Kesretin bir vahdet bağıyla birleştirilmesi
+    hakikat:
+      metin: >-
+        Kâh oluyor ki; âyet, geniş bir kesrete ahkâm‑ı Rubûbiyet’i serer, sonra birlik ciheti hükmünde bir râbıta-i
+        vahdet ile birleştirir, veyâhut bir kaide-i külliye içinde yerleştirir.
+      metin_id: sozler/25/sule-02/nur-02/nukte-06/c001
+      esma: [{isimler: [rabb], ifade: "ahkâm‑ı Rubûbiyet’i serer", metin_id: sozler/25/sule-02/nur-02/nukte-06/c001}]
+    temsiller: []
+    olgular:
+      - {olgu: bulut-ve-yagmur, metin_id: sozler/25/sule-02/nur-02/nukte-06/c007, ozellik: "Semâdan zemine hayat suyu gönderilir; semâ ve zemin insana rızık yetiştirmek için iki hizmetkâr edilir.", rol: dayanak, esma: [{isimler: [hak], ifade: "Cenâb‑ı Hakk’ın insana karşı", metin_id: sozler/25/sule-02/nur-02/nukte-06/c007}]}
+      - {olgu: gemilerin-yuzmesi, metin_id: sozler/25/sule-02/nur-02/nukte-06/c007..c008, ozellik: "Gemi insana musahhar kılınır: rüzgâr bir kamçı, gemi bir at, deniz onun ayağı altında bir çöl gibidir.", rol: dayanak, esma: [{isimler: [hak], ifade: "Cenâb‑ı Hakk’ın insana karşı", metin_id: sozler/25/sule-02/nur-02/nukte-06/c007}]}
+      - {olgu: irmaklarin-kaynagi, metin_id: sozler/25/sule-02/nur-02/nukte-06/c009, ozellik: "Irmaklar ve büyük nehirler insanın fıtrî taşıtları hükmünde musahhar kılınır.", rol: dayanak, esma: [{isimler: [hak], ifade: "Cenâb‑ı Hakk’ın insana karşı", metin_id: sozler/25/sule-02/nur-02/nukte-06/c007}]}
+      - {olgu: mevsimler, metin_id: sozler/25/sule-02/nur-02/nukte-06/c009, ozellik: "Güneş ile Ay seyrettirilip mevsimler ve mevsimlerde değişen renk renk nimetler getirilir; ikisi o büyük dolabı çeviren iki dümenci gibidir.", rol: dayanak, esma: [{isimler: [hak], ifade: "Cenâb‑ı Hakk’ın insana karşı", metin_id: sozler/25/sule-02/nur-02/nukte-06/c007}]}
+      - {olgu: gece-gunduz, metin_id: sozler/25/sule-02/nur-02/nukte-06/c010, ozellik: "Gece uyku için bir örtü, gündüz geçim için bir ticaret yeri olarak musahhar kılınır.", rol: dayanak, esma: [{isimler: [hak], ifade: "Cenâb‑ı Hakk’ın insana karşı", metin_id: sozler/25/sule-02/nur-02/nukte-06/c007}]}
+
+  - id: sebeb-ve-musebbeb
+    ad: Sebep ile müsebbep arasındaki manevi mesafe
+    hakikat:
+      metin: >-
+        Kâh oluyor ki; âyet, zâhirî sebebi, icâdın kàbiliyetinden azletmek ve uzak göstermek için müsebbebin gayelerini,
+        semerelerini gösteriyor. Tâ anlaşılsın ki, sebeb yalnız zâhirî bir perdedir.
+      metin_id: sozler/25/sule-02/nur-02/nukte-06/sir-07/c001..c002
+      esma: [{isimler: [alim, hakim], ifade: "gayet Alîm, Hakîm birinin işi", metin_id: sozler/25/sule-02/nur-02/nukte-06/sir-07/c003}]
+    temsiller:
+      - id: ufuk-ve-semanin-etekleri
+        ad: Ufukta dağlara bitişik görünen göğün etekleri
+        tur: fiziksel
+        metin: >-
+          Nasıl ki zâhir nazarda dağların dâire-i ufkunda semânın etekleri muttasıl ve mukàrin görünür.
+        metin_id: sozler/25/sule-02/nur-02/nukte-06/sir-07/c009
+        cozum: >-
+          Hâlbuki, dâire-i ufk-u cibâlîden semânın eteğine kadar umum yıldızların matla'ları ve başka şeylerin
+          meskenleri olan bir mesâfe-i azîme bulunduğu gibi, esbâb ile müsebbebât mâbeyninde öyle bir mesâfe-i maneviye
+          var ki, îmânın dûrbîniyle, Kur'ân’ın nuruyla görünür.
+        cozum_id: sozler/25/sule-02/nur-02/nukte-06/sir-07/c010
+        esleme:
+          - {temsilde: "dağların dâire-i ufkunda", hakikatte: "esbâb", metin_id: sozler/25/sule-02/nur-02/nukte-06/sir-07/c010}
+          - {temsilde: "semânın etekleri", hakikatte: "müsebbebât", metin_id: sozler/25/sule-02/nur-02/nukte-06/sir-07/c010}
+        olgular: [gok]
+    olgular:
+      - {olgu: gok, metin_id: sozler/25/sule-02/nur-02/nukte-06/sir-07/c009..c010, ozellik: "Göğün etekleri ufukta dağlara bitişik görünür; hâlbuki aralarında yıldızların doğuş yerleri olan büyük bir mesafe vardır.", rol: ornek, esma_notu: isim bağlamda anılmıyor}
+      - {olgu: bulut-ve-yagmur, metin_id: sozler/25/sule-02/nur-02/nukte-06/sir-07/c014..c015, ozellik: "Rızık için su semâdan gelir; suyun canlılara acıyıp rızık yetiştirme kabiliyeti olmadığından o gelmez, gönderilir.", rol: dayanak, esma: [{isimler: [rahim, rezzak, kerim], ifade: "Rahîm, Rezzâk, Mün'im, Kerîm gibi çok esmânın matla'ları", metin_id: sozler/25/sule-02/nur-02/nukte-06/sir-07/c019}]}
+      - {olgu: topraktan-bitkiler, metin_id: sozler/25/sule-02/nur-02/nukte-06/sir-07/c016..c017, ozellik: "Hissiz toprak rızkı düşünemediğinden kendi kendine açılmaz; biri o kapıyı açıp nimetleri ellere verir.", rol: dayanak, esma: [{isimler: [rahim, rezzak, kerim], ifade: "Rahîm, Rezzâk, Mün'im, Kerîm gibi çok esmânın matla'ları", metin_id: sozler/25/sule-02/nur-02/nukte-06/sir-07/c019}]}
+      - {olgu: agacin-meyveye-yonelmesi, metin_id: sozler/25/sule-02/nur-02/nukte-06/sir-07/c018, ozellik: "Otlar ve ağaçlar rızkı düşünemediklerinden, nimetlerini takıp perde arkasından canlılara uzatılan ipler ve şeritler gibidir.", rol: dayanak, esma: [{isimler: [hakim, rahim], ifade: "Hakîm‑i Rahîm’in perde arkasından", metin_id: sozler/25/sule-02/nur-02/nukte-06/sir-07/c018}]}
+      - {olgu: bulut-ve-yagmur, metin_id: sozler/25/sule-02/nur-02/nukte-06/sir-07/c021..c024, ozellik: "Havada dağılıp saklanan bulut zerreleri istirahatteki askerler boru sesiyle toplanır gibi emirle toplanıp bulut olur; berrak havada dağ gibi parçalar kendiliğinden toplanmaz, yağmur ihtiyaca göre gönderilir.", rol: dayanak, esma: [{isimler: [kadir, alim, mudebbir, murebbi, muhyi], ifade: "Kadîr, Alîm, Mutasarrıf, Müdebbir, Mürebbî, Muğîs, Muhyî gibi esmâların matla'ları", metin_id: sozler/25/sule-02/nur-02/nukte-06/sir-07/c025}]}
+      - {olgu: kar, metin_id: sozler/25/sule-02/nur-02/nukte-06/sir-07/c022, ozellik: "Bulut parçaları kar ve dolu keyfiyetinde, cesamet ve şekilce seyyar dağlar gibidir.", rol: ornek, esma: [{isimler: [kadir, alim, mudebbir, murebbi, muhyi], ifade: "Kadîr, Alîm, Mutasarrıf, Müdebbir, Mürebbî, Muğîs, Muhyî gibi esmâların matla'ları", metin_id: sozler/25/sule-02/nur-02/nukte-06/sir-07/c025}]}
+
+  - id: cuzi-maksattan-kulli
+    ad: Cüz'î maksadın küllî isimle tespiti
+    hakikat:
+      metin: >-
+        Kur'ân‑ı Hakîm, kâh olur cüz'î bazı maksadları zikreder, sonra o cüz'iyât vâsıtasıyla küllî makàsıda zihinleri
+        sevketmek için, o cüz'î maksadı, bir kaide-i külliye hükmünde olan Esmâ-i Hüsnâ ile takrîr ederek tesbit eder,
+        tahkîk edip isbât eder.
+      metin_id: sozler/25/sule-02/nur-02/nukte-09/c001
+      esma_notu: isim bağlamda anılmıyor
+    temsiller: []
+    olgular:
+      - {olgu: sinekler, metin_id: sozler/25/sule-02/nur-02/nukte-09/c022, ozellik: "Sineğe meyveden meyveye, serçeye ağaçtan ağaca uçma kanadı veren, yıldızlar arasında uçacak kanatları da verir.", rol: dayanak, esma: [{isimler: [kadir], ifade: "elbette herşeye kadîr olmak lâzım gelir", metin_id: sozler/25/sule-02/nur-02/nukte-09/c021}]}
+
+  - id: tehditten-sonra-rahmet
+    ad: Tehditten sonra rahmet isimleriyle teselli
+    hakikat:
+      metin: >-
+        Kâh oluyor âyet, insanın isyankârâne amellerini zikreder, şedîd bir tehdid ile zecreder; sonra şiddet‑i tehdid,
+        ye'se ve ümîdsizliğe atmamak için, rahmetine işâret eden bir kısım esmâ ile hâtime verir, tesellî eder.
+      metin_id: sozler/25/sule-02/nur-02/nukte-10/c001
+      esma_notu: isim bağlamda anılmıyor
+    temsiller: []
+    olgular:
+      - {olgu: yildizlar, metin_id: sozler/25/sule-02/nur-02/nukte-10/c006, ozellik: "Semâ güneşler ve yıldızlar denilen nur saçan kelimeleriyle, hikmet ve intizamıyla O'nu takdis eder.", rol: ornek, esma: [{isimler: [halik, celil], ifade: "Hàlık-ı Zülcelâl’ini tesbih ve tevhid etmekle", metin_id: sozler/25/sule-02/nur-02/nukte-10/c006}]}
+      - {olgu: bulut-ve-yagmur, metin_id: sozler/25/sule-02/nur-02/nukte-10/c006, ozellik: "Hava bulutların sesiyle, şimşek, gök gürültüsü ve damlaların kelimeleriyle O'nu tesbih eder.", rol: ornek, esma: [{isimler: [halik, celil], ifade: "Hàlık-ı Zülcelâl’ini tesbih ve tevhid etmekle", metin_id: sozler/25/sule-02/nur-02/nukte-10/c006}]}
+      - {olgu: canli-turleri, metin_id: sozler/25/sule-02/nur-02/nukte-10/c006, ozellik: "Zemin hayvan ve bitki denilen hayatlı kelimeleriyle Hâlık'ını tesbih eder.", rol: ornek, esma: [{isimler: [halik, celil], ifade: "Hàlık-ı Zülcelâl’ini tesbih ve tevhid etmekle", metin_id: sozler/25/sule-02/nur-02/nukte-10/c006}]}
+      - {olgu: agacin-meyveye-yonelmesi, metin_id: sozler/25/sule-02/nur-02/nukte-10/c006, ozellik: "Her ağaç yaprak, çiçek ve meyvelerinin kelimeleriyle tesbih edip birliğine şahitlik eder.", rol: ornek, esma: [{isimler: [halik, celil], ifade: "Hàlık-ı Zülcelâl’ini tesbih ve tevhid etmekle", metin_id: sozler/25/sule-02/nur-02/nukte-10/c006}]}
+
+yerler: []
+
+yer:
+  eser: Sözler
+  bolum: Yirmibeşinci Söz › İkinci Şu'le › İkinci Nur
+  metin_id: sozler/25/sule-02/nur-02/c007
+
+kuran_atiflari:
+  - {sure: 2, ayet: '29', metin_id: sozler/25/sule-02/nur-02/c017}
+  - {sure: 78, ayet: '6', metin_id: sozler/25/sule-02/nur-02/c018}
+  - {sure: 78, ayet: '17', metin_id: sozler/25/sule-02/nur-02/c019}
+  - {sure: 10, ayet: '31', metin_id: sozler/25/sule-02/nur-02/nukte-02/c003}
+  - {sure: 2, ayet: '164', metin_id: sozler/25/sule-02/nur-02/nukte-02/fikra-04/c009}
+  - {sure: 12, ayet: '6', metin_id: sozler/25/sule-02/nur-02/nukte-02/fikra-04/c014}
+  - {sure: 3, ayet: '26', metin_id: sozler/25/sule-02/nur-02/nukte-02/fikra-04/c020}
+  - {sure: 3, ayet: '27', metin_id: sozler/25/sule-02/nur-02/nukte-02/fikra-04/c029}
+  - {sure: 23, ayet: '12', metin_id: sozler/25/sule-02/nur-02/nukte-04/c004}
+  - {sure: 7, ayet: '54', metin_id: sozler/25/sule-02/nur-02/nukte-04/c009}
+  - {sure: 2, ayet: '31', metin_id: sozler/25/sule-02/nur-02/nukte-04/c015}
+  - {sure: 16, ayet: '66', metin_id: sozler/25/sule-02/nur-02/nukte-04/c022}
+  - {sure: 16, ayet: '69', metin_id: sozler/25/sule-02/nur-02/nukte-04/c023}
+  - {sure: 2, ayet: '255', metin_id: sozler/25/sule-02/nur-02/nukte-06/c002}
+  - {sure: 14, ayet: '32', metin_id: sozler/25/sule-02/nur-02/nukte-06/c006}
+  - {sure: 80, ayet: '24', metin_id: sozler/25/sule-02/nur-02/nukte-06/sir-07/c011}
+  - {sure: 24, ayet: '43', metin_id: sozler/25/sule-02/nur-02/nukte-06/sir-07/c020}
+  - {sure: 36, ayet: '77', metin_id: sozler/25/sule-02/nur-02/nukte-06/sir-07/c027}
+  - {sure: 36, ayet: '80', metin_id: sozler/25/sule-02/nur-02/nukte-06/sir-07/c032}
+  - {sure: 36, ayet: '78', metin_id: sozler/25/sule-02/nur-02/nukte-06/sir-07/c042}
+  - {sure: 36, ayet: '83', metin_id: sozler/25/sule-02/nur-02/nukte-06/sir-07/c043}
+  - {sure: 81, ayet: '1', metin_id: sozler/25/sule-02/nur-02/nukte-06/sir-07/c048}
+  - {sure: 82, ayet: '1', metin_id: sozler/25/sule-02/nur-02/nukte-06/sir-07/c049}
+  - {sure: 84, ayet: '1', metin_id: sozler/25/sule-02/nur-02/nukte-06/sir-07/c050}
+  - {sure: 81, ayet: '10', metin_id: sozler/25/sule-02/nur-02/nukte-06/sir-07/c053}
+  - {sure: 58, ayet: '1', metin_id: sozler/25/sule-02/nur-02/nukte-09/c002}
+  - {sure: 17, ayet: '1', metin_id: sozler/25/sule-02/nur-02/nukte-09/c010}
+  - {sure: 35, ayet: '1', metin_id: sozler/25/sule-02/nur-02/nukte-09/c020}
+  - {sure: 17, ayet: '42', metin_id: sozler/25/sule-02/nur-02/nukte-10/c002}
+  - {sure: 53, ayet: '4', metin_id: sozler/25/sule-02/nur-02/nukte-10/c010}
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+dogrulama_notlari:
+  - >-
+    On işaretten kendi olgusu ya da temsili olan dokuzu veçhe. Sekizinci Meziyet (âhiret fiillerinin dünyevî nazîreleri;
+    Yâsîn 77-83 ve Tekvîr) Onuncu Söz Zeyli'nin Dördüncü Parçası'yla aynı metin olduğundan `risale.ahiretin-dunyevi-nazireleri`
+    kartına yer olarak eklendi; olguları ve ayet notları oradadır.
+  - >-
+    Risale'nin andığı Mün'im, Mutasarrıf, Muğîs (Yedinci Sır), Semî' (Dokuzuncu Nükte), Halîm ve Gafûr (Onuncu Nükte)
+    isimleri esmâ sözlüğünde yok; atıflara yalnız sözlükteki isimler yazıldı, ifadeler birebir kaldı. Sözlüğe
+    Cevşen'deki yerleriyle eklenmeleri danışman kararını bekliyor.
+  - >-
+    Bakara 164 açıklamasında Risale her olguda bir tecelli anar (Ulûhiyet, Rubûbiyet, rahmet, kudret, hikmet);
+    rahmet, kudret ve hikmet sıfat olduğundan bu atıflarda isim olarak cümlenin başındaki "Cenâb-ı Hak" yazıldı.

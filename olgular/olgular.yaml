@@ -555,6 +555,12 @@ olgular:
     cevsen:
       - {isimler: [rabb], bab: 53, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c122, ifade: "يَا رَبَّ الصِّغَارِ وَ الْكِبَارِ"}
 
+  - id: bal-arisi
+    ad: {tr: "Bal arısı", en: "The honeybee"}
+    tanim: Bal arısının çiçek ve meyvelerden topladığıyla bal yapması.
+    alan: [biyoloji]
+    durum: taslak
+
   - id: cekirge-surusu
     ad: {tr: "Çekirge sürüleri", en: "Locust swarms"}
     tanim: Çekirgelerin bazı mevsimlerde çok büyük sürüler hâlinde ortaya çıkması, öteki zamanlarda az sayıda bireyde kalması.

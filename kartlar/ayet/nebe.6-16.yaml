@@ -65,6 +65,12 @@ tefsir_notlari:
       feylesofu zelzelelerin dağların zuhuruyla dindiğini ve zeminin mihverdeki istikrarına dağların sebep olduğunu
       anlar.
     metin_id: sozler/25/sule-01/sua-02/lema-01/c012..c016
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      İkinci Şu'le, bu ayetlerin Cenâb-ı Hakk'ın büyük fiillerini ve azîm eserlerini sayıp netice olarak yevm-i fasl
+      olan haşri zikrettiğini söyler; Kur'an eserlerden bazen isim çıkarır, bazen haşir ve tevhid gibi asıl
+      maksatları ispat eder.
+    metin_id: sozler/25/sule-02/nur-02/c018..c022
 
 # Maddi olgular (K-049, K-070): bu ayeti anlatan yer Risale kartında (risale.belagat-i-kuraniye); olgular orada.
 olgular: []
