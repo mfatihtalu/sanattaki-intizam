@@ -1,0 +1,162 @@
+id: risale.dunyanin-mevti-ve-ihyasi
+tur: risale
+
+ad:
+  tr: Dünya ölecek ve âhiret olarak dirilecektir
+  en: The world will die and be revived as the hereafter
+
+oz:
+  tr: >-
+    Büyüyen her şey gibi büyük bir insan olan âlemin de fıtrî bir eceli vardır; sûreti parçalanıp hakikati
+    kuvvetlenen dünya ölecek, zıtları tasfiye edilip daha güzel bir sûrette âhiret olarak tamir edilecektir.
+  en: >-
+    Like everything that grows, the cosmos, a great human being, has a natural term; the world, whose form wears
+    out while its reality strengthens, will die, and with its opposites separated it will be rebuilt in a finer form
+    as the hereafter.
+
+kategori: iman_hakikati
+
+maksad:
+  - {maksadlar: [hasir], ifade: "kıyâmet ve haşre kàbiliyeti vardır", metin_id: sozler/29/maksad-02/esas-04/c001}
+
+# Köprü düzeni (K-065, K-070): Yirmidokuzuncu Söz İkinci Maksad'ın Mukaddimesi (saray temsili; altı suâl) ve
+# Dördüncü Esâs'ı (mahal kàbildir; dört mes'ele). Onuncu Söz Zeyli'ndeki dünyanın ölümü veçhesi
+# (risale.hasr-bir-anda, mevt-i-dunya) yakın. Bütün 'metin', 'cozum' ve 'ifade'ler Risale-i Nur eklentisinden
+# birebir (e-Risale; cite ile denetlendi).
+hakikat:
+  metin: >-
+    Evet dünya, öldükten sonra âhiret olarak diriltilecektir. Dünya harâb edildikten sonra, o dünyayı yapan Zât, yine
+    daha güzel bir sûrette onu tamir edecek, âhiretten bir menzil yapacaktır.
+  metin_id: sozler/29/maksad-02/esas-04/mesele-04/c002..c003
+  esma: [{isimler: [celil], ifade: "Zât-ı Zülcelâl’in evsâf-ı celâliyesi", metin_id: sozler/29/maksad-02/esas-04/mesele-04/c004}]
+
+temsiller:
+  - id: saray-ve-sehir
+    ad: Yıkılıp yeniden yapılacak saray ve şehir
+    tur: beseri
+    metin: >-
+      Nasıl ki bir saray veya bir şehir hakkında biri da'vâ etse: “Şu saray veya şehir, tahrib edilip yeniden muhkem
+      bir sûrette bina ve tamir edilecektir.”
+    metin_id: sozler/29/maksad-02/mukaddime/c001
+    cozum: >-
+      İşte şu temsîl gibi; dünya sarayının, şu kâinât şehrinin tahrib ve tamiri için muktazî var‥ Fâil ve ustası
+      muktedir‥ Tahribi mümkün ve vâki olacak‥ Tamiri mümkün ve vâki olacaktır.
+    cozum_id: sozler/29/maksad-02/mukaddime/c015..c018
+    esleme:
+      - {temsilde: saray, hakikatte: "dünya sarayının", metin_id: sozler/29/maksad-02/mukaddime/c015}
+      - {temsilde: şehir, hakikatte: "kâinât şehrinin", metin_id: sozler/29/maksad-02/mukaddime/c015}
+
+olgular: []
+
+vecheler:
+  - id: ecel-i-fitri
+    ad: Birinci Mes'ele · kâinâtın mevti mümkündür
+    hakikat:
+      metin: >-
+        Şu kâinâtın mevti, mümkündür. Çünkü; bir şey, kanun‑u tekâmülde dâhil ise, o şeyde alâ külli hâl neşv ü nemâ
+        vardır. Neşv ü nemâ ve büyümek varsa, ona alâ külli hâl bir ömr-ü fıtrî vardır. Ömr-ü fıtrîsi var ise, alâ
+        külli hâl bir ecel-i fıtrîsi vardır.
+      metin_id: sozler/29/maksad-02/esas-04/mesele-01/c001..c004
+      esma: [{isimler: [sani, hakim], ifade: "onun Sâni'-i Hakîm’i", metin_id: sozler/29/maksad-02/esas-04/mesele-01/c009}]
+    temsiller:
+      - id: kucuk-alem
+        ad: Küçük âlem insan, büyük insan âlem
+        tur: fiziksel
+        metin: Evet, nasıl ki insan küçük bir âlemdir, yıkılmaktan kurtulamaz
+        metin_id: sozler/29/maksad-02/esas-04/mesele-01/c006
+        cozum: âlem dahi büyük bir insandır, o dahi ölümün pençesinden kurtulamaz.
+        cozum_id: sozler/29/maksad-02/esas-04/mesele-01/c006
+        esleme:
+          - {temsilde: insan, hakikatte: "âlem dahi büyük bir insandır", metin_id: sozler/29/maksad-02/esas-04/mesele-01/c006}
+        olgular: [olum]
+      - id: secere-i-zihayat
+        ad: Kâinâtın küçük nüshası canlı ağaç
+        tur: fiziksel
+        metin: >-
+          Hem nasıl ki kâinâtın bir nüsha‑i musağğarası olan bir şecere-i zîhayat, tahrib ve inhilâlden başını
+          kurtaramaz
+        metin_id: sozler/29/maksad-02/esas-04/mesele-01/c008
+        cozum: >-
+          öyle de, şecere-i hilkatten teşa'ub etmiş olan silsile-i kâinât, tamir ve tecdîd için, tahribden, dağılmaktan
+          kendini kurtaramaz.
+        cozum_id: sozler/29/maksad-02/esas-04/mesele-01/c008
+        esleme:
+          - {temsilde: "şecere-i zîhayat", hakikatte: "silsile-i kâinât", metin_id: sozler/29/maksad-02/esas-04/mesele-01/c008}
+        olgular: [olum]
+    olgular:
+      - {olgu: olum, metin_id: sozler/29/maksad-02/esas-04/mesele-01/c006..c008, ozellik: "İnsan da canlı bir ağaç da yıkılmaktan, dağılmaktan kurtulamaz; büyük insan olan âlem de ölümün pençesinden kurtulamaz.", rol: ornek}
+      - {olgu: degisip-gecme, metin_id: sozler/29/maksad-02/esas-04/mesele-01/c002..c005, ozellik: "Büyüyüp gelişen her şeyin fıtrî bir ömrü ve eceli vardır; geniş bir tümevarımla sabittir ki böyle şeyler ölümün pençesinden kurtulamaz.", rol: dayanak}
+
+  - id: hakikat-ve-suret
+    ad: Sûret inceldikçe hakikat kuvvetlenir
+    hakikat:
+      metin: >-
+        Ziyâde ve noksan noktasında hakikatle sûret, ma'kûsen mütenâsibdirler. Yani sûret kalınlaştıkça hakikat
+        inceleşir. Sûret inceleştikçe hakikat o nisbette kuvvet bulur.
+      metin_id: sozler/29/maksad-02/esas-04/mesele-01/c024..c026
+      esma: [{isimler: [fatir, celil], ifade: "Fâtır-ı Zülcelâl’in izniyle parçalanacak", metin_id: sozler/29/maksad-02/esas-04/mesele-01/c028}]
+    temsiller:
+      - id: su-ve-buz
+        ad: Kendi zararına donan su, kendi zararına eriyen buz
+        tur: fiziksel
+        metin: Nasıl ki su, kendi zararına olarak incimâd eder. Buz, buzun zararına temeyyü' eder.
+        metin_id: sozler/29/maksad-02/esas-04/mesele-01/c011..c012
+        cozum: >-
+          Öyle de; Âlem‑i kesif olan dünya, âlem-i latîf olan âhiret hesabına, hayat makinesinin işlemesiyle
+          şeffâflaşır, latîfleşir.
+        cozum_id: sozler/29/maksad-02/esas-04/mesele-01/c017
+        olgular: [donma-ve-erime]
+    olgular:
+      - {olgu: donma-ve-erime, metin_id: sozler/29/maksad-02/esas-04/mesele-01/c011..c012, ozellik: "Su kendi zararına donar, buz kendi zararına erir; bir hâlin kuvvetlenmesi öteki hâlin zayıflamasıyladır.", rol: ornek}
+      - {olgu: curuyen-maddede-canlilar, metin_id: sozler/29/maksad-02/esas-04/mesele-01/c018, ozellik: "Kudret, kesif, câmid ve ölmüş parçalara hayret verici bir faaliyetle hayat nurunu serper; bu, kesif âlemin latif âlem hesabına hayatla eritildiğinin işaretidir.", rol: dayanak, esma: [{isimler: [fatir], ifade: "Kudret-i Fâtıra", metin_id: sozler/29/maksad-02/esas-04/mesele-01/c018}]}
+
+  - id: mevtin-vukuu
+    ad: İkinci Mes'ele · dünyanın sekerâtı
+    hakikat:
+      metin: >-
+        şu kâinâtın eczâları, dakîk, ulvî bir nizâm ile birbirine bağlanmış. Hafî, nâzik, latîf bir râbıta ile
+        tutunmuş ve o derece bir intizam içindedir ki; eğer ecrâm-ı ulviyeden tek bir cirm, “Kün!” emrine veya
+        “Mihverinden çık!” hitâbına mazhar olunca, şu dünya sekerâta başlar.
+      metin_id: sozler/29/maksad-02/esas-04/mesele-02/c004..c005
+      esma: [{isimler: [kadir], ifade: "Kadîr‑i Ezelî, kâinâtı çalkalar", metin_id: sozler/29/maksad-02/esas-04/mesele-02/c008}]
+    temsiller: []
+    olgular:
+      - {olgu: yorungeler, metin_id: sozler/29/maksad-02/esas-04/mesele-02/c004..c005, ozellik: "Kâinatın cüzleri dakik bir nizamla, gizli ve latif bir bağla birbirine tutunmuştur; gök cisimlerinden tek biri mihverinden çıksa dünya sekerata başlar.", rol: dayanak}
+
+  - id: zitlarin-tasfiyesi
+    ad: Üçüncü Mes'ele · zıtlar Cennet ve Cehennem olarak ayrılacak
+    hakikat:
+      metin: >-
+        Elbette o iki unsurun birbirine zıd olan dalları ve neticeleri ebede gidecek; temerküz edip birbirinden
+        ayrılacak. O vakit, Cennet‑Cehennem sûretinde tezâhür edecektir.
+      metin_id: sozler/29/maksad-02/esas-04/mesele-03/c009..c010
+      esma: [{isimler: [hakim], ifade: "Hakîm‑i Ezelî, inâyet-i sermediye ve hikmet-i ezeliyenin iktizası ile", metin_id: sozler/29/maksad-02/esas-04/mesele-03/c014}]
+    temsiller: []
+    olgular: []
+
+yer:
+  eser: Sözler
+  bolum: Yirmidokuzuncu Söz › İkinci Maksad › Dördüncü Esâs
+  metin_id: sozler/29/maksad-02/esas-04/c001
+
+yerler: []
+
+kuran_atiflari:
+  - {sure: 81, ayet: '1-3', metin_id: sozler/29/maksad-02/esas-04/mesele-01/c010}
+  - {sure: 82, ayet: '1-3', metin_id: sozler/29/maksad-02/esas-04/mesele-01/c010}
+  - {sure: 14, ayet: '48', metin_id: sozler/29/maksad-02/esas-04/mesele-01/c029}
+  - {sure: 36, ayet: '59', metin_id: sozler/29/maksad-02/esas-04/mesele-03/c037}
+  - {sure: 39, ayet: '73', metin_id: sozler/29/maksad-02/esas-04/mesele-03/c038}
+  - {sure: 99, ayet: '1-8', metin_id: sozler/29/maksad-02/esas-04/mesele-04/c015}
+  - {sure: 2, ayet: '25', metin_id: sozler/29/maksad-02/esas-04/mesele-04/c015}
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+dogrulama_notlari:
+  - >-
+    "Hakikat ile sûret ma'kûsen mütenâsibdir" kanunu (Birinci Mes'ele, c019–c027) metinde kanun-u tekâmüle dâhil bütün
+    eşyaya şâmil bir kanun olarak anılıyor; Faz 2'de yasalarla bağı için not edildi. Su ve buz temsilinde metin
+    unsurları hakikate birebir eşlemediği için `esleme` yazılmadı.

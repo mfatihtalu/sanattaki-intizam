@@ -341,6 +341,12 @@ olgular:
     alan: [termodinamik]
     durum: taslak
 
+  - id: donma-ve-erime
+    ad: {tr: "Donma ve erime", en: "Freezing and melting"}
+    tanim: Suyun donarak buz olması ve buzun eriyerek yeniden suya dönmesi.
+    alan: [termodinamik]
+    durum: taslak
+
   - id: madenlerin-erimesi
     ad: {tr: "Madenlerin ateşle yumuşayıp erimesi", en: "Metals softening and melting in fire"}
     tanim: Demir, bakır ve altın gibi madenlerin ateşte yumuşayıp erimesi ve cevherin topraktan ayrılması.
