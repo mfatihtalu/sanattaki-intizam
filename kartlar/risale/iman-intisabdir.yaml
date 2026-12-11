@@ -1,0 +1,232 @@
+id: risale.iman-intisabdir
+tur: risale
+
+ad:
+  tr: Îmân bir intisabdır
+  en: Faith is a relation of belonging
+
+oz:
+  tr: >-
+    Îmân insanı Sâni'ine nisbet eden bir intisabdır; insan onunla üstündeki İlâhî san'at ve esmâ nakışları itibariyle
+    kıymet alır, nur ve kuvvet bulur, duâ ile insan olur.
+  en: >-
+    Faith is the relation that ascribes man to his Maker; through it he gains worth as the bearer of divine art and the
+    inscriptions of the Names, finds light and strength, and becomes truly human through prayer.
+
+kategori: iman_hakikati
+
+maksad:
+  - {maksadlar: [tevhid], ifade: "îmân tevhidi, tevhid teslîmi", metin_id: sozler/23/mebhas-01/nokta-03/c008}
+  - {maksadlar: [adalet-ibadet], ifade: "duâ, bir sırr‑ı ubûdiyettir", metin_id: sozler/23/mebhas-01/nokta-05/c033}
+
+# Köprü düzeni (K-065, K-070): Yirmiüçüncü Söz'ün Birinci Mebhası (îmânın beş mehâsini) tek kart; hakikat ve temsil
+# Birinci Nokta'da, öteki dört nokta kendi temsilleriyle veçhe. Bütün 'metin', 'cozum' ve 'ifade'ler Risale-i Nur
+# eklentisinden birebir (e-Risale; cite ile denetlendi).
+hakikat:
+  metin: >-
+    Çünkü: Îmân insanı Sâni'-i Zülcelâl’ine nisbet ediyor. Îmân, bir intisabdır. Öyle ise, insan, îmân ile insanda
+    tezâhür eden San'at-ı İlâhiye ve Nukùş-u Esmâ-i Rabbâniye itibariyle bir kıymet alır.
+  metin_id: sozler/23/mebhas-01/nokta-01/c005..c007
+  esma: [{isimler: [sani, celil], ifade: "Sâni'-i Zülcelâl’ine", metin_id: sozler/23/mebhas-01/nokta-01/c005}]
+
+temsiller:
+  - id: antika-sanat
+    ad: Maddesi beş kuruş, san'atı bir milyon eden antika
+    tur: beseri
+    metin: >-
+      Meselâ: İnsanların san'atları içinde, nasıl ki maddenin kıymeti ile san'atın kıymeti ayrı ayrıdır. Bazen müsâvî,
+      bazen madde daha kıymetdâr, bazen oluyor ki, beş kuruşluk demir gibi bir maddede beş liralık bir san'at
+      bulunuyor. Belki bazen, antika olan bir san'at, bir milyon kıymeti aldığı hâlde, maddesi beş kuruşa da değmiyor.
+      İşte öyle antika bir san'at, antikacıların çarşısına gidilse; hàrika‑pîşe ve pek eski hünerver san'atkârına
+      nisbet ederek, o san'atkârı yâdetmekle ve o san'atla teşhîr edilse, bir milyon fiatla satılır. Eğer, kaba
+      demirciler çarşısına gidilse, beş kuruşluk bir demir bahâsına alınabilir.
+    metin_id: sozler/23/mebhas-01/nokta-01/c013..c017
+    cozum: >-
+      İşte insan, Cenâb‑ı Hakk’ın böyle antika bir san'atıdır. Ve en nâzik ve nâzenîn bir mu'cize-i kudretidir ki;
+      insanı, bütün esmâsının cilvesine mazhar ve nakışlarına medâr ve kâinâta bir misâl-i musağğar sûretinde
+      yaratmıştır.
+    cozum_id: sozler/23/mebhas-01/nokta-01/c018..c019
+    esleme:
+      - {temsilde: "antika olan bir san'at", hakikatte: "insan, Cenâb‑ı Hakk’ın böyle antika bir san'atıdır", metin_id: sozler/23/mebhas-01/nokta-01/c018}
+      - {temsilde: "hàrika‑pîşe ve pek eski hünerver san'atkârına nisbet ederek", hakikatte: "Îmân insanı Sâni'-i Zülcelâl’ine nisbet ediyor", metin_id: sozler/23/mebhas-01/nokta-01/c005}
+      - {temsilde: "kaba demirciler çarşısına gidilse, beş kuruşluk bir demir bahâsına alınabilir", hakikatte: "Kıymeti dahi yalnız madde itibariyle olur", metin_id: sozler/23/mebhas-01/nokta-01/c010}
+    olgular: []
+
+olgular: []
+
+vecheler:
+  - id: iman-nurdur
+    ad: Îmân nurdur, mâzi ve istikbâli aydınlatır
+    hakikat:
+      metin: >-
+        Îmân, nasıl ki bir nurdur, insanı ışıklandırıyor; üstünde yazılan bütün Mektûbat‑ı Samedâniye’yi okutturuyor.
+        Öyle de, kâinâtı dahi ışıklandırıyor. Zaman-ı mâzi ve müstakbeli, zulümâttan kurtarıyor.
+      metin_id: sozler/23/mebhas-01/nokta-02/c001..c003
+      esma: [{isimler: [samed], ifade: "Mektûbat‑ı Samedâniye’yi", metin_id: sozler/23/mebhas-01/nokta-02/c001}]
+    temsiller:
+      - id: kopru-ve-cep-feneri
+        ad: Karanlık köprüde cep feneri ve büyük lamba
+        tur: beseri
+        metin: >-
+          Ben sağ tarafıma baktım; nihâyetsiz bir zulümât içinde bir mezar-ı ekber gördüm, yani tahayyül ettim. Sol
+          tarafıma baktım; müdhiş zulümât dalgaları içinde azîm fırtınalar, dağdağalar, dâhiyeler hazırlandığını görüyor
+          gibi oldum. Köprünün altına baktım; gayet derin bir uçurum görüyorum zannettim. Bu müdhiş zulümâta karşı, sönük
+          bir cep fenerim vardı. Onu isti'mâl ettim. Yarım yamalak ışığıyla baktım. Pek müdhiş bir vaziyet bana göründü.
+          Hattâ önümdeki köprünün başında ve etrafında öyle müdhiş ejderhalar, arslanlar, canavarlar göründü ki; “Keşke
+          bu cep fenerim olmasa idi; bu dehşetleri görmese idim.” dedim.
+        metin_id: sozler/23/mebhas-01/nokta-02/c010..c017
+        cozum: >-
+          İşte o iki dağ; mebde'‑i hayat, âhir-i hayat‥ yani, âlem-i arz ve âlem-i berzahtır. O köprü ise; hayat yoludur.
+          O sağ taraf ise; geçmiş zamandır. Sol taraf ise; istikbâldir. O cep feneri ise; hodbîn ve bildiğine i'timâd
+          eden ve vahy-i semâvîyi dinlemeyen enâniyet-i insaniyedir. O canavarlar zannolunan şeyler ise; âlemin hâdisâtı
+          ve acîb mahlûkatıdır.
+        cozum_id: sozler/23/mebhas-01/nokta-02/c030..c035
+        esleme:
+          - {temsilde: "sağ tarafıma", hakikatte: "geçmiş zamandır", metin_id: sozler/23/mebhas-01/nokta-02/c032}
+          - {temsilde: "Sol tarafıma", hakikatte: "istikbâldir", metin_id: sozler/23/mebhas-01/nokta-02/c033}
+          - {temsilde: "sönük bir cep fenerim", hakikatte: "enâniyet-i insaniyedir", metin_id: sozler/23/mebhas-01/nokta-02/c034}
+          - {temsilde: "müdhiş ejderhalar, arslanlar, canavarlar", hakikatte: "âlemin hâdisâtı ve acîb mahlûkatıdır", metin_id: sozler/23/mebhas-01/nokta-02/c035}
+        olgular: [sarsinti, bulut-ve-yagmur, olum]
+    olgular:
+      - olgu: sarsinti
+        metin_id: sozler/23/mebhas-01/nokta-02/c045
+        ozellik: "Îmân nuruyla bakan, fırtına, zelzele ve tâun gibi hâdiseleri birer musahhar memur bilir."
+        rol: dayanak
+      - olgu: bulut-ve-yagmur
+        metin_id: sozler/23/mebhas-01/nokta-02/c046
+        ozellik: "Bahar fırtınası ve yağmur sûreten sert, manen çok latif hikmetlere medardır."
+        rol: dayanak
+      - olgu: olum
+        metin_id: sozler/23/mebhas-01/nokta-02/c047
+        ozellik: "Îmân nuruyla ölüm hayat-ı ebediyenin mukaddimesi, kabir saâdet-i ebediyenin kapısı görünür."
+        rol: dayanak
+
+  - id: iman-kuvvettir
+    ad: Îmân kuvvettir, tevekkül yükü sefîneye bırakmaktır
+    hakikat:
+      metin: Demek; îmân tevhidi, tevhid teslîmi, teslîm tevekkülü, tevekkül saâdet‑i dâreyni iktiza eder.
+      metin_id: sozler/23/mebhas-01/nokta-03/c008
+      parcalar:
+        - "îmân tevhidi"
+        - "tevhid teslîmi"
+        - "teslîm tevekkülü"
+        - "tevekkül saâdet‑i dâreyni"
+      esma: [{isimler: [kadir], ifade: "Kadîr-i Mutlak’ın yed-i kudretine", metin_id: sozler/23/mebhas-01/nokta-03/c005}]
+    temsiller:
+      - id: gemi-ve-yuk
+        ad: Yükünü gemiye bırakmayan mağrur yolcu
+        tur: beseri
+        metin: >-
+          Vaktiyle iki adam; hem bellerine, hem başlarına ağır yükler yüklenip, büyük bir sefîneye birer bilet alıp
+          girdiler. Birisi; girer girmez yükünü gemiye bırakıp, üstünde oturup nezâret eder. Diğeri; hem ahmak, hem
+          mağrûr olduğundan, yükünü yere bırakmıyor.
+        metin_id: sozler/23/mebhas-01/nokta-03/c013..c015
+        cozum: >-
+          İşte ey tevekkülsüz insan! Sen de bu adam gibi aklını başına al, tevekkül et. Tâ bütün kâinâtın dilenciliğinden
+          ve her hâdisenin karşısında titremekten ve hodfürûşluktan ve maskaralıktan ve şekàvet‑i uhreviyeden ve
+          tazyîkat-ı dünyeviye hapsinden kurtulasın‥
+        cozum_id: sozler/23/mebhas-01/nokta-03/c034..c036
+        esleme: []
+        olgular: []
+    olgular: []
+
+  - id: iman-insani-insan-eder
+    ad: Îmân insanı insan eder; vazifesi îmân ve duâdır
+    hakikat:
+      metin: >-
+        Îmân, insanı insan eder. Belki insanı sultan eder. Öyle ise, insanın vazife‑i asliyesi, îmân ve duâdır.
+      metin_id: sozler/23/mebhas-01/nokta-04/c001..c003
+      esma: [{isimler: [rahman, rahim], ifade: "Rahmânürrahîm’in dergâhında", metin_id: sozler/23/mebhas-01/nokta-04/c036}]
+    temsiller:
+      - id: aglayan-cocuk
+        ad: Eli yetişmediğini ağlayarak isteyen çocuk
+        tur: beseri
+        metin: >-
+          Nasıl bir çocuk, eli yetişmediği bir merâmını, bir arzusunu elde etmek için; ya ağlar, ya ister. Yani; ya fiilî,
+          ya kavlî lisân-ı acziyle bir duâ eder. Maksûduna muvaffak olur.
+        metin_id: sozler/23/mebhas-01/nokta-04/c032..c034
+        cozum: >-
+          Öyle de: İnsan, bütün zîhayat âlemi içinde nâzik, nâzenîn, nâzdâr bir çocuk hükmündedir. Rahmânürrahîm’in
+          dergâhında, ya za'f ve acziyle ağlamak veya fakr ve ihtiyacıyla duâ etmek gerektir.
+        cozum_id: sozler/23/mebhas-01/nokta-04/c035..c036
+        esleme:
+          - {temsilde: "bir çocuk", hakikatte: "İnsan, bütün zîhayat âlemi içinde nâzik, nâzenîn, nâzdâr bir çocuk hükmündedir", metin_id: sozler/23/mebhas-01/nokta-04/c035}
+          - {temsilde: "ya ağlar, ya ister", hakikatte: "ya za'f ve acziyle ağlamak veya fakr ve ihtiyacıyla duâ etmek", metin_id: sozler/23/mebhas-01/nokta-04/c036}
+        olgular: []
+    olgular:
+      - olgu: yavrularin-gelisimi
+        metin_id: sozler/23/mebhas-01/nokta-04/c009..c016
+        ozellik: >-
+          Hayvan yavrusu birkaç saatte, günde ya da ayda hayat şartlarını öğrenir; serçe ve arı insanın yirmi yılda
+          kazandığını yirmi günde kazanır; insan yavrusu ise yıllarca âciz ve öğrenmeye muhtaçtır.
+        rol: dayanak
+
+  - id: duanin-cevabi
+    ad: Her duâya cevap vardır, kabulü hikmete tâbidir
+    hakikat:
+      metin: >-
+        Elcevab: Cevab vermek ayrıdır, kabûl etmek ayrıdır. Her duâ için cevab vermek var; fakat kabûl etmek, hem aynı
+        matlûbu vermek Cenâb‑ı Hakk’ın hikmetine tâbidir.
+      metin_id: sozler/23/mebhas-01/nokta-05/c005..c006
+      esma: [{isimler: [hak], ifade: "Cenâb‑ı Hakk’ın hikmetine", metin_id: sozler/23/mebhas-01/nokta-05/c006}]
+    temsiller:
+      - id: hasta-cocuk-ve-hekim
+        ad: Hasta çocuğa cevap veren hekim
+        tur: beseri
+        metin: >-
+          Meselâ; hasta bir çocuk çağırır: “Yâ hekim! Bana bak.” Hekim: “Lebbeyk” der. “Ne istersin?” cevab verir.
+          Çocuk: “Şu ilâcı ver bana.” der. Hekim ise, ya aynen istediğini verir, yâhut onun maslahatına binâen ondan daha
+          iyisini verir, yâhut hastalığına zarar olduğunu bilir, hiç vermez.
+        metin_id: sozler/23/mebhas-01/nokta-05/c007..c012
+        cozum: >-
+          İşte Cenâb-ı Hak; Hakîm-i Mutlak, hâzır, nâzır olduğu için abdin duâsına cevab verir. Vahşet ve kimsesizlik
+          dehşetini, huzuruyla ve cevabıyla ünsiyete çevirir. Fakat, insanın hevâ-perestâne ve heveskârâne tahakkümüyle
+          değil, belki Hikmet-i Rabbâniye’nin iktizasıyla; ya matlûbunu veya daha evlâsını verir, veya hiç vermez.
+        cozum_id: sozler/23/mebhas-01/nokta-05/c013..c015
+        esleme:
+          - {temsilde: "Hekim: “Lebbeyk” der.", hakikatte: "abdin duâsına cevab verir", metin_id: sozler/23/mebhas-01/nokta-05/c013}
+          - {temsilde: "ya aynen istediğini verir, yâhut onun maslahatına binâen ondan daha iyisini verir, yâhut hastalığına zarar olduğunu bilir, hiç vermez", hakikatte: "ya matlûbunu veya daha evlâsını verir, veya hiç vermez", metin_id: sozler/23/mebhas-01/nokta-05/c015}
+        olgular: []
+    olgular:
+      - olgu: bulut-ve-yagmur
+        metin_id: sozler/23/mebhas-01/nokta-05/c020..c023
+        ozellik: "Yağmursuzluk yağmur namazı ve duâsının vaktidir; o duâ yağmuru getirmek için değildir."
+        rol: dayanak
+      - olgu: tutulmalar
+        metin_id: sozler/23/mebhas-01/nokta-05/c024..c027
+        ozellik: >-
+          Güneş ve Ay tutulmaları küsûf ve husûf namazlarının vakitleridir; açılmaları ve süreleri hesapla bellidir,
+          namaz onların açılması için değildir.
+        rol: ornek
+
+yer:
+  eser: Sözler
+  bolum: Yirmiüçüncü Söz › Birinci Mebhas › Birinci Nokta
+  metin_id: sozler/23/mebhas-01/nokta-01/c005..c007
+
+yerler: []
+
+kuran_atiflari:
+  - {sure: 2, ayet: '257', metin_id: sozler/23/mebhas-01/nokta-02/c004}
+  - {sure: 24, ayet: '35', metin_id: sozler/23/mebhas-01/nokta-02/c042}
+  - {sure: 11, ayet: '56', metin_id: sozler/23/mebhas-01/nokta-03/c004}
+  - {sure: 25, ayet: '77', metin_id: sozler/23/mebhas-01/nokta-05/c001}
+  - {sure: 40, ayet: '60', metin_id: sozler/23/mebhas-01/nokta-05/c002}
+  - {sure: 1, ayet: '5', metin_id: sozler/23/mebhas-01/nokta-05/kisim-02/c011}
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+dogrulama_notlari:
+  - >-
+    İkinci Nokta'nın hakikati (îmân nuru mâziyi ve istikbâli aydınlatır, ölüm saâdet kapısı olur) İkinci Söz'ün
+    `risale.iman-nazarinda-dunya` hakikatine yakın; kendi temsili (köprü ve cep feneri) olduğu için veçhe yapıldı.
+    Danışman yer mi veçhe mi olsun karar versin.
+  - >-
+    Köprü temsilinin çözümü canavarları "âlemin hâdisâtı"na eşliyor (c035); îmânla bakışta fırtına, zelzele, yağmur ve
+    ölüm bu yüzden dayanak okundu (K-066). Tutulmalar "Nasıl ki ... Aynı onun gibi" benzetmesiyle geçtiği için örnek.
+  - >-
+    Beşinci Nokta'daki duâ çeşitleri (istidat, ihtiyac-ı fıtrî, ıztırar lisanı; fiilî ve kavlî duâ, c041–c052) ve
+    nebâtâtın istidat lisanıyla duâsı kartta parça olarak yazılmadı; uygun olgu açılırsa eklenebilir.

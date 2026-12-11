@@ -45,6 +45,12 @@ olgular:
       - {isimler: [munevvir], bab: 67, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c154, ifade: "يَا مَنْ جَعَلَ الْقَمَرَ نُورًا"}
       - {isimler: [halik], bab: 78, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c179, ifade: "يَا خَالِقَ الشَّمْسِ وَ الْقَمَرِ الْمُن۪يرِ"}
 
+  - id: tutulmalar
+    ad: {tr: "Güneş ve Ay tutulmaları", en: "Solar and lunar eclipses"}
+    tanim: Güneş'in ve Ay'ın belli vakitlerde kısmen ya da tamamen kararıp sonra yeniden açılması.
+    alan: [yer_uzay]
+    durum: taslak
+
   - id: yildizlar
     ad: {tr: "Yıldızlar ve yerleri", en: "Stars and their positions"}
     tanim: Yıldızların gökte belirli yerlerde ve kümelerde görünüp doğması ve batması.
@@ -539,6 +545,12 @@ olgular:
     cevsen:
       - {isimler: [rezzak], bab: 78, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c179, ifade: "يَا رَازِقَ الطِّفْلِ الصَّغ۪يرِ"}
 
+  - id: yavrularin-gelisimi
+    ad: {tr: "Hayvan ve insan yavrusunun gelişimi", en: "The development of animal and human young"}
+    tanim: Hayvan yavrularının doğduktan kısa süre sonra hayat becerilerini kazanması, insan yavrusunun ise uzun yıllar âciz ve öğrenmeye muhtaç kalması.
+    alan: [biyoloji]
+    durum: taslak
+
   - id: annelerin-sefkati
     ad: {tr: "Annelerin şefkati", en: "The compassion of mothers"}
     tanim: İnsan ve hayvan annelerinin yavrularını kendilerini feda edercesine koruması.
@@ -664,6 +676,8 @@ olgular:
     tanim: Dildeki tat alma duyusunun yiyecekleri tadıp birbirinden ayırt etmesi.
     alan: [biyoloji, kimya]
     durum: taslak
+    yerler:
+      - {bolum: "Sözler › Yirmiüçüncü Söz › İkinci Mebhas › Üçüncü Nükte", metin_id: sozler/23/mebhas-02/nukte-03/c040, ozellik: "İnsanın dili taamların bütün çeşitli tatlarını ayırt eder, gözü güzelliğin bütün mertebelerini fark eder; hayvanın âletleri ise bir-iki mertebe gelişmiştir.", esma: [{isimler: [kerim], ifade: "öyle bir Kerîm’e misâfir olmuş", metin_id: sozler/23/mebhas-02/nukte-03/c006}]}
 
   - id: hafiza
     ad: {tr: "Hafızanın sûretleri saklaması", en: "Memory keeping images"}

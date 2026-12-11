@@ -112,7 +112,9 @@ yer:
   bolum: Onbirinci Söz
   metin_id: sozler/11/c120
 
-yerler: []
+yerler:
+  - {bolum: "Yirmiüçüncü Söz › İkinci Mebhas › Üçüncü Nükte", metin_id: sozler/23/mebhas-02/nukte-03/c014..c017}
+  - {bolum: "Yirmiüçüncü Söz › İkinci Mebhas › Üçüncü Nükte", metin_id: sozler/23/mebhas-02/nukte-03/c050..c051}
 
 kuran_atiflari:
   - {sure: 91, ayet: '1-7', metin_id: sozler/11/c002}
@@ -124,7 +126,7 @@ kaynaklar: [nursi_kulliyat, erisale]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-10'
+son_guncelleme: '2026-12-11'
 dogrulama_notlari:
   - >-
     Bölüm başına bir kart (K-070). Hakikat insanın ömür ve cihâzâtının ubûdiyet vazifeleri için verildiğini söyleyen
