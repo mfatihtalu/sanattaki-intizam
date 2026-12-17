@@ -59,6 +59,7 @@ yer:
 yerler:
   - {bolum: "Birinci Söz › Ondördüncü Lem'a'nın İkinci Makamı › Üçüncü Sır", metin_id: sozler/1/makam-02/sir-03/c030..c031}
   - {bolum: "Yirmiikinci Söz › İkinci Makam › Altıncı Lem'a", metin_id: sozler/22/makam-02/lema-06/c004..c005}
+  - {bolum: "Otuzikinci Söz › Üçüncü Mevkıf › İkinci Mebhas › Üçüncü Nükte", metin_id: sozler/32/mevkif-03/mebhas-02/muhim-bir-sual/nukte-03/c019..c022}
 
 kavramlar: []
 
@@ -66,7 +67,7 @@ kaynaklar: [nursi_kulliyat, erisale]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-11'
+son_guncelleme: '2026-12-17'
 dogrulama_notlari:
   - >-
     Ordu temsili cümlenin içindedir (istiâre: "envâ'ının ordusu"; erzâk, silâh, libâs, ta'limât, terhisât askerlik

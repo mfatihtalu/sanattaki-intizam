@@ -1,0 +1,125 @@
+id: risale.gayr-i-mesru-muhabbet
+tur: risale
+
+ad:
+  tr: Gayr-ı meşrû muhabbetin neticesi merhametsiz azaptır
+  en: The fruit of illegitimate love is merciless torment
+
+oz:
+  tr: >-
+    Cenâb-ı Hakk'a ait muhabbet ve ibadet cihazlarını nefse ve dünyaya veren dalâlet yolu insanı hadsiz elemlere
+    düşürür; Kur'an'ın nurani caddesi ise o yaraları îmân hakikatleriyle tedavi eder.
+  en: >-
+    The path of misguidance, which gives to the self and the world the faculties of love and worship that belong to God,
+    casts man into endless pains, while the luminous highway of the Qur'an heals those wounds with the truths of faith.
+
+kategori: iman_hakikati
+
+maksad:
+  - {maksadlar: [hasir], ifade: "Âhiret’i düşünmemekte", metin_id: sozler/32/mevkif-03/mebhas-02/c002}
+
+# Köprü düzeni (K-065, K-070): Otuzikinci Söz, Üçüncü Mevkıf, İkinci Mebhas'ın ilk kısmı (ehl-i dalâletin vekilinin
+# "saâdet-i dünya" iddiasına iki yolun muvâzenesiyle cevap; Duhân 29'un mefhûmu). "Mühim Bir Suâl" ve meşrû
+# muhabbetlerin neticeleri `risale.muhabbetin-yuzu` kartında. Bütün 'metin', 'cozum' ve 'ifade'ler Risale-i Nur
+# eklentisinden birebir (e-Risale; cite ile denetlendi).
+hakikat:
+  metin: >-
+    “Gayr-ı meşrû bir muhabbetin neticesi, merhametsiz azâb çekmektir.” kaidesi sırrınca; siz fıtratınızdaki Cenâb-ı
+    Hakk’ın zât ve sıfât ve esmâsına sarfedilecek muhabbet ve mârifet isti'dâdını ve şükür ve ibâdât cihâzâtını,
+    nefsinize ve dünyaya gayr-ı meşrû bir sûrette sarfettiğinizden, bil'istihkak cezasını çekiyorsunuz.
+  metin_id: sozler/32/mevkif-03/mebhas-02/c048
+  esma: [{isimler: [hak], ifade: "Cenâb-ı Hakk’ın zât ve sıfât ve esmâsına", metin_id: sozler/32/mevkif-03/mebhas-02/c048}]
+
+temsiller:
+  - id: sarhos-misafir
+    ad: Meşrû ziyafeti bırakıp necis şarapla sarhoş olan adam
+    tur: beseri
+    metin: >-
+      Nasıl bir adam, güzel bir bahçede, güzel bir ziyâfette, güzel ahbablar içinde nezâhetli, tatlı, nâmuslu, hoş,
+      meşrû bir lezzet ve eğlenceye kanâat etmeyip; gayr-ı meşrû ve mülevves bir lezzet için, çirkin ve necis bir şarabı
+      içse, sarhoş olup kendini kış ortasında, pis bir yerde, ve hattâ canavarlar içinde tahayyül etse, titreyip
+      bağırıp çağırsa, nasıl merhamete lâyık değil…
+    metin_id: sozler/32/mevkif-03/mebhas-02/c031
+    cozum: >-
+      Öyle de; sû‑i ihtiyarından neş'et eden küfür sarhoşluğu ile ve dalâlet dîvâneliğiyle Sâni'-i Hakîm’in şu
+      misâfirhâne-i dünyasını, tesâdüf ve tabiat oyuncağı olduğunu tevehhüm edip
+    cozum_id: sozler/32/mevkif-03/mebhas-02/c038
+    esleme:
+      - {temsilde: "çirkin ve necis bir şarabı içse, sarhoş olup", hakikatte: "küfür sarhoşluğu ile ve dalâlet dîvâneliğiyle", metin_id: sozler/32/mevkif-03/mebhas-02/c038}
+      - {temsilde: "güzel bir bahçede, güzel bir ziyâfette", hakikatte: "Sâni'-i Hakîm’in şu misâfirhâne-i dünyasını", metin_id: sozler/32/mevkif-03/mebhas-02/c038}
+    esma: [{isimler: [sani, hakim], ifade: "Sâni'-i Hakîm’in", metin_id: sozler/32/mevkif-03/mebhas-02/c038}]
+
+olgular: []
+
+vecheler:
+  - id: dalalet-yolu
+    ad: Dalâlet ve sefâhet yolu
+    hakikat:
+      metin: >-
+        Şirk ve dalâletin ve fısk ve sefâhetin yolu, insanı nihâyet derecede sukùt ettiriyor. Hadsiz elemler içinde
+        nihâyetsiz ağır bir yükü zaîf ve âciz beline yükletir.
+      metin_id: sozler/32/mevkif-03/mebhas-02/c013..c014
+      esma: [{isimler: [hak], ifade: "Cenâb‑ı Hakk’ı tanımazsa", metin_id: sozler/32/mevkif-03/mebhas-02/c015}]
+    temsiller: []
+    olgular:
+      - {olgu: sarsinti, metin_id: sozler/32/mevkif-03/mebhas-02/c026..c028, ozellik: "Dünyayı ve insanı Hakîm bir Zât'ın tasarrufunda görmeyip tesadüf ve tabiata havale edene dünyanın zelzelesi, tâunu, tûfanı, kıtlığı, fenâ ve zevali karanlıklı birer musibet olup onu azaplandırır.", rol: ornek, esma: [{isimler: [hakim, alim, kadir, rahim, kerim], ifade: "bir Hakîm, Alîm, Kadîr, Rahîm, Kerîm bir Zât’ın", metin_id: sozler/32/mevkif-03/mebhas-02/c026}]}
+
+  - id: kuranin-caddesi
+    ad: Kur'an'ın nurani caddesi
+    hakikat:
+      metin: >-
+        Amma, Kur'ân’ın cadde‑i nurâniyesi ise; bütün ehl‑i dalâletin çektiği yaraları, hakàik-ı îmâniye ile tedâvi
+        eder.
+      metin_id: sozler/32/mevkif-03/mebhas-02/c063
+      esma: [{isimler: [kadir, rahim], ifade: "bir Kadîr‑i Rahîm’e", metin_id: sozler/32/mevkif-03/mebhas-02/c067}]
+    temsiller:
+      - id: padisahin-memuru
+        ad: Memleketin hudutlarından süratli vasıtalarla geçen pâdişahın memuru
+        tur: beseri
+        metin: >-
+          Nasıl ki; bir pâdişahın müstakîm bir memuru, onun dâire-i memleketinde, hem her vilâyetin hududlarından
+          sühûletle ve tayyare, gemi, şimendifer gibi sür'atli vâsıta-i seyahatle gezer, geçer.
+        metin_id: sozler/32/mevkif-03/mebhas-02/c117
+        cozum: >-
+          Öyle de; Sultan-ı Ezelî’ye îmân ile intisab eden ve amel-i sâlih ile itâat eden bir insan, şu misâfirhâne-i
+          dünya menzillerinden ve âlem-i Berzah ve âlem-i Mahşer dâirelerinden ve hâkezâ‥ kabirden sonraki bütün
+          âlemlerin geniş hududlarından berk ve burâk sür'atinde geçer.
+        cozum_id: sozler/32/mevkif-03/mebhas-02/c118
+        esleme:
+          - {temsilde: "bir pâdişahın müstakîm bir memuru", hakikatte: "Sultan-ı Ezelî’ye îmân ile intisab eden ve amel-i sâlih ile itâat eden bir insan", metin_id: sozler/32/mevkif-03/mebhas-02/c118}
+          - {temsilde: "her vilâyetin hududlarından", hakikatte: "kabirden sonraki bütün âlemlerin geniş hududlarından", metin_id: sozler/32/mevkif-03/mebhas-02/c118}
+    olgular:
+      - {olgu: atesbocegi-isigi, metin_id: sozler/32/mevkif-03/mebhas-02/c081..c082, ozellik: "Sönük fikir bir yıldız böceği gibidir; îmânın nuruyla bakınca Kur'an'ın her âyeti bir yıldız gibi ışık verir.", rol: ornek}
+      - {olgu: sarsinti, metin_id: sozler/32/mevkif-03/mebhas-02/c099, ozellik: "Mikroptan tâun, tûfan, kıtlık ve zelzeleye kadar insana düşmanlık vaziyetini alan bütün eşyanın dizginleri Rahîm ve Hakîm olanın elindedir; O abes iş yapmaz.", rol: ornek, esma: [{isimler: [rahim, hakim], ifade: "O Rahîm-i Hakîm’in", metin_id: sozler/32/mevkif-03/mebhas-02/c099}]}
+
+  - id: goklerin-aglamasi
+    ad: Gök ve yer ehl-i îmâna ağlar
+    hakikat:
+      metin: İşte bu sır içindir ki; semâvât ve zemin, ağlar gibi ehl-i îmânın zevâline mahzûn oluyorlar.
+      metin_id: sozler/32/mevkif-03/mebhas-02/c150
+      esma: [{isimler: [hak], ifade: "Cenâb‑ı Hak hesabına", metin_id: sozler/32/mevkif-03/mebhas-02/c149}]
+    temsiller: []
+    olgular: []
+
+yer:
+  eser: Sözler
+  bolum: Otuzikinci Söz › Üçüncü Mevkıf › İkinci Mebhas
+  metin_id: sozler/32/mevkif-03/mebhas-02/c048
+
+yerler: []
+
+kuran_atiflari:
+  - {sure: 95, ayet: '4', metin_id: sozler/32/mevkif-03/mebhas-02/c132}
+  - {sure: 95, ayet: '5', metin_id: sozler/32/mevkif-03/mebhas-02/c132}
+  - {sure: 95, ayet: '6', metin_id: sozler/32/mevkif-03/mebhas-02/c132}
+  - {sure: 44, ayet: '29', metin_id: sozler/32/mevkif-03/mebhas-02/c132}
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-17'
+dogrulama_notlari:
+  - >-
+    Sarhoş adam temsili Sekizinci Söz'deki kuyuya giren iki kardeşin muvâzenesine gönderir (c031); `risale.dunyanin-tilsimi`
+    ile aynı ailededir. Tîn 4-6 Onbirinci Söz'e havale edilir (c134). Veçhelere bölüş ekip okumasıdır.

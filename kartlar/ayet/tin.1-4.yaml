@@ -61,6 +61,13 @@ tefsir_notlari:
     not: >-
       Nur'un İlk Kapısı Dokuzuncu Ders bu ayetlerle açılır: insanın önünde esfel-i sâfilîne ya da a'lâ-yı illiyyîne giden iki yol vardır.
     metin_id: nurun-ilk-kapisi/ders-09/c002..c006
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Otuzikinci Söz, Üçüncü Mevkıf, İkinci Mebhas: ehl-i dalâlet ile ehl-i îmânın hayat ve vazife cihetindeki
+      mâhiyetlerinin muvazenesine bu âyetler (4-6) işaret eder; insanın en güzel biçimde yaratılıp en aşağıya
+      indirilmesi ve iman edip salih amel işleyenlerin istisnası Onbirinci Söz'de tafsilen beyan edildiği için
+      Risale oraya havale eder.
+    metin_id: sozler/32/mevkif-03/mebhas-02/c132..c134
 
 # Maddi olgular (K-049): olgu sözlüğündeki kimlikler (olgular/olgular.yaml); olgu, hakikat ile yasa arasında köprüdür.
 olgular:
@@ -70,7 +77,7 @@ kaynaklar: [quran_ai, diyanet_meali, erisale]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-10'
+son_guncelleme: '2026-12-17'
 
 dogrulama_notlari:
   - Yemin edilenlerin anlamları (anahtar kelimeler) Risale'de anılıyorsa onunla karşılaştırılacak (K-044).

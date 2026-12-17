@@ -26,6 +26,7 @@ vecheler:
     yerler:
       - {bolum: 'Üçüncü Suâl', metin_id: sozler/28/3/c001..c003}
       - {bolum: 'Üçüncü Suâl', metin_id: sozler/28/3/c016..c020}
+      - {bolum: 'Otuzikinci Söz › Üçüncü Mevkıf › Altıncı İşâret', metin_id: sozler/32/mevkif-03/mebhas-02/mesru-muhabbetlerin-dar-i-ahiretteki-neticeleri/isaret-06/c001..c002}
     olgular:
       - {olgu: daglar, ozellik: "Koni biçimli bir dağın etrafındaki iç içe, birbirinden yüksek surlu daireler birbirinin Güneş'i görmesine mâni olmaz, birbirine bakar.", rol: ornek, esma: [{isimler: [rahman, rahim], ifade: "sofra-i Rahmânürrahîm’den", metin_id: sozler/28/3/c016}]}
   - id: kazuratsizlik
@@ -46,6 +47,7 @@ vecheler:
       - {bolum: 'Beşinci Suâl', metin_id: sozler/28/5/c001..c005}
       - {bolum: 'Beşinci Suâl', metin_id: sozler/28/5/c008..c010}
       - {bolum: 'Beşinci Suâl', metin_id: sozler/28/5/c015..c016}
+      - {bolum: 'Otuzikinci Söz › Üçüncü Mevkıf › Sekizinci İşâret', metin_id: sozler/32/mevkif-03/mebhas-02/mesru-muhabbetlerin-dar-i-ahiretteki-neticeleri/isaret-08/c007..c011}
     olgular:
       - {olgu: bal-arisi, ozellik: "Bir avuç yeme sahip her arı ve serçe bütün bağları kendi seyrangâhı sayabilir; başkalarının ortaklığı bunu bozmaz.", rol: ornek, esma: [{isimler: [allah], ifade: "ihsânat-ı İlâhiye’ye mazhariyeti", metin_id: sozler/28/5/c005}]}
       - {olgu: gunesin-aksi, ozellik: "Güneş bir anda pek çok aynada aynen bulunur; nurani bir zât da bir anda çok yerde bulunabilir.", rol: ornek, esma: [{isimler: [allah], ifade: "ihsânat-ı İlâhiye’ye mazhariyeti", metin_id: sozler/28/5/c005}]}
@@ -54,7 +56,7 @@ kavramlar: []
 kaynaklar: [nursi_kulliyat, erisale]
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-11'
+son_guncelleme: '2026-12-17'
 dogrulama_notlari:
   - >-
     Veçhelere bölüş ekip okumasıdır. "Kişi sevdiğiyle beraberdir" rivayetinin e-Risale dipnotu "Buhari, Edeb: 96;
