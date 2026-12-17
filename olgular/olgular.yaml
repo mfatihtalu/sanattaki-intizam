@@ -824,6 +824,12 @@ olgular:
     alan: [biyoloji]
     durum: taslak
 
+  - id: bilesiklerin-olusumu
+    ad: {tr: "Basit unsurlardan bileşiklerin oluşması", en: "Formation of compounds from simple elements"}
+    tanim: Az sayıdaki basit unsurdan sayısız, birbirinden ayrı ve düzenli bileşiklerin meydana gelmesi.
+    alan: [kimya]
+    durum: taslak
+
   - id: maddenin-dongusu
     ad: {tr: "Maddenin döngüsü", en: "The cycling of matter"}
     tanim: Ölen canlıların maddesinin çözülüp yeni canlıların yapısında yeniden kullanılması.

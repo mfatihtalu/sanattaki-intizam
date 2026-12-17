@@ -53,6 +53,12 @@ tefsir_notlari:
     not: >-
       Yirmiikinci Söz'ün Onuncu Lem'ası: 'hel terâ min futûr' sırrına mazhar kusursuz âsâr ve kâinattaki san'at kemâl-i ef'âle, o da Fâil-i Zülcelâl'in kemâl-i esmâsına delâlet eder.
     metin_id: sozler/22/makam-02/lema-10/c013..c014
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Otuzüçüncü Söz, Üçüncü Pencere: birbiri içinde girift dört yüz bin tâifeyi birden idare edemeyen onlardan
+      birine karışsa elbette karıştırır; hâlbuki bu âyetin sırrıyla bu idarede hiçbir karışıklık alameti yoktur,
+      demek ki hiçbir parmak karışamıyor.
+    metin_id: sozler/33/pencere-03/c002..c005
 
 risale_yorumu:
   yer: null
@@ -66,7 +72,7 @@ kaynaklar: [quran_ai, qac, erisale]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-10'
+son_guncelleme: '2026-12-17'
 
 dogrulama_notlari:
   - Risale'de bu ayetlere atıf olup olmadığı metin taramasıyla kontrol edilecek.

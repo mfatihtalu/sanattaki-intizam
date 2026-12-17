@@ -45,6 +45,14 @@ tefsir_notlari:
     not: >-
       Sonra 'istediğiniz her şeyden size verdi; nimetlerini saysanız bitiremezsiniz' fezlekesiyle nimetlerin dairesinin genişliğini gösterir: sofrası gökler ve yer, nimetlerinden bir kısmı Güneş, Ay, gece ve gündüz olan insanın nimetleri hesaba gelmez.
     metin_id: sozler/25/sule-02/nur-02/nukte-06/c011..c014
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Otuzüçüncü Söz, Onuncu Pencere bu âyetlerle açılır: kâinattaki mevcudatın birbirine yardımı, birbirinin
+      ihtiyacına cevap vermesi ve dayanışması bütün mahlukatın bir tek Mürebbî'nin terbiyesinde, bir tek Müdebbir'in
+      idaresinde olduğunu gösterir; canlıların hayat levazımatını pişiren Güneş'ten takvimcilik eden Kamer'e, ziya,
+      hava, su ve gıdadan nebatat ve hayvanata, bedenin azalarına ve gıda zerrelerine kadar câri bir düstur-u teâvün
+      vardır.
+    metin_id: sozler/33/pencere-10/c001..c006
 
 # Maddi olgular (K-049, K-070): bu ayeti anlatan yer Risale kartında (risale.ayet-fezlekeleri); olgular orada.
 olgular: []
@@ -53,7 +61,7 @@ kaynaklar: [quran_ai, diyanet_meali, erisale]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-11'
+son_guncelleme: '2026-12-17'
 
 dogrulama_notlari:
   - >-

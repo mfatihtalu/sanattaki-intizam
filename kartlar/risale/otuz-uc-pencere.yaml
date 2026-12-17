@@ -1,0 +1,211 @@
+id: risale.otuz-uc-pencere
+tur: risale
+
+ad:
+  tr: Her şeyden O'nu gösteren pencereler
+  en: Windows from all things that show Him
+
+oz:
+  tr: >-
+    Kâinat sarayını yapan Sâni'-i Zülcelâl her menzilden, her tabakadan, her âlemden ve her şeyden vücudunu ve vahdetini
+    bildiren pencereler açmış ve her kalbe bir telefon bırakmıştır.
+  en: >-
+    The Majestic Maker who built the palace of the universe has opened, from every room, layer, world and thing, windows
+    that make known His existence and unity, and has left a telephone in every heart.
+
+kategori: iman_hakikati
+
+maksad:
+  - {maksadlar: [tevhid], ifade: "vücûdunu ve vahdetini bildirecek pencereler", metin_id: sozler/33/c025}
+
+# Köprü düzeni (K-065, K-070): Otuzüçüncü Söz (Otuz Üç Pencere; Fussilet 53 ile açılır). Her pencere kendi hakikati ve
+# olgusuyla bir veçhe. Üçüncü Pencere `risale.dort-yuz-bin-taife`, Onuncu ve Onbirinci Pencere `risale.tevhid-i-hakiki`
+# (teâvün; vahdette sühûlet) kartlarında yer olarak; Yirmibirinci Pencere `risale.cazibe-kanunu` kartında. Bütün
+# 'metin', 'cozum' ve 'ifade'ler Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi).
+hakikat:
+  metin: >-
+    Sonra her menzilden, her tabakadan, her âlemden, her tâifeden, her ferdden, herşeyden, kendini gösterecek, yani
+    vücûdunu ve vahdetini bildirecek pencereler açmış. Her kalb içinde bir telefon bırakmış.
+  metin_id: sozler/33/c025..c026
+  esma: [{isimler: [sani, celil, haakim, hakim, adl, hakem, fatir], ifade: "Sâni'‑i Zülcelâl, Hâkim-i Hakîm, Adl-i Hakem ve binbir Esmâ-i Kudsiye ile müsemmâ Fâtır-ı Bî-misâl", metin_id: sozler/33/c017}]
+
+temsiller:
+  - id: saray-ve-pencereler
+    ad: Her menzilinden makamına pencere açılan saray
+    tur: beseri
+    metin: >-
+      Meselâ: Nasıl ki, bir zât‑ı mu'ciz-nümâ, büyük bir saray yapmak istese; evvelâ temellerini, esâslarını
+      muntazaman hikmetle vaz'eder. Ve ilerideki neticelerine ve gayelerine muvâfık bir tarzda tertib eder. Sonra
+      menzillere, kısımlara mehâretle tefrik ve tafsîl ediyor. Sonra o menzilleri tanzim ve tertib ediyor. Sonra
+      nukùşlarla tezyîn ediyor. Sonra elektrik lambalarıyla tenvir ediyor. Sonra o muhteşem ve müzeyyen sarayda
+      mehâretini, ihsânatını tecdîd etmek için, herbir tabakada yeni yeni icâdlar, tebdiller, tahvîller yapıyor. Sonra
+      herbir menzilde kendi makamına merbût bir telefon rabtedip birer pencere açarak, herbirinden onun makamı görünür.
+    metin_id: sozler/33/c009..c016
+    cozum: >-
+      Sâni'‑i Zülcelâl, Hâkim-i Hakîm, Adl-i Hakem ve binbir Esmâ-i Kudsiye ile müsemmâ Fâtır-ı Bî-misâl, şu âlem-i
+      ekber olan kâinât sarayının ve hilkat şeceresinin icâdını irâde etti.
+    cozum_id: sozler/33/c017
+    esleme:
+      - {temsilde: "büyük bir saray", hakikatte: "şu âlem-i ekber olan kâinât sarayının", metin_id: sozler/33/c017}
+      - {temsilde: "elektrik lambalarıyla tenvir ediyor", hakikatte: "esmâlarını tecellî ettirip tenvir etti", metin_id: sozler/33/c022}
+      - {temsilde: "kendi makamına merbût bir telefon rabtedip birer pencere açarak", hakikatte: "vücûdunu ve vahdetini bildirecek pencereler açmış", metin_id: sozler/33/c025}
+
+olgular: []
+
+vecheler:
+  - id: ihtiyaclarin-karsilanmasi
+    ad: Birinci Pencere, ihtiyaçların karşılanması
+    hakikat:
+      metin: >-
+        İşte bütün onlar, birer birer Vücûb‑u Vâcib’e şehâdet ve vahdetine işâret ettikleri gibi; hey'et-i
+        mecmuasıyla, güneşin ziyâsı güneşi gösterdiği gibi; – o hâl ve bu keyfiyet – perde-i gayb arkasında bir
+        Vâcibü'l-Vücûd’u, bir Vâhid-i Ehad’i, hem gayet Kerîm, Rahîm, Mürebbî, Müdebbir ünvânları içinde akla gösterir.
+      metin_id: sozler/33/pencere-01/c006
+      esma: [{isimler: [vahid, ehad, kerim, rahim, murebbi, mudebbir], ifade: "bir Vâhid-i Ehad’i, hem gayet Kerîm, Rahîm, Mürebbî, Müdebbir", metin_id: sozler/33/pencere-01/c006}]
+    temsiller: []
+    olgular:
+      - {olgu: gunluk-ihtiyaclar, metin_id: sozler/33/pencere-01/c001..c003, ozellik: "Canlıların pek çok ve çeşitli ihtiyaçları, kudretlerinin yetişmediği, ummadıkları ve bilmedikleri yerden münasip bir vakitte verilir.", rol: dayanak}
+
+  - id: yuzlerdeki-sikke
+    ad: İkinci Pencere, yüzlerdeki sikke
+    hakikat:
+      metin: >-
+        Herbir yüz, yüzer cihetle bir Sâni'-i Hakîm’in vücûduna şehâdet ve vahdetine işâret ettikleri gibi; bütün
+        yüzlerin hey'et-i mecmuasıyla izhâr ettikleri o sikke, bütün eşyanın Hàlık’ına mahsûs bir hâtem olduğunu akıl
+        gözüne gösterir.
+      metin_id: sozler/33/pencere-02/c002
+      esma: [{isimler: [sani, hakim, halik], ifade: "bir Sâni'-i Hakîm’in vücûduna şehâdet ve vahdetine işâret ettikleri gibi; bütün yüzlerin hey'et-i mecmuasıyla izhâr ettikleri o sikke, bütün eşyanın Hàlık’ına", metin_id: sozler/33/pencere-02/c002}]
+    temsiller: []
+    olgular:
+      - {olgu: simalarin-farkliligi, metin_id: sozler/33/pencere-02/c001, ozellik: "Her insanın küçük yüzünde bütün hemcinslerine karşı birer alâmet-i fârika bulunur ve yüz zâhir ve bâtın duygularla hikmetle donatılır; o yüz parlak bir Ehadiyet sikkesidir.", rol: dayanak, esma: [{isimler: [ehad], ifade: "Sikke-i Ehadiyet", metin_id: sozler/33/pencere-02/c001}]}
+
+  - id: dualarin-kabulu
+    ad: Dördüncü Pencere, duaların kabulü
+    hakikat:
+      metin: >-
+        İşte bu nihâyetsiz duâların bilmüşâhede kabûl ve icâbeti, herbiri Vücûb’a ve Vahdet’e şehâdet ve işâret
+        ettikleri gibi; mecmûu, büyük bir mikyâsta bilbedâhe bir Hàlık‑ı Rahîm ve Kerîm ve Mucîb’e delâlet eder ve
+        baktırır.
+      metin_id: sozler/33/pencere-04/c002
+      esma: [{isimler: [halik, rahim, kerim], ifade: "bir Hàlık‑ı Rahîm ve Kerîm ve Mucîb’e", metin_id: sozler/33/pencere-04/c002}]
+    temsiller: []
+    olgular:
+      - {olgu: tohumun-curuyup-filizlenmesi, metin_id: sozler/33/pencere-04/c001, ozellik: "Bütün tohumlar istidat lisanıyla dua eder; duaları bilmüşâhede kabul edilip filizlenirler.", rol: dayanak}
+      - {olgu: gunluk-ihtiyaclar, metin_id: sozler/33/pencere-04/c001, ozellik: "Bütün hayvanlar fıtrî ihtiyaç lisanıyla dua eder; duaları bilmüşâhede kabul edilir.", rol: dayanak}
+
+  - id: ani-ve-harika-sanat
+    ad: Beşinci Pencere, ânî vücud ve hârika san'at
+    hakikat:
+      metin: >-
+        İşte bu def'î ve ânî bir sûrette bu hàrika san'at ve güzel hey'et, herbiri bir Sâni'‑i Hakîm’in vücûb-u
+        vücûduna şehâdet ve vahdet-i Rubûbiyet’ine işâret ettikleri gibi, mecmûu gayet parlak bir tarzda nihâyetsiz
+        Kadîr, nihâyetsiz Hakîm bir Vâcibü'l-Vücûd’u gösterir.
+      metin_id: sozler/33/pencere-05/c003
+      esma: [{isimler: [sani, hakim, kadir], ifade: "nihâyetsiz Kadîr, nihâyetsiz Hakîm bir Vâcibü'l-Vücûd’u", metin_id: sozler/33/pencere-05/c003}]
+    temsiller: []
+    olgular:
+      - {olgu: canlilarin-guzelligi, metin_id: sozler/33/pencere-05/c001..c002, ozellik: "Canlılar ânî bir zamanda vücuda geldiği hâlde, basit ve şekilsiz olması gerekirken çok maharet, zaman, alet ve maddeye muhtaç bir san'at güzelliğiyle yaratılır.", rol: dayanak}
+
+  - id: ism-i-azam-penceresi
+    ad: Altıncı Pencere, on iki vecihli büyük pencere
+    hakikat:
+      metin: >-
+        İşte şu âyetin hülâsatü'l‑hülâsası şudur ki: Kâinâtın ulvî ve süflî tabakàtındaki bütün âlemler, ayrı ayrı
+        lisânla bir tek neticeyi, yani bir tek Sâni'-i Hakîm’in Rubûbiyet’ini gösteriyorlar.
+      metin_id: sozler/33/pencere-06/c003
+      esma: [{isimler: [sani, hakim, rabb], ifade: "bir tek Sâni'-i Hakîm’in Rubûbiyet’ini", metin_id: sozler/33/pencere-06/c003}]
+    temsiller: []
+    olgular:
+      - {olgu: yorungeler, metin_id: sozler/33/pencere-06/c005, ozellik: "Göklerde gayet büyük neticeler için gayet muntazam hareketler vardır; kozmoğrafya da bunu itiraf eder.", rol: dayanak, esma: [{isimler: [kadir, celil], ifade: "bir Kadîr‑i Zülcelâl’in", metin_id: sozler/33/pencere-06/c005}]}
+      - {olgu: mevsimler, metin_id: sozler/33/pencere-06/c006, ozellik: "Zeminde gayet büyük maslahatlar için mevsimlerdeki gibi gayet muntazam değişmeler vardır; coğrafya da buna şahittir.", rol: dayanak, esma: [{isimler: [kadir, celil], ifade: "O Kadîr‑i Zülcelâl’in", metin_id: sozler/33/pencere-06/c006}]}
+      - {olgu: canli-turleri, metin_id: sozler/33/pencere-06/c007, ozellik: "Karada ve denizde bütün hayvanlara kemâl-i rahmetle rızık verilir, kemâl-i hikmetle muhtelif şekiller giydirilir ve türlü duygularla donatılırlar.", rol: dayanak, esma: [{isimler: [kadir, celil], ifade: "O Kadîr-i Zülcelâl’in", metin_id: sozler/33/pencere-06/c007}]}
+      - {olgu: canlilarin-guzelligi, metin_id: sozler/33/pencere-06/c008, ozellik: "Bağlardaki muntazam bitkiler süslü çiçekler, çiçekler ölçülü meyveler, meyveler süslü nakışlar gösterir.", rol: dayanak}
+      - {olgu: bulut-ve-yagmur, metin_id: sozler/33/pencere-06/c009, ozellik: "Bulutlardan mühim hikmetler, gayeler, lüzumlu faydalar ve semereler için katreler vazifelendirilip gönderilir.", rol: dayanak}
+      - {olgu: daglar, metin_id: sozler/33/pencere-06/c010, ozellik: "Dağlar ve içlerindeki madenler ayrı ayrı hassalarıyla ayrı ayrı maslahatlar için hazırlanıp saklanır.", rol: dayanak}
+      - {olgu: buyumede-bicimlenme, metin_id: sozler/33/pencere-06/c013..c014, ozellik: "Büyüyen bütün cisimler büyüme zamanında muntazam hareket eder, türlü aletlerle donatılır ve çeşit çeşit meyvelere şuurkârâne yönelir.", rol: dayanak}
+      - {olgu: hayvan-davranisi, metin_id: sozler/33/pencere-06/c016, ozellik: "Kalplere gelen gaybî ilhamlar insana ilim ve hakikatleri, hayvana her çeşit ihtiyacını tedarik etmeyi öğretir.", rol: dayanak, esma: [{isimler: [rabb, rahim], ifade: "bir Rabb-i Rahîm’in", metin_id: sozler/33/pencere-06/c016}]}
+      - {olgu: gorme, metin_id: sozler/33/pencere-06/c017, ozellik: "Kâinat bostanındaki manevî çiçekleri toplayan göz ışınları gibi zâhirî ve bâtınî bütün duyguların her biri ayrı bir âleme anahtardır.", rol: dayanak, esma: [{isimler: [sani, hakim, fatir, alim, halik, rahim, rezzak, kerim], ifade: "O Sâni'-i Hakîm, O Fâtır-ı Alîm, O Hàlık-ı Rahîm, O Rezzâk-ı Kerîm’in", metin_id: sozler/33/pencere-06/c017}]}
+
+  - id: terkib-ve-tahlil
+    ad: Yedinci Pencere, unsurlardan terkib ve ayırma
+    hakikat:
+      metin: İşte bu dört yol ile büyük bir pencere mârifetullâha açılır. Ve büyük bir mikyâsta, bir Sâni'‑i Hakîm’i akla gösterir.
+      metin_id: sozler/33/pencere-07/c005..c006
+      esma: [{isimler: [sani, hakim], ifade: "bir Sâni'‑i Hakîm’i", metin_id: sozler/33/pencere-07/c006}]
+    temsiller: []
+    olgular:
+      - {olgu: bilesiklerin-olusumu, metin_id: sozler/33/pencere-07/c002, ozellik: "Câmid ve basit unsurlardan hadsiz, ayrı ayrı ve muntazam bileşikler icat edilir.", rol: dayanak}
+      - {olgu: topraktan-bitkiler, metin_id: sozler/33/pencere-07/c003, ozellik: "Topraktaki çok karışık tohum ve kökler hiç şaşırmadan sünbüllenir; ağaçlara giren karışık maddeler yaprak, çiçek ve meyvelere ayrılır.", rol: dayanak, esma: [{isimler: [hakim, alim, kadir], ifade: "O Hakîm-i Mutlak ve O Alîm-i Mutlak ve O Kadîr-i Mutlak’ın", metin_id: sozler/33/pencere-07/c003}]}
+      - {olgu: besinin-bedene-donusmesi, metin_id: sozler/33/pencere-07/c003, ozellik: "Beden hücrelerine karışık giden gıda maddeleri kemâl-i hikmet ve mîzanla ayrılıp dağıtılır.", rol: dayanak, esma: [{isimler: [hakim, alim, kadir], ifade: "O Hakîm-i Mutlak ve O Alîm-i Mutlak ve O Kadîr-i Mutlak’ın", metin_id: sozler/33/pencere-07/c003}]}
+      - {olgu: zerrelerin-dolasimi, metin_id: sozler/33/pencere-07/c004, ozellik: "Zerreler âlemi her dakika hikmetle ekilip biçilen geniş bir tarla gibidir; câmid ve câhil zerrelere şuurkârâne ve hakîmâne hadsiz muntazam vazife gördürülür.", rol: dayanak, esma: [{isimler: [kadir, celil, sani], ifade: "O Kadîr-i Zülcelâl’in ve O Sâni'-i Zülkemâl’in", metin_id: sozler/33/pencere-07/c004}]}
+
+  - id: enbiya-evliya-sehadeti
+    ad: Sekizinci Pencere, enbiyâ, evliyâ ve asfiyânın şehadeti
+    hakikat:
+      metin: >-
+        Nev'‑i beşerdeki bütün ervâh-ı neyyire ashâbı olan Enbiyâlar (Aleyhimüsselâm), bâhir ve zâhir mu'cizâtlarına
+        istinâd ederek ve bütün kulûb-u münevvere aktâbı olan evliyâlar, keşf ve kerâmetlerine i'timâd ederek ve bütün
+        ukùl-ü nurâniye erbâbı olan asfiyâlar, tahkîkatlarına istinâd ederek; bir tek Vâhid-i Ehad, Vâcibü'l-Vücûd,
+        Hàlık-ı Külli Şey’in vücûb-u vücûduna ve vahdetine ve kemâl-i Rubûbiyet’ine şehâdetleri, pek büyük ve nurânî bir
+        penceredir.
+      metin_id: sozler/33/pencere-08/c001
+      esma: [{isimler: [vahid, ehad, halik], ifade: "bir tek Vâhid-i Ehad, Vâcibü'l-Vücûd, Hàlık-ı Külli Şey’in", metin_id: sozler/33/pencere-08/c001}]
+    temsiller: []
+    olgular: []
+
+  - id: ibadat-i-umumiye
+    ad: Dokuzuncu Pencere, kâinattaki umumî ibadet
+    hakikat:
+      metin: Kâinâttaki ibâdât‑ı umumiye, bilbedâhe bir Ma'bûd-u Mutlak’ı gösteriyor.
+      metin_id: sozler/33/pencere-09/c001
+      esma_notu: isim bağlamda anılmıyor
+    temsiller: []
+    olgular: []
+
+  - id: kader-kalibi
+    ad: Onikinci Pencere, kader kalıbından çıkan miktar ve suret
+    hakikat:
+      metin: >-
+        Bir Kadîr-i Zülcelâl’in ve bir Hakîm-i Zülkemâl’in kader dâiresinde sûretleri ve biçimleri tertib edilen ve
+        kudretin destgâhında vücûdları verilen o hadsiz masnûât, O Zât’ın vücûb-u vücûduna delâlet ve vahdetine ve
+        kemâl-i kudretine hadsiz lisân ile şehâdet ederler.
+      metin_id: sozler/33/pencere-12/c001
+      esma: [{isimler: [kadir, celil, hakim], ifade: "Bir Kadîr-i Zülcelâl’in ve bir Hakîm-i Zülkemâl’in", metin_id: sozler/33/pencere-12/c001}]
+    temsiller: []
+    olgular:
+      - {olgu: buyumede-bicimlenme, metin_id: sozler/33/pencere-12/c001, ozellik: "Her şeye, hususan canlılara hikmetli bir kalıptan çıkmış gibi muntazam bir miktar ve suret verilir, faydalar için eğri büğrü hudutlar bulunur; hayat boyunca değişen suret ve miktarlar da hikmete uygun manevî kalıplarla düzenlenir.", rol: dayanak}
+      - {olgu: uzuvlarin-tenasubu, metin_id: sozler/33/pencere-12/c002..c003, ozellik: "İnsanın cisminde ve azalarındaki eğri büğrü yerlerin meyveleri ve faydaları vardır; kemâl-i hikmet içinde kemâl-i kudret görünür.", rol: dayanak}
+
+yer:
+  eser: Sözler
+  bolum: Otuzüçüncü Söz
+  metin_id: sozler/33/c025..c026
+
+yerler: []
+
+kuran_atiflari:
+  - {sure: 41, ayet: '53', metin_id: sozler/33/c002}
+  - {sure: 67, ayet: '1', metin_id: sozler/33/c005}
+  - {sure: 16, ayet: '60', metin_id: sozler/33/c017}
+  - {sure: 67, ayet: '3', metin_id: sozler/33/pencere-03/c004}
+  - {sure: 2, ayet: '164', metin_id: sozler/33/pencere-06/c001}
+  - {sure: 14, ayet: '32', metin_id: sozler/33/pencere-10/c001}
+  - {sure: 14, ayet: '33', metin_id: sozler/33/pencere-10/c001}
+  - {sure: 14, ayet: '34', metin_id: sozler/33/pencere-10/c001}
+  - {sure: 13, ayet: '28', metin_id: sozler/33/pencere-11/c001}
+  - {sure: 87, ayet: '1', metin_id: sozler/33/pencere-12/c001}
+  - {sure: 87, ayet: '2', metin_id: sozler/33/pencere-12/c001}
+  - {sure: 87, ayet: '3', metin_id: sozler/33/pencere-12/c001}
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-17'
+dogrulama_notlari:
+  - >-
+    Tarama sürüyor: Birinci–Onikinci Pencere işlendi; öteki pencereler sırayla veçhe olarak eklenecek. Mukaddimede
+    Sâni'in kâinatın esaslarını "desâtir-i hikmet ve kavânîn-i ilm-i ezelîsi ile" koyduğu, "kanun-u küllînin
+    tazyîkinden feryâd eden ferdlere" Rahmân ve Rahîm isimlerini hususî imdada yetiştirdiği söylenir (c018–c024);
+    `risale.iki-nevi-tecelli` ile Faz 2'de bağ için not edildi. Mucîb ve Ma'bûd isimleri Esmâ sözlüğünde yok.
+    Veçhelere bölüş ekip okumasıdır.

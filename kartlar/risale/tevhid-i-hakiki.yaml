@@ -220,6 +220,9 @@ vecheler:
           Zayıf ve kuvvetsiz yavruların önüne latif gıda dolu iki çeşme gibi anne memeleri takılmıştır; ağzını
           yapıştırması kâfidir (hâşiyede vâlidelerin memeleri).
         rol: dayanak
+      - {olgu: gunes, metin_id: sozler/33/pencere-10/c006, ozellik: "Güneş emr-i Rabbânî ile zemindeki canlıların hayat levazımatını pişirir; ziya, hava, su ve gıda canlıların imdadına koşar.", rol: dayanak, esma: [{isimler: [vahid, ehad, samed, kadir, alim, rahim, kerim], ifade: "Vâhid-i Ehad, Ferd-i Samed, Kadîr-i Mutlak, Alîm-i Mutlak, Rahîm-i Mutlak, Kerîm-i Mutlak", metin_id: sozler/33/pencere-10/c006}]}
+      - {olgu: ay, metin_id: sozler/33/pencere-10/c006, ozellik: "Kamer takvimcilik ederek canlıların imdadına koşanlar zincirine katılır.", rol: dayanak, esma: [{isimler: [vahid, ehad, samed, kadir, alim, rahim, kerim], ifade: "Vâhid-i Ehad, Ferd-i Samed, Kadîr-i Mutlak, Alîm-i Mutlak, Rahîm-i Mutlak, Kerîm-i Mutlak", metin_id: sozler/33/pencere-10/c006}]}
+      - {olgu: kainatin-yardimlasmasi, metin_id: sozler/33/pencere-10/c006, ozellik: "Bitkiler hayvanların, hayvanlar insanların, bedenin azaları birbirinin, gıda zerreleri beden hücrelerinin imdadına koşar; şuursuz mevcudat bir düstur-u teâvün altında birbirinin ihtiyacına cevap verir.", rol: dayanak, esma: [{isimler: [vahid, ehad, samed, kadir, alim, rahim, kerim], ifade: "Vâhid-i Ehad, Ferd-i Samed, Kadîr-i Mutlak, Alîm-i Mutlak, Rahîm-i Mutlak, Kerîm-i Mutlak", metin_id: sozler/33/pencere-10/c006}]}
 
   - id: en-edna-mahluka-rububiyet
     ad: En küçük bir mahlûka Rab olmak bütün unsurlara mâlik olanındır
@@ -295,6 +298,21 @@ vecheler:
         cozum_id: sozler/22/makam-02/lema-09/c007
         esleme: []
         olgular: []
+      - id: nefer-ve-zabit
+        ad: Yüz adama verilen bir nefer, bir zâbite verilen yüz nefer
+        tur: beseri
+        metin: >-
+          Çünkü; nasıl bir nefer yüz muhtelif adamın idaresine verilse, yüz müşkülât olur. Ve yüz nefer, bir zâbitin
+          idaresine verilse, bir nefer hükmünde kolay olur.
+        metin_id: sozler/33/pencere-11/c008..c009
+        cozum: >-
+          Öyle de; çok muhtelif esbâbın bir tek şeyin icâdında ittifakları, yüz derece müşkülâtlı olur. Ve pek çok
+          eşyanın icâdı, bir tek zâta verilse; yüz derece kolay olur.
+        cozum_id: sozler/33/pencere-11/c010..c011
+        esleme:
+          - {temsilde: "yüz muhtelif adamın idaresine", hakikatte: "çok muhtelif esbâbın bir tek şeyin icâdında ittifakları", metin_id: sozler/33/pencere-11/c010}
+          - {temsilde: "bir zâbitin idaresine", hakikatte: "bir tek zâta verilse", metin_id: sozler/33/pencere-11/c011}
+        olgular: []
     olgular:
       - olgu: agacin-meyveye-yonelmesi
         metin_id: sozler/22/makam-02/lema-09/c003
@@ -353,6 +371,8 @@ yer:
 
 yerler:
   - {bolum: "Yirmialtıncı Söz › Hâtime › Birinci Fıkra", metin_id: sozler/26/hatime/fikra-01/c001..c005}
+  - {bolum: "Otuzüçüncü Söz › Onuncu Pencere", metin_id: sozler/33/pencere-10/c002..c006}
+  - {bolum: "Otuzüçüncü Söz › Onbirinci Pencere", metin_id: sozler/33/pencere-11/c004..c011}
 
 kuran_atiflari:
   - {sure: 14, ayet: '25', metin_id: sozler/22/makam-01/c002}
@@ -374,7 +394,7 @@ kaynaklar: [nursi_kulliyat, erisale]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-11'
+son_guncelleme: '2026-12-17'
 dogrulama_notlari:
   - >-
     Birinci Makam'ın on iki bürhânı İkinci Makam'ın on iki lem'asına mukabildir (burhan-12/c019); hikâyenin eşlemeleri
