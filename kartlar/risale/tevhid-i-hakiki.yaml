@@ -363,6 +363,9 @@ vecheler:
           sebeplerin hiçliğini ve perde olduğunu gösterir.
         rol: dayanak
         esma: [{isimler: [cemil, celil], ifade: "Zât-ı Cemîl-i Zülcelâl’in", metin_id: sozler/22/makam-02/lema-10/c006}]
+      - {olgu: olum, metin_id: sozler/33/pencere-24/c005..c006, ozellik: "Zîhayatlar ölümleriyle bir Hayy-ı Bâkî'nin sermediyetine ve vâhidiyetine şehadet eder.", rol: dayanak, esma: [{isimler: [hay, baki, vahid], ifade: "bir Hayy-ı Bâkî’nin sermediyetine ve vâhidiyetine", metin_id: sozler/33/pencere-24/c006}]}
+      - {olgu: baharda-canlanma, metin_id: sozler/33/pencere-24/c011..c017, ozellik: "Kış beyaz kefeniyle ölmüş yeryüzünü örtünce nazar geçmiş ve gelecek baharlara gider; her biri bir kudret mucizesi olan binlerce bahar, şimdiki bahardan daha kat'î şehadet eder.", rol: dayanak, esma: [{isimler: [sani, celil, kadir, kayyum, baki], ifade: "bir Sâni'-i Zülcelâl’in, bir Kadîr-i Zülkemâl’in, bir Kayyûm-u Bâkî’nin", metin_id: sozler/33/pencere-24/c013}]}
+      - {olgu: degisip-gecme, metin_id: sozler/33/pencere-24/c018..c020, ozellik: "Geçmiş baharlar zâhirî sebepleriyle birlikte gitmiş, yerlerine kendileri gibi başkaları gelmiştir; demek zâhirî sebepler hiçtir.", rol: dayanak, esma: [{isimler: [kadir, celil], ifade: "bir Kadîr-i Zülcelâl", metin_id: sozler/33/pencere-24/c020}]}
 
 yer:
   eser: Sözler
@@ -373,6 +376,7 @@ yerler:
   - {bolum: "Yirmialtıncı Söz › Hâtime › Birinci Fıkra", metin_id: sozler/26/hatime/fikra-01/c001..c005}
   - {bolum: "Otuzüçüncü Söz › Onuncu Pencere", metin_id: sozler/33/pencere-10/c002..c006}
   - {bolum: "Otuzüçüncü Söz › Onbirinci Pencere", metin_id: sozler/33/pencere-11/c004..c011}
+  - {bolum: "Otuzüçüncü Söz › Yirmidördüncü Pencere", metin_id: sozler/33/pencere-24/c005..c012}
 
 kuran_atiflari:
   - {sure: 14, ayet: '25', metin_id: sozler/22/makam-01/c002}
@@ -389,6 +393,9 @@ kuran_atiflari:
   - {sure: 112, ayet: '1', metin_id: sozler/22/makam-02/lema-04/pencere-03/c025}
   - {sure: 112, ayet: '2', metin_id: sozler/22/makam-02/lema-04/pencere-03/c025}
   - {sure: 3, ayet: '18', metin_id: sozler/22/makam-02/lema-12/c003}
+  - {sure: 28, ayet: '88', metin_id: sozler/33/pencere-24/c001}
+  - {sure: 67, ayet: '2', metin_id: sozler/33/pencere-24/c004}
+  - {sure: 30, ayet: '19', metin_id: sozler/33/pencere-24/c014}
 
 kaynaklar: [nursi_kulliyat, erisale]
 
@@ -396,6 +403,9 @@ durum: taslak
 sorumlu: danisman
 son_guncelleme: '2026-12-17'
 dogrulama_notlari:
+  - >-
+    Otuzüçüncü Söz, Yirmidördüncü Pencere (c014): "وَيُحْيِ الْاَرْضَ بَعْدَ مَوْتِهَا" yayıncı notunda Rûm 30:50 diye
+    gösteriliyor; lafız Rûm 19 ile birebir olduğu için 30:19 diye atfedildi (danışman gözden geçirecek).
   - >-
     Birinci Makam'ın on iki bürhânı İkinci Makam'ın on iki lem'asına mukabildir (burhan-12/c019); hikâyenin eşlemeleri
     metnin hâşiyelerinden. Hâşiyelerin eşlediği öteki olgular (pamuk → tohum, sofralar → yazın yeryüzü, ırmak

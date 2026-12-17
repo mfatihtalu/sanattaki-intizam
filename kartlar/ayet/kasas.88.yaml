@@ -41,15 +41,22 @@ tefsir_notlari:
     not: >-
       Yirmialtıncı Söz'ün Zeyli: Dördüncü hatvede bu âyet ders verir: nefis kendini serbest, müstakil ve bizzat mevcut bilip bir nevi rubûbiyet davası eder. Hakikat şudur ki her şey mânâ-yı ismiyle fânî ve ma'dumdur, ama mânâ-yı harfiyle, Sâni'-i Zülcelâl'in isimlerine aynalık ve vazifedarlık cihetiyle şâhid ve mevcuttur; bu makamda tezkiyesi, varlığında yokluğu, yokluğunda varlığı görmektir.
     metin_id: sozler/26/zeyl/hatve-04-2/c001..c008
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Otuzüçüncü Söz, Yirmidördüncü Pencere bu âyetle açılır: ölüm hayat kadar bir Rubûbiyet burhanı ve kuvvetli bir
+      Vahdâniyet hüccetidir. Yeryüzündeki canlılar vücutlarıyla bir Sâni'-i Hakîm'in vücuduna ve vahdaniyetine
+      şehadet ettikleri gibi, ölümleriyle de bir Hayy-ı Bâkî'nin sermediyetine ve vâhidiyetine şehadet eder; metin
+      bunun Yirmiikinci Söz'de ispat edildiğini söyler.
+    metin_id: sozler/33/pencere-24/c001..c007
 
-# Maddi olgular (K-049, K-070): bu ayeti anlatan yer Risale kartında (risale.dort-hatve); olgular orada.
+# Maddi olgular (K-049, K-070): bu ayeti anlatan yer Risale kartında (risale.dort-hatve; Yirmidördüncü Pencere: risale.tevhid-i-hakiki); olgular orada.
 olgular: []
 
 kaynaklar: [quran_ai, diyanet_meali, erisale]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-11'
+son_guncelleme: '2026-12-17'
 
 dogrulama_notlari:
   - >-

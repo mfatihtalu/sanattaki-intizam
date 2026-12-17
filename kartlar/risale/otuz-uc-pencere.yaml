@@ -377,6 +377,52 @@ vecheler:
       - {olgu: olum, metin_id: sozler/33/pencere-22/c026, ozellik: "Yeryüzü yüz binlerce bitki ve hayvan türüyle doldurulup şenlendirilir, vakit vakit ölümle terhis edilerek boşaltılır.", rol: dayanak, esma: [{isimler: [kadir, celil, hakim], ifade: "bir Kadîr‑i Zülcelâl’in ve bir Hakîm-i Zülkemâl’in", metin_id: sozler/33/pencere-22/c026}]}
       - {olgu: baharda-canlanma, metin_id: sozler/33/pencere-22/c026, ozellik: "Boşaltılan yeryüzü yine düzenli olarak öldükten sonra dirilme suretinde doldurulur.", rol: dayanak, esma: [{isimler: [kadir, celil, hakim], ifade: "bir Kadîr‑i Zülcelâl’in ve bir Hakîm-i Zülkemâl’in", metin_id: sozler/33/pencere-22/c026}]}
 
+  - id: hayat-ayine-i-samediyet
+    ad: Yirmiüçüncü Pencere, hayat Samediyet'in aynası
+    hakikat:
+      metin: >-
+        Hayat, kudret‑i Rabbâniye mu'cizâtının en nurânîsidir, en güzelidir. Ve Vahdâniyet bürhânlarının en kuvvetlisi
+        ve en parlağıdır. Ve Tecelliyât-ı Samedâniye âyinelerinin en câmi'i ve en berrakıdır.
+      metin_id: sozler/33/pencere-23/c001..c003
+      parcalar:
+        - "kudret‑i Rabbâniye mu'cizâtının en nurânîsidir"
+        - "Vahdâniyet bürhânlarının en kuvvetlisi"
+        - "Tecelliyât-ı Samedâniye âyinelerinin en câmi'i"
+      esma: [{isimler: [rabb], ifade: "kudret‑i Rabbâniye", metin_id: sozler/33/pencere-23/c001}, {isimler: [vahid], ifade: "Vahdâniyet", metin_id: sozler/33/pencere-23/c002}, {isimler: [samed], ifade: "Tecelliyât-ı Samedâniye", metin_id: sozler/33/pencere-23/c003}]
+    temsiller:
+      - id: yedi-renk-ve-tiryak
+        ad: Ziyada yedi rengin, tiryakta ilaçların karışık bulunması
+        tur: fiziksel
+        metin: "Elvân-ı seb'a ziyâda ve muhtelif edviyeler tiryâkta nasıl ki, mümtezicen bulunur."
+        metin_id: sozler/33/pencere-23/c006
+        cozum: "Öyle de, hayat dahi pek çok sıfâttan yapılmış bir hakikattir."
+        cozum_id: sozler/33/pencere-23/c007
+        esleme:
+          - {temsilde: "Elvân-ı seb'a ziyâda", hakikatte: "hayat dahi pek çok sıfâttan yapılmış bir hakikattir", metin_id: sozler/33/pencere-23/c007}
+        olgular: [isigin-renkleri]
+      - id: gunes-ve-ziya
+        ad: Güneşi tanımayanın gündüzü dolduran ziyayı inkârı
+        tur: fiziksel
+        metin: "Güneşi tanımayan ve kabûl etmeyen adam, nasıl gündüzü dolduran ziyâyı inkâr etmeye mecbur oluyor."
+        metin_id: sozler/33/pencere-23/c028
+        cozum: >-
+          Öyle de; Hayy-ı Kayyûm, Muhyî ve Mümît olan Şems-i Ehadiyet’i tanımayan adam, zeminin yüzünü belki mâzi ve
+          müstakbeli dolduran zîhayatların vücûdunu inkâr etmeli ve yüz derece hayvandan aşağı düşmeli.
+        cozum_id: sozler/33/pencere-23/c029
+        esleme:
+          - {temsilde: "Güneşi", hakikatte: "Hayy-ı Kayyûm, Muhyî ve Mümît olan Şems-i Ehadiyet’i", metin_id: sozler/33/pencere-23/c029}
+          - {temsilde: "gündüzü dolduran ziyâyı", hakikatte: "zeminin yüzünü belki mâzi ve müstakbeli dolduran zîhayatların vücûdunu", metin_id: sozler/33/pencere-23/c029}
+        esma: [{isimler: [hay, kayyum, muhyi, ehad], ifade: "Hayy-ı Kayyûm, Muhyî ve Mümît olan Şems-i Ehadiyet’i", metin_id: sozler/33/pencere-23/c029}]
+        olgular: [gunes]
+    olgular:
+      - {olgu: isigin-renkleri, metin_id: sozler/33/pencere-23/c005..c007, ozellik: "Yedi renk ziyada karışık bulunur; hayat da pek çok sıfattan yapılmış, ziya gibi bir hakikattir.", rol: ornek}
+      - {olgu: buyumede-bicimlenme, metin_id: sozler/33/pencere-23/c013..c015, ozellik: "Hayat bir cisme girince yuvası hikmetle güzelce yapılıp düzenlenir, meskeni ihtiyaçlarına göre tertip ve tezyin edilir.", rol: dayanak, esma: [{isimler: [hakim], ifade: "Hakîm ismi", metin_id: sozler/33/pencere-23/c013}, {isimler: [kerim], ifade: "Kerîm ismi", metin_id: sozler/33/pencere-23/c015}]}
+      - {olgu: besinin-bedene-donusmesi, metin_id: sozler/33/pencere-23/c017..c018, ozellik: "Hayatın bekası ve gelişmesi için gereken maddi ve manevi gıdalar yetiştirilir ve kısmen bedende biriktirilir.", rol: dayanak, esma: [{isimler: [rezzak], ifade: "Rezzâk isminin", metin_id: sozler/33/pencere-23/c017}]}
+      - {olgu: canli-turleri, metin_id: sozler/33/pencere-23/c023, ozellik: "Hayat pek çok ve bol yaratılıp yayılır ve sergilenir.", rol: dayanak, esma: [{isimler: [hay, kayyum], ifade: "Hayy‑ı Kayyûm", metin_id: sozler/33/pencere-23/c023}]}
+      - {olgu: kainatin-yardimlasmasi, metin_id: sozler/33/pencere-23/c024, ozellik: "Her şey hayatın etrafına toplattırılıp ona hizmetkâr edilir.", rol: dayanak, esma: [{isimler: [hay, kayyum], ifade: "Hayy‑ı Kayyûm", metin_id: sozler/33/pencere-23/c023}]}
+      - {olgu: dogum-ve-nesil, metin_id: sozler/33/pencere-23/c027, ozellik: "Göz önünde her vakit hadsiz yeni hayatlar ve ruhlar birden ve hiçten vücuda gelir ve gönderilir.", rol: dayanak, esma: [{isimler: [hay, kayyum], ifade: "Hayy-ı Kayyûm’un", metin_id: sozler/33/pencere-23/c027}]}
+      - {olgu: gunes, metin_id: sozler/33/pencere-23/c028, ozellik: "Güneşi tanımayan gündüzü dolduran ziyayı inkâra mecbur olur.", rol: ornek}
+
 yer:
   eser: Sözler
   bolum: Otuzüçüncü Söz
@@ -407,6 +453,7 @@ kuran_atiflari:
   - {sure: 20, ayet: '8', metin_id: sozler/33/pencere-17/c019}
   - {sure: 7, ayet: '185', metin_id: sozler/33/pencere-18/c001}
   - {sure: 17, ayet: '44', metin_id: sozler/33/pencere-19/c001}
+  - {sure: 64, ayet: '1', metin_id: sozler/33/pencere-19/c022}
   - {sure: 36, ayet: '83', metin_id: sozler/33/pencere-20/c001}
   - {sure: 15, ayet: '21', metin_id: sozler/33/pencere-20/c002}
   - {sure: 15, ayet: '22', metin_id: sozler/33/pencere-20/c003}
@@ -416,6 +463,7 @@ kuran_atiflari:
   - {sure: 78, ayet: '7', metin_id: sozler/33/pencere-22/c001}
   - {sure: 78, ayet: '8', metin_id: sozler/33/pencere-22/c001}
   - {sure: 30, ayet: '50', metin_id: sozler/33/pencere-22/c002}
+  - {sure: 67, ayet: '2', metin_id: sozler/33/pencere-23/c001}
 
 kaynaklar: [nursi_kulliyat, erisale]
 
@@ -424,8 +472,8 @@ sorumlu: danisman
 son_guncelleme: '2026-12-17'
 dogrulama_notlari:
   - >-
-    Tarama sürüyor: Birinci–Yirmiikinci Pencere işlendi (Yirmibirinci Pencere `risale.cazibe-kanunu` kartında); öteki pencereler sırayla veçhe olarak eklenecek. Mukaddimede
+    Tarama sürüyor: Birinci–Yirmidördüncü Pencere işlendi (Yirmibirinci Pencere `risale.cazibe-kanunu`, Yirmidördüncü Pencere `risale.tevhid-i-hakiki` kartında); öteki pencereler sırayla veçhe olarak eklenecek. Mukaddimede
     Sâni'in kâinatın esaslarını "desâtir-i hikmet ve kavânîn-i ilm-i ezelîsi ile" koyduğu, "kanun-u küllînin
     tazyîkinden feryâd eden ferdlere" Rahmân ve Rahîm isimlerini hususî imdada yetiştirdiği söylenir (c018–c024);
-    `risale.iki-nevi-tecelli` ile Faz 2'de bağ için not edildi. Mucîb, Ma'bûd, Kavî (Ondördüncü Pencere), Semî' (Onaltıncı Pencere), Kâmil (Zülkemâl), Muhsin, Mün'im, Mücemmil ve Mufaddıl (Ondokuzuncu ve Yirminci Pencere) isimleri Esmâ sözlüğünde yok. Onüçüncü Pencere'nin tesbih hakikati Yirmidördüncü Söz'e gönderir (`risale.kainatin-ibadeti`).
-    Ondokuzuncu Pencere'deki "يُسَبِّحُ لِلّٰهِ مَا فِي السَّمٰوَاتِ وَمَا فِي الْاَرْضِ" (c022) yayıncı notunda Haşr 59:1 diye gösteriliyor; Haşr 1 "sebbaha" ile başlar, bu lafız Cuma 1 ve Teğâbün 1'in başıdır: âyet belirlenince `kuran_atiflari`na yazılacak. Onsekizinci Pencere'nin temsili Yirmiikinci Söz'e gönderir. Veçhelere bölüş ekip okumasıdır.
+    `risale.iki-nevi-tecelli` ile Faz 2'de bağ için not edildi. Mucîb, Ma'bûd, Kavî (Ondördüncü Pencere), Semî' (Onaltıncı Pencere), Kâmil (Zülkemâl), Muhsin, Mün'im, Mücemmil ve Mufaddıl (Ondokuzuncu ve Yirminci Pencere), Mümît (Yirmiüçüncü Pencere) isimleri Esmâ sözlüğünde yok. Onüçüncü Pencere'nin tesbih hakikati Yirmidördüncü Söz'e gönderir (`risale.kainatin-ibadeti`).
+    Ondokuzuncu Pencere'deki "يُسَبِّحُ لِلّٰهِ مَا فِي السَّمٰوَاتِ وَمَا فِي الْاَرْضِ" (c022) yayıncı notunda Haşr 59:1 diye gösteriliyor; lafız Haşr 1'in ("sebbaha") değil, danışman kararıyla Teğâbün 64:1 olarak atfedildi (2026-12-17). Onsekizinci Pencere'nin temsili Yirmiikinci Söz'e gönderir. Veçhelere bölüş ekip okumasıdır.
