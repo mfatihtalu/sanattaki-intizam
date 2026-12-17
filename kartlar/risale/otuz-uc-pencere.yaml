@@ -17,6 +17,7 @@ kategori: iman_hakikati
 
 maksad:
   - {maksadlar: [tevhid], ifade: "vücûdunu ve vahdetini bildirecek pencereler", metin_id: sozler/33/c025}
+  - {maksadlar: [nubuvvet], ifade: "Zât-ı Ahmediye (Aleyhissalâtü Vesselâm) risalet ve velâyet cenâhlarıyla", metin_id: sozler/33/pencere-32/c004}
 
 # Köprü düzeni (K-065, K-070): Otuzüçüncü Söz (Otuz Üç Pencere; Fussilet 53 ile açılır). Her pencere kendi hakikati ve
 # olgusuyla bir veçhe. Üçüncü Pencere `risale.dort-yuz-bin-taife`, Onuncu ve Onbirinci Pencere `risale.tevhid-i-hakiki`
@@ -523,6 +524,156 @@ vecheler:
       - {olgu: canli-turleri, metin_id: sozler/33/pencere-29/c003..c005, ozellik: "Bir tepecikteki sarıçiçek, başka memleketlerde görülen aynı cins sarıçiçekleri hatırlatır; zemin yüzündeki o nevin bütün çiçekleri aynı Sâni'in mühürleri ve sikkeleridir.", rol: dayanak, esma: [{isimler: [rahman], ifade: "bir mühr‑ü Rahmânî’dir", metin_id: sozler/33/pencere-29/c007}]}
       - {olgu: canlilarin-guzelligi, metin_id: sozler/33/pencere-29/c014..c015, ozellik: "Her şeyde, hususan canlılarda öyle harika bir nakış ve mucizevî bir san'at vardır ki onu yapan bütün eşyayı yapabilir; bütün eşyayı yapamayan bir tek şeyi icat edemez.", rol: dayanak}
 
+  - id: vahdet-ve-intizam
+    ad: Otuzuncu Pencere, hâkimiyet şirk kabul etmez, intizam vahdete şahittir
+    hakikat:
+      metin: >-
+        Demek Ulûhiyet ve Rubûbiyet’in en kat'î ve dâimî lâzımı; vahdet ve infirad’dır. Buna bir bürhân‑ı bâhir ve
+        şâhid-i kàtı', kâinâttaki intizam-ı ekmel ve insicam-ı ecmeldir.
+      metin_id: sozler/33/pencere-30/c012..c013
+      esma: [{isimler: [allah, rabb], ifade: "Ulûhiyet ve Rubûbiyet’in", metin_id: sozler/33/pencere-30/c012}]
+    temsiller:
+      - id: iki-muhtar
+        ad: Bir köyde iki muhtar, bir memlekette iki padişah
+        tur: beseri
+        metin: >-
+          Onun içindir ki; küçük bir köyde iki muhtar bulunsa, köyün rahatını ve nizâmını bozarlar. Bir nahiyede iki
+          müdür, bir vilâyette iki vâli bulunsa, herc ü merc ederler. Bir memlekette iki pâdişah bulunsa, fırtınalı
+          bir karmakarışıklığa sebebiyet verirler.
+        metin_id: sozler/33/pencere-30/c008..c010
+        cozum: >-
+          Mâdem hâkimiyet ve âmiriyetin gölgesinin zaîf bir gölgesi ve cüz'î bir nümûnesi, muâvenete muhtaç âciz
+          insanlarda böyle rakìb ve zıddı ve emsâlinin müdâhalesini kabûl etmezse; acaba saltanat‑ı mutlaka
+          sûretindeki hâkimiyet ve Rubûbiyet derecesindeki âmiriyet, bir Kadîr-i Mutlak’ta ne derece o redd-i müdâhale
+          kanunu, ne kadar esâslı bir sûrette hükmünü icra ettiğini kıyâs et.
+        cozum_id: sozler/33/pencere-30/c011
+        esleme:
+          - {temsilde: "iki pâdişah", hakikatte: "saltanat‑ı mutlaka sûretindeki hâkimiyet ve Rubûbiyet derecesindeki âmiriyet", metin_id: sozler/33/pencere-30/c011}
+        esma: [{isimler: [kadir], ifade: "bir Kadîr-i Mutlak’ta", metin_id: sozler/33/pencere-30/c011}]
+    olgular:
+      - {olgu: yildizlar, metin_id: sozler/33/pencere-30/c014, ozellik: "Sinek kanadından gök kandillerine kadar aklı hayrette bırakan bir nizam vardır.", rol: dayanak}
+      - {olgu: gok, metin_id: sozler/33/pencere-30/c016..c017, ozellik: "Göğe tekrar tekrar bakan göz hiçbir yerde kusur bulamaz, yorgun döner; nizam gayet mükemmeldir ve kâinatın intizamı Vahdâniyete şahittir.", rol: dayanak}
+
+  - id: hudus-ve-imkan
+    ad: Otuzuncu Pencere, hudûs ve imkân
+    hakikat:
+      metin: >-
+        İşte kâinâtın mevcûdâtı kadar değil, belki mevcûdâtın sıfât ve mürekkebâtı adedince imkânât noktasından da
+        Vâcibü'l‑Vücûd’un vücûduna karşı şehâdetler geliyor…
+      metin_id: sozler/33/pencere-30/c073
+      esma: [{isimler: [sani, hakim], ifade: "Sâni'-i Hakîm’in", metin_id: sozler/33/pencere-30/c070}]
+    temsiller:
+      - id: nefer-ve-ordu
+        ad: Takımından ordusuna her dairede vazifesi olan nefer
+        tur: beseri
+        metin: >-
+          Cisim içinde cisim, birbiri içinde cüz' olup giden bütün bu terkîblerde; nasıl bir nefer, takımında,
+          bölüğünde, taburunda, alayında, fırkasında, ordusunda mütedâhil o hey'etlerden herbirisine mahsûs birer
+          vazifesi, hikmetli birer nisbeti, intizamlı birer hizmeti bulunuyor.
+        metin_id: sozler/33/pencere-30/c062
+        cozum: >-
+          Öyle de: Bu kâinâttaki mevcûdât, herbiri kendi zâtı ile, sıfâtı ile, çok imkânât yolları içinde hàs bir
+          vücûdu ve hikmetli bir sûreti ve fâideli sıfatları, nasıl bir Vâcibü'l‑Vücûd’a şehâdet ederler. Öyle de;
+          mürekkebâta girdikleri vakit, herbir mürekkebde daha başka bir lisânla yine Sâni'ini ilân eder.
+        cozum_id: sozler/33/pencere-30/c068..c069
+        esleme:
+          - {temsilde: "takımında, bölüğünde, taburunda, alayında, fırkasında, ordusunda", hakikatte: "mürekkebâta girdikleri vakit, herbir mürekkebde", metin_id: sozler/33/pencere-30/c069}
+      - id: goz-hucresi
+        ad: Gözde, başta ve bedende vazifesi olan göz bebeği hücresi
+        tur: fiziksel
+        metin: >-
+          Hem nasıl ki; senin göz bebeğinden bir hüceyre, gözünde bir nisbeti ve bir vazifesi var. Senin başın
+          hey'et‑i umumiyesi nisbetine dahi, hikmetli bir vazifesi ve hizmeti vardır. Zerre mikdar şaşırsa, sıhhat ve
+          idare-i beden bozulur.
+        metin_id: sozler/33/pencere-30/c063..c065
+        cozum: >-
+          Öyle de: Bu kâinâttaki mevcûdât, herbiri kendi zâtı ile, sıfâtı ile, çok imkânât yolları içinde hàs bir
+          vücûdu ve hikmetli bir sûreti ve fâideli sıfatları, nasıl bir Vâcibü'l‑Vücûd’a şehâdet ederler. Öyle de;
+          mürekkebâta girdikleri vakit, herbir mürekkebde daha başka bir lisânla yine Sâni'ini ilân eder.
+        cozum_id: sozler/33/pencere-30/c068..c069
+        esleme:
+          - {temsilde: "senin göz bebeğinden bir hüceyre", hakikatte: "Bu kâinâttaki mevcûdât, herbiri", metin_id: sozler/33/pencere-30/c068}
+        olgular: [hucre]
+    olgular:
+      - {olgu: degisip-gecme, metin_id: sozler/33/pencere-30/c025..c028, ozellik: "Her asırda, her senede, her mevsimde bir kâinat gider, biri gelir; birbiri arkasına zamanın şeridine dizilir.", rol: dayanak, esma: [{isimler: [kadir, celil], ifade: "bir Kadîr‑i Zülcelâl", metin_id: sozler/33/pencere-30/c026}]}
+      - {olgu: baharda-canlanma, metin_id: sozler/33/pencere-30/c029, ozellik: "Her bahar gözümüzün önünde hiçten gelip giden yenilenmiş bir kâinat hükmündedir.", rol: dayanak, esma: [{isimler: [kadir], ifade: "bir Zât-ı Kadîr’in", metin_id: sozler/33/pencere-30/c029}]}
+      - {olgu: bilesiklerin-olusumu, metin_id: sozler/33/pencere-30/c052..c059, ozellik: "Bir şey tek başınalıktan çıkarılıp bileşik bir cisme parça yapılır; binlerce mümkün vaziyet içinden neticeli tek bir vaziyet verilir; o cisim de başka bir cisme parça yapılır.", rol: dayanak, esma: [{isimler: [hakim, mudebbir], ifade: "bir Hakîm‑i Müdebbir’in", metin_id: sozler/33/pencere-30/c060}]}
+      - {olgu: hucre, metin_id: sozler/33/pencere-30/c063..c066, ozellik: "Göz bebeğinden bir hücrenin gözde, başta ve bütün bedende ayrı nispet ve vazifesi vardır; zerre kadar şaşsa sıhhat bozulur.", rol: ornek, esma: [{isimler: [sani, hakim], ifade: "bir Sâni'-i Hakîm’in", metin_id: sozler/33/pencere-30/c067}]}
+
+  - id: insan-penceresi
+    ad: Otuzbirinci Pencere, insan Esmâ'nın aynası
+    hakikat:
+      metin: "İnsan, üç cihetle Esmâ‑i İlâhiye’ye bir âyinedir."
+      metin_id: sozler/33/pencere-31/nokta-01/c001
+      esma: [{isimler: [allah], ifade: "Esmâ‑i İlâhiye’ye", metin_id: sozler/33/pencere-31/nokta-01/c001}]
+    temsiller:
+      - id: gecede-zulmet
+        ad: Gecede karanlığın nuru göstermesi
+        tur: fiziksel
+        metin: "Birinci Vecih: Gecede zulümât, nasıl nuru gösterir."
+        metin_id: sozler/33/pencere-31/nokta-01/vecih-01/c001
+        cozum: >-
+          Öyle de; insan za'f ve acziyle, fakr ve hâcâtıyla, naks ve kusuru ile, bir Kadîr‑i Zülcelâl’in kudretini,
+          kuvvetini, gınâsını, rahmetini bildiriyor ve hâkezâ…
+        cozum_id: sozler/33/pencere-31/nokta-01/vecih-01/c002
+        esleme:
+          - {temsilde: "Gecede zulümât", hakikatte: "insan za'f ve acziyle, fakr ve hâcâtıyla, naks ve kusuru ile", metin_id: sozler/33/pencere-31/nokta-01/vecih-01/c002}
+          - {temsilde: "nuru", hakikatte: "kudretini, kuvvetini, gınâsını, rahmetini", metin_id: sozler/33/pencere-31/nokta-01/vecih-01/c002}
+        esma: [{isimler: [kadir, celil], ifade: "bir Kadîr‑i Zülcelâl’in", metin_id: sozler/33/pencere-31/nokta-01/vecih-01/c002}]
+        olgular: [isigin-karanlikla-fark-edilmesi]
+      - id: evin-ustasi
+        ad: Evini yapan, bilen ve idare eden insan
+        tur: beseri
+        metin: "Meselâ: “Ben nasıl bu evi yaptım ve yapmasını biliyorum ve görüyorum ve onun mâlikiyim ve idare ediyorum."
+        metin_id: sozler/33/pencere-31/nokta-01/vecih-02/c003
+        cozum: "Öyle de; şu koca kâinât sarayının bir ustası var. O usta onu bilir, görür, yapar, idare eder.” ve hâkezâ…"
+        cozum_id: sozler/33/pencere-31/nokta-01/vecih-02/c004..c005
+        esleme:
+          - {temsilde: "bu evi", hakikatte: "şu koca kâinât sarayının", metin_id: sozler/33/pencere-31/nokta-01/vecih-02/c004}
+      - id: ruh-ve-beden
+        ad: Bütün azaya birden yetişen ruh
+        tur: beseri
+        metin: "İnsanın nasıl rûhu bütün cesedine öyle bir münâsebeti var ki; bütün a'zâsını ve eczâsını birbirine yardım ettirir."
+        metin_id: sozler/33/pencere-31/nokta-02/c003
+        cozum: >-
+          Öyle de: وَلِلّٰهِ الْمَثَلُ الْاَعْلٰى Cenâb‑ı Hakk’ın, mâdem O’nun bir kanun-u emri olan rûh, küçük bir
+          âlem olan insan cisminde ve a'zâsında bu vaziyeti gösteriyor. Elbette âlem-i ekber olan kâinâtta, O Zât-ı
+          Vâcibü'l-Vücûd’un irâde-i külliyesine ve kudret-i mutlakasına hadsiz fiiller, hadsiz sadâlar, hadsiz duâlar,
+          hadsiz işler, hiçbir cihette O’na ağır gelmez.
+        cozum_id: sozler/33/pencere-31/nokta-02/c009..c010
+        esleme:
+          - {temsilde: "bütün cesedine", hakikatte: "âlem-i ekber olan kâinâtta", metin_id: sozler/33/pencere-31/nokta-02/c010}
+        esma: [{isimler: [halik, celil], ifade: "O Hàlık-ı Zülcelâl’i", metin_id: sozler/33/pencere-31/nokta-02/c012}]
+    olgular:
+      - {olgu: isigin-karanlikla-fark-edilmesi, metin_id: sozler/33/pencere-31/nokta-01/vecih-01/c001, ozellik: "Gecedeki karanlık nuru gösterir; insanın aczi, fakrı ve kusuru da kudreti, zenginliği ve rahmeti gösterir.", rol: ornek}
+      - {olgu: insanin-sekillenmesi, metin_id: sozler/33/pencere-31/nokta-01/vecih-03/c003..c004, ozellik: "İnsanın yaratılışından, en güzel kıvamından ve güzel terbiyesinden; bütün aza, cihaz, letaif ve duygularından ayrı ayrı isimlerin nakışları görünür.", rol: dayanak, esma: [{isimler: [sani, halik, rahman, rahim, kerim, latif], ifade: "Sâni', Hàlık ismini ve hüsn-ü takvîminden Rahmân ve Rahîm isimlerini ve hüsn-ü terbiyesinden Kerîm, Latîf isimlerini", metin_id: sozler/33/pencere-31/nokta-01/vecih-03/c003}]}
+
+  - id: risalet-penceresi
+    ad: Otuzikinci Pencere, Hz. Muhammed'in (a.s.m.) penceresi
+    hakikat:
+      metin: >-
+        Tevhidin bir bürhân‑ı nâtıkı olan Zât-ı Ahmediye (Aleyhissalâtü Vesselâm) risalet ve velâyet cenâhlarıyla,
+        yani kendinden evvel bütün enbiyânın tevâtürle icmâlarını ve ondan sonraki bütün evliyânın ve asfiyânın
+        icmâkârâne tevâtürlerini tazammun eden bir kuvvetle, bütün hayatında, bütün kuvvetiyle, Vahdâniyet’i gösterip
+        ilân etmiş. Ve Âlem-i İslâmiyet gibi geniş, parlak, nurânî bir pencereyi, mârifetullâha açmıştır.
+      metin_id: sozler/33/pencere-32/c004..c005
+      esma: [{isimler: [vahid], ifade: "Vahdâniyet’i", metin_id: sozler/33/pencere-32/c004}, {isimler: [allah], ifade: "mârifetullâha", metin_id: sozler/33/pencere-32/c005}]
+    temsiller: []
+    olgular: []
+
+  - id: kuran-penceresi
+    ad: Otuzüçüncü Pencere, Kur'ân penceresi
+    hakikat:
+      metin: >-
+        Bütün geçmiş pencereler, Kur'ân denizinden bazı katreler olduğunu düşün, sonra Kur'ân’da ne kadar âb‑ı hayat
+        hükmünde olan envâr-ı Tevhid var olduğunu kıyâs edebilirsin. Fakat bütün o pencerelerin menba'ı ve mâdeni ve
+        aslı olan Kur'ân’a, gayet mücmel bir sûrette, gayet basit bir tarzda bakılsa dahi, yine gayet parlak, nurânî
+        bir pencere-i câmiadır.
+      metin_id: sozler/33/pencere-33/c003..c004
+      esma: [{isimler: [celil, rahman], ifade: "Zât-ı Zülcelâl’in Arş-ı Rahmânî’sine", metin_id: sozler/33/pencere-33/c006}]
+    temsiller: []
+    olgular: []
+
 yer:
   eser: Sözler
   bolum: Otuzüçüncü Söz
@@ -568,6 +719,24 @@ kuran_atiflari:
   - {sure: 39, ayet: '62', metin_id: sozler/33/pencere-28/c015}
   - {sure: 39, ayet: '63', metin_id: sozler/33/pencere-28/c015}
   - {sure: 17, ayet: '44', metin_id: sozler/33/pencere-29/c001}
+  - {sure: 21, ayet: '22', metin_id: sozler/33/pencere-30/c001}
+  - {sure: 28, ayet: '88', metin_id: sozler/33/pencere-30/c002}
+  - {sure: 67, ayet: '3', metin_id: sozler/33/pencere-30/c016}
+  - {sure: 67, ayet: '4', metin_id: sozler/33/pencere-30/c016}
+  - {sure: 95, ayet: '4', metin_id: sozler/33/pencere-31/c001}
+  - {sure: 51, ayet: '20', metin_id: sozler/33/pencere-31/c002}
+  - {sure: 51, ayet: '21', metin_id: sozler/33/pencere-31/c002}
+  - {sure: 16, ayet: '60', metin_id: sozler/33/pencere-31/nokta-02/c009}
+  - {sure: 48, ayet: '28', metin_id: sozler/33/pencere-32/c001}
+  - {sure: 7, ayet: '158', metin_id: sozler/33/pencere-32/c001}
+  - {sure: 18, ayet: '1', metin_id: sozler/33/pencere-33/c001}
+  - {sure: 18, ayet: '2', metin_id: sozler/33/pencere-33/c001}
+  - {sure: 14, ayet: '1', metin_id: sozler/33/pencere-33/c002}
+  - {sure: 2, ayet: '286', metin_id: sozler/33/pencere-33/c007}
+  - {sure: 3, ayet: '8', metin_id: sozler/33/pencere-33/c007}
+  - {sure: 2, ayet: '127', metin_id: sozler/33/pencere-33/c008}
+  - {sure: 2, ayet: '128', metin_id: sozler/33/pencere-33/c009}
+  - {sure: 2, ayet: '32', metin_id: sozler/33/pencere-ihtar/c017}
 
 kaynaklar: [nursi_kulliyat, erisale]
 
@@ -576,8 +745,8 @@ sorumlu: danisman
 son_guncelleme: '2026-12-17'
 dogrulama_notlari:
   - >-
-    Tarama sürüyor: Birinci–Yirmidokuzuncu Pencere işlendi (Yirmibirinci Pencere `risale.cazibe-kanunu`, Yirmidördüncü ve Yirmiyedinci Pencere `risale.tevhid-i-hakiki` kartında); öteki pencereler sırayla veçhe olarak eklenecek. Mukaddimede
+    Tarama tamamlandı (Mukaddime, Otuz Üç Pencere ve İhtar): Üçüncü ve Yirmibirinci Pencere `risale.dort-yuz-bin-taife` ve `risale.cazibe-kanunu`, Onuncu, Onbirinci, Yirmidördüncü ve Yirmiyedinci Pencere `risale.tevhid-i-hakiki` kartında; İhtar kart olmadı (risalenin imanı derece derece artırdığını ve muhatabının münkir olduğunu söyler). Otuzuncu Pencere Mülk 3-4'ü açıkça açıklıyor (c016), fakat `ayet.mulk.3-4` kartına ikinci tefsir notu eklemek `testler/test_dogrula_vt.py` içindeki bir testi bozuyor (test kartın tek notu olduğunu varsayıyor); not eklenmedi, test bir araç dalında düzeltilince eklenecek. Otuzbirinci Pencere'nin Üçüncü Noktası (hayat) Yirmiüçüncü Pencere'ye gönderdiği için ayrıca yazılmadı.; öteki pencereler sırayla veçhe olarak eklenecek. Mukaddimede
     Sâni'in kâinatın esaslarını "desâtir-i hikmet ve kavânîn-i ilm-i ezelîsi ile" koyduğu, "kanun-u küllînin
     tazyîkinden feryâd eden ferdlere" Rahmân ve Rahîm isimlerini hususî imdada yetiştirdiği söylenir (c018–c024);
-    `risale.iki-nevi-tecelli` ile Faz 2'de bağ için not edildi. Mucîb, Ma'bûd, Kavî (Ondördüncü Pencere), Semî' (Onaltıncı Pencere), Kâmil (Zülkemâl), Muhsin, Mün'im, Mücemmil ve Mufaddıl (Ondokuzuncu ve Yirminci Pencere), Mümît (Yirmiüçüncü Pencere), Mahbûb ve Ma'bûd (Yirmialtıncı Pencere), Vedûd ve Mâruf (Yirmiyedinci Pencere), Fa'âlün limâ yürîd (Yirmibeşinci Pencere) isimleri Esmâ sözlüğünde yok. Onüçüncü Pencere'nin tesbih hakikati Yirmidördüncü Söz'e gönderir (`risale.kainatin-ibadeti`).
+    `risale.iki-nevi-tecelli` ile Faz 2'de bağ için not edildi. Mucîb, Ma'bûd, Kavî (Ondördüncü Pencere), Semî' (Onaltıncı Pencere), Kâmil (Zülkemâl), Muhsin, Mün'im, Mücemmil ve Mufaddıl (Ondokuzuncu ve Yirminci Pencere), Mümît (Yirmiüçüncü Pencere), Mahbûb ve Ma'bûd (Yirmialtıncı Pencere), Vedûd ve Mâruf (Yirmiyedinci Pencere), Fa'âlün limâ yürîd (Yirmibeşinci Pencere), Muhassıs, Müreccih, Mûcid ve Âmir (Otuzuncu Pencere) isimleri Esmâ sözlüğünde yok. Onüçüncü Pencere'nin tesbih hakikati Yirmidördüncü Söz'e gönderir (`risale.kainatin-ibadeti`).
     Ondokuzuncu Pencere'deki "يُسَبِّحُ لِلّٰهِ مَا فِي السَّمٰوَاتِ وَمَا فِي الْاَرْضِ" (c022) yayıncı notunda Haşr 59:1 diye gösteriliyor; lafız Haşr 1'in ("sebbaha") değil, danışman kararıyla Teğâbün 64:1 olarak atfedildi (2026-12-17). Onsekizinci Pencere'nin temsili Yirmiikinci Söz'e gönderir. Veçhelere bölüş ekip okumasıdır.

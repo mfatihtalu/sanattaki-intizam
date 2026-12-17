@@ -45,15 +45,22 @@ tefsir_notlari:
     not: >-
       Zerre, kırmızı yuvar, hücre, beden, insan nev'i, yeryüzünün canlı örtüsü, yer küresi ve Güneş'ten reddedilen müddeiyi sonunda yıldızlar kovar; bütün yıldızlar bu âyeti okuyup sinek kanadından semâvât kandillerine kadar bir sinek kanadı kadar ortağa yer olmadığını ilan eder.
     metin_id: sozler/32/mevkif-01/c112..c115
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Otuzüçüncü Söz, Otuzuncu Pencere bu âyetle açılır ve onu şöyle açıklar: Ulûhiyet ve Rubûbiyetin en kat'î
+      lâzımı vahdettir ve kâinattaki mükemmel intizam buna şahittir; zerre kadar şerik olsaydı bu âyetin delâletiyle
+      nizam bozulur, fesat eseri görünürdü; göz hiçbir yerde kusur bulamadığına göre intizam mükemmeldir ve
+      Vahdâniyetin kat'î şahididir.
+    metin_id: sozler/33/pencere-30/c012..c017
 
-# Maddi olgular (K-049, K-070): bu ayeti anlatan yer Risale kartında (risale.serik-yoktur); olgular orada.
+# Maddi olgular (K-049, K-070): bu ayeti anlatan yer Risale kartında (risale.serik-yoktur; Otuzuncu Pencere: risale.otuz-uc-pencere); olgular orada.
 olgular: []
 
 kaynaklar: [quran_ai, diyanet_meali, erisale]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-11'
+son_guncelleme: '2026-12-17'
 
 dogrulama_notlari:
   - >-

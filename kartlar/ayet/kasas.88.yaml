@@ -48,8 +48,13 @@ tefsir_notlari:
       şehadet ettikleri gibi, ölümleriyle de bir Hayy-ı Bâkî'nin sermediyetine ve vâhidiyetine şehadet eder; metin
       bunun Yirmiikinci Söz'de ispat edildiğini söyler.
     metin_id: sozler/33/pencere-24/c001..c007
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Otuzüçüncü Söz, Otuzuncu Pencere Enbiyâ 22 ile birlikte bu âyetle açılır; pencere imkân ve hudûsa dayanan
+      kelamcıların yoludur, metin ayrıntısını Şerhu'l-Mevâkıf ve Şerhu'l-Makâsıd'a havale eder.
+    metin_id: sozler/33/pencere-30/c002..c005
 
-# Maddi olgular (K-049, K-070): bu ayeti anlatan yer Risale kartında (risale.dort-hatve; Yirmidördüncü Pencere: risale.tevhid-i-hakiki); olgular orada.
+# Maddi olgular (K-049, K-070): bu ayeti anlatan yer Risale kartında (risale.dort-hatve; Yirmidördüncü Pencere: risale.tevhid-i-hakiki; Otuzuncu Pencere: risale.otuz-uc-pencere); olgular orada.
 olgular: []
 
 kaynaklar: [quran_ai, diyanet_meali, erisale]
