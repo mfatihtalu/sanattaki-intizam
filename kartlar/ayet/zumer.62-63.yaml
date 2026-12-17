@@ -47,15 +47,25 @@ tefsir_notlari:
     not: >-
       Birinci Lem'a: tevhid iki çeşittir; tevhid-i âmî 'Cenâb-ı Hak birdir, bu kâinat O'nundur' demektir. Tevhid-i hakîkî ise her şey üstünde sikke-i kudreti, hâtem-i Rubûbiyeti ve nakş-ı kalemi görüp her şeyin O'nun dest-i kudretinden çıktığına ve O'nun ulûhiyetinde, rubûbiyetinde ve mülkünde hiçbir ortağı ve yardımcısı olmadığına şühûda yakın bir yakînle îmândır.
     metin_id: sozler/22/makam-02/lema-01/c009..c011
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Otuzüçüncü Söz, Yirmiyedinci Pencere bu âyetle (Zümer 62) açılır: kâinatta sebep ve sonuç görünen eşyada en
+      yüksek bir sebebin kuvveti en adi bir sonuca yetmez; demek sebepler bir perdedir, sonuçları yapan başkadır.
+    metin_id: sozler/33/pencere-27/c001..c004
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Yirmisekizinci Pencere: beden hücrelerinden bütün âleme kadar görülen hikmet ve tanzimle bakılınca bu
+      âyetlerin büyük harflerle kâinat sahifelerinde yazılı olduğu akıl gözüyle de görülür.
+    metin_id: sozler/33/pencere-28/c015
 
-# Maddi olgular (K-049, K-070): bu ayeti anlatan yer Risale kartında (risale.tevhid-i-hakiki); olgular orada.
+# Maddi olgular (K-049, K-070): bu ayeti anlatan yer Risale kartında (risale.tevhid-i-hakiki; Yirmisekizinci Pencere: risale.otuz-uc-pencere); olgular orada.
 olgular: []
 
 kaynaklar: [quran_ai, diyanet_meali, erisale]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-11'
+son_guncelleme: '2026-12-17'
 
 dogrulama_notlari:
   - >-

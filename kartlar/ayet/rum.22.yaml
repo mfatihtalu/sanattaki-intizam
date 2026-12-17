@@ -56,6 +56,18 @@ tefsir_notlari:
       yeryüzünün masnûâtı, canlılar, hücreler ve zerreler vardır ve sîmâlardaki, seslerdeki, dillerdeki farklar
       O'nun ilim ve hikmetiyledir. Âyet bu silsilenin başını ve sonunu anarak işaret eder.
     metin_id: sozler/32/mevkif-02/maksad-01/sual-01/c013..c020
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Otuzüçüncü Söz, Yirmisekizinci Pencere bu âyetle açılır: beden hücrelerinden bütün âleme kadar bir hikmet ve
+      tanzim vardır; hücrelerde midedeki gibi rızık biriktirme ve tasarruf, bitkilerde hakimane terbiye, hayvanlarda
+      cömert iaşe, kâinatın büyük unsurlarında haşmetli döndürme ve aydınlatma, âlemin bütününde saray gibi bir
+      tanzim görülür.
+    metin_id: sozler/33/pencere-28/c001..c008
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Aynı pencerede: göklerin yaratılışına ve düzenlenmesine gücü yetmeyen, bir tek insanın simasındaki ayırt edici
+      nakşı yapamaz.
+    metin_id: sozler/33/pencere-28/c013..c014
 
 # Maddi olgular (K-049): olgu sözlüğündeki kimlikler (olgular/olgular.yaml); olgu, hakikat ile yasa arasında köprüdür.
 olgular:
@@ -67,7 +79,7 @@ kaynaklar: [quran_ai, diyanet_meali, erisale]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-11'
+son_guncelleme: '2026-12-17'
 
 dogrulama_notlari:
   - >-

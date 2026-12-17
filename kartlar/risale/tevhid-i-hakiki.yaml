@@ -144,6 +144,11 @@ vecheler:
           Hastalıklar ecelde vehmedilen fenalıklara merci olan bir perdedir; ruhların kabzında zâhiren merhametsiz
           görünen hâller de bir perdeye bakar.
         rol: dayanak
+      - {olgu: hafiza, metin_id: sozler/33/pencere-27/c005..c006, ozellik: "İnsan başında hardal tanesi büyüklüğündeki bir yere yerleştirilen hafıza, bütün hayat serüveninin karıştırılmadan yazıldığı bir kütüphane hükmündedir; hiçbir sebep bu mucizeye yetmez.", rol: dayanak, esma: [{isimler: [sani, hakim], ifade: "bir Sâni'-i Hakîm’in", metin_id: sozler/33/pencere-27/c011}]}
+      - {olgu: tohumun-agaci-tasimasi, metin_id: sozler/33/pencere-27/c012..c013, ozellik: "Yumurtalar, çekirdekler ve tohumlar hafıza gibi câmi küçücük mucizelerdir; onlara karşı bütün sebepler toplansa acz gösterir.", rol: dayanak}
+      - {olgu: gunes, metin_id: sozler/33/pencere-27/c014..c016, ozellik: "Büyük bir sebep sanılan Güneş'in dükkânında ziya, renk ve harâret çoktur; fakat sineğin vücudundaki göz, kulak ve hayat onun dükkânında bulunmaz, iktidarı dâhilinde değildir.", rol: dayanak, esma: [{isimler: [halik], ifade: "Hàlık’ımın", metin_id: sozler/33/pencere-27/c015}]}
+      - {olgu: bulut-ve-yagmur, metin_id: sozler/33/pencere-27/c023..c027, ozellik: "Yağmuru zâhiren meydana getiren sebepler hayvanlara acımaktan uzaktır; yağmur hayvanları yaratıp rızıklarını üstlenen bir Hâlık-ı Rahîm'in hikmetiyle imdada gönderilir, rahmet katre katre cisimleşmiş gibidir.", rol: dayanak, esma: [{isimler: [halik, rahim], ifade: "bir Hàlık‑ı Rahîm’in", metin_id: sozler/33/pencere-27/c025}]}
+      - {olgu: canlilarin-guzelligi, metin_id: sozler/33/pencere-27/c028..c030, ozellik: "Bitki ve hayvanlardaki süsler ve gösterişler kendini tanıttırmak ve sevdirmek isteyen bir Zât'a, tanıttırmak ve sevdirmek sıfatları da bir Sâni'-i Kadîr'e delâlet eder.", rol: dayanak, esma: [{isimler: [sani, kadir], ifade: "Vedûd, Mâruf bir Sâni'-i Kadîr’in", metin_id: sozler/33/pencere-27/c030}]}
 
   - id: zihayattaki-ehadiyet
     ad: Her zîhayatta Ehadiyet sikkesi ve Samediyet tuğrâsı
@@ -377,6 +382,7 @@ yerler:
   - {bolum: "Otuzüçüncü Söz › Onuncu Pencere", metin_id: sozler/33/pencere-10/c002..c006}
   - {bolum: "Otuzüçüncü Söz › Onbirinci Pencere", metin_id: sozler/33/pencere-11/c004..c011}
   - {bolum: "Otuzüçüncü Söz › Yirmidördüncü Pencere", metin_id: sozler/33/pencere-24/c005..c012}
+  - {bolum: "Otuzüçüncü Söz › Yirmiyedinci Pencere", metin_id: sozler/33/pencere-27/c002..c004}
 
 kuran_atiflari:
   - {sure: 14, ayet: '25', metin_id: sozler/22/makam-01/c002}
@@ -396,6 +402,8 @@ kuran_atiflari:
   - {sure: 28, ayet: '88', metin_id: sozler/33/pencere-24/c001}
   - {sure: 67, ayet: '2', metin_id: sozler/33/pencere-24/c004}
   - {sure: 30, ayet: '19', metin_id: sozler/33/pencere-24/c014}
+  - {sure: 39, ayet: '62', metin_id: sozler/33/pencere-27/c001}
+  - {sure: 11, ayet: '123', metin_id: sozler/33/pencere-27/c017}
 
 kaynaklar: [nursi_kulliyat, erisale]
 

@@ -105,6 +105,12 @@ olgular:
     alan: [yer_uzay, mekanik]
     durum: taslak
 
+  - id: cekim-kuvvetleri
+    ad: {tr: "Çekim ve cezbe", en: "Attraction and pull"}
+    tanim: Cisimlerin ve varlıkların birbirini çekmesinin ve birbirine çekilmesinin çeşitli suretlerde görünmesi.
+    alan: [mekanik, elektromanyetizma]
+    durum: taslak
+
   - id: sapan-tasi
     ad: {tr: "Sapanla döndürülen taş", en: "A stone whirled in a sling"}
     tanim: İpe bağlı taşın döndürülürken merkeze bağlı kalarak dairesel yolda dolanması.

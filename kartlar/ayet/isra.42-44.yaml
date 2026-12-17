@@ -71,8 +71,14 @@ tefsir_notlari:
       yaprak, çiçek ve meyvelerle, çiçek ve meyveleri tohumcuklarla konuşturup kemâl-i san'atını, cemâl-i rahmetini
       ve kemâl-i Rubûbiyetini ilan eder.
     metin_id: sozler/33/pencere-19/c001..c005
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Otuzüçüncü Söz, Yirmidokuzuncu Pencere bu âyetle açılır: baharda bir tepecikte görülen sarıçiçek, zemin
+      yüzündeki aynı nevin bütün çiçeklerinin aynı Sâni'in mührü olduğunu hatırlatır; mühür mektubun sahibini
+      gösterdiği gibi çiçek Rahmânî bir mühür, onu taşıyan tepecik de o Sâni'in mektubudur.
+    metin_id: sozler/33/pencere-29/c001..c008
 
-# Maddi olgular (K-049, K-070): bu ayeti anlatan yer Risale kartında (risale.ayet-fezlekeleri; Onüçüncü Pencere: risale.otuz-uc-pencere); olgular orada.
+# Maddi olgular (K-049, K-070): bu ayeti anlatan yer Risale kartında (risale.ayet-fezlekeleri; Onüçüncü, Ondokuzuncu ve Yirmidokuzuncu Pencere: risale.otuz-uc-pencere); olgular orada.
 olgular: []
 
 kaynaklar: [quran_ai, diyanet_meali, erisale]

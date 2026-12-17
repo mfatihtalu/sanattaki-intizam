@@ -423,6 +423,106 @@ vecheler:
       - {olgu: dogum-ve-nesil, metin_id: sozler/33/pencere-23/c027, ozellik: "Göz önünde her vakit hadsiz yeni hayatlar ve ruhlar birden ve hiçten vücuda gelir ve gönderilir.", rol: dayanak, esma: [{isimler: [hay, kayyum], ifade: "Hayy-ı Kayyûm’un", metin_id: sozler/33/pencere-23/c027}]}
       - {olgu: gunes, metin_id: sozler/33/pencere-23/c028, ozellik: "Güneşi tanımayan gündüzü dolduran ziyayı inkâra mecbur olur.", rol: ornek}
 
+  - id: imkandan-vucub
+    ad: Yirmibeşinci Pencere, imkândan vücub, kesretten vahdet
+    hakikat:
+      metin: >-
+        Öyle ise; bilbedâhe bütün kâinâttaki bütün imkânlar, bütün infiâller, bütün mahlûkıyetler, bütün kesret ve
+        terkîbler, bir Zât‑ı Vâcibü'l-Vücûd, Fa'âlün Limâ Yürîd, Hàlık-ı Külli Şey’e, Vâhid-i Ehad’e şehâdet eder.
+      metin_id: sozler/33/pencere-25/c011
+      parcalar:
+        - "bütün imkânlar"
+        - "bütün infiâller"
+        - "bütün mahlûkıyetler"
+        - "bütün kesret ve terkîbler"
+      esma: [{isimler: [halik, vahid, ehad], ifade: "Hàlık-ı Külli Şey’e, Vâhid-i Ehad’e", metin_id: sozler/33/pencere-25/c011}]
+    temsiller:
+      - id: umur-u-izafiye
+        ad: Biri ötekisiz olmayan izafî vasıflar
+        tur: beseri
+        metin: "Nasıl ki; madrub, elbette dâribe delâlet eder. San'atlı bir eser, san'atkârı icâb eder. Veled, vâlidi iktiza eder. Tahtiyet, fevkıyeti istilzam eder."
+        metin_id: sozler/33/pencere-25/c001..c004
+        cozum: >-
+          Bütün umûr‑u izafiye tâbir ettikleri biri birisiz olmayan evsâf-ı nisbiye misillû şu kâinâtın cüz'iyâtında
+          ve hey'et-i umumiyesinde görünen imkân dahi, vücûbu gösterir.
+        cozum_id: sozler/33/pencere-25/c006
+        esleme:
+          - {temsilde: "madrub, elbette dâribe delâlet eder", hakikatte: "imkân dahi, vücûbu gösterir", metin_id: sozler/33/pencere-25/c006}
+    olgular: []
+
+  - id: cemal-ve-ask
+    ad: Yirmialtıncı Pencere, cemâl, aşk ve cezbe
+    hakikat:
+      metin: >-
+        İşte kâinât yüzündeki cemâl ve kalbindeki aşk ve sînesindeki incizab ve gözlerindeki keşf ve şühûd ve
+        hey'âtındaki hüsün ve tezyînât pek latîf, nurânî bir pencere açar. Onun ile, bütün esmâsı cemîle bir Cemîl‑i
+        Zülcelâl’i ve bir Mahbûb-u Lâyezâlî’yi ve bir Ma'bûd-u Lemyezel’i, hüşyâr olan akıl ve kalblere gösterir.
+      metin_id: sozler/33/pencere-26/c010..c011
+      parcalar:
+        - "cemâl"
+        - "aşk"
+        - "incizab"
+        - "keşf ve şühûd"
+        - "hüsün ve tezyînât"
+      esma: [{isimler: [cemil, celil], ifade: "bir Cemîl‑i Zülcelâl’i", metin_id: sozler/33/pencere-26/c011}]
+    temsiller:
+      - id: irmaktaki-kabarciklar
+        ad: Irmak yüzünde parlayıp giden kabarcıklar
+        tur: fiziksel
+        metin: >-
+          Evet, ırmağın yüzündeki kabarcıkların parlayıp gitmesinden sonra arkadan gelenlerin gidenler gibi
+          parlamaları, dâimî bir şemsin şuâlarının âyineleri olduklarını gösterdikleri gibi
+        metin_id: sozler/33/pencere-26/c002
+        cozum: "seyyâl zaman ırmağında, seyyâr mevcûdâtın üstünde parlayan lemeât-ı cemâliye dahi, bir Cemâl-i Sermedî’ye işâret ederler."
+        cozum_id: sozler/33/pencere-26/c002
+        esleme:
+          - {temsilde: "ırmağın yüzündeki kabarcıkların", hakikatte: "seyyâr mevcûdâtın üstünde parlayan lemeât-ı cemâliye", metin_id: sozler/33/pencere-26/c002}
+          - {temsilde: "dâimî bir şemsin", hakikatte: "bir Cemâl-i Sermedî’ye", metin_id: sozler/33/pencere-26/c002}
+        olgular: [gunesin-aksi]
+    olgular:
+      - {olgu: gunesin-aksi, metin_id: sozler/33/pencere-26/c002, ozellik: "Irmak yüzündeki kabarcıklar parlayıp gider, arkadan gelenler de onlar gibi parlar; hepsi daimî bir güneşin ışınlarının aynalarıdır.", rol: ornek}
+      - {olgu: cekim-kuvvetleri, metin_id: sozler/33/pencere-26/c007, ozellik: "Kâinatın sinesinde pek çok surette incizaplar, cezbeler ve câzibeler görünür.", rol: dayanak}
+      - {olgu: canlilarin-guzelligi, metin_id: sozler/33/pencere-26/c009, ozellik: "Kâinatın yüzünde ve mevcudat üzerinde işleyen güzelleştirme ve süsleme kalemi, kalem sahibinin isimlerinin güzelliğini açıkça gösterir.", rol: dayanak}
+
+  - id: hucreden-aleme-tanzim
+    ad: Yirmisekizinci Pencere, hücreden âleme hikmet ve tanzim
+    hakikat:
+      metin: >-
+        Şu kâinâta bakıyoruz, görüyoruz ki: Hüceyrât‑ı bedenden tut, tâ mecmû-u âleme şâmil bir hikmet ve tanzim var.
+      metin_id: sozler/33/pencere-28/c002
+      esma: [{isimler: [rabb], ifade: "hakîki Rab", metin_id: sozler/33/pencere-28/c012}]
+    temsiller: []
+    olgular:
+      - {olgu: hucre, metin_id: sozler/33/pencere-28/c003..c005, ozellik: "Bedenin küçücük hücrelerinde, mideden iç yağı suretinde biriktirilip ihtiyaç vaktinde harcanan rızık gibi bir tasarruf ve iddihar vardır.", rol: dayanak}
+      - {olgu: gunluk-ihtiyaclar, metin_id: sozler/33/pencere-28/c007, ozellik: "Hayvanlarda son derece cömertçe bir terbiye ve iaşe görünür.", rol: dayanak}
+      - {olgu: yorungeler, metin_id: sozler/33/pencere-28/c008, ozellik: "Kâinatın büyük unsurları mühim gayeler için haşmetli bir döndürülme ve aydınlatma içindedir.", rol: dayanak}
+      - {olgu: simalarin-farkliligi, metin_id: sozler/33/pencere-28/c013..c014, ozellik: "Bir tek insanın simasındaki ayırt edici nakşı, bütün göklerin Rabbi olmayan yapamaz.", rol: dayanak, esma: [{isimler: [rabb], ifade: "bütün semâvâtın Rabbi", metin_id: sozler/33/pencere-28/c014}]}
+
+  - id: muhur-ve-mektup
+    ad: Yirmidokuzuncu Pencere, her şey bir tevhid mührü
+    hakikat:
+      metin: >-
+        İşbu tasavvurdan şöyle bir hakikat zihne geldi ki; herbir şey, bir mühr‑ü Rabbânî hükmünde bütün eşyayı kendi
+        Hàlık’ına isnâd eder. Kendi kâtibinin mektûbu olduğunu isbât eder. İşte herbir şey, öyle bir pencere-i
+        tevhiddir ki; bütün eşyayı bir Vâhid-i Ehad’e mal eder.
+      metin_id: sozler/33/pencere-29/c011..c013
+      esma: [{isimler: [vahid, ehad], ifade: "bir Vâhid-i Ehad’e", metin_id: sozler/33/pencere-29/c013}]
+    temsiller:
+      - id: muhurlu-mektup
+        ad: Sahibini gösteren mühürlü mektup
+        tur: beseri
+        metin: "Şu mühür tahayyülünden sonra, şöyle bir tasavvur geldi ki: Nasıl bir mühür ile mühürlenmiş bir mektûb; o mühür, o mektûbun sâhibini gösterir."
+        metin_id: sozler/33/pencere-29/c006
+        cozum: "Öyle de; şu çiçek, bir mühr‑ü Rahmânî’dir. Şu envâ'-ı nakışlarla ve mânidâr nebâtât satırlarıyla yazılan şu tepecik dahi, bu çiçek Sâni'inin mektûbudur."
+        cozum_id: sozler/33/pencere-29/c007..c008
+        esleme:
+          - {temsilde: "bir mühür", hakikatte: "şu çiçek, bir mühr‑ü Rahmânî’dir", metin_id: sozler/33/pencere-29/c007}
+          - {temsilde: "bir mektûb", hakikatte: "bu çiçek Sâni'inin mektûbudur", metin_id: sozler/33/pencere-29/c008}
+        esma: [{isimler: [rahman], ifade: "bir mühr‑ü Rahmânî’dir", metin_id: sozler/33/pencere-29/c007}]
+    olgular:
+      - {olgu: canli-turleri, metin_id: sozler/33/pencere-29/c003..c005, ozellik: "Bir tepecikteki sarıçiçek, başka memleketlerde görülen aynı cins sarıçiçekleri hatırlatır; zemin yüzündeki o nevin bütün çiçekleri aynı Sâni'in mühürleri ve sikkeleridir.", rol: dayanak, esma: [{isimler: [rahman], ifade: "bir mühr‑ü Rahmânî’dir", metin_id: sozler/33/pencere-29/c007}]}
+      - {olgu: canlilarin-guzelligi, metin_id: sozler/33/pencere-29/c014..c015, ozellik: "Her şeyde, hususan canlılarda öyle harika bir nakış ve mucizevî bir san'at vardır ki onu yapan bütün eşyayı yapabilir; bütün eşyayı yapamayan bir tek şeyi icat edemez.", rol: dayanak}
+
 yer:
   eser: Sözler
   bolum: Otuzüçüncü Söz
@@ -464,6 +564,10 @@ kuran_atiflari:
   - {sure: 78, ayet: '8', metin_id: sozler/33/pencere-22/c001}
   - {sure: 30, ayet: '50', metin_id: sozler/33/pencere-22/c002}
   - {sure: 67, ayet: '2', metin_id: sozler/33/pencere-23/c001}
+  - {sure: 30, ayet: '22', metin_id: sozler/33/pencere-28/c001}
+  - {sure: 39, ayet: '62', metin_id: sozler/33/pencere-28/c015}
+  - {sure: 39, ayet: '63', metin_id: sozler/33/pencere-28/c015}
+  - {sure: 17, ayet: '44', metin_id: sozler/33/pencere-29/c001}
 
 kaynaklar: [nursi_kulliyat, erisale]
 
@@ -472,8 +576,8 @@ sorumlu: danisman
 son_guncelleme: '2026-12-17'
 dogrulama_notlari:
   - >-
-    Tarama sürüyor: Birinci–Yirmidördüncü Pencere işlendi (Yirmibirinci Pencere `risale.cazibe-kanunu`, Yirmidördüncü Pencere `risale.tevhid-i-hakiki` kartında); öteki pencereler sırayla veçhe olarak eklenecek. Mukaddimede
+    Tarama sürüyor: Birinci–Yirmidokuzuncu Pencere işlendi (Yirmibirinci Pencere `risale.cazibe-kanunu`, Yirmidördüncü ve Yirmiyedinci Pencere `risale.tevhid-i-hakiki` kartında); öteki pencereler sırayla veçhe olarak eklenecek. Mukaddimede
     Sâni'in kâinatın esaslarını "desâtir-i hikmet ve kavânîn-i ilm-i ezelîsi ile" koyduğu, "kanun-u küllînin
     tazyîkinden feryâd eden ferdlere" Rahmân ve Rahîm isimlerini hususî imdada yetiştirdiği söylenir (c018–c024);
-    `risale.iki-nevi-tecelli` ile Faz 2'de bağ için not edildi. Mucîb, Ma'bûd, Kavî (Ondördüncü Pencere), Semî' (Onaltıncı Pencere), Kâmil (Zülkemâl), Muhsin, Mün'im, Mücemmil ve Mufaddıl (Ondokuzuncu ve Yirminci Pencere), Mümît (Yirmiüçüncü Pencere) isimleri Esmâ sözlüğünde yok. Onüçüncü Pencere'nin tesbih hakikati Yirmidördüncü Söz'e gönderir (`risale.kainatin-ibadeti`).
+    `risale.iki-nevi-tecelli` ile Faz 2'de bağ için not edildi. Mucîb, Ma'bûd, Kavî (Ondördüncü Pencere), Semî' (Onaltıncı Pencere), Kâmil (Zülkemâl), Muhsin, Mün'im, Mücemmil ve Mufaddıl (Ondokuzuncu ve Yirminci Pencere), Mümît (Yirmiüçüncü Pencere), Mahbûb ve Ma'bûd (Yirmialtıncı Pencere), Vedûd ve Mâruf (Yirmiyedinci Pencere), Fa'âlün limâ yürîd (Yirmibeşinci Pencere) isimleri Esmâ sözlüğünde yok. Onüçüncü Pencere'nin tesbih hakikati Yirmidördüncü Söz'e gönderir (`risale.kainatin-ibadeti`).
     Ondokuzuncu Pencere'deki "يُسَبِّحُ لِلّٰهِ مَا فِي السَّمٰوَاتِ وَمَا فِي الْاَرْضِ" (c022) yayıncı notunda Haşr 59:1 diye gösteriliyor; lafız Haşr 1'in ("sebbaha") değil, danışman kararıyla Teğâbün 64:1 olarak atfedildi (2026-12-17). Onsekizinci Pencere'nin temsili Yirmiikinci Söz'e gönderir. Veçhelere bölüş ekip okumasıdır.
