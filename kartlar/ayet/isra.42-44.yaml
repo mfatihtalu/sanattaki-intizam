@@ -63,6 +63,14 @@ tefsir_notlari:
       tesbih lisanıdır; ziya güneşi gösterdiği gibi bu diller Vâcibü'l-Vücûd'u gösterir ve kemâl-i Ulûhiyetine
       delalet eder.
     metin_id: sozler/33/pencere-13/c001..c008
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Otuzüçüncü Söz, Ondokuzuncu Pencere bu âyetin sırrınca açılır: Sâni'-i Zülcelâl göklerin cirimlerine, güneş,
+      ay ve yıldızlara, göğün boşluğundaki şimşek, gök gürültüsü ve yağmur damlalarına hikmetler ve manalar takmış,
+      sanki onları celal ve cemalini ifade eden kelimeler gibi konuşturur; yeryüzünü hayvan ve bitkilerle, ağaçları
+      yaprak, çiçek ve meyvelerle, çiçek ve meyveleri tohumcuklarla konuşturup kemâl-i san'atını, cemâl-i rahmetini
+      ve kemâl-i Rubûbiyetini ilan eder.
+    metin_id: sozler/33/pencere-19/c001..c005
 
 # Maddi olgular (K-049, K-070): bu ayeti anlatan yer Risale kartında (risale.ayet-fezlekeleri; Onüçüncü Pencere: risale.otuz-uc-pencere); olgular orada.
 olgular: []

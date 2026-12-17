@@ -117,6 +117,13 @@ tefsir_notlari:
       hücreye dağıtan Sâni'-i Zülcelâl neş'e-i uhrâyı yapamaz denilemez; âyet hikmetli neş'e-i ûlâyı gösterip
       haşirdeki neş'e-i uhrâyı ona temsil ederek istib'âdı giderir.
     metin_id: sozler/29/maksad-02/esas-02/medar-10/c022..c024
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Otuzüçüncü Söz, Yirminci Pencere bu âyetle (Hicr 21-22 ile birlikte) açılır: cüz'î neticelerde kemâl-i hikmet
+      ve cemâl-i san'at göründüğü gibi, tesadüfî ve karışık sanılan küllî unsurlar da hikmet ve san'atla vaziyet
+      alır; ziyanın parlaması yeryüzündeki ilahî san'at eserlerini sergiler, demek ziya bir Sâni'-i Hakîm tarafından
+      istihdam edilir.
+    metin_id: sozler/33/pencere-20/c001..c008
 
 # Maddi olgular (K-049, K-070): bu ayeti anlatan yer Risale kartında; olgular orada (site kartı bağlar).
 olgular: []
@@ -125,7 +132,7 @@ kaynaklar: [quran_ai, diyanet_meali, erisale]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-11'
+son_guncelleme: '2026-12-17'
 
 dogrulama_notlari:
   - >-

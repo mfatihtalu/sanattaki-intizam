@@ -56,16 +56,14 @@ tefsir_notlari:
       Yirmibeşinci Söz: Kur'an bu ve benzeri ayetlerle dünyaya şeffafiyet verir, bulanıklığını giderir.
     metin_id: sozler/25/sule-03/ziya-02/c030
 
-# Maddi olgular (K-049): olgu sözlüğündeki kimlikler (olgular/olgular.yaml); olgu, hakikat ile yasa arasında köprüdür.
-olgular:
-  - {olgu: gok, arapca: ['7:185:5'], ozellik: "Göklerin melekûtundaki eserler mükemmel fiilleri, isimleri ve sıfatları gösterir; hepsi bir tek Sâni'-i Zülcelâl'in vücûduna şahittir.", rol: dayanak, esma: [{isimler: [sani, celil, ehad], ifade: "bir tek Sâni'-i Zülcelâl’in vücûb-u vücûduna şehâdet ve ehadiyetine", metin_id: sozler/33/pencere-18/c016}]}
-  - {olgu: yer, arapca: ['7:185:6'], ozellik: "Yeryüzünü dolduran yenilenen eserler mükemmel fiillere, isimlere ve bir Zât'a delâlet eder.", rol: dayanak, esma: [{isimler: [sani, celil, ehad], ifade: "bir tek Sâni'-i Zülcelâl’in vücûb-u vücûduna şehâdet ve ehadiyetine", metin_id: sozler/33/pencere-18/c016}]}
+# Maddi olgular (K-049, K-070): bu ayeti anlatan yer Risale kartında (Onsekizinci Pencere: risale.otuz-uc-pencere); olgular orada.
+olgular: []
 
 kaynaklar: [quran_ai, diyanet_meali, erisale]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-10'
+son_guncelleme: '2026-12-17'
 
 dogrulama_notlari:
   - >-

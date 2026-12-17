@@ -365,6 +365,12 @@ olgular:
     alan: [yer_uzay, kimya]
     durum: taslak
 
+  - id: taslar-ve-madenler
+    ad: {tr: "Taşlar, cevherler ve madenler", en: "Stones, gems and minerals"}
+    tanim: Yerdeki taş, cevher ve maden çeşitlerinin her birinin kendine has görünüş ve faydalı özellikler taşıması.
+    alan: [kimya, yer_uzay]
+    durum: taslak
+
   - id: madenlerin-erimesi
     ad: {tr: "Madenlerin ateşle yumuşayıp erimesi", en: "Metals softening and melting in fire"}
     tanim: Demir, bakır ve altın gibi madenlerin ateşte yumuşayıp erimesi ve cevherin topraktan ayrılması.
