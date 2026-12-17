@@ -71,6 +71,13 @@ tefsir_notlari:
       olan haşri zikrettiğini söyler; Kur'an eserlerden bazen isim çıkarır, bazen haşir ve tevhid gibi asıl
       maksatları ispat eder.
     metin_id: sozler/25/sule-02/nur-02/c018..c022
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Otuzüçüncü Söz, Yirmiikinci Pencere bu âyetlerle (Nebe 6-8) ve Rûm 50 ile açılır: Küre-i Arz yüz bin ağızlı,
+      her ağzında yüz bin lisan olan bir kafadır ve her lisanı bir Zât-ı Zülcelâl'in vücuduna ve vahdetine şehadet
+      eder. Yerin ilk yaratılışında akışkan bir maddeden taş, taştan toprak yaratılmıştır; akışkan kalsaydı üzerinde
+      oturulamaz, demir gibi sert kalsaydı faydalanılamazdı.
+    metin_id: sozler/33/pencere-22/c001..c008
 
 # Maddi olgular (K-049, K-070): bu ayeti anlatan yer Risale kartında (risale.belagat-i-kuraniye); olgular orada.
 olgular: []
@@ -79,7 +86,7 @@ kaynaklar: [quran_ai, diyanet_meali, erisale]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-11'
+son_guncelleme: '2026-12-17'
 
 dogrulama_notlari:
   - >-

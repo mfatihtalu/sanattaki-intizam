@@ -357,6 +357,26 @@ vecheler:
       - {olgu: bulut-ve-yagmur, metin_id: sozler/33/pencere-20/c022..c023, ozellik: "Boş bir boşlukta bulutlar icat edilip onlardan âb-ı hayat hükmündeki damlalar sağılır ve muhtaç canlılara emzirilir; yağmurun şıpırtısı, şimşek ve gök gürlemesi manalı ve hikmetlidir.", rol: dayanak, esma: [{isimler: [rabb, kerim], ifade: "bir Rabb-i Kerîm’in", metin_id: sozler/33/pencere-20/c023}]}
       - {olgu: ay, metin_id: sozler/33/pencere-20/c025..c026, ozellik: "Kamer'in hareketi bir Kadîr-i Hakîm'in emriyledir; ona bağlı ve yeryüzüne ait mühim hikmetler vardır.", rol: dayanak, esma: [{isimler: [kadir, hakim], ifade: "bir Kadîr‑i Hakîm’in", metin_id: sozler/33/pencere-20/c026}]}
 
+  - id: zeminin-sehadeti
+    ad: Yirmiikinci Pencere, zeminin yüz bin lisanla şehadeti
+    hakikat:
+      metin: >-
+        Elhâsıl: Yüzü, acâib‑i san'ata bir meşher ve garâib-i mahlûkata bir mahşer ve kafile-i mevcûdâta bir memer ve
+        sufûf-u ibâdına bir mescid ve makarr olan zemin; bütün kâinâtın kalbi hükmünde olduğundan, kâinât kadar nur-u
+        vahdâniyeti gösterir.
+      metin_id: sozler/33/pencere-22/c027
+      esma: [{isimler: [vahid, ehad, kadir, alim, celil], ifade: "Vâhid-i Ehad, herşeye kadîr, herşeye alîm bir Zât-ı Zülcelâl’in", metin_id: sozler/33/pencere-22/c005}]
+    temsiller: []
+    olgular:
+      - {olgu: yer-kabugunun-olusumu, metin_id: sozler/33/pencere-22/c006..c009, ozellik: "Yerin ilk yaratılışında akışkan bir maddeden taş, taştan toprak yaratılmıştır; akışkan kalsaydı üzerinde oturulamaz, demir gibi sert kalsaydı faydalanılamazdı.", rol: dayanak, esma: [{isimler: [sani, hakim], ifade: "bir Sâni'-i Hakîm’in", metin_id: sozler/33/pencere-22/c009}]}
+      - {olgu: daglar, metin_id: sozler/33/pencere-22/c010..c015, ozellik: "Toprak tabakası dağlar direği üzerine atılmıştır: dağlar toprağı denizin istilasından korur, canlıların hayat levazımatına hazine olur, havayı zararlı gazlardan temizler, suları biriktirir ve madenlere kaynak olur.", rol: dayanak, esma: [{isimler: [kadir, hakim, rahim], ifade: "bir Kadîr‑i Mutlak ve bir Hakîm-i Rahîm’in", metin_id: sozler/33/pencere-22/c016}]}
+      - {olgu: sarsinti, metin_id: sozler/33/pencere-22/c010, ozellik: "Yerin içindeki inkılaplardan gelen zelzeleler dağlarla nefes alır; zemin hareketinden ve vazifesinden şaşmaz.", rol: dayanak, esma: [{isimler: [kadir, hakim, rahim], ifade: "bir Kadîr‑i Mutlak ve bir Hakîm-i Rahîm’in", metin_id: sozler/33/pencere-22/c016}]}
+      - {olgu: yerkurenin-hareketi, metin_id: sozler/33/pencere-22/c019, ozellik: "Masnuatla dolu yerküre uzun bir yolda bir senede süratle döndürülür ve yüzündeki eşyadan hiçbir şey düşmez.", rol: dayanak}
+      - {olgu: kainatin-yardimlasmasi, metin_id: sozler/33/pencere-22/c021..c023, ozellik: "Unsurlar hikmetle vazifelendirilmiştir; bir Kadîr-i Hakîm'in emriyle yeryüzündeki misafirlere bakar ve hizmetlerine koşar.", rol: dayanak, esma: [{isimler: [kadir, hakim, rahman], ifade: "Bir Kadîr‑i Hakîm’in emriyle zemin yüzündeki Rahmân", metin_id: sozler/33/pencere-22/c022}]}
+      - {olgu: yer, metin_id: sozler/33/pencere-22/c024..c025, ozellik: "Yeryüzünün simasındaki ırmak, çay, deniz, dağ ve tepeler ayrı ayrı mahlukata uygun birer mesken ve taşıma vasıtası yapılmıştır.", rol: dayanak, esma: [{isimler: [kadir, celil, hakim], ifade: "bir Kadîr‑i Zülcelâl’in ve bir Hakîm-i Zülkemâl’in", metin_id: sozler/33/pencere-22/c026}]}
+      - {olgu: olum, metin_id: sozler/33/pencere-22/c026, ozellik: "Yeryüzü yüz binlerce bitki ve hayvan türüyle doldurulup şenlendirilir, vakit vakit ölümle terhis edilerek boşaltılır.", rol: dayanak, esma: [{isimler: [kadir, celil, hakim], ifade: "bir Kadîr‑i Zülcelâl’in ve bir Hakîm-i Zülkemâl’in", metin_id: sozler/33/pencere-22/c026}]}
+      - {olgu: baharda-canlanma, metin_id: sozler/33/pencere-22/c026, ozellik: "Boşaltılan yeryüzü yine düzenli olarak öldükten sonra dirilme suretinde doldurulur.", rol: dayanak, esma: [{isimler: [kadir, celil, hakim], ifade: "bir Kadîr‑i Zülcelâl’in ve bir Hakîm-i Zülkemâl’in", metin_id: sozler/33/pencere-22/c026}]}
+
 yer:
   eser: Sözler
   bolum: Otuzüçüncü Söz
@@ -391,6 +411,11 @@ kuran_atiflari:
   - {sure: 15, ayet: '21', metin_id: sozler/33/pencere-20/c002}
   - {sure: 15, ayet: '22', metin_id: sozler/33/pencere-20/c003}
   - {sure: 17, ayet: '44', metin_id: sozler/33/pencere-20/c032}
+  - {sure: 36, ayet: '38', metin_id: sozler/33/pencere-21/c001}
+  - {sure: 78, ayet: '6', metin_id: sozler/33/pencere-22/c001}
+  - {sure: 78, ayet: '7', metin_id: sozler/33/pencere-22/c001}
+  - {sure: 78, ayet: '8', metin_id: sozler/33/pencere-22/c001}
+  - {sure: 30, ayet: '50', metin_id: sozler/33/pencere-22/c002}
 
 kaynaklar: [nursi_kulliyat, erisale]
 
@@ -399,7 +424,7 @@ sorumlu: danisman
 son_guncelleme: '2026-12-17'
 dogrulama_notlari:
   - >-
-    Tarama sürüyor: Birinci–Yirminci Pencere işlendi; öteki pencereler sırayla veçhe olarak eklenecek. Mukaddimede
+    Tarama sürüyor: Birinci–Yirmiikinci Pencere işlendi (Yirmibirinci Pencere `risale.cazibe-kanunu` kartında); öteki pencereler sırayla veçhe olarak eklenecek. Mukaddimede
     Sâni'in kâinatın esaslarını "desâtir-i hikmet ve kavânîn-i ilm-i ezelîsi ile" koyduğu, "kanun-u küllînin
     tazyîkinden feryâd eden ferdlere" Rahmân ve Rahîm isimlerini hususî imdada yetiştirdiği söylenir (c018–c024);
     `risale.iki-nevi-tecelli` ile Faz 2'de bağ için not edildi. Mucîb, Ma'bûd, Kavî (Ondördüncü Pencere), Semî' (Onaltıncı Pencere), Kâmil (Zülkemâl), Muhsin, Mün'im, Mücemmil ve Mufaddıl (Ondokuzuncu ve Yirminci Pencere) isimleri Esmâ sözlüğünde yok. Onüçüncü Pencere'nin tesbih hakikati Yirmidördüncü Söz'e gönderir (`risale.kainatin-ibadeti`).

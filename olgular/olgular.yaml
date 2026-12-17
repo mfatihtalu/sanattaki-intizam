@@ -164,6 +164,12 @@ olgular:
     alan: [yer_uzay]
     durum: taslak
 
+  - id: yer-kabugunun-olusumu
+    ad: {tr: "Yer kabuğunun oluşumu", en: "The formation of the earth's crust"}
+    tanim: Yerkürenin akışkan hâldeki maddesinin taşa, taştan toprağa dönüşerek üzerinde yaşanabilir bir kabuk oluşturması.
+    alan: [yer_uzay, kimya]
+    durum: taslak
+
   - id: yerin-ici-ates
     ad: {tr: "Yerin içindeki ateş", en: "The fire within the Earth"}
     tanim: Yerin derinliklerinin çok sıcak, yer yer erimiş hâlde olması.
