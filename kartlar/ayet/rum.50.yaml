@@ -50,6 +50,39 @@ tefsir_notlari:
       gece-gündüzün ve bulutların değişmesinde haşrin nümûnelerini gösteren Zât'a insanların haşri ağır gelmez; Fermân-ı
       A'zam bu hakikati bu ayetle söyler.
     metin_id: sozler/10/on-iki-hakikat/hakikat-09/c041
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Onuncu Söz'ün Zeyli: Eski Said'in Muhâkemât'ın sonunda tefsir edeceğini söyleyip yazamadığı haşir ayetlerinin
+      birincisi budur; Onuncu Söz ile Yirmidokuzuncu Söz onun iki parlak hücceti ve tefsiridir.
+    metin_id: sozler/10/parca-01/c004..c008
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Yirmibeşinci Söz, Birinci Şuâ, Beşinci Nokta: ayet haşri isbat makamında fevkinde isbat olamaz bir tarzda
+      beyan eder; her baharda yerin dirilişinde üç yüz bin türde haşrin örneklerini iç içe ve karışık olduğu hâlde
+      kusursuz bir düzen ve ayrımla gösterir; bunu yapana haşir ağır gelmez. Yeryüzü sahifesinde yüz binlerce türü
+      hatasız yazmak Vâhid-i Ehad'in sikkesi olduğundan ayet vahdâniyeti de isbat eder; 'keyfe' lafzı bu keyfiyete
+      bakar.
+    metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-05/c025..c028
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Otuzikinci Söz, Birinci Mevkıf, Arabî Fıkra: âyetin ezelî bağından bir çiçeğe işaret edilir. Çiçek açmış her
+      ağaç, Fâtır-ı Zülcelâl'in medihlerini lisan-ı hâl ile okuyan manzum bir kasidedir; binlerce gözünü açıp
+      Sâni'in san'atına bakar ve baktırır; baharın içindeki hususi bayramında süslenip rahmetin murassaatını teşhir
+      eder ve incecik dallarındaki hazineleri göstererek İlâhî kudretin kemalini gösterir.
+    metin_id: sozler/32/mevkif-01/arabi-fikra/c016..c019
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Otuzüçüncü Söz, Yirmiikinci Pencere bu âyetle ve Nebe 6-8 ile açılır: Küre-i Arz yüz bin ağızlı, her ağzında
+      yüz bin lisan olan bir kafadır ve her lisanı bir Zât-ı Zülcelâl'in vücuduna ve vahdetine şehadet eder; yerin
+      akışkan bir maddeden taşa, taştan toprağa dönüşmesi yerdekilerin ihtiyacını gören bir Sâni'-i Hakîm'in
+      hikmetidir.
+    metin_id: sozler/33/pencere-22/c002..c009
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Aynı pencere, yeryüzünü yüz binlerce bitki ve hayvan türüyle doldurup vakit vakit ölümle terhis ederek
+      boşaltmanın ve yine öldükten sonra dirilme suretinde doldurmanın bir Kadîr-i Zülcelâl ve Hakîm-i Zülkemâl'in
+      vücuduna ve vahdetine şehadet ettiğini söyler.
+    metin_id: sozler/33/pencere-22/c026
 
 # Maddi olgular (K-049): olgu sözlüğündeki kimlikler (olgular/olgular.yaml); olgu, hakikat ile yasa arasında köprüdür.
 olgular:
@@ -59,7 +92,7 @@ kaynaklar: [quran_ai, diyanet_meali, erisale]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-10'
+son_guncelleme: '2026-12-17'
 
 dogrulama_notlari:
   - >-

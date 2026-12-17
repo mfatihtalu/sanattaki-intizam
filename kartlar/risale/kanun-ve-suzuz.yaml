@@ -1,0 +1,83 @@
+id: risale.kanun-ve-suzuz
+tur: risale
+
+ad:
+  tr: Âdetin kanunu ve hârikaları
+  en: The law of custom and its exceptions
+
+oz:
+  tr: >-
+    Sâni'-i Hakîm kanun şeklindeki âdetinin intizamıyla kudret ve hikmetini, kanunun istisnaları ve âdetinin
+    hârikalarıyla irade ve ihtiyarını gösterir; yağmur gibi rahmet eserleri yeknesak kaideye girmez.
+  en: >-
+    The Wise Maker shows His power and wisdom through the order of His customs that take the form of laws, and His
+    will and choice through the exceptions to those laws; works of mercy such as rain do not enter a monotonous rule.
+
+kategori: kainat_kanunu
+
+maksad_notu: maksat bağlamda anılmıyor
+
+# Köprü düzeni (K-065, K-070): Onaltıncı Söz'ün Küçük Bir Zeyl'i; temsil yok, hakikat metnin saydığı yollarla
+# (parcalar) ve onları gösteren olgularla. Bütün 'metin' ve 'ifade'ler Risale-i Nur eklentisinden birebir (e-Risale;
+# cite ile denetlendi).
+hakikat:
+  metin: >-
+    Kadîr‑i Alîm ve Sâni'-i Hakîm, kanuniyet şeklindeki âdâtının gösterdiği nizâm ve intizamla, kudretini ve hikmetini
+    ve hiçbir tesâdüf işine karışmadığını izhâr ettiği gibi; şüzûzât-ı kanuniye ile, âdetinin hàrikalarıyla,
+    tağayyürât-ı sûriye ile, teşahhusâtın ihtilâfâtıyla, zuhûr ve nüzûl zamanının tebeddülüyle meşîetini, irâdetini,
+    fâil-i muhtar olduğunu ve ihtiyarını ve hiçbir kayd altında olmadığını izhâr edip yeknesak perdesini yırtarak ve
+    herşey, her ânda, her şe'nde, herşeyinde O’na muhtaç ve Rubûbiyet’ine münkàd olduğunu i'lâm etmekle gafleti
+    dağıtıp, ins ve cinnin nazarlarını esbâbdan Müsebbibü'l-Esbâb’a çevirir.
+  metin_id: sozler/16/zeyl/c001
+  parcalar:
+    - "şüzûzât-ı kanuniye ile"
+    - "âdetinin hàrikalarıyla"
+    - "tağayyürât-ı sûriye ile"
+    - "teşahhusâtın ihtilâfâtıyla"
+    - "zuhûr ve nüzûl zamanının tebeddülüyle"
+  esma: [{isimler: [kadir, alim, sani, hakim], ifade: "Kadîr‑i Alîm ve Sâni'-i Hakîm", metin_id: sozler/16/zeyl/c001}]
+
+temsiller: []
+
+olgular:
+  - {olgu: meyvenin-aksamasi, metin_id: sozler/16/zeyl/c003..c004, ozellik: "Bir kısım meyveli ağaçlar bir sene meyve verir; öbür sene bütün zâhirî sebepler hazırken vermez.", rol: dayanak}
+  - olgu: bulut-ve-yagmur
+    metin_id: sozler/16/zeyl/c005..c007
+    ozellik: >-
+      Yağmurun yağma vakitleri o kadar değişkendir ki gaybda kalır; hayatın menşei olan yağmur yeknesak kaideye
+      girmez, duâ ve şükür kapısını açık tutar.
+    rol: dayanak
+    esma: [{isimler: [muhyi, rahman, rahim], ifade: "Muhyî ve Rahmân ve Rahîm", metin_id: sozler/16/zeyl/c007}]
+  - olgu: simalarin-farkliligi
+    metin_id: sozler/16/zeyl/c008
+    ozellik: "Her birine muayyen bir sîmâ verilmesi, ummadık bir ihsân gibi meşîet ve ihtiyarı gösterir."
+    rol: dayanak
+    esma: [{isimler: [rabb], ifade: "ihtiyar-ı Rabbâniye’yi", metin_id: sozler/16/zeyl/c008}]
+  - olgu: ruzgar
+    metin_id: sozler/16/zeyl/c009
+    ozellik: "Havanın evrilip çevrilmesi ve bulutların sevk edilmesi de kalıba girmeyen ilahî işlerdendir."
+    rol: dayanak
+    esma: [{isimler: [allah], ifade: "Şuûnât-ı İlâhiye’yi", metin_id: sozler/16/zeyl/c009}]
+
+yer:
+  eser: Sözler
+  bolum: Onaltıncı Söz › Küçük Bir Zeyl
+  metin_id: sozler/16/zeyl/c001
+
+yerler: []
+
+kuran_atiflari: []
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+dogrulama_notlari:
+  - >-
+    Temsilsiz kart: Zeyl hakikati doğrudan olgularla gösterir ("Kur'ân’ın beyânâtı şu esâsa bakıyor: Meselâ ...");
+    olgular hakikatin kendi örnekleridir, benzetme değil, bu yüzden dayanak okundu; yağmurda metin "Çünkü ...
+    elbette" diye hükmü işleyişten çıkarıyor (c006–c007). Danışman gözden geçirsin.
+  - >-
+    c007'deki "Mün'im" ismi sözlükte yok; Cevşen yeriyle eklenirse yağmur atfına yazılabilir. c008'deki rızkın
+    ummadık tarzda gelmesi için uygun olgu yok; olgu açılmadı.

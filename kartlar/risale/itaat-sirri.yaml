@@ -45,7 +45,7 @@ temsiller:
     olgular: [suyun-donarken-genlesmesi]
 
 olgular:
-  - {olgu: suyun-donarken-genlesmesi, metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-06/c013, ozellik: "Latîf su donma emrini alınca demiri parçalar; Hakk'ın tekvînî emirlerine itaatin kuvveti.", rol: dayanak, esma: [{isimler: [hak], ifade: "Cenâb-ı Hakk’ın evâmir-i tekvîniyesinin", metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-06/c008}]}
+  - {olgu: suyun-donarken-genlesmesi, metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-06/c013, ozellik: "Latîf su donma emrini alınca demiri parçalar; Hakk'ın tekvînî emirlerine itaatin kuvveti.", rol: dayanak}
 
 yer:
   eser: Sözler

@@ -1,0 +1,191 @@
+id: risale.ene-vahid-i-kiyasi
+tur: risale
+
+ad:
+  tr: Ene, sıfât-ı İlâhiyeyi tanıtan bir vâhid-i kıyâsîdir
+  en: The 'I' is a unit of measure for knowing the divine attributes
+
+oz:
+  tr: >-
+    İnsana emanet verilen ene, harfî mânâsıyla bakılınca sınırsız sıfât ve esmâyı farazî bir hadle tanıtan bir ölçü
+    ve âyinedir; nübüvvet bu yüzünü tutup ubûdiyete, kendine ismî mânâyla bakan felsefe öbür yüzünü tutup şirke varır.
+  en: >-
+    The 'I' entrusted to man is, when viewed in its indicative sense, a measure and mirror that makes the boundless
+    attributes and names known by a supposed limit; prophethood holds this face and leads to worship, while philosophy,
+    viewing it in its nominal sense, holds the other face and leads to associating partners with God.
+
+kategori: iman_hakikati
+
+maksad:
+  - {maksadlar: [nubuvvet], ifade: "Ene’nin bir vechini Nübüvvet tutmuş gidiyor", metin_id: sozler/30/maksad-01/hakikat/c013}
+  - {maksadlar: [adalet-ibadet], ifade: "Ubûdiyet‑i mahzânın menşe'idir", metin_id: sozler/30/maksad-01/hakikat/nubuvvet-vechi/c001}
+
+# Köprü düzeni (K-065, K-070): Otuzuncu Söz, Birinci Maksad (ene; Ahzâb 72 ile açılır). Mukaddime Onbirinci Söz'e
+# gönderir (risale.alem-sarayi). Bütün 'metin', 'cozum' ve 'ifade'ler Risale-i Nur eklentisinden birebir (e-Risale;
+# cite ile denetlendi).
+hakikat:
+  metin: >-
+    Sâni'‑i Hakîm, insanın eline emânet olarak, rubûbiyetinin, sıfât ve şuûnâtının hakikatlerini gösterecek,
+    tanıttıracak işârât ve nümûneleri câmi' bir ene vermiştir. Tâ ki; o ene, bir vâhid-i kıyâsî olup, evsâf-ı
+    Rubûbiyet ve şuûnât-ı Ulûhiyet bilinsin.
+  metin_id: sozler/30/maksad-01/mukaddime/c010..c011
+  esma: [{isimler: [sani, hakim], ifade: "Sâni'‑i Hakîm", metin_id: sozler/30/maksad-01/mukaddime/c010}, {isimler: [rabb, allah], ifade: "evsâf-ı Rubûbiyet ve şuûnât-ı Ulûhiyet", metin_id: sozler/30/maksad-01/mukaddime/c011}]
+
+temsiller:
+  - id: ziya-ve-hat
+    ad: Karanlıkla sınırı çizilince bilinen ışık
+    tur: fiziksel
+    metin: >-
+      zulmetsiz, dâimî bir ziyâ, bilinmez ve hissedilmez. Ne vakit hakîki veya vehmî bir karanlık ile bir hat çekilse,
+      o vakit bilinir.
+    metin_id: sozler/30/maksad-01/mukaddime/c016..c017
+    cozum: >-
+      İşte Cenâb‑ı Hakk’ın, İlim ve Kudret, Hakîm ve Rahîm gibi sıfât ve esmâsı; muhît, hududsuz, şerîksiz olduğu
+      için onlara hükmedilmez ve ne oldukları bilinmez ve hissolunmaz. Öyle ise; hakîki nihâyet ve hadleri olmadığından
+      farazî ve vehmî bir haddi çizmek lâzım geliyor. Onu da enâniyet yapar.
+    cozum_id: sozler/30/maksad-01/mukaddime/c018..c020
+    esleme:
+      - {temsilde: "dâimî bir ziyâ", hakikatte: "sıfât ve esmâsı", metin_id: sozler/30/maksad-01/mukaddime/c018}
+      - {temsilde: "vehmî bir karanlık ile bir hat", hakikatte: "farazî ve vehmî bir haddi", metin_id: sozler/30/maksad-01/mukaddime/c019}
+    esma: [{isimler: [hak, hakim, rahim], ifade: "Cenâb‑ı Hakk’ın, İlim ve Kudret, Hakîm ve Rahîm gibi sıfât ve esmâsı", metin_id: sozler/30/maksad-01/mukaddime/c018}]
+    olgular: [isigin-karanlikla-fark-edilmesi]
+  - id: olcu-aletleri
+    ad: Dereceleri bildiren termometre ve barometre
+    tur: fiziksel
+    metin: eşyanın derecât ve mikdarlarını bildiren mîzanü'l‑harâret ve mîzanü'l-hava gibi mîzanlar
+    metin_id: sozler/30/maksad-01/mukaddime/c039
+    cozum: Vâcibü'l-Vücûd’un mutlak ve muhît ve hududsuz sıfâtını bildiren bir mîzandır.
+    cozum_id: sozler/30/maksad-01/mukaddime/c039
+    olgular: [olcu-aletleri]
+
+olgular:
+  - {olgu: isigin-karanlikla-fark-edilmesi, metin_id: sozler/30/maksad-01/mukaddime/c016..c017, ozellik: "Karanlıksız, sürekli bir ışık bilinmez ve hissedilmez; hakiki ya da vehmî bir karanlıkla sınırı çizilince bilinir.", rol: ornek}
+  - {olgu: olcu-aletleri, metin_id: sozler/30/maksad-01/mukaddime/c039, ozellik: "Termometre ve barometre gibi ölçü aletleri eşyanın derece ve miktarlarını bildirir; ene de mutlak sıfatları bildiren böyle bir mîzandır.", rol: ornek}
+
+vecheler:
+  - id: nubuvvet-vechi
+    ad: Nübüvvet vechi · ubûdiyetin menşei
+    hakikat:
+      metin: >-
+        Nübüvvet’in vechi olan birinci vecih: Ubûdiyet‑i mahzânın menşe'idir. Yani ene, kendini abd bilir; başkasına
+        hizmet eder, anlar. Mâhiyeti, harfiyedir. Yani; başkasının mânâsını taşıyor, fehmeder.
+      metin_id: sozler/30/maksad-01/hakikat/nubuvvet-vechi/c001..c004
+      esma: [{isimler: [malik, celil], ifade: "O Mâlik-i Zülcelâl’in", metin_id: sozler/30/maksad-01/hakikat/nubuvvet-vechi/c013}]
+    temsiller: []
+    olgular: []
+
+  - id: tabiat-seriat-i-fitriyedir
+    ad: Tabiat bir şerîat-ı fıtriyedir
+    hakikat:
+      metin: >-
+        esbâb, bir perde-i zâhiriyedir; tabiat, bir şerîat-ı fıtriyesidir ve kanunlarının bir mecmuasıdır ve
+        kudretinin bir mistarıdır.
+      metin_id: sozler/30/maksad-01/hakikat/nubuvvet-vechi/c013
+      esma: [{isimler: [kadir], ifade: "herşeye Kàdir-i Mutlak’tır", metin_id: sozler/30/maksad-01/hakikat/nubuvvet-vechi/c013}]
+    temsiller: []
+    olgular: []
+
+  - id: felsefe-vechi
+    ad: Felsefe vechi · ismî mânâ ve şirk
+    hakikat:
+      metin: >-
+        Felsefe ise; ene’ye mânâ‑yı ismiyle bakmış. Yani; kendi kendine delâlet eder, der. Mânâsı kendindedir, kendi
+        hesabına çalışır, hükmeder.
+      metin_id: sozler/30/maksad-01/hakikat/felsefe-vechi/vecih-02/c002..c004
+      esma_notu: isim bağlamda anılmıyor
+    temsiller:
+      - id: miri-mali
+        ad: Mîrî malından kırk para çalan adam
+        tur: beseri
+        metin: >-
+          Evet, nasıl mîrî malından kırk parayı çalan bir adam, bütün hazır arkadaşlarına birer dirhem almasını kabûl
+          ile hazmedebilir…
+        metin_id: sozler/30/maksad-01/mukaddime/c055
+        cozum: Öyle de; “Kendime mâlikim.” diyen adam, “Herşey kendine mâliktir.” demeye ve i'tikàd etmeye mecburdur.
+        cozum_id: sozler/30/maksad-01/mukaddime/c056
+        esleme:
+          - {temsilde: "kırk parayı çalan bir adam", hakikatte: "“Kendime mâlikim.” diyen adam", metin_id: sozler/30/maksad-01/mukaddime/c056}
+    olgular: []
+
+  - id: teavun-ve-cidal
+    ad: Düstur-u teâvün ve düstur-u cidâl
+    hakikat:
+      metin: >-
+        Şems ve Kamer’den tut, tâ nebâtât hayvanatın imdâdına ve hayvanat, insanın imdâdına, hattâ zerrât-ı taamiye,
+        hüceyrât-ı bedenin imdâdına ve muâvenetine koşturulan düstur-u teâvün, kanun-u kerem, nâmus-u ikram
+      metin_id: sozler/30/maksad-01/hakikat/hakikati-tenvir-icin-misaller/misal-02/c001
+      esma_notu: isim bağlamda anılmıyor
+    temsiller: []
+    olgular:
+      - {olgu: kainatin-yardimlasmasi, metin_id: sozler/30/maksad-01/hakikat/hakikati-tenvir-icin-misaller/misal-02/c001, ozellik: "Güneş ve Ay'dan bitkilerin hayvanlara, hayvanların insana yardımına kadar her şey bir yardımlaşma düsturuyla birbirinin imdadına koşturulur.", rol: dayanak}
+      - {olgu: besinin-bedene-donusmesi, metin_id: sozler/30/maksad-01/hakikat/hakikati-tenvir-icin-misaller/misal-02/c001, ozellik: "Gıda zerreleri beden hücrelerinin imdadına ve yardımına koşturulur.", rol: dayanak}
+      - {olgu: avci-ve-av, metin_id: sozler/30/maksad-01/hakikat/hakikati-tenvir-icin-misaller/misal-02/c002..c003, ozellik: "Felsefe, bir kısım zalim insanların ve vahşi hayvanların fıtratlarını kötüye kullanmasından doğan çekişmeyi küllî bir düstur sayıp 'hayat bir cidaldir' der.", rol: ornek}
+
+  - id: uc-meslek
+    ad: Fâtiha'nın işaret ettiği üç meslek
+    hakikat:
+      metin: >-
+        üçüncü yol ise; sırat‑ı müstakîm ehli olan ehl-i Kur'ân’ın cadde-i nurâniyesidir ki; en kısa, en rahat, en
+        selâmet ve herkese açık, semâvî ve rahmânî ve nurânî bir meslektir.
+      metin_id: sozler/30/maksad-01/hakikat/hakikati-tenvir-icin-misaller/misal-04/c093
+      esma_notu: isim bağlamda anılmıyor
+    temsiller:
+      - id: tunel
+        ad: Zeminin içinde tünelden geçmek
+        tur: beseri
+        metin: >-
+          Kalbime geldi ki; şu zeminin öteki tarafında ziyâ, nesîm, âb-ı hayat var; oraya geçmek lâzım. Baktım ki,
+          ihtiyarsız sevk olunuyorum. Zeminin içinde, tünelvâri bir mağaraya sokuldum. Gitgide zeminin içinde seyahat
+          ettim.
+        metin_id: sozler/30/maksad-01/hakikat/hakikati-tenvir-icin-misaller/misal-04/c041..c044
+        cozum: >-
+          O zemin, tabiattır ve felsefe-i tabîiyedir. Tünel ise; ehl-i felsefenin efkârı ile hakikate yol açmak için
+          açtıkları meslektir.
+        cozum_id: sozler/30/maksad-01/hakikat/hakikati-tenvir-icin-misaller/misal-04/c049..c050
+        esleme:
+          - {temsilde: "zeminin içinde", hakikatte: "tabiattır ve felsefe-i tabîiyedir", metin_id: sozler/30/maksad-01/hakikat/hakikati-tenvir-icin-misaller/misal-04/c049}
+          - {temsilde: "tünelvâri bir mağaraya", hakikatte: "ehl-i felsefenin efkârı ile hakikate yol açmak için açtıkları meslektir", metin_id: sozler/30/maksad-01/hakikat/hakikati-tenvir-icin-misaller/misal-04/c050}
+      - id: asansorler
+        ad: Bulutun üstüne çıkaran asansörler
+        tur: beseri
+        metin: >-
+          Baktım ki; yukarıdan inmiş, aynı asansörler gibi muhtelif tarzlarda bazı tayyare, bazı otomobil, bazı zenbil
+          gibi şeyler görünüyor. Kuvvet ve isti'dâda göre onlara atılsa yukarıya çekiliyor. Ben de birisine atladım.
+          Baktım, bir dakika zarfında bulutun fevkıne beni çıkardı.
+        metin_id: sozler/30/maksad-01/hakikat/hakikati-tenvir-icin-misaller/misal-04/c081..c084
+        cozum: Şimdi anlıyorum ki; şunlar, Kur'ân-ı Hakîm’in âyetlerinin cilveleridir.
+        cozum_id: sozler/30/maksad-01/hakikat/hakikati-tenvir-icin-misaller/misal-04/c090
+        esleme:
+          - {temsilde: asansörler, hakikatte: "Kur'ân-ı Hakîm’in âyetlerinin cilveleridir", metin_id: sozler/30/maksad-01/hakikat/hakikati-tenvir-icin-misaller/misal-04/c090}
+    olgular: []
+
+yer:
+  eser: Sözler
+  bolum: Otuzuncu Söz › Birinci Maksad
+  metin_id: sozler/30/maksad-01/c005
+
+yerler: []
+
+kuran_atiflari:
+  - {sure: 33, ayet: '72', metin_id: sozler/30/maksad-01/c002}
+  - {sure: 91, ayet: '9-10', metin_id: sozler/30/maksad-01/mukaddime/c040..c046}
+  - {sure: 31, ayet: '13', metin_id: sozler/30/maksad-01/mukaddime/c054}
+  - {sure: 17, ayet: '44', metin_id: sozler/30/maksad-01/hakikat/hakikati-tenvir-icin-misaller/misal-04/c001}
+  - {sure: 36, ayet: '78', metin_id: sozler/30/maksad-01/hakikat/hakikati-tenvir-icin-misaller/misal-04/c018}
+  - {sure: 2, ayet: '256', metin_id: sozler/30/maksad-01/hakikat/hakikati-tenvir-icin-misaller/misal-04/c033}
+  - {sure: 1, ayet: '7', metin_id: sozler/30/maksad-01/hakikat/hakikati-tenvir-icin-misaller/misal-04/c036}
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+dogrulama_notlari:
+  - >-
+    "Tabiat, bir şerîat-ı fıtriyedir ve kanunlarının bir mecmuasıdır" (Nübüvvet Vechi, c013) projenin çerçevesinin
+    (K-008) metindeki doğrudan dayanağıdır; Faz 2'de yasalara köprü için not edildi. "Hayat bir cidâldir" düsturunun
+    eleştirisi (İkinci Misâl) biyolojideki yaşam mücadelesi kavramıyla ilişkili; bağ kurmak ekip yorumu olur.
+  - >-
+    Birinci, Üçüncü ve Dördüncü Misâl'ler (teşebbüh-ü bilvâcib, "birden bir sudûr eder", her şeyin hikmeti) veçhe
+    yapılmadı; Dördüncü Misâl Onuncu Söz'ün Onuncu Hakikati'ne gönderdiği için `risale.esma-ahireti-ister` kartına yer
+    olarak eklendi.

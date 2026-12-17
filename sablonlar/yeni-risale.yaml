@@ -45,8 +45,10 @@ temsiller: []           # orta: hakikati akla yaklaştıran temsiller, metindeki
 
 olgular: []            # sağ: metnin vurguladığı maddi olgular (K-049): olgular/olgular.yaml'daki kimlik ve cümle kimliği;
                        # özellik: metnin olguda vurguladığı özellik; rol: dayanak | ornek (K-051; fiziksel temsilin
-                       # olgusu benzetmedir: ornek). Zorunlu (K-057): ozellik, rol ve Esmâ (isim ya da not, yalnız biri).
-                       #   - {olgu: koklerin-tasi-delmesi, metin_id: ..., ozellik: '...', rol: dayanak, esma: [...]}
+                       # olgusu benzetmedir: ornek). Zorunlu (K-057): ozellik ve rol. Esmâ (K-070): yazılmazsa düzeyin
+                       # (kartın ya da veçhenin) hakikatindeki isim kalıtılır; yalnız atfın bağlamında farklı bir isim
+                       # anılıyorsa 'esma' (ya da 'esma_notu') yaz, ikisi birlikte yazılmaz.
+                       #   - {olgu: koklerin-tasi-delmesi, metin_id: ..., ozellik: '...', rol: dayanak}
                        # Olgu kartın şartı değil, bilime köprüsüdür (K-067): temsili ve özlü hakikati olan bölüm kart
                        # olur; olgusu yoksa liste boş kalır. Sözlükte olmayan olgu önce oraya eklenir.
 

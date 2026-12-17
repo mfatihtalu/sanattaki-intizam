@@ -1,0 +1,91 @@
+id: risale.her-seyde-husun
+tur: risale
+
+ad:
+  tr: Her şeyde hakikî bir hüsün ciheti
+  en: A true aspect of beauty in everything
+
+oz:
+  tr: >-
+    Her şey ya bizzat ya neticeleriyle güzeldir; fırtınalı yağmur, güzün tahribatı, kar, dikenler ve yırtıcılar gibi
+    zâhiren çirkin hâdiselerin perdesi altında güzel neticeler vardır, çünkü eşyanın insana bakan gayesi bir ise
+    esmâya bakanları binlerdir.
+  en: >-
+    Everything is beautiful either in itself or in its results; beneath the veil of seemingly ugly events such as
+    stormy rain, autumn's destruction, snow, thorns and predators lie beautiful results, for if things have one purpose
+    looking to man, they have thousands looking to the Divine Names.
+
+kategori: kainat_kanunu
+
+maksad_notu: maksat bağlamda anılmıyor
+
+# Köprü düzeni (K-065, K-070): Onsekizinci Söz'ün İkinci Noktası, Secde 7'nin bir sırrını izah eder. Bütün 'metin',
+# 'cozum' ve 'ifade'ler Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi).
+hakikat:
+  metin: >-
+    Herşeyde, hattâ en çirkin görünen şeylerde, hakîki bir hüsün ciheti vardır. Evet, kâinâttaki herşey, her hâdise, ya
+    bizzat güzeldir; ona hüsn‑ü bizzat denilir. Veya neticeleri cihetiyle güzeldir ki; ona hüsn-ü bilgayr denilir.
+  metin_id: sozler/18/makam-01/nokta-02/c003..c005
+  parcalar:
+    - "hüsn‑ü bizzat"
+    - "hüsn-ü bilgayr"
+  esma: [{isimler: [sani], ifade: "Sâni'inin esmâsına ait binlerdir", metin_id: sozler/18/makam-01/nokta-02/c015}]
+
+temsiller:
+  - id: bahar-yagmuru
+    ad: Çamur perdesi altında çiçek saklayan bahar yağmuru
+    tur: fiziksel
+    metin: >-
+      Bahar mevsiminde fırtınalı yağmur, çamurlu toprak perdesi altında nihâyetsiz güzel çiçek ve muntazam nebâtâtın
+      tebessümleri saklanmış
+    metin_id: sozler/18/makam-01/nokta-02/c009
+    cozum: >-
+      Fırtına, zelzele, vebâ gibi hâdiselerin perdeleri altında gizlenen pek çok manevî çiçeklerin inkişafı vardır.
+      Tohumlar gibi neşv ü nemâsız kalan birçok isti'dâd çekirdekleri, zâhirî çirkin görünen hâdiseler yüzünden
+      sünbüllenip güzelleşir. Güyâ umum inkılâblar ve küllî tahavvüller, birer manevî yağmurdur.
+    cozum_id: sozler/18/makam-01/nokta-02/c010..c012
+    esleme:
+      - {temsilde: "güzel çiçek", hakikatte: "manevî çiçekler", metin_id: sozler/18/makam-01/nokta-02/c010}
+      - {temsilde: "tohumlar", hakikatte: "isti'dâd çekirdekleri", metin_id: sozler/18/makam-01/nokta-02/c011}
+      - {temsilde: "yağmur", hakikatte: "umum inkılâblar ve küllî tahavvüller", metin_id: sozler/18/makam-01/nokta-02/c012}
+    olgular: [bulut-ve-yagmur]
+
+olgular:
+  - {olgu: bulut-ve-yagmur, metin_id: sozler/18/makam-01/nokta-02/c009, ozellik: "Baharın fırtınalı yağmuru, çamurlu toprak perdesi altında sayısız güzel çiçeği ve muntazam bitkileri saklar.", rol: dayanak}
+  - olgu: mevsimler
+    metin_id: sozler/18/makam-01/nokta-02/c009
+    ozellik: >-
+      Güzün haşin tahribatı nazik hayvancıkları kışın sıkıntısından korumak için vazifeden terhis eder ve kış perdesi
+      altında taze bir bahara yer hazırlar.
+    rol: dayanak
+    esma: [{isimler: [celil], ifade: "tecelliyât‑ı Celâliye-i Sübhâniye’nin", metin_id: sozler/18/makam-01/nokta-02/c009}]
+  - {olgu: sarsinti, metin_id: sozler/18/makam-01/nokta-02/c010, ozellik: "Fırtına, zelzele ve veba gibi hâdiselerin perdesi altında manevi çiçekler açılır, istidat çekirdekleri sünbüllenir.", rol: dayanak}
+  - olgu: dikenler
+    metin_id: sozler/18/makam-01/nokta-02/c016..c017
+    ozellik: "Muzır ve manasız sanılan dikenli otlar ve ağaçlar, otların ve ağaçların silahlı kahramanlarıdır."
+    rol: dayanak
+    esma: [{isimler: [fatir], ifade: "Kudret‑i Fâtıra’nın", metin_id: sozler/18/makam-01/nokta-02/c016}]
+  - {olgu: avci-ve-av, metin_id: sozler/18/makam-01/nokta-02/c018..c019, ozellik: "Atmacanın serçeye musallat edilmesi zâhiren rahmete uymaz; hâlbuki serçenin istidadı bununla inkişaf eder.", rol: dayanak}
+  - {olgu: kar, metin_id: sozler/18/makam-01/nokta-02/c020..c021, ozellik: "Soğuk ve tatsız sanılan karın perdesi altında harâretli gayeler ve şeker gibi tatlı neticeler vardır.", rol: dayanak}
+
+yer:
+  eser: Sözler
+  bolum: Onsekizinci Söz › Birinci Makam › İkinci Nokta
+  metin_id: sozler/18/makam-01/nokta-02/c003..c005
+
+yerler: []
+
+kuran_atiflari:
+  - {sure: 32, ayet: '7', metin_id: sozler/18/makam-01/nokta-02/c001}
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+dogrulama_notlari:
+  - >-
+    Olgular dayanak: metin hüsn-ü bilgayrı "Ezcümle" ve "Meselâ" diye bu hâdiselerin işleyişinde gösteriyor; benzetme
+    değil, hakikatin örnekleri. Bahar yağmuru aynı zamanda inkılâblar için temsil (c012). İnsanın her şeyi kendine
+    bakan yüzüyle muhakeme edip edebî olanı edebe aykırı sanması ve Kur'ân'ın bu yüzlere göre ta'bîrleri (c022–c027)
+    kartta ayrı yer almadı. Yeni olgular `kar` ve `avci-ve-av`.

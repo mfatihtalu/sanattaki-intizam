@@ -1,0 +1,218 @@
+id: risale.ahsen-i-takvim
+tur: risale
+
+ad:
+  tr: Ahsen-i takvîm ve iki yol
+  en: The finest of stature and the two paths
+
+oz:
+  tr: >-
+    İnsan ahsen-i takvîmde câmi' bir istidatla yaratılıp önünde sonsuz yükseliş ve düşüşe giden iki yol açık bir
+    imtihan meydanına gönderilmiştir.
+  en: >-
+    Man, created in the finest of stature with a comprehensive capacity, has been sent to an arena of testing where two
+    paths lie open before him, one of endless ascent and one of endless fall.
+
+kategori: iman_hakikati
+
+maksad:
+  - {maksadlar: [adalet-ibadet], ifade: "Ubûdiyet cihetinde hayat‑ı ebediyeye bakar", metin_id: sozler/23/mebhas-02/nukte-02/c003}
+  - {maksadlar: [hasir], ifade: "Haşir’de onun aleyhinde şehâdet edeceklerdir", metin_id: sozler/23/mebhas-02/nukte-03/c010}
+
+# Köprü düzeni (K-065, K-070): Yirmiüçüncü Söz'ün İkinci Mebhası (insanın saâdet ve şekâvetine medâr beş nükte) tek
+# kart. Kendi temsili ya da olgusu olan nükteler veçhe; Üçüncü Nükte'nin cihâzât kısmı `risale.alem-sarayi` yerinde,
+# Beşinci Nükte'nin ubûdiyet cihetleri temsilsiz ve olgusuz. Bütün 'metin', 'cozum' ve 'ifade'ler Risale-i Nur
+# eklentisinden birebir (e-Risale; cite ile denetlendi).
+hakikat:
+  metin: >-
+    İnsan ahsen‑i takvîmde yaratıldığı ve ona gayet câmi' bir isti'dâd verildiği için; esfel-i sâfilînden tâ a'lâ-yı
+    illiyîne, ferşten tâ arşa, zerreden tâ şemse kadar dizilmiş olan makàmâta, merâtibe, derecâta, derekâta girebilir
+    ve düşebilir bir meydân-ı imtihana atılmış; nihâyetsiz sukùt ve suûda giden iki yol onun önünde açılmış bir
+    mu'cize-i kudret ve netice-i hilkat ve acûbe-i san'at olarak, şu dünyaya gönderilmiştir.
+  metin_id: sozler/23/mebhas-02/c001
+  esma: [{isimler: [kadir, celil, rahim, cemil, hakim], ifade: "bir Kadîr‑i Zülcelâl, bir Rahîm-i Zülcemâl, bir Hakîm-i Zülkemâl", metin_id: sozler/23/mebhas-02/nukte-01/c007}]
+
+temsiller: []
+
+olgular: []
+
+vecheler:
+  - id: iki-cihet
+    ad: Şerde nihayetsiz, hayırda cüz'î
+    hakikat:
+      metin: >-
+        Elhâsıl: Nefs‑i emmâre, tahrib ve şer cihetinde nihâyetsiz cinayet işleyebilir; fakat icâd ve hayırda iktidarı
+        pek azdır ve cüz'îdir.
+      metin_id: sozler/23/mebhas-02/nukte-01/c031
+      esma: [{isimler: [allah], ifade: "tevfik-i İlâhiye’den", metin_id: sozler/23/mebhas-02/nukte-01/c033}]
+    olgular:
+      - olgu: hayvan-davranisi
+        metin_id: sozler/23/mebhas-02/nukte-01/c019
+        ozellik: "İcat ve hayır cihetinde insan arıdan ve serçeden aşağı, sinekten ve örümcekten zayıftır."
+        rol: ornek
+
+  - id: hakiki-terakki
+    ad: Hakîki terakkî letâifin ubûdiyetidir
+    hakikat:
+      metin: >-
+        Evet hakîki terakkî ise; insana verilen kalb, sır, rûh, akıl, hattâ hayâl ve sâir kuvvelerin, hayat‑ı ebediyeye
+        yüzlerini çevirerek, herbiri kendine lâyık hususî bir vazife-i ubûdiyet ile meşgul olmaktadır.
+      metin_id: sozler/23/mebhas-02/nukte-02/c017
+      esma: [{isimler: [fatir, hakim], ifade: "Fâtır‑ı Hakîm", metin_id: sozler/23/mebhas-02/nukte-02/c007}]
+    temsiller:
+      - id: cekirdek
+        ad: Toprak altında çürüyen ya da ağaç olan çekirdek
+        tur: fiziksel
+        metin: >-
+          Evet, insan bir çekirdeğe benzer. Nasıl ki, o çekirdeğe kudretten manevî ve ehemmiyetli cihâzât ve kaderden
+          ince ve kıymetli program verilmiş. Tâ ki, toprak altında çalışıp, tâ o dar âlemden çıkıp, geniş olan hava
+          âlemine girip, Hàlık’ından isti'dâd lisânıyla bir ağaç olmasını isteyip, kendine lâyık bir kemâl bulsun.
+          Eğer o çekirdek, sû‑i mizâcından dolayı ona verilen cihâzât-ı maneviyeyi, toprak altında bazı mevâdd-ı
+          muzırrayı celbine sarfetse; o dar yerde kısa bir zamanda fâidesiz tefessüh edip çürüyecektir.
+        metin_id: sozler/23/mebhas-02/nukte-02/c009..c012
+        cozum: >-
+          İşte aynen onun gibi; insanın mâhiyetine, kudretten ehemmiyetli cihâzât ve kaderden kıymetli programlar tevdî'
+          edilmiş. Eğer insan, şu dar âlem‑i arzîde, hayat-ı dünyeviye toprağı altında, o cihâzât-ı maneviyesini nefsin
+          hevesâtına sarfetse; bozulan çekirdek gibi, bir cüz'î telezzüz için kısa bir ömürde, dar bir yerde ve
+          sıkıntılı bir hâlde çürüyüp tefessüh ederek, mes'ûliyet-i maneviyeyi bedbaht rûhuna yüklenecek, şu dünyadan
+          göçüp gidecektir.
+        cozum_id: sozler/23/mebhas-02/nukte-02/c014..c015
+        esleme:
+          - {temsilde: "o çekirdeğe kudretten manevî ve ehemmiyetli cihâzât ve kaderden ince ve kıymetli program verilmiş", hakikatte: "insanın mâhiyetine, kudretten ehemmiyetli cihâzât ve kaderden kıymetli programlar tevdî' edilmiş", metin_id: sozler/23/mebhas-02/nukte-02/c014}
+          - {temsilde: "fâidesiz tefessüh edip çürüyecektir", hakikatte: "bozulan çekirdek gibi, bir cüz'î telezzüz için kısa bir ömürde, dar bir yerde ve sıkıntılı bir hâlde çürüyüp tefessüh ederek", metin_id: sozler/23/mebhas-02/nukte-02/c015}
+        olgular: [tohumun-curuyup-filizlenmesi]
+      - id: saray-ehli
+        ad: Kapısı şenlik, içi boş saraylar
+        tur: beseri
+        metin: >-
+          Ben büyük bir şehre giriyorum. Baktım ki, o şehirde büyük saraylar var. Bazı sarayların kapısına bakıyorum,
+          gayet şenlik parlak bir tiyatro gibi nazar‑ı dikkati celbeder, herkesi eğlendirir bir câzibedârlık vardı.
+          Dikkat ettim ki; o sarayın efendisi kapıya gelmiş, it ile oynuyor ve oynamasına yardım ediyor. Hanımlar,
+          yabânî gençlerle tatlı sohbetler ediyorlar. Yetişmiş kızlar dahi, çocukların oynamasını tanzim ediyorlar.
+          Kapıcı da onlara kumandanlık eder gibi bir aktör tavrını almış. O vakit anladım ki: O koca sarayın içerisi
+          bomboş.
+        metin_id: sozler/23/mebhas-02/nukte-02/c020..c027
+        cozum: >-
+          İşte o şehir ise, hayat‑ı ictimâiye-i beşeriye ve medine-i medeniyet-i insaniyedir. O saraylar, herbirisi,
+          birer insandır. O saray ehli ise, insandaki göz, kulak, kalb, sır, rûh, akıl gibi letâif ve nefis ve hevâ ve
+          kuvve-i şeheviye ve kuvve-i gadabiye gibi şeylerdir. Herbir insanda herbir latîfenin ayrı ayrı vazife-i
+          ubûdiyetleri var. Ayrı ayrı lezzetleri, elemleri var. Nefis ve hevâ, kuvve-i şeheviye ve gadabiye, bir kapıcı
+          ve it hükmündedirler. İşte o yüksek letâifi, nefis ve hevâya musahhar etmek ve vazife-i asliyelerini
+          unutturmak, elbette sukùttur, terakkî değildir.
+        cozum_id: sozler/23/mebhas-02/nukte-02/c054..c060
+        esleme:
+          - {temsilde: "büyük bir şehre", hakikatte: "hayat‑ı ictimâiye-i beşeriye ve medine-i medeniyet-i insaniyedir", metin_id: sozler/23/mebhas-02/nukte-02/c054}
+          - {temsilde: "büyük saraylar", hakikatte: "birer insandır", metin_id: sozler/23/mebhas-02/nukte-02/c055}
+          - {temsilde: "it ile oynuyor", hakikatte: "Nefis ve hevâ, kuvve-i şeheviye ve gadabiye, bir kapıcı ve it hükmündedirler", metin_id: sozler/23/mebhas-02/nukte-02/c059}
+        olgular: []
+    olgular:
+      - olgu: tohumun-curuyup-filizlenmesi
+        metin_id: sozler/23/mebhas-02/nukte-02/c012..c013
+        ozellik: >-
+          Çekirdek kendine verilen cihazları zararlı maddelere harcarsa toprak altında çürür; tekvînî emre uyup iyi
+          kullanırsa dar âlemden çıkıp meyvedâr koca bir ağaç olur.
+        rol: ornek
+        esma: [{isimler: [falik], ifade: "فَالِقُ الْحَبِّ وَالنَّوٰى", metin_id: sozler/23/mebhas-02/nukte-02/c013}]
+
+  - id: helal-daire
+    ad: Helâl dairedeki zevk kâfidir
+    hakikat:
+      metin: >-
+        Onun tâbiri şudur ki: İnsanın helâl sa'yiyle meşrû dâirede gördüğü zevkler, lezzetler, keyfine kâfîdir. Harama
+        girmeye ihtiyaç bırakmaz.
+      metin_id: sozler/23/mebhas-02/nukte-03/c121..c122
+      esma: [{isimler: [kerim], ifade: "öyle bir Kerîm’e misâfir olmuş", metin_id: sozler/23/mebhas-02/nukte-03/c006}]
+    temsiller:
+      - id: simendifer-ve-tunel
+        ad: Tünelde giden şimendifer ve dikenli çiçekler
+        tur: beseri
+        metin: >-
+          Baktım ki; ben, tünel içinde sukùt eder gibi bir sür'atle giden bir şimendifer içindeyim. Telâş ettim. Fakat ne
+          çare ki, hiçbir tarafa kaçılmaz. Garâibden olarak o şimendiferin iki tarafında pek câzibedâr çiçekler, lezîz
+          meyveler görünüyordu. Ben de akılsız acemîler gibi, onlara bakıp elimi uzattım. O çiçekleri koparmak, o
+          meyveleri almak için çalıştım. Fakat o çiçekler ve meyveler, dikenli‑mikenli, mülâkatında elime batıyor,
+          kanatıyor, şimendiferin gitmesiyle müfârakatından elimi parçalıyorlar. Bana pek pahalı düşüyorlardı.
+        metin_id: sozler/23/mebhas-02/nukte-03/c079..c086
+        cozum: >-
+          O şimendifer ise; zamandır. Herbir yıl bir vagondur. O tünel ise; hayat-ı dünyeviyedir. O dikenli çiçekler ve
+          meyveler ise; lezâiz-i nâmeşrûadır ve lehviyât-ı muharremedir ki; mülâkat esnâsında tasavvur-u zevâldeki elem,
+          kalbi kanatıyor. Müfârakatında parçalıyor. Cezayı dahi çektiriyor.
+        cozum_id: sozler/23/mebhas-02/nukte-03/c113..c118
+        esleme:
+          - {temsilde: "bir şimendifer", hakikatte: "zamandır", metin_id: sozler/23/mebhas-02/nukte-03/c113}
+          - {temsilde: "tünel", hakikatte: "hayat-ı dünyeviyedir", metin_id: sozler/23/mebhas-02/nukte-03/c115}
+          - {temsilde: "pek câzibedâr çiçekler, lezîz meyveler", hakikatte: "lezâiz-i nâmeşrûadır ve lehviyât-ı muharremedir", metin_id: sozler/23/mebhas-02/nukte-03/c116}
+        olgular: []
+    olgular: []
+
+  - id: zaafta-kuvvet
+    ad: Zaafta kuvvet, aczde kudret
+    hakikat:
+      metin: >-
+        Za'fında büyük bir kuvvet ve aczinde büyük bir kudret vardır. Çünkü; o za'fın kuvvetiyle ve aczin kudretiyledir
+        ki, şu mevcûdât ona musahhar olmuş.
+      metin_id: sozler/23/mebhas-02/nukte-04/c002..c003
+      esma: [{isimler: [halik], ifade: "Hàlık’ının rahmetini", metin_id: sozler/23/mebhas-02/nukte-04/c012}]
+    temsiller:
+      - id: nazdar-cocuk
+        ad: Ağlamasıyla kahramanları musahhar eden nazdar çocuk
+        tur: beseri
+        metin: >-
+          Nasıl ki nâzdâr bir çocuk ağlamasıyla, ya istemesiyle, ya hazîn hâliyle matlûblarına öyle muvaffak olur ve öyle
+          kavîler ona musahhar olurlar ki; o matlûblardan binden birisine bin defa kuvvetçiğiyle yetişemez. Demek za'f ve
+          acz, onun hakkında şefkat ve himâyeti tahrîk ettikleri için, küçücük parmağıyla kahramanları kendine musahhar
+          eder.
+        metin_id: sozler/23/mebhas-02/nukte-04/c009..c010
+        cozum: >-
+          Demek şu meşhûd saltanat‑ı insaniyet ve terakkiyât-ı beşeriye ve kemâlât-ı medeniyet; celb ile değil, galebe
+          ile değil, cidâl ile değil; belki ona onun za'fı için teshìr edilmiş, onun aczi için ona muâvenet edilmiş, onun
+          fakrı için ona ihsân edilmiş, onun cehli için ona ilhâm edilmiş, onun ihtiyacı için ona ikram edilmiş.
+        cozum_id: sozler/23/mebhas-02/nukte-04/c013
+        esleme: []
+        olgular: []
+    olgular:
+      - olgu: annelerin-sefkati
+        metin_id: sozler/23/mebhas-02/nukte-04/c006..c008
+        ozellik: >-
+          Tavuk yavrusunun zaafındaki kuvvet tavuğu arslana saldırtır; yeni doğan arslan yavrusu aç arslanı kendine
+          musahhar edip kendisi tok olur.
+        rol: dayanak
+      - olgu: hayvan-davranisi
+        metin_id: sozler/23/mebhas-02/nukte-04/c015
+        ozellik: >-
+          Küçük bir kurttan insana ipek giydirilir, zehirli bir böcekten bal yedirilir; bu insanın iktidarı değil,
+          zaafına verilen teshirdir.
+        rol: dayanak
+        esma: [{isimler: [rabb, rahman], ifade: "teshìr-i Rabbânî ve ikram-ı Rahmânî’dir", metin_id: sozler/23/mebhas-02/nukte-04/c015}]
+
+yer:
+  eser: Sözler
+  bolum: Yirmiüçüncü Söz › İkinci Mebhas
+  metin_id: sozler/23/mebhas-02/c001
+
+yerler: []
+
+kuran_atiflari:
+  - {sure: 25, ayet: '70', metin_id: sozler/23/mebhas-02/nukte-01/c033}
+  - {sure: 6, ayet: '95', metin_id: sozler/23/mebhas-02/nukte-02/c013}
+  - {sure: 28, ayet: '78', metin_id: sozler/23/mebhas-02/nukte-04/c012}
+  - {sure: 3, ayet: '173', metin_id: sozler/23/mebhas-02/nukte-04/c018}
+  - {sure: 20, ayet: '25', metin_id: sozler/23/mebhas-02/nukte-05/levha-02/c005}
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+dogrulama_notlari:
+  - >-
+    Üçüncü Nükte'nin cihâzât kısmı (insana verilen cihazlar hayat-ı bâkiye içindir; on altın ve bin altın temsili)
+    Onbirinci Söz'ün `risale.alem-sarayi` hakikatiyle aynı; oraya yer olarak eklendi. Tat alma olgusu sözlükte kartsız
+    yer olarak yazıldı.
+  - >-
+    Beşinci Nükte'nin iki ubûdiyet cihetinde (gâibâne tefekkür, hâzırâne münâcât) Sâni'-i Zülcelâl, Rabb-i Rahîm,
+    Mün'im-i Kerîm, Celîl-i Cemîl, Ganiyy-i Mutlak, Fâtır-ı Zülcelâl ve Vâhid-i Ehad anılıyor; temsil ve olgu olmadığı
+    için veçhe yapılmadı. Metnin Onyedinci Söz'ün levhalarına gönderdiği yer `risale.iman-nazarinda-dunya` yerlerinde.
+  - >-
+    Birinci Nükte'deki insanın icat cihetinde arıdan, serçeden aşağı oluşu benzetme olduğundan örnek okundu; Dördüncü
+    Nükte'deki yavru ve ipek-bal misalleri teshîrin kendi örnekleri olduğu için dayanak. Danışman gözden geçirsin.

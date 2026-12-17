@@ -74,7 +74,7 @@ vecheler:
         metin_id: sozler/7/c073
         olgular: [goruntunun-yenilenmesi]
     olgular:
-      - {olgu: goruntunun-yenilenmesi, metin_id: sozler/7/c073, ozellik: "Güneş'in renklerini gösteren aynalar ve sinema perdeleri değiştikçe manzara tazelenir; zevâl, Sâni'-i Zülcelâl'in taze nakışlarını seyre vesile olur.", rol: ornek, esma: [{isimler: [sani, celil], ifade: "Sâni'-i Zülcelâl’in", metin_id: sozler/7/c072}]}
+      - {olgu: goruntunun-yenilenmesi, metin_id: sozler/7/c073, ozellik: "Güneş'in renklerini gösteren aynalar ve sinema perdeleri değiştikçe manzara tazelenir; zevâl, Sâni'-i Zülcelâl'in taze nakışlarını seyre vesile olur.", rol: ornek}
   - id: tevekkul
     ad: "Birinci ilâç · sabır ve tevekkül"
     hakikat:

@@ -1,0 +1,238 @@
+id: risale.hakaikin-nazireleri
+tur: risale
+
+ad:
+  tr: Yüksek Kur'ânî hakikatlerin göze görünen nazîreleri
+  en: Visible counterparts of lofty Qur'anic truths
+
+oz:
+  tr: >-
+    Dar akla sığmayan yüksek Kur'ânî hakikatlere (altı günde yaratılış, her şeyin yazılı oluşu, meleklerin küllî
+    tesbihi, Kadîr'in yakınlığı ve emirle yaratması, âsî beşere şikâyet) göze görünen nazîreleri basamak olur.
+  en: >-
+    Visible counterparts serve as steps towards lofty Qur'anic truths that narrow minds cannot hold: creation in six
+    days, everything being recorded, the universal glorification of angels, the nearness of the All-Powerful and His
+    creating by command, and the complaint against rebellious man.
+
+kategori: iman_hakikati
+
+maksad:
+  - {maksadlar: [hasir], ifade: "O hakikatlerden Haşir ve Kıyâmet’in nazîreleri", metin_id: sozler/14/c004}
+
+# Köprü düzeni (K-065, K-070): Ondördüncü Söz tek kart; Beş Mes'ele ve Hâtime kendi hakikati, temsili ya da
+# nazîresiyle veçhe. Zeyl (zelzele) ayrı kartta: risale.zelzele-emir-tahtinda. Bütün 'metin', 'cozum' ve
+# 'ifade'ler Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi). Nazîreler hakikate kanaat
+# getirmek için gösterildiği için olguların rolü örnek.
+hakikat:
+  metin: >-
+    Kur'ân‑ı Hakîm’in ve Kur'ân’ın müfessir-i hakîkisi olan Hadîs’in bir kısım yüksek ve ulvî hakàikına çıkmak için,
+    teslîm ve inkıyadı noksan olan kalblere yardım edecek basamaklar hükmünde o hakikatlerin bir kısım nazîrelerine
+    işâret edeceğiz
+  metin_id: sozler/14/c003
+  esma: [{isimler: [fatir, celil], ifade: "Fâtır-ı Zülcelâl’in halkettiği", metin_id: sozler/14/bes-mesele/c001}]
+
+olgular: []
+
+vecheler:
+  - id: alti-gun
+    ad: Altı günde yaratılış ve seyyâl âlemler
+    hakikat:
+      metin: >-
+        “Altı günde gökleri ve yerleri yarattık.” demek olan; hem, belki bin ve elli bin sene gibi uzun zamandan ibaret
+        olan eyyâm‑ı Kur'âniye ile insan dünyası ve hayvan âlemi altı günde yaşayacağına işâret eden hakikat-i ulviyesine
+      metin_id: sozler/14/bes-mesele/c001
+      esma: [{isimler: [fatir, celil], ifade: "Fâtır-ı Zülcelâl’in halkettiği", metin_id: sozler/14/bes-mesele/c001}]
+    olgular:
+      - {olgu: degisip-gecme, metin_id: sozler/14/bes-mesele/c001, ozellik: "Gün hükmündeki her asırda, her senede, her günde seyyâl âlemler, seyyâr kâinatlar ve geçici dünyalar yaratılıp gider.", rol: ornek}
+      - {olgu: mevsimler, metin_id: sozler/14/bes-mesele/c002..c003, ozellik: "Dünyalar da insanlar gibi birer misafirdir; her mevsimde âlem dolar, boşanır.", rol: ornek}
+
+  - id: kitab-i-mubin
+    ad: Her şeyin yazılı oluşu ve tohumlardaki fihristeler
+    hakikat:
+      metin: Bütün eşya, bütün ahvâliyle, vücûda gelmeden ve geldikten sonra ve gittikten sonra yazılıdır ve yazılır ve yazılıyor.
+      metin_id: sozler/14/bes-mesele/c004
+      esma: [{isimler: [cemil, celil], ifade: "bir Cemîl ve Celîl’in eliyle", metin_id: sozler/14/bes-mesele/c005}]
+    olgular:
+      - {olgu: tohumun-agaci-tasimasi, metin_id: sozler/14/bes-mesele/c004, ozellik: "Baharda değişen sayısız mahlukatın varlık fihristleri, hayat tarihçeleri ve hareket düsturları çekirdek, tohum ve köklerinde manevî bir surette yazılıp korunur; zevalden sonra tohumlarında aynen yazılır.", rol: ornek}
+      - {olgu: baharda-canlanma, metin_id: sozler/14/bes-mesele/c005, ozellik: "Her bahar bir tek çiçek gibi muntazam ve mevzun olarak zeminin yüzüne takılıp koparılır.", rol: ornek}
+
+  - id: kulli-tesbih
+    ad: Büyük mevcudâtın küllî tesbihi ve melek-i müekkeli
+    hakikat:
+      metin: >-
+        Demek herbir ağacın, herbir yıldızın cüz'î birer tesbihâtı olduğu gibi, zeminin de ve zeminin herbir kıt'asının
+        da ve herbir dağ ve derenin de ve berr ve bahrinin de ve göklerin herbir feleğinin de ve herbir burcunun da birer
+        tesbih-i küllîsi vardır.
+      metin_id: sozler/14/bes-mesele/c011
+      esma: [{isimler: [sani, celil], ifade: "Sâni'‑i Zülcelâl’ine", metin_id: sozler/14/bes-mesele/c015}]
+    temsiller:
+      - id: cinar-agaci
+        ad: Barla'daki çınarın dal dilleri, meyve kelimeleri ve tohum harfleri
+        tur: fiziksel
+        metin: >-
+          İşte bak, misâl olarak bu Barla ağzının, şu dağ lisânının bir muazzam kelimesi olan bu odamızın önündeki
+          çınar ağacına bak, gör: Ağacın, şu üç başının her başında kaç yüz dal dilleri var ve her dilde, bak; kaç yüz,
+          mevzûn ve muntazam meyve kelimeleri var ve her meyvede, dikkat et; kaç yüz kanatlı mevzûn tohumcuk harfleri,
+          emr‑i كُنْ فَيَكُونُ’e mâlik Sâni'‑i Zülcelâl’ine ne kadar belîğ bir medih ve fasîh bir tesbih ettiğini
+          işittiğin, gördüğün gibi
+        metin_id: sozler/14/bes-mesele/c015
+        cozum: >-
+          Şu binler başları olan zeminin, her başında yüz binler lisânlar bulunan ve her lisânda yüz bin tarzda
+          tesbihât çiçeklerini, tahmîdât meyvelerini, âlem-i misâlde tercümânlık edip gösterecek ve âlem-i ervâhta
+          temsîl edip ilân edecek, ona göre elbette bir melek-i müekkeli vardır.
+        cozum_id: sozler/14/bes-mesele/c012
+        esleme:
+          - {temsilde: "çınarın başları, dal dilleri ve meyve kelimeleri", hakikatte: "zeminin binler başları, yüz binler lisânları, tesbihât çiçekleri ve tahmîdât meyveleri", metin_id: sozler/14/bes-mesele/c012}
+        olgular: [agacin-meyveye-yonelmesi]
+    olgular:
+      - {olgu: yildizlar, metin_id: sozler/14/bes-mesele/c010, ozellik: "Semâvâtın tesbih kelimeleri güneşler, aylar ve yıldızlardır; zeminin tahmid lafızları hayvanlar, nebatlar ve ağaçlardır.", rol: ornek}
+      - {olgu: agacin-meyveye-yonelmesi, metin_id: sozler/14/bes-mesele/c015, ozellik: "Çınarın üç başının her birinde yüzlerce dal, her dalda yüzlerce muntazam meyve, her meyvede yüzlerce kanatlı tohumcuk vardır.", rol: ornek}
+
+  - id: kurbiyet-ve-suhulet
+    ad: Kadîr'in yakınlığı, eşyanın uzaklığı ve emirle yaratış
+    hakikat:
+      metin: >-
+        Kàdir-i Mutlak, o derece sühûlet ve sür'atle ve muâlecesiz ve mübâşeretsiz eşyayı halkeder ki, yalnız sırf bir
+        emir ile icâd eder gibi görünüyor, fehmediliyor. Hem O Sâni'-i Kadîr, nihâyet derecede masnûâta karîb olduğu
+        hâlde, masnûât nihâyet derecede O’ndan baîddir. Hem nihâyetsiz kibriyâsıyla beraber, gayet cüz'î ve hakîr umûru
+        dahi, ehemmiyetle tanzim ve hüsn-ü san'attan hariç bırakmıyor.
+      metin_id: sozler/14/bes-mesele/c016..c018
+      parcalar:
+        - "yalnız sırf bir emir ile icâd eder gibi görünüyor"
+        - "nihâyet derecede masnûâta karîb olduğu hâlde, masnûât nihâyet derecede O’ndan baîddir"
+        - "gayet cüz'î ve hakîr umûru dahi, ehemmiyetle tanzim ve hüsn-ü san'attan hariç bırakmıyor"
+      esma: [{isimler: [kadir], ifade: "Kàdir-i Mutlak", metin_id: sozler/14/bes-mesele/c016}]
+    temsiller:
+      - id: gunes-nazire
+        ad: Şeffaf şeylere yakın, onlardan uzak ve bir emirle işleyen güneş
+        tur: fiziksel
+        metin: >-
+          Güneş; ulviyetiyle beraber bütün şeffâf ve parlak şeylere nihâyet derecede yakın, belki onların zâtlarından
+          onlara daha yakın olduğu, cilvesiyle ve timsâliyle ve tasarrufa benzer çok cihetlerle onları müteessir ettiği
+          hâlde, o şeffâf şeyler ise, binler sene ondan uzaktırlar.
+        metin_id: sozler/14/bes-mesele/c022
+        cozum: >-
+          Ve eşya, O’ndan gayet uzak olduğuna, hem o derece külfetsiz, muâlecesiz, sühûletle işleri yapar ki; yalnız
+          mahz-ı emrin sür'at ve sühûletiyle icâd eder gibi anlaşıldığına; hem hiçbir şey, cüz'î-küllî, küçük-büyük;
+          dâire-i kudretinden harice çıkmadığına ve kibriyâsı ihâta ettiğine şühûd derecesinde bir yakìn-i îmânî ile
+          îmân ederiz ve îmân etmek gerektir.
+        cozum_id: sozler/14/bes-mesele/c033
+        esleme:
+          - {temsilde: "şeffâf şeylerin güneşten binler sene uzak olması", hakikatte: "eşya, O’ndan gayet uzak", metin_id: sozler/14/bes-mesele/c033}
+          - {temsilde: "zerre ile seyyârenin güneşin emrine karşı müsâvî olması", hakikatte: "mahz-ı emrin sür'at ve sühûletiyle icâd", metin_id: sozler/14/bes-mesele/c033}
+          - {temsilde: "en küçük şeylerin güneşten gizlenememesi", hakikatte: "hiçbir şey ... dâire-i kudretinden harice çıkmadığı", metin_id: sozler/14/bes-mesele/c033}
+        esma: [{isimler: [nur], ifade: "Esmâ-i Hüsnâ’sından Nur isminin bir kesif âyinesi", metin_id: sozler/14/bes-mesele/c020}]
+        olgular: [gunes, gunesin-aksi]
+    olgular:
+      - {olgu: gunes, metin_id: sozler/14/bes-mesele/c022..c029, ozellik: "Güneş şeffaf şeylere onların zatlarından daha yakın iken onlar güneşten binler sene uzaktır; nurânî azametiyle en küçük şeyler ondan gizlenemez; zerre ile seyyare emrine karşı müsavidir.", rol: ornek, esma: [{isimler: [nur], ifade: "Esmâ-i Hüsnâ’sından Nur isminin bir kesif âyinesi", metin_id: sozler/14/bes-mesele/c020}]}
+      - {olgu: gunesin-aksi, metin_id: sozler/14/bes-mesele/c024, ozellik: "Ziyası giren her şeffaf zerrede, zerrenin kabiliyet ve rengine göre güneşin aksi ve bir nevi timsali görünür.", rol: ornek, esma: [{isimler: [nur], ifade: "Esmâ-i Hüsnâ’sından Nur isminin bir kesif âyinesi", metin_id: sozler/14/bes-mesele/c020}]}
+
+  - id: sikayet-i-kuraniye
+    ad: Âciz beşere karşı şiddetli Kur'ânî şikâyetin hikmeti
+    hakikat:
+      metin: İşte bu hadsiz şikâyete hakları olan mevcûdât nâmına o mevcûdâtın Sultan’ı, şu âsî beşerden azîm şikâyet eder.
+      metin_id: sozler/14/bes-mesele/temsil-02/c011
+      esma: [{isimler: [allah], ifade: "Esmâ-i İlâhiye’nin cilve-i cemâllerine", metin_id: sozler/14/bes-mesele/temsil-02/c010}]
+    temsiller:
+      - id: bag-ve-hizmetkar
+        ad: Su yolunun kapağını açmayan bağ hizmetkârı
+        tur: beseri
+        metin: >-
+          Birinci Temsîl: Meselâ; şâhâne bir bağ var ki, nihâyetsiz meyvedâr ve çiçekdâr masnû'lar içinde bulunuyorlar.
+          Ona nezâret etmek için pek çok hademeler ta'yin edilmiş. Bir hizmetkârın vazifesi dahi, yalnız o bağa
+          yayılacak ve içilecek suyun mecrâsındaki deliğin kapağını açmaktır. Ve şu hizmetkâr ise, tenbellik etti,
+          deliğin kapağını açmadı. O bağın tekemmülüne halel geldi veyâhut kurudu.
+        metin_id: sozler/14/bes-mesele/temsil-01/c001..c005
+        cozum: İşte bu hadsiz şikâyete hakları olan mevcûdât nâmına o mevcûdâtın Sultan’ı, şu âsî beşerden azîm şikâyet eder.
+        cozum_id: sozler/14/bes-mesele/temsil-02/c011
+        esleme:
+          - {temsilde: "bütün hademeler", hakikatte: "hadsiz şikâyete hakları olan mevcûdât", metin_id: sozler/14/bes-mesele/temsil-02/c011}
+          - {temsilde: "kapağı açmayan hizmetkâr", hakikatte: "şu âsî beşer", metin_id: sozler/14/bes-mesele/temsil-02/c011}
+      - id: sefine
+        ad: Cüz'î vazifesini terkeden gemi adamı
+        tur: beseri
+        metin: >-
+          İkinci Temsîl: Meselâ; cesîm bir sefîne‑i Sultaniye’de, âdi bir adam cüz'î vazifesini terketmesiyle, bütün
+          gemideki vazifedârların netâic-i hidemâtına halel getirdiğinden ve bazı da mahvettiğinden, bütün o vazifedârlar
+          nâmına gemi sâhibi ondan şedîd şikâyet eder.
+        metin_id: sozler/14/bes-mesele/temsil-02/c001
+        cozum: İşte bu hadsiz şikâyete hakları olan mevcûdât nâmına o mevcûdâtın Sultan’ı, şu âsî beşerden azîm şikâyet eder.
+        cozum_id: sozler/14/bes-mesele/temsil-02/c011
+        esleme:
+          - {temsilde: "gemi sâhibi", hakikatte: "mevcûdâtın Sultan’ı", metin_id: sozler/14/bes-mesele/temsil-02/c011}
+          - {temsilde: "cüz'î vazifesini terkeden âdi adam", hakikatte: "şu âsî beşer", metin_id: sozler/14/bes-mesele/temsil-02/c011}
+        olgular: [bozmanin-kolayligi]
+    olgular:
+      - {olgu: bozmanin-kolayligi, metin_id: sozler/14/bes-mesele/temsil-02/c003..c006, ozellik: "Bir şeyin varlığı bütün şartlarının ve sebeplerinin varlığına bağlıyken yokluğu tek bir şartın kalkmasıyla olur; bu yüzden tahrip tamirden çok kolaydır ve tek bir yokluk sayısız yokluk doğurur.", rol: dayanak}
+
+  - id: hatime
+    ad: Dünyaya hasr-ı nazar ve kabrin öbür tarafındaki ahbab
+    hakikat:
+      metin: nasıl dünyaya hasr‑ı nazar; azîz bir lezzeti, elîm bir eleme kalbeder
+      metin_id: sozler/14/hatime/c012
+      esma: [{isimler: [hakim, rahim], ifade: "bir Hakîm‑i Rahîm’in emriyle", metin_id: sozler/14/hatime/c046}]
+    temsiller:
+      - id: iki-koylu
+        ad: Ahbabı İstanbul'a gitmiş iki köylü
+        tur: beseri
+        metin: >-
+          Meselâ: Şu karyede (yani Barla’da) iki adam bulunur. Birisinin yüzde doksan dokuz ahbabı İstanbul’a gitmişler,
+          güzelce yaşıyorlar. Yalnız bir tek burada kalmış. O dahi oraya gidecek. Bunun için şu adam İstanbul’a
+          müştâktır, orayı düşünür, ahbaba kavuşmak ister. Ne vakit ona denilse: “Oraya git!” sevinip gülerek gider.
+        metin_id: sozler/14/hatime/c013..c018
+        cozum: >-
+          Başta Habîbullâh, bütün ahbabın kabrin öbür tarafındadırlar. Burada kalan bir‑iki tane ise, onlar da
+          gidiyorlar.
+        cozum_id: sozler/14/hatime/c026..c027
+        esleme:
+          - {temsilde: "İstanbul’a gitmiş yüzde doksan dokuz ahbab", hakikatte: "kabrin öbür tarafındaki bütün ahbab", metin_id: sozler/14/hatime/c026}
+    olgular: []
+
+yer:
+  eser: Sözler
+  bolum: Ondördüncü Söz
+  metin_id: sozler/14/c003
+
+yerler: []
+
+kuran_atiflari:
+  - {sure: 11, ayet: '1', metin_id: sozler/14/c002}
+  - {sure: 7, ayet: '54', metin_id: sozler/14/bes-mesele/c001}
+  - {sure: 6, ayet: '59', metin_id: sozler/14/bes-mesele/c004}
+  - {sure: 36, ayet: '12', metin_id: sozler/14/bes-mesele/c004}
+  - {sure: 34, ayet: '3', metin_id: sozler/14/bes-mesele/c004}
+  - {sure: 17, ayet: '44', metin_id: sozler/14/bes-mesele/c009}
+  - {sure: 38, ayet: '18', metin_id: sozler/14/bes-mesele/c009}
+  - {sure: 33, ayet: '72', metin_id: sozler/14/bes-mesele/c009}
+  - {sure: 2, ayet: '117', metin_id: sozler/14/bes-mesele/c015}
+  - {sure: 36, ayet: '82', metin_id: sozler/14/bes-mesele/c016}
+  - {sure: 16, ayet: '77', metin_id: sozler/14/bes-mesele/c016}
+  - {sure: 50, ayet: '16', metin_id: sozler/14/bes-mesele/c016}
+  - {sure: 70, ayet: '4', metin_id: sozler/14/bes-mesele/c016}
+  - {sure: 16, ayet: '60', metin_id: sozler/14/bes-mesele/c020}
+  - {sure: 39, ayet: '67', metin_id: sozler/14/bes-mesele/c034}
+  - {sure: 8, ayet: '24', metin_id: sozler/14/bes-mesele/c034}
+  - {sure: 39, ayet: '62', metin_id: sozler/14/bes-mesele/c034}
+  - {sure: 2, ayet: '77', metin_id: sozler/14/bes-mesele/c034}
+  - {sure: 57, ayet: '4', metin_id: sozler/14/bes-mesele/c034}
+  - {sure: 37, ayet: '96', metin_id: sozler/14/bes-mesele/c034}
+  - {sure: 18, ayet: '39', metin_id: sozler/14/bes-mesele/c034}
+  - {sure: 76, ayet: '30', metin_id: sozler/14/bes-mesele/c034}
+  - {sure: 3, ayet: '185', metin_id: sozler/14/hatime/c003}
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-10'
+dogrulama_notlari:
+  - >-
+    Bölüm başına bir kart (K-070): Söz'ün kendi sayışıyla beş mes'ele ve Hâtime veçhe. Haşir nazîreleri Onuncu
+    Söz'dedir (c004; `risale.bahar-hasri`). Hakikatin ve maksadın ifadesi Söz'ün girişinden (c003–c004); maksat
+    olarak metnin andığı haşir yazıldı, danışman gözden geçirsin. Nazîre olguları örnek okundu; şikâyet veçhesinde
+    "Mâdem ... Öyle ise" ile hüküm çıkarılan düstur (tahrip tamirden kolay) dayanak.
+  - >-
+    Üçüncü Mes'ele Muhbir-i Sâdık'ın meleklerle ilgili tasvirini Türkçe anar (c009); eklentide Arapça metni ve dipnot
+    kaynağı olmadığı için hadis kartı açılmadı. Hâtime Âl-i İmrân 185 ile açılır, ama eklenti bunu açılış bağı saymıyor;
+    yalnız atıfta. Hâtime'deki deve kuşu temsiline (c006–c010) olgu atfı yapılmadı. Hâtime'nin zelzele kısmı
+    (c043–c049) zelzele kartının yerlerinde.

@@ -1,0 +1,83 @@
+id: risale.her-kelimesi-mucize
+tur: risale
+
+ad:
+  tr: Nisbetiyle her kelimesi bir mu'cize
+  en: Through its relation, every word a miracle
+
+oz:
+  tr: >-
+    Kur'ân bütün mu'cizeleriyle bir mu'cize-i Ahmediye, bütün mu'cizât-ı Ahmediye de Kur'ân'ın bir mu'cizesidir; bu,
+    Kur'ân'ın Cenâb-ı Hakk'a nisbetini gösterir ve o nisbetle her kelimesi bir çekirdek gibi bir hakikatler ağacını
+    taşıyan bir mu'cize olur.
+  en: >-
+    The Qur'an with all its miracles is a miracle of Ahmad, and all the miracles of Ahmad are a miracle of the Qur'an;
+    this shows the Qur'an's relation to God, and through that relation each of its words becomes a miracle that, like
+    a seed, can carry a whole tree of truths.
+
+kategori: iman_hakikati
+
+maksad_notu: maksat bağlamda anılmıyor
+
+# Köprü düzeni (K-065, K-070): Yirmibeşinci Söz'ün Hâtime'si. Bütün 'metin' ve 'ifade'ler Risale-i Nur
+# eklentisinden birebir (e-Risale; cite ile denetlendi). Olgu atıflarında isim hakikatten kalıtılır (K-070).
+hakikat:
+  metin: >-
+    Bir mu'cize‑i Kur'âniye daha şudur ki: Nasıl bütün mu'cizât-ı enbiyâ, Kur'ân’ın bir nakş-ı i'câzını
+    göstermiştir, öyle de: Kur'ân, bütün mu'cizâtıyla bir mu'cize-i Ahmediye (asm) olur ve bütün Mu'cizât-ı Ahmediye
+    (asm) dahi, Kur'ân’ın bir mu'cizesidir ki, Kur'ân’ın Cenâb-ı Hakk’a karşı nisbetini gösterir ve o nisbetin
+    zuhûruyla herbir kelimesi bir mu'cize olur.
+  metin_id: sozler/25/hatime/c004
+  esma: [{isimler: [hak], ifade: "Kur'ân’ın Cenâb-ı Hakk’a karşı nisbetini gösterir", metin_id: sozler/25/hatime/c004}]
+
+temsiller:
+  - id: cekirdek-ve-secere
+    ad: Ağacı taşıyan çekirdek
+    tur: fiziksel
+    metin: Çünkü; o vakit bir tek kelime bir çekirdek gibi bir şecere-i hakàikı ma'nen tazammun edebilir.
+    metin_id: sozler/25/hatime/c005
+    esleme:
+      - {temsilde: "bir çekirdek", hakikatte: "bir tek kelime", metin_id: sozler/25/hatime/c005}
+    olgular: [tohumun-agaci-tasimasi]
+  - id: merkez-i-kalb
+    ad: Bütün azalarla münasebettar kalp
+    tur: fiziksel
+    metin: Hem merkez-i kalb gibi hakikat-i uzmânın bütün a'zâsına münâsebetdâr olabilir.
+    metin_id: sozler/25/hatime/c006
+    olgular: [uzuvlarin-tenasubu]
+
+olgular:
+  - {olgu: tohumun-agaci-tasimasi, metin_id: sozler/25/hatime/c005, ozellik: "Bir çekirdek koca bir ağacı manen içinde taşır; Kur'ân'ın bir kelimesi de bir hakikatler ağacını taşıyabilir.", rol: ornek}
+  - {olgu: uzuvlarin-tenasubu, metin_id: sozler/25/hatime/c006, ozellik: "Kalp, bedenin merkezi olarak bütün azalarla münasebettardır.", rol: ornek}
+
+vecheler: []
+
+yer:
+  eser: Sözler
+  bolum: Yirmibeşinci Söz › Hâtime
+  metin_id: sozler/25/hatime/c004
+
+yerler:
+  - {bolum: "Yirmibeşinci Söz › Birinci Zeyl › Birinci Nokta", metin_id: sozler/25/zeyl-01/nokta-01/c001}
+
+kuran_atiflari:
+  - {sure: 17, ayet: '88', metin_id: sozler/25/hatime/c010}
+  - {sure: 2, ayet: '32', metin_id: sozler/25/hatime/c011}
+  - {sure: 2, ayet: '286', metin_id: sozler/25/hatime/c012}
+  - {sure: 20, ayet: '25-28', metin_id: sozler/25/hatime/c012}
+  - {sure: 3, ayet: '8', metin_id: sozler/25/hatime/c014}
+  - {sure: 10, ayet: '10', metin_id: sozler/25/hatime/c015}
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+dogrulama_notlari:
+  - >-
+    Metin mu'cizât-ı enbiyâdaki i'câzı Yirminci Söz'ün İkinci Makamı'na, mu'cize-i Ahmediye'yi Ondokuzuncu Mektûb'a
+    havale ediyor (c002, c004). Konu nübüvvete bakıyor, ama bağlamda maksadın anış sözü (nübüvvet, risalet,
+    peygamber, resûl) Türkçe metinde geçmiyor; `maksad_notu` yazıldı.
+  - >-
+    Kartın iki olgusu da fiziksel temsillerin örneğidir (rol: ornek); kart özlü hakikat ve temsili için açıldı
+    (K-067).

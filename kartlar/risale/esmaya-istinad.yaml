@@ -1,0 +1,165 @@
+id: risale.esmaya-istinad
+tur: risale
+
+ad:
+  tr: Eşyanın hakikati Esmâ-i İlâhiye'ye dayanır
+  en: The reality of things rests on the Divine Names
+
+oz:
+  tr: >-
+    Her şeyin hakikati bir ya da birçok isme, her fen bir isme dayanır; bir çiçek ya da bir insan, yalnız zâhirî
+    yaratılışında birbiri üstüne yirmi gömlek gibi sahifelerde ayrı ayrı isimler okutur.
+  en: >-
+    The reality of each thing rests on one or many Names and each science on a Name; a flower or a human, in its outward
+    creation alone, makes many Names read on pages layered like twenty garments.
+
+kategori: iman_hakikati
+
+maksad:
+  - {maksadlar: [tevhid], ifade: "dâire-i Vâhidiyet’te ve Ehadiyet’te", metin_id: sozler/32/mevkif-03/mebhas-01/c101}
+
+# Köprü düzeni (K-065, K-070): Otuzikinci Söz, Üçüncü Mevkıf, Birinci Mebhas (İsrâ 44 sırrınca). Kart Esmâ katmanının
+# (K-053) ve fen-isim eşlemesinin (K-061) metindeki dayanağıdır. Bütün 'metin', 'cozum' ve 'ifade'ler Risale-i Nur
+# eklentisinden birebir (e-Risale; cite ile denetlendi).
+hakikat:
+  metin: >-
+    Bütün mevcûdâtın hakàikı, bütün kâinâtın hakikati, Esmâ‑i İlâhiye’ye istinâd eder. Herbir şeyin hakikati, bir
+    isme veyâhut çok esmâya istinâd eder.
+  metin_id: sozler/32/mevkif-03/mebhas-01/c002..c003
+  esma: [{isimler: [allah], ifade: "Esmâ‑i İlâhiye’ye", metin_id: sozler/32/mevkif-03/mebhas-01/c002}]
+
+temsiller:
+  - id: heykeltras
+    ad: Çiçek ve güzel bir insanın heykelini yapan usta
+    tur: beseri
+    metin: >-
+      Nasıl ki; gayet mâhir bir tasvirci ve heykeltraş bir zât, gayet güzel bir çiçekle ve insan cins‑i latîfinden
+      gayet güzel bir hasnânın sûret ve heykelini yapmak istese; evvelâ, o iki şeyin umumî şekillerini bazı hatlarla
+      ta'yin eder. Şu ta'yini, bir tanzim iledir, bir takdir ile yapıyor. Hendeseye istinâden hudud ta'yin ediyor. Şu
+      tanzim ve takdir, bir hikmet ve ilim ile yapıldığını gösteriyor ki; tanzim ve tahdid fiilleri, ilim ve hikmet
+      pergeliyle dönüyor.
+    metin_id: sozler/32/mevkif-03/mebhas-01/c013..c016
+    cozum: >-
+      Aynen öyle de: Sâni'‑i Hakîm, Cennet’i ve dünyayı, semâvâtı ve zemini, nebâtât ve hayvanatı, cin ve insi, melek
+      ve rûhâniyâtı, küllî ve cüz'î bütün eşyayı; cilve-i esmâsıyla, eşkâlini tahdid ediyor, tanzim ediyor, birer
+      mikdar-ı muayyene veriyor.
+    cozum_id: sozler/32/mevkif-03/mebhas-01/c043
+    esleme:
+      - {temsilde: "gayet mâhir bir tasvirci ve heykeltraş bir zât", hakikatte: "Sâni'‑i Hakîm", metin_id: sozler/32/mevkif-03/mebhas-01/c043}
+      - {temsilde: "umumî şekillerini bazı hatlarla ta'yin eder", hakikatte: "eşkâlini tahdid ediyor, tanzim ediyor, birer mikdar-ı muayyene veriyor", metin_id: sozler/32/mevkif-03/mebhas-01/c043}
+    esma:
+      - {isimler: [mukaddir, musavvir], ifade: "“Mukaddir, Munazzım, Musavvir” isimlerini", metin_id: sozler/32/mevkif-03/mebhas-01/c044}
+      - {isimler: [alim, hakim], ifade: "“Alîm, Hakîm” ismini", metin_id: sozler/32/mevkif-03/mebhas-01/c045}
+
+olgular: []
+
+vecheler:
+  - id: fenler-isme-dayanir
+    ad: Her fen bir isme dayanır
+    hakikat:
+      metin: >-
+        Hattâ hakîki fenn‑i hikmet, “Hakîm” ismine ve hakikatli fenn‑i tıb, “Şâfi” ismine ve fenn‑i hendese,
+        “Mukaddir” ismine ve hâkezâ‥ herbir fen, bir isme dayandığı ve onda nihâyet bulduğu gibi; bütün fünûn ve
+        kemâlât‑ı beşeriye ve tabakàt-ı kümmelîn-i insaniyenin hakikatleri, Esmâ-i İlâhiye’ye istinâd eder.
+      metin_id: sozler/32/mevkif-03/mebhas-01/c005
+      parcalar:
+        - fenn‑i hikmet, “Hakîm” ismine
+        - fenn‑i tıb, “Şâfi” ismine
+        - fenn‑i hendese, “Mukaddir” ismine
+      esma:
+        - {isimler: [hakim], ifade: "“Hakîm” ismine", metin_id: sozler/32/mevkif-03/mebhas-01/c005}
+        - {isimler: [safi], ifade: "“Şâfi” ismine", metin_id: sozler/32/mevkif-03/mebhas-01/c005}
+        - {isimler: [mukaddir], ifade: "“Mukaddir” ismine", metin_id: sozler/32/mevkif-03/mebhas-01/c005}
+    temsiller: []
+    olgular: []
+
+  - id: yirmi-gomlek
+    ad: Her masnûa giydirilmiş yirmi gömlek
+    hakikat:
+      metin: >-
+        İşte, Sâni'‑i Zülcelâl, bütün masnûâtını öyle bir tarzda yapmış ki; ekserîsi, hususan zîhayat kısmı, çok
+        Esmâ-i İlâhiye’yi okutturur. Güyâ herbir masnû'una ayrı ayrı, birbiri üstünde yirmi gömlek giydirmiş, yirmi
+        perdeye sarmış. Her gömlekte, her perdede ayrı ayrı esmâsını yazmış.
+      metin_id: sozler/32/mevkif-03/mebhas-01/c074..c076
+      esma: [{isimler: [sani, celil], ifade: "Sâni'‑i Zülcelâl", metin_id: sozler/32/mevkif-03/mebhas-01/c074}]
+    temsiller: []
+    olgular:
+      - olgu: canlilarin-guzelligi
+        metin_id: sozler/32/mevkif-03/mebhas-01/c077..c084
+        ozellik: >-
+          Tek güzel bir çiçek ile güzel bir insanın yalnız zâhirî yaratılışında birbiri üstünde sahifeler vardır: şekil
+          ve miktar, azaların açılması, azalara verilen hüsün ve zinet, lütfun cisimleşmesi gibi süs, meyve ve evlat,
+          in'âm, hüsün ve cemâl lem'aları; her sahife ayrı isimler okutur.
+        rol: dayanak
+        esma:
+          - {isimler: [musavvir, mukaddir], ifade: "“Yâ Musavvir, yâ Mukaddir, yâ Munazzım!”", metin_id: sozler/32/mevkif-03/mebhas-01/c079}
+          - {isimler: [alim, hakim], ifade: "“Alîm, Hakîm” isimleri", metin_id: sozler/32/mevkif-03/mebhas-01/c080}
+          - {isimler: [sani, bari], ifade: "“Sâni' ve Bârî” isimleri", metin_id: sozler/32/mevkif-03/mebhas-01/c081}
+          - {isimler: [latif, kerim], ifade: "“Yâ Latîf, yâ Kerîm”", metin_id: sozler/32/mevkif-03/mebhas-01/c083}
+          - {isimler: [rahim], ifade: "“Yâ Vedûd, yâ Rahîm, yâ Mün'im!”", metin_id: sozler/32/mevkif-03/mebhas-01/c084}
+          - {isimler: [rahman], ifade: "“Yâ Rahmân, yâ Hannân!”", metin_id: sozler/32/mevkif-03/mebhas-01/c085}
+          - {isimler: [cemil], ifade: "“Yâ Cemîl‑i Zülkemâl, yâ Kâmil-i Zülcemâl!”", metin_id: sozler/32/mevkif-03/mebhas-01/c087}
+      - {olgu: yildizlar, metin_id: sozler/32/mevkif-03/mebhas-01/c094, ozellik: "Semâ da bir çiçektir; yıldızlar o çiçeğin yaldızlı nakışlarıdır.", rol: ornek}
+      - {olgu: isigin-renkleri, metin_id: sozler/32/mevkif-03/mebhas-01/c095, ozellik: "Güneş de bir çiçektir; ziyasındaki yedi renk o çiçeğin nakışlı boyalarıdır.", rol: ornek}
+      - {olgu: baharda-canlanma, metin_id: sozler/32/mevkif-03/mebhas-01/c105..c106, ozellik: "Bir çiçekte isimler vâzıh okunamazsa, rahmetin büyük çiçekleri olan bahar ve zeminin yüzünde yazılan isimler vâzıhan okunur.", rol: dayanak}
+
+  - id: esma-zinciri
+    ad: İsimlerin birbirini tecelliye sevk etmesi
+    hakikat:
+      metin: >-
+        Terahhum ve tahannün ise; rahmet ve ni'meti göstermekle “Rahîm ve Mün'im” isimlerini cilveye sevkeder. Rahmet
+        ve ni'met ise; teveddüd, taarrüf şe'nlerini iktiza edip “Vedûd ve Mâruf” isimlerini tecellîye sevkeder,
+        masnû'un bir perdesinde onları gösterir. Teveddüd ve taarrüf ise; lütûf ve kerem mânâlarını tahrîk eder;
+        “Latîf ve Kerîm” isimlerini masnû'un bazı perdelerinde okutturuyor. Lütûf ve kerem şe'nleri ise; tezyîn ve
+        tenvir fiillerini tahrîk eder. “Müzeyyin ve Münevvir” isimlerini masnû'un hüsün ve nurâniyeti lisânıyla
+        okutturur. Ve o tezyîn ve tahsin şe'nleri ise; sun' ve inâyet mânâlarını iktiza eder ve “Sâni' ve Muhsin”
+        isimlerini, o masnû'un güzel sîmâsıyla okutturur. Ve o sun' ve inâyet ise; bir ilim ve hikmeti iktiza eder ve
+        ism‑i “Alîm ve Hakîm”i, o masnû'un intizamlı, hikmetli a'zâsıyla okutturur. O ilim ve hikmet ise; tanzim,
+        tasvir, teşkil fiillerini iktiza ediyor; “Musavvir ve Mukaddir” isimlerini masnû'un hey'etiyle, şekliyle
+        okutturur, gösterir.
+      metin_id: sozler/32/mevkif-03/mebhas-01/c066..c073
+      parcalar:
+        - “Rahîm ve Mün'im” isimlerini
+        - “Vedûd ve Mâruf” isimlerini
+        - “Latîf ve Kerîm” isimlerini
+        - “Müzeyyin ve Münevvir” isimlerini
+        - “Sâni' ve Muhsin” isimlerini
+        - ism‑i “Alîm ve Hakîm”i
+        - “Musavvir ve Mukaddir” isimlerini
+      esma:
+        - {isimler: [cemil, rahman], ifade: "cemâl-i zâtî ve kemâlât-ı zâtiyesi; terahhum ve tahannün ister ve “Rahmân ve Hannân” isimlerini tecellîye sevkeder", metin_id: sozler/32/mevkif-03/mebhas-01/c065}
+        - {isimler: [rahim], ifade: "“Rahîm ve Mün'im” isimlerini", metin_id: sozler/32/mevkif-03/mebhas-01/c066}
+        - {isimler: [latif, kerim], ifade: "“Latîf ve Kerîm” isimlerini", metin_id: sozler/32/mevkif-03/mebhas-01/c068}
+        - {isimler: [munevvir], ifade: "“Müzeyyin ve Münevvir” isimlerini", metin_id: sozler/32/mevkif-03/mebhas-01/c070}
+        - {isimler: [sani], ifade: "“Sâni' ve Muhsin” isimlerini", metin_id: sozler/32/mevkif-03/mebhas-01/c071}
+        - {isimler: [alim, hakim], ifade: "ism‑i “Alîm ve Hakîm”i", metin_id: sozler/32/mevkif-03/mebhas-01/c072}
+        - {isimler: [musavvir, mukaddir], ifade: "“Musavvir ve Mukaddir” isimlerini", metin_id: sozler/32/mevkif-03/mebhas-01/c073}
+    temsiller: []
+    olgular: []
+
+yer:
+  eser: Sözler
+  bolum: Otuzikinci Söz › Üçüncü Mevkıf › Birinci Mebhas
+  metin_id: sozler/32/mevkif-03/mebhas-01/c002..c003
+
+yerler: []
+
+kuran_atiflari:
+  - {sure: 17, ayet: '44', metin_id: sozler/32/mevkif-03/mebhas-01/c001}
+  - {sure: 30, ayet: '27', metin_id: sozler/32/mevkif-03/mebhas-01/c104}
+  - {sure: 10, ayet: '107', metin_id: sozler/32/mevkif-03/mebhas-01/c104}
+  - {sure: 30, ayet: '54', metin_id: sozler/32/mevkif-03/mebhas-01/c104}
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-17'
+dogrulama_notlari:
+  - >-
+    Kart Esmâ katmanının (K-053) ve fen-isim eşlemesinin (K-061; `esmalar/esmalar.yaml` fenler bölümü aynı c005'i
+    anar) metindeki dayanağıdır. İsimlerin birbirini tecelliye sevk ettiği zincir (c065–c073; cemâl-i zâtîden
+    Musavvir ve Mukaddir'e) Faz 2'de Esmâ çizgesinde isimler arası bağlar için not edildi. Vedûd, Mâruf, Mün'im,
+    Hannân, Müzeyyin, Muhsin, Munazzım ve Kâmil isimleri Esmâ sözlüğünde yok; bu yüzden ifadelerde geçip isim
+    listesinde yazılmadı. Âyet sonlarındaki isimlerin sırrına işaret (c104) `risale.ayet-fezlekeleri` kartının
+    `yerler`ine yazıldı.

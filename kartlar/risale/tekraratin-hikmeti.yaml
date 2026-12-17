@@ -1,0 +1,124 @@
+id: risale.tekraratin-hikmeti
+tur: risale
+
+ad:
+  tr: Tekrârât-ı Kur'âniye'nin hikmeti
+  en: The wisdom of the Qur'an's repetitions
+
+oz:
+  tr: >-
+    Kur'ân'ın tekrar ettiği hakikatlere ekmek, hava ve ışık gibi her an yeniden ihtiyaç duyulduğundan tekrarı kusur
+    değil, kuvvetli bir mu'cize-i maneviye ve hâle tam uygun bir belâğattır.
+  en: >-
+    Because the truths the Qur'an repeats are needed anew at every moment, like bread, air and light, its repetition
+    is no fault but a powerful spiritual miracle and an eloquence perfectly suited to the situation.
+
+kategori: iman_hakikati
+
+maksad:
+  - {maksadlar: [tevhid, hasir], ifade: "âhiret ve tevhidi", metin_id: sozler/25/mesele-10/c047}
+
+# Köprü düzeni (K-065, K-070): Yirmibeşinci Söz'e eklenen Meyve Risalesi'nin Onuncu Mes'elesi. Hitabın geniş
+# makamı (kelamin-dort-menbai), Medenî âyetlerin fezlekeleri (ayet-fezlekeleri) ve İkinci Hâşiye'nin kavakları
+# (zeval-terhistir, hafiziyet) yer olarak o kartlarda. Bütün 'metin' ve 'ifade'ler Risale-i Nur eklentisinden
+# birebir (e-Risale; cite ile denetlendi). Olgu atıflarında isim yazılmamışsa hakikatten kalıtılır (K-070).
+hakikat:
+  metin: >-
+    İşte Kur'ânın tekrar edilen hakikatleri bu kıymette olduğundan, tekrârâtında kuvvetli ve geniş bir
+    mu'cize‑i maneviye bulunmasına fıtrat-ı selîme şehâdet eder.
+  metin_id: sozler/25/mesele-10/c060
+  esma: [{isimler: [rabb, allah], ifade: "Rubûbiyet-i İlâhiye’nin herşeye ihâtasını", metin_id: sozler/25/mesele-10/c045}]
+
+temsiller:
+  - id: ekmek-hava-ziya
+    ad: Ekmek, hava ve ışık gibi her an yenilenen ihtiyaç
+    tur: fiziksel
+    metin: Değil yalnız ekmek gibi her gün, belki hava ve ziyâ gibi her dakika ona ihtiyaç ve iştiyak vardır.
+    metin_id: sozler/25/mesele-10/c025
+    esleme:
+      - {temsilde: "ekmek gibi her gün", hakikatte: "milyonlar defa tekrar edilse yine ihtiyaç var", metin_id: sozler/25/mesele-10/c024}
+    olgular: [gunluk-ihtiyaclar]
+
+olgular:
+  - {olgu: gunluk-ihtiyaclar, metin_id: sozler/25/mesele-10/c024..c025, ozellik: "Ekmeğe her gün, havaya ve ışığa her dakika yeniden ihtiyaç duyulur; besmele de milyonlarca defa tekrar edilse ona yine ihtiyaç vardır.", rol: ornek}
+  - {olgu: gunluk-ihtiyaclar, metin_id: sozler/25/mesele-10/c050, ozellik: "Kur'ân büyük meselelere binlerce defa dikkat çekerek ihsanını ekmek, ilaç, hava ve ışık gibi zarurî bir ihtiyaç hükmünde tazeler.", rol: ornek}
+  - {olgu: degisip-gecme, metin_id: sozler/25/mesele-10/c053, ozellik: "Her gün herkes için bir âlem gider, taze bir âlemin kapısı açılır; her değişen âlemi aydınlatmak için tevhid kelimesinin tekrarına yeniden ihtiyaç doğar.", rol: dayanak}
+
+vecheler:
+  - id: tehditlerin-tekrari
+    ad: Tehdit âyetlerinin şiddet ve tekrarla zikri
+    hakikat:
+      metin: >-
+        Sultan-ı Kâinât kendi raiyetinin hukukunun ehemmiyetini ve o münkirlerin küfür ve zulmündeki nihâyetsiz
+        çirkinliğini göstermek hikmetiyle fermânında gayet hiddet ve şiddetle o cinayeti ve cezasını değil bin defa,
+        belki milyonlar ve milyarlar ile tekrar etse, yine isrâf ve kusur değil
+      metin_id: sozler/25/mesele-10/c052
+      esma_notu: isim bağlamda anılmıyor
+    temsiller: []
+    olgular: []
+
+  - id: kissalarin-tekrari
+    ad: Peygamber kıssalarının tekrarı ve Hakikat-i Muhammediye
+    hakikat:
+      metin: >-
+        kıssa-i Mûsa’nın (as) ve sâir Enbiyânın kıssalarını çok tekrarında, risalet-i Ahmediye’nin hakkâniyetine
+        bütün Enbiyânın nübüvvetlerini hüccet gösterip
+      metin_id: sozler/25/mesele-10/c056
+      esma: [{isimler: [alim], ifade: "Allâmü'l-Guyûb bilmiş ve görmüş", metin_id: sozler/25/mesele-10/c059}]
+    temsiller:
+      - id: tuba-agacinin-cekirdegi
+        ad: Şecere-i tûbânın çekirdeği
+        tur: fiziksel
+        metin: >-
+          o haşmetli şecere-i tûbânın bir çekirdeği olan şahsiyet-i beşeriyetini ve bidâyetteki vaziyet-i
+          insaniyesini ara sıra nazara almasıdır.
+        metin_id: sozler/25/mesele-10/c059
+        esleme:
+          - {temsilde: "şecere-i tûbânın", hakikatte: "Hakikat-i Muhammediye", metin_id: sozler/25/mesele-10/c059}
+          - {temsilde: "bir çekirdeği", hakikatte: "şahsiyet-i beşeriyetini", metin_id: sozler/25/mesele-10/c059}
+        olgular: [tohumun-agaci-tasimasi]
+    olgular:
+      - {olgu: tohumun-agaci-tasimasi, metin_id: sozler/25/mesele-10/c059, ozellik: "Koca ağaç çekirdekten çıkar; istikbalde bir şecere-i tûbâ olacak Hakikat-i Muhammediye'nin çekirdeği Hz. Peygamber'in beşerî şahsiyetidir.", rol: ornek}
+
+yer:
+  eser: Sözler
+  bolum: Yirmibeşinci Söz › Onbirinci Şuâ Olan Meyve Risalesi’nin Onuncu Mes'elesi
+  metin_id: sozler/25/mesele-10/c060
+
+yerler: []
+
+kuran_atiflari:
+  - {sure: 1, ayet: '1', metin_id: sozler/25/mesele-10/c024}
+  - {sure: 26, ayet: '9', metin_id: sozler/25/mesele-10/c026}
+  - {sure: 55, ayet: '13', metin_id: sozler/25/mesele-10/c027}
+  - {sure: 77, ayet: '15', metin_id: sozler/25/mesele-10/c027}
+  - {sure: 2, ayet: '20', metin_id: sozler/25/mesele-10/c036}
+  - {sure: 29, ayet: '62', metin_id: sozler/25/mesele-10/c036}
+  - {sure: 30, ayet: '27', metin_id: sozler/25/mesele-10/c036}
+  - {sure: 30, ayet: '5', metin_id: sozler/25/mesele-10/c036}
+  - {sure: 57, ayet: '4', metin_id: sozler/25/mesele-10/c040}
+  - {sure: 57, ayet: '6', metin_id: sozler/25/mesele-10/c040}
+  - {sure: 12, ayet: '76', metin_id: sozler/25/mesele-10/c043}
+  - {sure: 85, ayet: '11', metin_id: sozler/25/mesele-10/c049}
+  - {sure: 4, ayet: '57', metin_id: sozler/25/mesele-10/c049}
+  - {sure: 14, ayet: '22', metin_id: sozler/25/mesele-10/c051}
+  - {sure: 67, ayet: '7-8', metin_id: sozler/25/mesele-10/c051}
+  - {sure: 48, ayet: '29', metin_id: sozler/25/mesele-10/c057}
+  - {sure: 2, ayet: '32', metin_id: sozler/25/mesele-10/hasiye/hasiye-02/kisim-02/c013}
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+dogrulama_notlari:
+  - >-
+    Besmelenin yüz on dört defa tekrarını metin Ondördüncü Lem'a'ya havale ediyor (c024); o yer onaylı
+    `risale.besmele-sirlari` kartında, onaylı karta dokunulmadı. Danışman isterse c024–c025'i o kartın yerlerine
+    ekleyebilir.
+  - >-
+    Kartta en çok iki maksat yazılabildiğinden ikinci suâlin "âhiret ve tevhid"i yazıldı; kıssaların tekrarı
+    veçhesi nübüvvete (risalet-i Ahmediye, c056), tehditler veçhesi adâlete ("Cehennem azâbı ayn-ı adâlettir",
+    c055) bakıyor.
+  - >-
+    Tehditler veçhesinde isim anılmıyor ("Sultan-ı Kâinât", "Pâdişah-ı Ezelî" sözlükte yok); `esma_notu` yazıldı. Nisâ 101 ve Tevbe 35'e bağlanan iki kısa parça ("inne'l-kâfirîn", "fî nâri cehennem") atıfa alınmadı.

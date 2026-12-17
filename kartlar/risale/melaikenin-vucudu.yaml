@@ -1,0 +1,144 @@
+id: risale.melaikenin-vucudu
+tur: risale
+
+ad:
+  tr: Melâikenin vücûdu insanların vücûdu kadar kat'îdir
+  en: The existence of angels is as certain as that of humans
+
+oz:
+  tr: >-
+    Kesif zemin bu kadar şuurlu canlıyla doldurulduğuna göre, hayatın vücûdun nuru olduğu ve maddenin bir kabuk olduğu
+    kâinatta semâvât da kendine münasip şuurlu sakinler olan melâike ve rûhâniyâtla doludur.
+  en: >-
+    Since the dense earth is filled with so many conscious living beings, in a universe where life is the light of
+    existence and matter but a husk, the heavens too are full of their fitting conscious inhabitants, the angels and
+    spirit beings.
+
+kategori: iman_hakikati
+
+maksad:
+  - {maksadlar: [tevhid], ifade: "en parlak bir bürhân-ı vahdeti", metin_id: sozler/29/maksad-01/esas-01/c027}
+  - {maksadlar: [adalet-ibadet], ifade: "nihâyetsiz bir vazife-i tefekkür ve ubûdiyet ister", metin_id: sozler/29/mukaddime/c013}
+
+# Köprü düzeni (K-065, K-070): Yirmidokuzuncu Söz'ün Mukaddimesi ve Birinci Maksadı (melâike). Onbeşinci Söz'ün
+# Birinci Basamağı (risale.recm-i-seyatin, semâvât sekeneleri veçhesi) aynı hakikate işaret eder. Kırk bin başlı
+# melek rivayeti `hadis.kirk-bin-basli-melek` kartında. Bütün 'metin', 'cozum' ve 'ifade'ler Risale-i Nur
+# eklentisinden birebir (e-Risale; cite ile denetlendi).
+hakikat:
+  metin: Melâike ve rûhâniyâtın vücûdu, insan ve hayvanların vücûdu kadar kat'îdir, denilebilir.
+  metin_id: sozler/29/mukaddime/c001
+  esma: [{isimler: [kadir, hakim], ifade: "O Kadîr-i Hakîm", metin_id: sozler/29/maksad-01/esas-01/c047}]
+
+temsiller:
+  - id: iki-adam-ve-saraylar
+    ad: Perişan hâne ile uzaktaki boş görünen saraylar
+    tur: beseri
+    metin: >-
+      O iki adam, bu hâli görüyorlar, bakıyorlar ki; uzakta, binler müzeyyen saraylar, àlî kasırlar görünüyor. O
+      sarayların ortalarında geniş tezgâhlar ve vüs'atli meydânlar vardır. O iki adam, uzaklık sebebiyle veyâhut göz
+      zaîfliğiyle veya o sarayın sekenelerinin gizlenmesi sebebiyle o sarayın sekeneleri, o iki adama görünmüyorlar.
+      Hem, şu perîşan hânedeki şerâit-i hayatiye, o saraylarda bulunmuyor. O vahşî, bedevî, hiç şehir görmemiş adam, bu
+      esbâba binâen görünmediklerinden ve buradaki şerâit-i hayat orada bulunmadığından der: “O saraylar, sekenelerden
+      hàlîdir, boştur; zîrûh, içinde yoktur.” der, vahşetin en ahmakça bir hezeyanını yapar.
+    metin_id: sozler/29/maksad-01/esas-01/c059..c063
+    cozum: >-
+      Şu nihâyetsiz fezâ‑yı âlem ve şu muhteşem semâvât; burçlarıyla, yıldızlarıyla, zîşuûr, zîhayat, zîrûhlarla
+      doludur.
+    cozum_id: sozler/29/maksad-01/esas-01/c075
+    esleme:
+      - {temsilde: "şu perîşan hânedeki", hakikatte: "küre-i arzın hakaret ve kesâfeti", metin_id: sozler/29/maksad-01/esas-01/c074}
+      - {temsilde: "müzeyyen saraylar", hakikatte: "şu muhteşem semâvât", metin_id: sozler/29/maksad-01/esas-01/c075}
+
+olgular:
+  - {olgu: curuyen-maddede-canlilar, metin_id: sozler/29/maksad-01/esas-01/c074, ozellik: "Kesif küre-i arzın en hasis ve kokuşmuş parçaları bile birer hayat kaynağı ve küçük canlıların toplandığı yer olur; geniş semâvâtın da şuurlu sakinleri vardır.", rol: dayanak}
+  - {olgu: sudan-canlilar, metin_id: sozler/29/maksad-01/esas-01/c043, ozellik: "Balık suda yaşadığı gibi Güneş'in ateşinde de nurani sakinler bulunur.", rol: ornek}
+
+vecheler:
+  - id: hayat-vucudun-nuru
+    ad: Hayat vücûdun nuru, şuur hayatın ziyâsı
+    hakikat:
+      metin: >-
+        Vücûdun kemâli, hayat iledir. Belki vücûdun hakîki vücûdu, hayat iledir. Hayat, vücûdun nurudur. Şuûr,
+        hayatın ziyâsıdır.
+      metin_id: sozler/29/maksad-01/esas-01/c001..c004
+      esma: [{isimler: [celil, vahid], ifade: "Zât‑ı Zülcelâl’in en parlak bir bürhân-ı vahdeti", metin_id: sozler/29/maksad-01/esas-01/c027}]
+    temsiller:
+      - id: ziya-ve-renkler
+        ad: Cisimleri gösteren ve renklere sebep olan ışık
+        tur: fiziksel
+        metin: Nasıl ki ziyâ, ecsâmın görülmesine sebebdir ve renklerin – bir kavle göre – sebeb-i vücûdudur.
+        metin_id: sozler/29/maksad-01/esas-01/c011
+        cozum: Öyle de, hayat dahi mevcûdâtın keşşâfıdır.
+        cozum_id: sozler/29/maksad-01/esas-01/c012
+        esleme:
+          - {temsilde: ziyâ, hakikatte: hayat, metin_id: sozler/29/maksad-01/esas-01/c012}
+        olgular: [isigin-renkleri]
+    olgular:
+      - {olgu: isigin-renkleri, metin_id: sozler/29/maksad-01/esas-01/c011, ozellik: "Işık cisimlerin görülmesine, bir görüşe göre renklerin varlığına sebeptir; hayat da mevcudatın keşşafıdır.", rol: ornek}
+      - {olgu: daglar, metin_id: sozler/29/maksad-01/esas-01/c018..c021, ozellik: "Hayatsız bir cisim büyük bir dağ da olsa yetim ve yalnızdır; yalnız oturduğu yerle münasebeti vardır.", rol: ornek}
+      - {olgu: bal-arisi, metin_id: sozler/29/maksad-01/esas-01/c022..c024, ozellik: "Küçücük bir arıya hayat girdiği anda bütün kâinatla, hususan yeryüzünün çiçekleriyle bir ticaret kurar; 'yeryüzü benim bahçemdir' diyebilir.", rol: dayanak}
+      - {olgu: tohumun-curuyup-filizlenmesi, metin_id: sozler/29/maksad-01/esas-01/c029..c030, ozellik: "Çekirdekteki hayat düğümünün uyanıp açılarak büyümesi o kadar yaygın ve tanıdık iken hakikati beşerin aklıyla keşfedilmemiştir.", rol: dayanak}
+
+  - id: madde-kisirdir
+    ad: Madde asıl değil, bir mânâ ile kâimdir
+    hakikat:
+      metin: >-
+        Bittecrübe, madde asıl değil ki; vücûd, ona münhasır kalsın ve tâbi olsun; belki madde, bir mânâ ile kàimdir.
+        İşte o mânâ, hayattır, rûhtur.
+      metin_id: sozler/29/maksad-01/esas-01/c081..c082
+      esma_notu: isim bağlamda anılmıyor
+    temsiller: []
+    olgular:
+      - {olgu: buyuk-ve-kucuk-canli, metin_id: sozler/29/maksad-01/esas-01/c089..c091, ozellik: "Gözle görülmeyen mikroskobik bir hayvanın keskin duyguları vardır; madde küçülüp inceldikçe hayatın eserleri artar, ruhun nuru şiddetlenir.", rol: dayanak}
+
+  - id: kanunlarin-mumessilleri
+    ad: Melâike Şerîat-ı Tekvîniye'nin hameleleridir
+    hakikat:
+      metin: >-
+        Evet, nasıl ki: Beşer bir ümmettir, “Kelâm” sıfatından gelen Şerîat‑ı İlâhiye’nin hameleleri, mümessilleri,
+        mütemessilleridir. Öyle de, melâike dahi, muazzam bir ümmettir ki, onların amele kısmı “İrâde” sıfatından gelen
+        Şerîat-ı Tekvîniye’nin hamelesi, mümessili ve mütemessilleridirler.
+      metin_id: sozler/29/maksad-01/esas-02/c028..c029
+      esma: [{isimler: [fatir], ifade: "Kudret-i Fâtıra’nın", metin_id: sozler/29/maksad-01/esas-02/c030}]
+    temsiller: []
+    olgular: []
+
+  - id: melek-i-muekkel
+    ad: Her mevcudun üstünde onun tesbihini temsil eden melek
+    hakikat:
+      metin: >-
+        Elbette, nasıl melâikeler bunların âlem-i melekûtta mümessilidirler, tesbihâtlarını ifâde ederler; bunlar dahi
+        âlem-i mülk ve âlem-i şehâdette o melâikelerin timsâlleri, hâneleri, mescidleri hükmündedirler.
+      metin_id: sozler/29/maksad-01/esas-04/c008
+      esma: [{isimler: [fatir, celil, sani], ifade: "Fâtır-ı Zülcelâl’ine tesbihât yapar ve Sâni'-i Zülcelâl’ine hamd eder", metin_id: sozler/29/maksad-01/esas-04/c006}]
+    temsiller: []
+    olgular: []
+
+yer:
+  eser: Sözler
+  bolum: Yirmidokuzuncu Söz › Mukaddime ve Birinci Maksad
+  metin_id: sozler/29/mukaddime/c001
+
+yerler: []
+
+kuran_atiflari:
+  - {sure: 77, ayet: '1-5', metin_id: sozler/29/maksad-01/esas-04/c044}
+  - {sure: 79, ayet: '1-5', metin_id: sozler/29/maksad-01/esas-04/c044}
+  - {sure: 97, ayet: '4', metin_id: sozler/29/maksad-01/esas-04/c044}
+  - {sure: 66, ayet: '6', metin_id: sozler/29/maksad-01/esas-04/c044}
+  - {sure: 21, ayet: '26-27', metin_id: sozler/29/maksad-01/esas-04/c045}
+  - {sure: 72, ayet: '1-2', metin_id: sozler/29/maksad-01/esas-04/c046..c048}
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+dogrulama_notlari:
+  - >-
+    Kanunların melâike ile vücûd bulduğu (İkinci Esâs, c012–c016) ve melâikenin Şerîat-ı Tekvîniye'nin hameleleri
+    olduğu (c028–c030) projenin çerçevesindeki şeriat-ı fıtriye kavramıyla doğrudan ilgili; Faz 2'de yasalara köprü
+    için not edildi. Üçüncü Esâs (ehl-i edyânın icmâı ve tevâtür) kartta ayrıca yazılmadı.
+  - >-
+    Kur'ân'ın melâikeye dair âyetleri (c044–c048) okuyucuya "menzil" olarak gösteriliyor; tefsir sayılmadı,
+    `kuran_atiflari`nda kaldı (K-069).

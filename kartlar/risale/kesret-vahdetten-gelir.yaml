@@ -1,0 +1,136 @@
+id: risale.kesret-vahdetten-gelir
+tur: risale
+
+ad:
+  tr: Kesret vahdetten gelir; kâinatın meyvesi insandır
+  en: Multiplicity comes from unity; the fruit of the universe is man
+
+oz:
+  tr: >-
+    Çok dallı ağaç bir çekirdekten gelip hakikatini bir meyvede topladığı gibi, kâinat ağacı da bir vahdet kaynağından
+    gelir; meyvesi insandır, kalbi kesret içinde vahdeti görür ve kâinatın tahrip ve tebdili, haşir ve neşir onun
+    içindir.
+  en: >-
+    As a many-branched tree comes from one seed and gathers its whole truth in a fruit, the tree of the universe comes
+    from a source of unity; its fruit is man, whose heart sees unity within multiplicity, and the destruction and
+    renewal of the universe, the resurrection and the gathering are for his sake.
+
+kategori: iman_hakikati
+
+maksad:
+  - {maksadlar: [tevhid], ifade: "kesret içinde sırr-ı vahdeti görür", metin_id: sozler/32/mevkif-02/maksad-02/hatime/c021}
+  - {maksadlar: [hasir], ifade: "neşir ve haşir gibi muazzam inkılâblara medâr olmuş", metin_id: sozler/32/mevkif-02/maksad-02/hatime/c033}
+
+# Köprü düzeni (K-065, K-070): Otuzikinci Söz, İkinci Mevkıf, İkinci Maksadın Hâtimesi (çınar ağacının meyvelerine
+# bakarken gelen Arabî tefekkür ve Türkçe meâli). Haşrin mertebeleri temsilsiz bir hakikat olduğu için veçhe (K-045).
+# Hâtime'nin sonundaki "Bir Suâl" (kıyâs-ı temsîlî ve kinâî hikâyeler) kendi temsilleriyle `risale.kiyas-i-temsili`
+# kartında. Bütün 'metin', 'cozum' ve 'ifade'ler Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi).
+hakikat:
+  metin: >-
+    Öyle de: Şu şecere-i kâinât, bir menba'-ı vahdetten vücûd alır, terbiye görür. Ve o kâinâtın meyvesi olan insan,
+    şu kesret-i mevcûdât içinde, vahdeti gösterdiği gibi; kalbi dahi îmân gözüyle kesret içinde sırr-ı vahdeti görür.
+  metin_id: sozler/32/mevkif-02/maksad-02/hatime/c020..c021
+  esma: [{isimler: [halik, celil], ifade: "Hàlık‑ı Zülcelâl’inin", metin_id: sozler/32/mevkif-02/maksad-02/hatime/c019}]
+
+temsiller:
+  - id: tek-cekirdekten-agac
+    ad: Bir çekirdekten gelip bir meyvede toplanan ağaç
+    tur: fiziksel
+    metin: >-
+      Nasıl ki; şu ağacın kesretli dal ve budakları bir tek çekirdekten gelmiş ve şu ağacın san'atkârının icâd ve
+      tasvirde vahdetini gösteriyor‥ Sonra şu ağaç, dal ve budak salıp tekessür ve intişar ettikten sonra bütün
+      hakikatini bir meyvede toplar. Bütün mânâsını bir çekirdekte derceder.
+    metin_id: sozler/32/mevkif-02/maksad-02/hatime/c016..c018
+    cozum: >-
+      Öyle de: Şu şecere-i kâinât, bir menba'-ı vahdetten vücûd alır, terbiye görür.
+    cozum_id: sozler/32/mevkif-02/maksad-02/hatime/c020
+    esleme:
+      - {temsilde: "şu ağacın kesretli dal ve budakları", hakikatte: "Şu şecere-i kâinât", metin_id: sozler/32/mevkif-02/maksad-02/hatime/c020}
+      - {temsilde: "bir tek çekirdekten", hakikatte: "bir menba'-ı vahdetten", metin_id: sozler/32/mevkif-02/maksad-02/hatime/c020}
+      - {temsilde: "bir meyvede", hakikatte: "o kâinâtın meyvesi olan insan", metin_id: sozler/32/mevkif-02/maksad-02/hatime/c021}
+    olgular: [tohumun-agaci-tasimasi]
+
+olgular:
+  - {olgu: tohumun-agaci-tasimasi, metin_id: sozler/32/mevkif-02/maksad-02/hatime/c013..c018, ozellik: "Her meyve 'bütün o ağaç bizdedir' der; çok dallı ağaç bir tek çekirdekten gelir, dal budak salıp yayıldıktan sonra bütün hakikatini bir meyvede toplar, bütün mânâsını bir çekirdekte derceder.", rol: ornek}
+
+vecheler:
+  - id: insan-kainatin-meyvesi
+    ad: Kâinatın meyvesi insan
+    hakikat:
+      metin: >-
+        Öyle de: Şu şecere‑i kâinâtın semeresi olan beşer; kâinâtın vücûdundan ve icâdından maksûd odur ve icâd-ı
+        mevcûdâtın gayesi de odur. Ve o meyvenin çekirdeği olan insanın kalbi dahi, Sâni'-i kâinât’ın en münevver ve
+        en câmi' bir âyinesidir. İşte şu hikmettendir ki: Şu küçücük insan, neşir ve haşir gibi muazzam inkılâblara
+        medâr olmuş.
+      metin_id: sozler/32/mevkif-02/maksad-02/hatime/c031..c033
+      esma: [{isimler: [sani], ifade: "Sâni'-i kâinât’ın", metin_id: sozler/32/mevkif-02/maksad-02/hatime/c032}]
+    temsiller:
+      - id: meyveye-bakan-tedbir
+        ad: Bütün ağaca bakan tedbirin bir meyveye bakması
+        tur: fiziksel
+        metin: >-
+          Nasıl şu ağaca müteveccih küllî nazar, küllî tedbir, külliyetiyle ve umumiyetiyle bir tek meyveye bakar.
+          Çünkü; o meyve, o ağaca bir misâl-i musağğardır. Hem o ağaçtan maksûd, odur. Hem o küllî nazar ve umumî
+          tedbir, bir meyvenin içinde, herbir çekirdeğe dahi nazar eder. Çünkü; çekirdek, umum ağacın mânâsını,
+          fihristesini taşıyor.
+        metin_id: sozler/32/mevkif-02/maksad-02/hatime/c023..c027
+        cozum: >-
+          Öyle de: Şu şecere‑i kâinâtın semeresi olan beşer; kâinâtın vücûdundan ve icâdından maksûd odur ve
+          icâd-ı mevcûdâtın gayesi de odur.
+        cozum_id: sozler/32/mevkif-02/maksad-02/hatime/c031
+        esleme:
+          - {temsilde: "bir tek meyveye", hakikatte: "semeresi olan beşer", metin_id: sozler/32/mevkif-02/maksad-02/hatime/c031}
+          - {temsilde: "herbir çekirdeğe", hakikatte: "o meyvenin çekirdeği olan insanın kalbi", metin_id: sozler/32/mevkif-02/maksad-02/hatime/c032}
+        esma: [{isimler: [rabb], ifade: "Hikmet‑i Rabbâniye’nin", metin_id: sozler/32/mevkif-02/maksad-02/hatime/c022}]
+        olgular: [agacin-meyveye-yonelmesi]
+      - id: budanan-agac
+        ad: Meyveleri için budanan ve aşılanan ağaç
+        tur: fiziksel
+        metin: >-
+          Hem şu koca ağaç, o küçük meyveler için bazen budanır, kesilir, tecdîd için bazı cihetleri tahrib edilir.
+          Daha güzel, bâkî meyveler vermek için, aşılanır…
+        metin_id: sozler/32/mevkif-02/maksad-02/hatime/c029..c030
+        cozum: Kâinâtın, tahrib ve tebdiline sebeb olur. Onun muhâkemesi için dünya kapısı kapanıp, âhiret kapısı açılır.
+        cozum_id: sozler/32/mevkif-02/maksad-02/hatime/c034..c035
+        esleme:
+          - {temsilde: "tecdîd için bazı cihetleri tahrib edilir", hakikatte: "Kâinâtın, tahrib ve tebdiline sebeb olur", metin_id: sozler/32/mevkif-02/maksad-02/hatime/c034}
+        olgular: [budama-ve-asilama]
+    olgular:
+      - {olgu: agacin-meyveye-yonelmesi, metin_id: sozler/32/mevkif-02/maksad-02/hatime/c023..c028, ozellik: "Ağaca yönelen küllî nazar ve tedbir bir meyveye bakar, çünkü meyve ağacın küçük misali ve ondan maksûddur; meyvenin içinde her çekirdeğe de bakar, çünkü çekirdek bütün ağacın fihristesini taşır.", rol: ornek, esma: [{isimler: [rabb], ifade: "Hikmet‑i Rabbâniye’nin", metin_id: sozler/32/mevkif-02/maksad-02/hatime/c022}]}
+      - {olgu: budama-ve-asilama, metin_id: sozler/32/mevkif-02/maksad-02/hatime/c029..c030, ozellik: "Koca ağaç küçük meyveler için budanır, kesilir, yenilenmek için bazı yerleri tahrip edilir; daha güzel ve bâkî meyveler vermek için aşılanır.", rol: ornek}
+
+  - id: hasrin-mertebeleri
+    ad: Haşrin mertebeleri
+    hakikat:
+      metin: >-
+        Fakat haşrin merâtibi var. Bir kısmına îmân farzdır, mârifeti lâzımdır. Diğer kısmı, terakkiyât-ı rûhiye ve
+        fikriyenin derecâtına göre görünür ve ilim ve mârifeti lâzım olur. Kur'ân-ı Hakîm, en basit ve kolay olan
+        mertebeyi kat'î ve kuvvetli isbât için, en geniş ve en büyük bir dâire-i haşri açacak bir kudreti gösteriyor.
+      metin_id: sozler/32/mevkif-02/maksad-02/hatime/c040..c043
+      esma: [{isimler: [rabb], ifade: "Hikmet-i Rabbâniye", metin_id: sozler/32/mevkif-02/maksad-02/hatime/c054}]
+    temsiller: []
+    olgular:
+      - {olgu: tohumun-curuyup-filizlenmesi, metin_id: sozler/32/mevkif-02/maksad-02/hatime/c044..c045, ozellik: "Ceset çürür, ama içinde bir çekirdek ya da tohum hükmünde olan küçük bir cüz (acbü'z-zeneb) bâki kalır ve haşirde ceset onun üstünde yeniden yaratılır.", rol: ornek, esma: [{isimler: [hak], ifade: "Cenâb-ı Hak", metin_id: sozler/32/mevkif-02/maksad-02/hatime/c045}]}
+      - {olgu: baharda-canlanma, metin_id: sozler/32/mevkif-02/maksad-02/hatime/c046, ozellik: "Herkese îmânı lâzım olan haşir mertebesi o kadar kolaydır ki her baharda milyonlarca misali görülür.", rol: dayanak}
+
+yer:
+  eser: Sözler
+  bolum: Otuzikinci Söz › İkinci Mevkıf › İkinci Maksadın Hâtimesi
+  metin_id: sozler/32/mevkif-02/maksad-02/hatime/c020..c021
+
+yerler: []
+
+kuran_atiflari: []
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+dogrulama_notlari:
+  - >-
+    Hâtime'nin Arabî tefekkürü (c004, c006) Arapça olduğu için alıntılanmadı; Türkçe meâli (c008–c035) okundu.
+    Haşrin mertebeleri (c039–c054) temsilsiz bir hakikat olduğu için ayrı kart değil veçhe; Kur'an'ın en küçük
+    mertebe için gösterdiği daireler (zerrâtın haşri, yıldızların dağılması, sayha ile diriltme, dağların uçması)
+    belli bir ayet anılmadan sayılıyor. Acbü'z-zeneb'e dair söz metinde hadis olarak işaretlenmemiş; hadis kartı
+    açılmadı.

@@ -1,0 +1,111 @@
+id: risale.her-sey-yazilidir
+tur: risale
+
+ad:
+  tr: Kudret masdar, kader mistar
+  en: Power is the source, destiny the ruled lines
+
+oz:
+  tr: >-
+    Kadere îmân îmânın rüknüdür: her şey vücûdundan evvel çekirdeklerde ve ölçülerde, vücûdundan sonra meyvelerde ve
+    hafızalarda yazılıdır; kudret o mânâ kitabını kader mistarı üstünde yazar.
+  en: >-
+    Belief in destiny is a pillar of faith: everything is written before it exists in seeds and measures, and after it
+    exists in fruits and memories; power writes that book of meanings on the ruled lines of destiny.
+
+kategori: iman_hakikati
+
+maksad_notu: maksat bağlamda anılmıyor
+
+# Köprü düzeni (K-065, K-070): Yirmialtıncı Söz'ün Üçüncü Mebhası. Vücûddan sonra yazılış (meyveler ve kuvve-i
+# hâfıza, Mukaddime c019–c023) `risale.hafiziyet` kartının hakikati; yer olarak orada. Bütün 'metin', 'cozum' ve
+# 'ifade'ler Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi).
+hakikat:
+  metin: Kudret masdardır, kader mistardır. Kudret, o maânî kitabını, o mistar üstünde yazar.
+  metin_id: sozler/26/mebhas-03/netice-i-meram/c006..c007
+  esma: [{isimler: [hak], ifade: "Cenâb‑ı Hakk’ın takdiriyledir", metin_id: sozler/26/mebhas-03/c002}]
+
+temsiller:
+  - id: katre-ve-bulut
+    ad: Buluttan haber veren katreler, kaynağı gösteren sızıntılar
+    tur: fiziksel
+    metin: >-
+      Evet, nasıl katreler buluttan haber verir; reşhalar su menba'ını gösterir; senedler, cüzdanlar, bir
+      defter-i kebîrin vücûduna işâret ederler…
+    metin_id: sozler/26/mebhas-03/mukaddime/c025
+    cozum: >-
+      Öyle de; şu meşhûdumuz olan zîhayatlardaki intizam-ı maddî olan bedîhî kader ve intizam-ı manevî ve hayatî olan
+      nazarî kaderin reşhaları, katreleri, senedleri, cüzdanları hükmünde olan meyveler, nutfeler, tohumlar,
+      çekirdekler, sûretler, şekiller, bilbedâhe “Kitab‑ı Mübîn” denilen irâde ve evâmir‑i tekvîniyenin
+      defterini ve “İmâm‑ı Mübîn” denilen ilm‑i İlâhî’nin bir dîvânı olan “Levh‑i Mahfûz”u gösterir.
+    cozum_id: sozler/26/mebhas-03/mukaddime/c026
+    esleme:
+      - {temsilde: katreler, hakikatte: "meyveler, nutfeler, tohumlar, çekirdekler, sûretler, şekiller", metin_id: sozler/26/mebhas-03/mukaddime/c026}
+    esma: [{isimler: [allah], ifade: "ilm‑i İlâhî’nin bir dîvânı", metin_id: sozler/26/mebhas-03/mukaddime/c026}]
+    olgular: [bulut-ve-yagmur, pinar]
+
+olgular:
+  - {olgu: buyumede-bicimlenme, metin_id: sozler/26/mebhas-03/netice-i-meram/c001..c004, ozellik: "Her canlının zerreleri büyüme zamanında eğri büğrü sınırlara gidip durur, yol değiştirir; sınırların sonunda birer hikmet ve fayda meyve verir.", rol: dayanak}
+  - {olgu: bulut-ve-yagmur, metin_id: sozler/26/mebhas-03/mukaddime/c025, ozellik: "Yağmur damlaları geldikleri buluttan haber verir.", rol: ornek}
+  - {olgu: pinar, metin_id: sozler/26/mebhas-03/mukaddime/c025, ozellik: "Sızıntılar suyun kaynağını gösterir.", rol: ornek}
+
+vecheler:
+  - id: vucuddan-evvel-yazili
+    ad: Her şey vücûdundan evvel yazılıdır
+    hakikat:
+      metin: >-
+        Amma, vücûdundan evvel herşey mukadder ve yazılı olduğuna delil; bütün mebâdî ve çekirdekler ve mekàdîr ve
+        sûretler, birer şâhiddir.
+      metin_id: sozler/26/mebhas-03/mukaddime/c004
+      esma: [{isimler: [allah], ifade: "emir ve ilm‑i İlâhî’nin bir ünvânı", metin_id: sozler/26/mebhas-03/mukaddime/c015}]
+    temsiller: []
+    olgular:
+      - {olgu: tohumun-agaci-tasimasi, metin_id: sozler/26/mebhas-03/mukaddime/c005..c007, ozellik: "Maddeten basit ve birbirinin aynı olan tohum ve çekirdeklerde, ağacın başına gelecek bütün vakıalar kaderle çizilmiş bir fihrist gibi yazılıdır.", rol: dayanak}
+      - {olgu: buyumede-bicimlenme, metin_id: sozler/26/mebhas-03/mukaddime/c008..c013, ozellik: "Her canlı hikmetli bir kalıptan çıkmış gibi muntazam bir ölçü ve şekil alır; büyürken kör ve şuursuz zerreler eğri büğrü sınırlarda durur, yol değiştirir.", rol: dayanak}
+
+  - id: kadere-imanin-lezzeti
+    ad: Kadere îmân ağırlığı kaderin gemisine atar
+    hakikat:
+      metin: >-
+        İşte kadere îmân, bütün o ağırlığı kaderin sefînesine atar, kemâl‑i rahat ile, rûh ve kalbin kemâl-i
+        hürriyetiyle kemâlâtında serbest cevelânına meydân veriyor.
+      metin_id: sozler/26/mebhas-03/netice-i-meram/c020
+      esma: [{isimler: [hak], ifade: "Cenâb‑ı Hakk’ın takdiriyledir", metin_id: sozler/26/mebhas-03/c002}]
+    temsiller:
+      - id: sarayin-misafiri
+        ad: Sarayın sahibini tanıyan misafir
+        tur: beseri
+        metin: >-
+          İkinci adam pâdişahı tanır, pâdişaha kendini misâfir bilir. Bütün o bahçede, o sarayda olan işler, bir
+          nizâm-ı kanunla cereyan ettiğini, herşey bir programla, kemâl-i sühûletle işlediğini i'tikàd eder. Zahmet ve
+          külfetleri, pâdişahın kanununa bırakıp, kemâl-i safâ ile o Cennet-misâl bahçenin bütün lezzetlerinden
+          istifade edip, pâdişahın merhametine ve idare kanunlarının güzelliğine istinâden herşeyi hoş görür, kemâl-i
+          lezzet ve saâdetle hayatını geçirir.
+        metin_id: sozler/26/mebhas-03/netice-i-meram/c033..c035
+        esleme:
+          - {temsilde: "Zahmet ve külfetleri", hakikatte: "bütün o ağırlığı", metin_id: sozler/26/mebhas-03/netice-i-meram/c020}
+          - {temsilde: "pâdişahın kanununa", hakikatte: "kaderin sefînesine", metin_id: sozler/26/mebhas-03/netice-i-meram/c020}
+    olgular: []
+
+yer:
+  eser: Sözler
+  bolum: Yirmialtıncı Söz › Üçüncü Mebhas
+  metin_id: sozler/26/mebhas-03/netice-i-meram/c006..c007
+
+yerler: []
+
+kuran_atiflari:
+  - {sure: 6, ayet: '59', metin_id: sozler/26/mebhas-03/mukaddime/c001}
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+dogrulama_notlari:
+  - >-
+    Kader îmânın altı rüknündendir, ama dört maksattan biri değil; bağlamda maksadın anış sözü geçmiyor
+    (`maksad_notu`). Büyürken eğri büğrü sınırlarda duran zerreler için yeni olgu açıldı (`buyumede-bicimlenme`).
+  - >-
+    Saray temsilinde metin iki adamı karşılaştırıyor (c025–c035); kartta padişahı tanıyan ikinci adam yazıldı.
+    Temsilin sonundaki hadis (c036) `hadis.kadere-iman` kartında.

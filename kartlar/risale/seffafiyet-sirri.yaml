@@ -50,7 +50,7 @@ temsiller:
     olgular: [gunesin-aksi]
 
 olgular:
-  - {olgu: gunesin-aksi, metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-01/c002..c004, ozellik: "Güneşin aksi denizin yüzünde de her katresinde de aynı hüviyeti gösterir; şems fâil-i muhtar olsa bütün yeryüzüne verdiği feyz bir zerreye verdiğinden ağır olmazdı.", rol: dayanak, esma: [{isimler: [kadir, celil], ifade: "Kadîr‑i Zülcelâl", metin_id: sozler/29/maksad-02/esas-03/c008}]}
+  - {olgu: gunesin-aksi, metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-01/c002..c004, ozellik: "Güneşin aksi denizin yüzünde de her katresinde de aynı hüviyeti gösterir; şems fâil-i muhtar olsa bütün yeryüzüne verdiği feyz bir zerreye verdiğinden ağır olmazdı.", rol: dayanak}
   - {olgu: gunesin-aksi, metin_id: sozler/10/hatime/c011, ozellik: "Şeffaf bir zerrenin küçük göz bebeği güneşin aksini almada denizin geniş yüzüne eşittir.", rol: dayanak, esma: [{isimler: [kadir], ifade: "Kadîr‑i Mutlak", metin_id: sozler/10/hatime/c019}]}
 
 yer:

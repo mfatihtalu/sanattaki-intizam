@@ -1,0 +1,159 @@
+id: risale.esmanin-daireleri
+tur: risale
+
+ad:
+  tr: Esmânın daireleri
+  en: The domains of the Divine Names
+
+oz:
+  tr: >-
+    Kâinatın her âleminde ve her tâifesinde Esmâ-i Hüsnâ'dan bir isim hâkim olarak tecelli eder, öteki isimler onun
+    içinde bulunur; isimler birbiri içinde görünür.
+  en: >-
+    In every realm and class of the universe one of the Most Beautiful Names manifests as the ruling name, the others
+    abiding within it; the names appear within one another.
+
+kategori: iman_hakikati
+
+maksad_notu: maksat bağlamda anılmıyor
+
+# Köprü düzeni (K-065, K-070): Yirmidördüncü Söz'ün Birinci Dalı tek kart. Bütün 'metin', 'cozum' ve 'ifade'ler
+# Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi).
+hakikat:
+  metin: >-
+    Bununla beraber kâinâtın herbir âleminde, herbir tâifesinde, Esmâ‑i Hüsnâ’dan bir ismin ünvânı tecellî eder. O
+    isim o dâirede hâkimdir. Başka isimler orada ona tâbidirler; belki onun zımnında bulunurlar.
+  metin_id: sozler/24/dal-01/c011..c013
+  esma: [{isimler: [rabb], ifade: "Ezel, Ebed Sultan’ı olan Rabbü'l‑Âlemîn", metin_id: sozler/24/dal-01/c007}]
+
+temsiller:
+  - id: sultanin-unvanlari
+    ad: Bir sultanın dairelerdeki ünvanları
+    tur: beseri
+    metin: >-
+      Nasıl ki, bir sultanın kendi hükûmetinin dâirelerinde ayrı ayrı ünvânları ve raiyetinin tabakalarında başka
+      başka nâm ve vasıfları ve saltanatının mertebelerinde çeşit çeşit isim ve alâmetleri vardır… Meselâ; adliye
+      dâiresinde hâkim‑i âdil ve mülkiyede sultan ve askeriyede kumandan-ı a'zam ve ilmiyede halife… Daha buna
+      kıyâsen sâir isim ve ünvânlarını bilsen anlarsın ki; bir tek pâdişah, saltanatının dâirelerinde ve tabaka-i
+      hükûmet mertebelerinde bin isim ve ünvâna sâhib olabilir. Güyâ o hâkim, herbir dâirede şahsiyet-i maneviye
+      haysiyetiyle ve telefonuyla mevcûd ve hâzırdır; bulunur ve bilir. Ve her tabakada kanunuyla, nizâmıyla,
+      mümessiliyle meşhûd ve nâzırdır; görünür, görür. Ve herbir mertebede perde arkasında hükmüyle, ilmiyle,
+      kuvvetiyle mutasarrıf ve basîrdir; idare eder, bakar.
+    metin_id: sozler/24/dal-01/c001..c006
+    cozum: >-
+      Öyle de: Ezel, Ebed Sultan’ı olan Rabbü'l‑Âlemîn için, Rubûbiyet’inin mertebelerinde ayrı ayrı, fakat birbirine
+      bakar şe'n ve nâmları; ve Ulûhiyet’inin dâirelerinde başka başka, fakat birbiri içinde görünür isim ve nişanları;
+      ve haşmet-nümâ icraatında ayrı ayrı, fakat birbirine benzer temessül ve cilveleri; ve kudretinin tasarrufâtında
+      başka başka, fakat birbirini ihsâs eder ünvânları var. Ve sıfatlarının tecelliyâtında başka başka, fakat
+      birbirini gösterir mukaddes zuhûratı var. Ve ef'âlinin cilvelerinde çeşit çeşit, fakat birbirini ikmal eder
+      hikmetli tasarrufâtı var. Ve rengârenk san'atında ve mütenevvi' masnûâtında çeşit çeşit, fakat birbirini temâşâ
+      eder haşmetli Rubûbiyât’ı vardır.
+    cozum_id: sozler/24/dal-01/c007..c010
+    esleme:
+      - {temsilde: "bir sultanın", hakikatte: "Ezel, Ebed Sultan’ı olan Rabbü'l‑Âlemîn", metin_id: sozler/24/dal-01/c007}
+      - {temsilde: "hükûmetinin dâirelerinde ayrı ayrı ünvânları", hakikatte: "Ulûhiyet’inin dâirelerinde başka başka, fakat birbiri içinde görünür isim ve nişanları", metin_id: sozler/24/dal-01/c007}
+      - {temsilde: "saltanatının mertebelerinde çeşit çeşit isim ve alâmetleri", hakikatte: "Rubûbiyet’inin mertebelerinde ayrı ayrı, fakat birbirine bakar şe'n ve nâmları", metin_id: sozler/24/dal-01/c007}
+    olgular: []
+  - id: hoca-ve-zabit
+    ad: Hem hoca hem zabit olan adam
+    tur: beseri
+    metin: >-
+      İşte, nasıl eğer bir adam hem hoca, hem zâbit, hem adliye kâtibi, hem mülkiye müfettişi olsa; onun herbir
+      dâirede birer nisbeti, birer vazifesi, birer hizmeti, birer maaşı, birer mes'ûliyeti, birer terakkiyâtı ve
+      muvaffakıyetsizliğine sebeb birer düşman ve rakìbleri oluyor. Ve pâdişaha karşı çok ünvânlarla görünüyor ve
+      görür. Ve çok lisânlarla ondan medet ister. Ve âmirinin çok ünvânlarına müracaat eder. Ve düşmanların şerrinden
+      kurtulmak için muâvenetini çok sûretlerle taleb eder.
+    metin_id: sozler/24/dal-01/c066..c070
+    cozum: >-
+      Öyle de: Çok esmâya mazhar ve çok vazifelerle mükellef ve çok düşmanlara mübtelâ olan insan; münâcâtında,
+      istiâzesinde çok isimleri zikreder. Nasıl ki, nev'‑i insanın medâr-ı fahri ve – elhak – en hakîki insan-ı kâmil
+      olan Muhammed-i Arabî Aleyhissalâtü Vesselâm, Cevşenü'l-Kebîr nâmındaki münâcâtında binbir ismiyle duâ ediyor,
+      ateşten istiâze ediyor.
+    cozum_id: sozler/24/dal-01/c071..c072
+    esleme:
+      - {temsilde: "hem hoca, hem zâbit, hem adliye kâtibi, hem mülkiye müfettişi", hakikatte: "Çok esmâya mazhar ve çok vazifelerle mükellef", metin_id: sozler/24/dal-01/c071}
+      - {temsilde: "düşmanların şerrinden kurtulmak için muâvenetini çok sûretlerle taleb eder", hakikatte: "münâcâtında, istiâzesinde çok isimleri zikreder", metin_id: sozler/24/dal-01/c071}
+    olgular: []
+
+# Metnin "git fırtınalı bir denizden, zelzeleli bir zeminden sor" diye her âlemde hâkim ismi gösterdiği yerler:
+# her âlem kendi ismini söyler; isim metnin o âleme söylettiği sözden birebir.
+olgular:
+  - olgu: sarsinti
+    metin_id: sozler/24/dal-01/c026..c031
+    ozellik: "Zelzeleli zemin Celîl ismini söyler."
+    rol: dayanak
+    esma: [{isimler: [celil], ifade: "Yâ Celîl", metin_id: sozler/24/dal-01/c028}]
+  - olgu: deniz
+    metin_id: sozler/24/dal-01/c026..c031
+    ozellik: "Fırtınalı deniz Celîl ismini söyler."
+    rol: dayanak
+    esma: [{isimler: [celil], ifade: "Yâ Celîl", metin_id: sozler/24/dal-01/c029}]
+  - olgu: yavrularin-gelisimi
+    metin_id: sozler/24/dal-01/c032..c037
+    ozellik: "Deniz içinde ve zemin yüzünde merhamet ve şefkatle terbiye edilen küçük hayvanlar ve yavrular Cemîl ve Rahîm isimlerini söyler."
+    rol: dayanak
+    esma:
+      - {isimler: [cemil], ifade: "Yâ Cemîl", metin_id: sozler/24/dal-01/c034}
+      - {isimler: [rahim], ifade: "Yâ Rahîm", metin_id: sozler/24/dal-01/c036}
+  - olgu: gok
+    metin_id: sozler/24/dal-01/c038..c039
+    ozellik: "Semâ celâl içinde cemâli söyler."
+    rol: dayanak
+    esma: [{isimler: [celil, cemil], ifade: "Yâ Celîl‑i Zülcemâl", metin_id: sozler/24/dal-01/c039}]
+  - olgu: yer
+    metin_id: sozler/24/dal-01/c040..c041
+    ozellik: "Arz cemâl içinde celâli söyler."
+    rol: dayanak
+    esma: [{isimler: [cemil, celil], ifade: "Yâ Cemîl‑i Zülcelâl", metin_id: sozler/24/dal-01/c041}]
+  - olgu: gunluk-ihtiyaclar
+    metin_id: sozler/24/dal-01/c042..c044
+    ozellik: "Hayvanlar rızıklanmalarıyla Rahmân ve Rezzâk isimlerini söyler."
+    rol: dayanak
+    esma:
+      - {isimler: [rahman], ifade: "Yâ Rahmân", metin_id: sozler/24/dal-01/c043}
+      - {isimler: [rezzak], ifade: "Yâ Rezzâk", metin_id: sozler/24/dal-01/c044}
+  - olgu: baharda-canlanma
+    metin_id: sozler/24/dal-01/c046..c053
+    ozellik: "Bahar Rahmân, Rahîm, Kerîm, Latîf, Musavvir ve Münevvir gibi pek çok ismi söyler."
+    rol: dayanak
+    esma:
+      - {isimler: [rahman], ifade: "Yâ Rahmân", metin_id: sozler/24/dal-01/c047}
+      - {isimler: [rahim], ifade: "Yâ Rahîm", metin_id: sozler/24/dal-01/c048}
+      - {isimler: [kerim], ifade: "Yâ Kerîm", metin_id: sozler/24/dal-01/c049}
+      - {isimler: [latif], ifade: "Yâ Latîf", metin_id: sozler/24/dal-01/c050}
+      - {isimler: [musavvir], ifade: "Yâ Musavvir", metin_id: sozler/24/dal-01/c052}
+      - {isimler: [munevvir], ifade: "Yâ Münevvir", metin_id: sozler/24/dal-01/c053}
+  - olgu: hayvan-davranisi
+    metin_id: sozler/24/dal-01/c037/h1/c012..c019
+    ozellik: "Kedilerin mırlaması 'Yâ Rahîm' zikri olur; okşandıklarında nimete hamd olarak sebepleri bırakıp Hâlık-ı Rahîm'in rahmetini ilan ederler."
+    rol: dayanak
+    esma: [{isimler: [halik, rahim], ifade: "Hàlık-ı Rahîm’inin rahmetini", metin_id: sozler/24/dal-01/c037/h1/c019}]
+
+vecheler: []
+
+yer:
+  eser: Sözler
+  bolum: Yirmidördüncü Söz › Birinci Dal
+  metin_id: sozler/24/dal-01/c011..c013
+
+yerler: []
+
+kuran_atiflari:
+  - {sure: 20, ayet: '8', metin_id: sozler/24/c005}
+  - {sure: 112, ayet: '1', metin_id: sozler/24/dal-01/c023}
+  - {sure: 114, ayet: '1', metin_id: sozler/24/dal-01/c073}
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+dogrulama_notlari:
+  - >-
+    Metnin zelzeleli zemine, fırtınalı denize ve bahara söylettiği isimlerden Azîz, Cebbâr, Hannân, Atûf, Muhsin ve
+    Müzeyyin; Birinci Dal'ın andığı Vedûd isim sözlüğünde yok (Cevşen yeriyle eklenmeli); yalnız sözlükteki isimler
+    yazıldı.
+  - >-
+    Hâlık isminin mertebelerindeki perdeler (c016–c018) ve isimlerin tenevvüünden şeriat, tarikat ve meşreplerin
+    tenevvüü (c062–c065) temsilsiz ve olgusuz olduğundan veçhe yapılmadı. Birinci Dal'da maksatların anış sözleri
+    geçmiyor (ibâdât kelimesi anış sözlüğünde yok).

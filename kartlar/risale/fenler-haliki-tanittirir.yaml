@@ -1,0 +1,200 @@
+id: risale.fenler-haliki-tanittirir
+tur: risale
+
+ad:
+  tr: Her fen Hâlık'ı tanıttırır
+  en: Every science makes the Creator known
+
+oz:
+  tr: >-
+    Okunan her fen kendi mikyasıyla küre-i arzı bir eczâhâne, makine, depo ve ordugâh, yıldızları lamba, kâinatı bir
+    kitap gibi gösterip kâinatın Hâlık-ı Zülcelâl'ini esmâsıyla tanıttırır.
+  en: >-
+    Each science, by its own measure, shows the earth as a pharmacy, a machine, a depot and an army camp, the stars as
+    lamps and the universe as a book, and so makes known the Majestic Creator of the universe through His Names.
+
+kategori: iman_hakikati
+
+maksad:
+  - {maksadlar: [tevhid], ifade: "bu muhteşem ve parlak bir bürhân‑ı vahdâniyet olan mezkûr hücceti", metin_id: sozler/13/makam-02/mesele-06/c023}
+
+# Köprü düzeni (K-065, K-070): Meyve Risalesi'nin Altıncı Mes'elesi (Onüçüncü Söz'e eklenmiş) tek kart; altı fen,
+# altı beşerî temsil. Çözümler temsil unsurlarını küre-i arza, bahara ve yıldızlara eşlediği için olgular dayanaktır
+# (K-066). Bütün 'metin', 'cozum' ve 'ifade'ler Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi).
+hakikat:
+  metin: >-
+    İşte bu fenlere kıyâsen, yüzer fünûndan herbir fen, geniş mikyâsıyla ve hususî aynasıyla ve dûrbînli gözüyle ve
+    ibretli nazarıyla bu kâinâtın Hàlık‑ı Zülcelâl’ini esmâsıyla bildirir; sıfâtını, kemâlâtını tanıttırır.
+  metin_id: sozler/13/makam-02/mesele-06/c022
+  esma: [{isimler: [halik, celil], ifade: "bu kâinâtın Hàlık‑ı Zülcelâl’ini", metin_id: sozler/13/makam-02/mesele-06/c022}]
+
+temsiller:
+  - id: eczahane
+    ad: Eczâhâne ve hakîm eczâcı (fenn-i tıb)
+    tur: beseri
+    metin: >-
+      Meselâ: Nasıl ki mükemmel bir eczâhâne ki; her kavanozunda hàrika ve hassas mîzanlarla alınmış hayatdâr
+      mâcunlar ve tiryâklar var. Şüphesiz gayet mehâretli ve kimyager ve hakîm bir eczâcıyı gösterir.
+    metin_id: sozler/13/makam-02/mesele-06/c005..c006
+    cozum: >-
+      Öyle de: Küre‑i arz eczâhânesinde bulunan dört yüz bin çeşit nebâtât ve hayvanat kavanozlarındaki zîhayat
+      mâcunlar ve tiryâklar cihetiyle, bu çarşıdaki eczâhâneden ne derece ziyâde mükemmel ve büyük olması nisbetinde –
+      okuduğunuz fenn-i tıb mikyâsıyla – küre-i arz eczâhâne-i kübrâsının eczâcısı olan Hakîm-i Zülcelâl’i hattâ kör
+      gözlere de gösterir, tanıttırır.
+    cozum_id: sozler/13/makam-02/mesele-06/c007
+    esleme:
+      - {temsilde: "mükemmel bir eczâhâne", hakikatte: "küre‑i arz eczâhânesi", metin_id: sozler/13/makam-02/mesele-06/c007}
+      - {temsilde: "hayatdâr mâcunlar ve tiryâklar", hakikatte: "dört yüz bin çeşit nebâtât ve hayvanat", metin_id: sozler/13/makam-02/mesele-06/c007}
+      - {temsilde: "hakîm bir eczâcı", hakikatte: "Hakîm-i Zülcelâl", metin_id: sozler/13/makam-02/mesele-06/c007}
+    esma: [{isimler: [hakim, celil], ifade: "eczâcısı olan Hakîm-i Zülcelâl’i", metin_id: sozler/13/makam-02/mesele-06/c007}]
+    olgular: [canli-turleri]
+
+  - id: fabrika
+    ad: Basit maddeden binlerce kumaş dokuyan fabrika (fenn-i makine)
+    tur: beseri
+    metin: >-
+      Hem meselâ: Nasıl bir hàrika fabrika ki; binler çeşit çeşit kumaşları basit bir maddeden dokuyor; şeksiz, bir
+      fabrikatörü ve mehâretli bir makinisti tanıttırır.
+    metin_id: sozler/13/makam-02/mesele-06/c008
+    cozum: >-
+      Öyle de: Küre‑i arz denilen yüz binler başlı, her başında yüz binler mükemmel fabrika bulunan bu seyyâr
+      makine-i Rabbâniye ne derecede bu insan fabrikasından büyükse, mükemmelse; o derecede – okuduğunuz fenn-i makine
+      mikyâsıyla – küre-i arzın ustasını ve sâhibini bildirir ve tanıttırır.
+    cozum_id: sozler/13/makam-02/mesele-06/c009
+    esleme:
+      - {temsilde: "hàrika fabrika", hakikatte: "küre‑i arz denilen ... seyyâr makine-i Rabbâniye", metin_id: sozler/13/makam-02/mesele-06/c009}
+    esma: [{isimler: [rabb], ifade: "bu seyyâr makine-i Rabbâniye", metin_id: sozler/13/makam-02/mesele-06/c009}]
+
+  - id: depo
+    ad: Erzak deposu ve iâşe anbarı (fenn-i iâşe)
+    tur: beseri
+    metin: >-
+      Hem meselâ: Nasıl ki gayet mükemmel binbir çeşit erzâk etrafından celbedip içinde muntazaman istif ve ihzar
+      edilmiş depo ve iâşe anbarı ve dükkân; şeksiz, bir fevkalâde iâşe ve erzâk mâlikini ve sâhibini ve memurunu
+      bildirir.
+    metin_id: sozler/13/makam-02/mesele-06/c010
+    cozum: >-
+      Öyle de: Bir senede yirmi dört bin senelik bir dâirede muntazaman seyahat eden ve yüz binler ve ayrı ayrı erzâk
+      isteyen tâifeleri içine alan ve seyahatiyle mevsimlere uğrayıp, baharı bir büyük vagon gibi, binler ayrı ayrı
+      taamlarla doldurarak, kışta erzâkı tükenen bîçâre zîhayatlara getiren ve küre‑i arz denilen bu Rahmânî iâşe
+      anbarı ve bir sefîne-i Sübhâniye ve binbir çeşit cihâzâtı ve malları ve konserve paketleri taşıyan bu depo ve
+      dükkân-ı Rabbânî, ne derece o fabrikadan büyük ve mükemmel ise; – okuduğunuz ve okuyacağınız fenn-i iâşe
+      mikyâsıyla – o kat'iyyette ve o derecede küre-i arz deposunun Sâhibini, Mutasarrıf’ını, Müdebbir’ini bildirir,
+      tanıttırır, sevdirir.
+    cozum_id: sozler/13/makam-02/mesele-06/c011
+    esleme:
+      - {temsilde: "depo ve iâşe anbarı", hakikatte: "küre‑i arz denilen bu Rahmânî iâşe anbarı", metin_id: sozler/13/makam-02/mesele-06/c011}
+    esma:
+      - {isimler: [rahman], ifade: "bu Rahmânî iâşe anbarı", metin_id: sozler/13/makam-02/mesele-06/c011}
+      - {isimler: [mudebbir], ifade: "Sâhibini, Mutasarrıf’ını, Müdebbir’ini", metin_id: sozler/13/makam-02/mesele-06/c011}
+    olgular: [yerkurenin-hareketi, mevsimler]
+
+  - id: ordu
+    ad: Dört yüz bin milletten bir ordu ve kumandanı (fenn-i askerî)
+    tur: beseri
+    metin: >-
+      Hem nasıl ki: Dört yüz bin millet, içinde bulunan ve her milletin istediği erzâkı ayrı ve isti'mâl ettiği
+      silâhı ayrı ve giydiği elbisesi ayrı ve ta'limâtı ayrı ve terhisâtı ayrı olan bir ordunun mu'cizekâr bir
+      kumandanı, tek başıyla bütün o ayrı ayrı milletlerin ayrı ayrı erzâklarını ve çeşit çeşit eslihalarını ve
+      elbiselerini ve cihâzâtlarını, hiçbirini unutmayarak ve şaşırmayarak verdiği o acîb ordu ve ordugâh; şüphesiz,
+      bedâhetle o hàrika kumandanı gösterir, takdirkârâne sevdirir.
+    metin_id: sozler/13/makam-02/mesele-06/c012
+    cozum: >-
+      Aynen öyle de: Zemin yüzünün ordugâhında ve her baharda yeniden silâh altına alınmış bir yeni ordu‑yu
+      Sübhânî’de nebâtât ve hayvanat milletlerinden dört yüz bin nev'in çeşit çeşit elbise, erzâk, esliha, ta'lim,
+      terhisleri gayet mükemmel ve muntazam ve hiçbirini unutmayarak ve şaşırmayarak bir tek kumandan-ı a'zam
+      tarafından verilen küre-i arzın bahar ordugâhı, ne derece mezkûr insan ordu ve ordugâhından büyük ve mükemmel
+      ise – sizin okuyacağınız fenn-i askerî mikyâsıyla – dikkatli ve aklı başında olanlara o derece küre-i arzın
+      Hâkim’ini ve Rabbini ve Müdebbir’ini ve Kumandan-ı Akdes’ini hayretler ve takdislerle bildirir ve tahmîd ve
+      tesbihle sevdirir.
+    cozum_id: sozler/13/makam-02/mesele-06/c013
+    esleme:
+      - {temsilde: "ordu ve ordugâh", hakikatte: "küre-i arzın bahar ordugâhı", metin_id: sozler/13/makam-02/mesele-06/c013}
+      - {temsilde: "dört yüz bin millet", hakikatte: "nebâtât ve hayvanat milletlerinden dört yüz bin nev'", metin_id: sozler/13/makam-02/mesele-06/c013}
+      - {temsilde: "mu'cizekâr kumandan", hakikatte: "Kumandan-ı Akdes", metin_id: sozler/13/makam-02/mesele-06/c013}
+    esma: [{isimler: [haakim, rabb, mudebbir], ifade: "Hâkim’ini ve Rabbini ve Müdebbir’ini", metin_id: sozler/13/makam-02/mesele-06/c013}]
+    olgular: [baharda-canlanma, canli-turleri]
+
+  - id: elektrik-lambalari
+    ad: Yakıtı tükenmeyen şehir lambaları ve elektrikçi (fenn-i elektrik)
+    tur: beseri
+    metin: >-
+      Hem nasıl ki: Bir hàrika şehirde milyonlar elektrik lambaları hareket ederek her yeri gezerler. Yanmak maddeleri
+      tükenmiyor bir tarzdaki elektrik lambaları ve fabrikası; şeksiz, bedâhetle elektriği idare eden ve seyyâr
+      lambaları yapan ve fabrikayı kuran ve iştiâl maddelerini getiren bir mu'cizekâr ustayı ve fevkalâde kudretli
+      bir elektrikçiyi hayretler ve tebriklerle tanıttırır, yaşasınlar ile sevdirir.
+    metin_id: sozler/13/makam-02/mesele-06/c014..c015
+    cozum: >-
+      Aynen öyle de: Bu âlem şehrinde dünya sarayının damındaki yıldız lambaları, bir kısmı – kozmoğrafyanın dediğine
+      bakılsa – küre‑i arzdan bin defa büyük ve top güllesinden yetmiş defa sür'atli hareket ettikleri hâlde,
+      intizamını bozmuyor, birbirine çarpmıyor, sönmüyor, yanmak maddeleri tükenmiyor.
+    cozum_id: sozler/13/makam-02/mesele-06/c016
+    esleme:
+      - {temsilde: "milyonlar elektrik lambaları", hakikatte: "dünya sarayının damındaki yıldız lambaları", metin_id: sozler/13/makam-02/mesele-06/c016}
+      - {temsilde: "mu'cizekâr usta ve kudretli elektrikçi", hakikatte: "bu meşher-i a'zam-ı kâinâtın Sultan’ı, Münevvir’i, Müdebbir’i, Sâni'i", metin_id: sozler/13/makam-02/mesele-06/c018}
+    esma: [{isimler: [munevvir, mudebbir, sani], ifade: "Sultan’ını, Münevvir’ini, Müdebbir’ini, Sâni'ini", metin_id: sozler/13/makam-02/mesele-06/c018}]
+    olgular: [elektrik-lambalari, yildizlar, gunes]
+
+  - id: kitap
+    ad: Her satırında bir kitap yazılı mecmua (fenn-i hikmetü'l-eşya, kırâat ve kitabet)
+    tur: beseri
+    metin: >-
+      Hem meselâ: Nasıl ki bir kitab bulunsa ki; bir satırında bir kitab ince yazılmış ve herbir kelimesinde ince
+      kalemle bir Sûre‑i Kur'âniye yazılmış, gayet mânidâr ve bütün mes'eleleri birbirini te'yid eder ve kâtibini ve
+      müellifini fevkalâde mehâretli ve iktidarlı gösteren bir acîb mecmua; şeksiz, gündüz gibi kâtib ve musannifini
+      kemâlâtıyla, hünerleriyle bildirir, tanıttırır.
+    metin_id: sozler/13/makam-02/mesele-06/c019
+    cozum: >-
+      Aynen öyle de: Bu kâinât kitab‑ı kebîri ki, bir tek sahifesi olan zemin yüzünde ve bir tek forması olan baharda,
+      üç yüz bin ayrı ayrı kitaplar hükmündeki üç yüz bin nebâtî ve hayvanî tâifeleri beraber, birbiri içinde,
+      yanlışsız, hatâsız, karıştırmayarak, şaşırmayarak, mükemmel, muntazam ve bazen ağaç gibi bir kelimede bir
+      kasideyi ve çekirdek gibi bir noktada bir kitabın tamam fihristesini yazan bir kalem işlediğini gözümüzle
+      gördüğümüz bu nihâyetsiz mânidâr ve her kelimesinde çok hikmetler bulunan şu mecmua-i kâinât ve bu mücessem
+      Kur'ân-ı Ekber-i Âlem, mezkûr misâldeki kitaptan ne derece büyük ve mükemmel ve mânidâr ise
+    cozum_id: sozler/13/makam-02/mesele-06/c021
+    esleme:
+      - {temsilde: "acîb mecmua", hakikatte: "bu kâinât kitab‑ı kebîri", metin_id: sozler/13/makam-02/mesele-06/c021}
+      - {temsilde: "kâtib ve musannif", hakikatte: "bu kitab-ı kâinâtın Nakkàş’ı, Kâtib’i", metin_id: sozler/13/makam-02/mesele-06/c021}
+    olgular: [baharda-canlanma, tohumun-agaci-tasimasi]
+
+olgular:
+  - {olgu: canli-turleri, metin_id: sozler/13/makam-02/mesele-06/c007, ozellik: "Küre-i arz eczâhânesinde dört yüz bin çeşit bitki ve hayvan, hayat taşıyan mâcunlar ve tiryâklar gibidir.", rol: dayanak, esma: [{isimler: [hakim, celil], ifade: "eczâcısı olan Hakîm-i Zülcelâl’i", metin_id: sozler/13/makam-02/mesele-06/c007}]}
+  - {olgu: yerkurenin-hareketi, metin_id: sozler/13/makam-02/mesele-06/c011, ozellik: "Yerküre bir senede yirmi dört bin senelik bir dairede muntazaman seyahat eder.", rol: dayanak, esma: [{isimler: [mudebbir], ifade: "Sâhibini, Mutasarrıf’ını, Müdebbir’ini", metin_id: sozler/13/makam-02/mesele-06/c011}]}
+  - {olgu: mevsimler, metin_id: sozler/13/makam-02/mesele-06/c011, ozellik: "Seyahatiyle mevsimlere uğrayan yerküre, baharı binlerce ayrı taamla doldurup kışta erzakı tükenen canlılara getirir.", rol: dayanak, esma: [{isimler: [rahman], ifade: "bu Rahmânî iâşe anbarı", metin_id: sozler/13/makam-02/mesele-06/c011}]}
+  - {olgu: baharda-canlanma, metin_id: sozler/13/makam-02/mesele-06/c013, ozellik: "Her baharda nebâtât ve hayvanat milletlerinden dört yüz bin nev' yeniden silah altına alınmış bir ordu gibi elbise, erzak ve teçhizatıyla donatılır.", rol: dayanak, esma: [{isimler: [haakim, rabb, mudebbir], ifade: "Hâkim’ini ve Rabbini ve Müdebbir’ini", metin_id: sozler/13/makam-02/mesele-06/c013}]}
+  - {olgu: canli-turleri, metin_id: sozler/13/makam-02/mesele-06/c013, ozellik: "Dört yüz bin nev'in her birine ayrı elbise, erzak, silah, talim ve terhis, hiçbiri unutulmadan ve şaşırılmadan verilir.", rol: dayanak, esma: [{isimler: [haakim, rabb, mudebbir], ifade: "Hâkim’ini ve Rabbini ve Müdebbir’ini", metin_id: sozler/13/makam-02/mesele-06/c013}]}
+  - {olgu: elektrik-lambalari, metin_id: sozler/13/makam-02/mesele-06/c014..c015, ozellik: "Bir şehirde milyonlar elektrik lambası hareket ederek her yeri gezer; yanma maddeleri tükenmeyen bir tarzda yanar.", rol: ornek}
+  - {olgu: yildizlar, metin_id: sozler/13/makam-02/mesele-06/c016, ozellik: "Yıldız lambaları, bir kısmı yerküreden bin defa büyük ve çok süratli hareket ettikleri hâlde intizamını bozmaz, birbirine çarpmaz, sönmez; yanma maddeleri tükenmez.", rol: dayanak, esma: [{isimler: [munevvir, mudebbir, sani], ifade: "Sultan’ını, Münevvir’ini, Müdebbir’ini, Sâni'ini", metin_id: sozler/13/makam-02/mesele-06/c018}]}
+  - {olgu: gunes, metin_id: sozler/13/makam-02/mesele-06/c017, ozellik: "Güneşin yanmasının devamı için her gün yerkürenin denizleri kadar gazyağı ya da dağları kadar kömür lazım gelirdi; o gazyağsız, kömürsüz yanar ve sönmez.", rol: dayanak, esma: [{isimler: [rahman], ifade: "bir misâfirhâne-i Rahmâniye’de bir lamba ve soba olan güneşimizin", metin_id: sozler/13/makam-02/mesele-06/c017}]}
+  - {olgu: baharda-canlanma, metin_id: sozler/13/makam-02/mesele-06/c021, ozellik: "Bir tek forması olan baharda, zemin yüzünde üç yüz bin nebâtî ve hayvanî tâife birbiri içinde, karıştırılmadan ve hatasız yazılır.", rol: dayanak}
+  - {olgu: tohumun-agaci-tasimasi, metin_id: sozler/13/makam-02/mesele-06/c021, ozellik: "Kalem, ağaç gibi bir kelimede bir kasideyi ve çekirdek gibi bir noktada bir kitabın tam fihristesini yazar.", rol: dayanak}
+
+yer:
+  eser: Sözler
+  bolum: Onüçüncü Söz › İkinci Makam › Meyve Risalesinden Altıncı Mes'ele
+  metin_id: sozler/13/makam-02/mesele-06/c022
+
+yerler: []
+
+kuran_atiflari:
+  - {sure: 13, ayet: '16', metin_id: sozler/13/makam-02/mesele-06/c023}
+  - {sure: 57, ayet: '4', metin_id: sozler/13/makam-02/mesele-06/c023}
+  - {sure: 2, ayet: '32', metin_id: sozler/13/makam-02/mesele-06/c033}
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-10'
+dogrulama_notlari:
+  - >-
+    Meyve Risalesi'nin (Onbirinci Şuâ) Altıncı Mes'elesi Onüçüncü Söz'ün İkinci Makamına eklenmiştir; tarama Meyve'ye
+    gelince bu kart orada `yerler`e yazılır, yeni kart açılmaz. Altı fen altı beşerî temsildir; çözümler temsilleri
+    küre-i arza, bahara ve yıldızlara eşlediği için olgular dayanak (K-066). Mes'elenin sonundaki "O'nu tanıyan
+    zindanda dahi bahtiyardır" (c028–c029) `risale.imandaki-lezzet` kartının yerlerinde.
+  - >-
+    Fenn-i iâşe, fenn-i askerî ve fenn-i elektrik fen sözlüğüne eklendi (K-061, taslak); fenn-i elektrik ekip
+    okumasıyla elektromanyetizma alanına eşlendi, öteki ikisi alansız. Fenn-i tıb (c007) ve fenn-i makine (c009) yerleri
+    sözlükte zaten vardı. Fabrika temsilinin çözümü küre-i arzı bir makine olarak anar; belirli bir olguya
+    varmadığı için olgu yazılmadı. Kitap temsilinde metnin andığı Nakkâş ve Kâtib sözlükte yok; atıflar hakikatten
+    (Hâlık, Celîl) kalıtır.

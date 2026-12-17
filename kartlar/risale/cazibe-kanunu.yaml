@@ -58,9 +58,13 @@ temsiller:
     olgular: [yorungeler, sapan-tasi]
 
 olgular:
-  - {olgu: yorungeler, metin_id: sozler/33/pencere-21/c003, ozellik: "Büyüklük, uzaklık ve hızları farklı on iki seyyare Güneş'e câzibe kanunuyla bağlanıp kemâl-i intizam ve mîzanla, bir saniye şaşmadan döner.", rol: dayanak, esma: [{isimler: [allah, vahid, rabb], ifade: "azamet-i kudret-i İlâhiye’yi ve vahdâniyet-i Rabbâniye’yi", metin_id: sozler/33/pencere-21/c003}]}
+  - {olgu: yorungeler, metin_id: sozler/33/pencere-21/c003, ozellik: "Büyüklük, uzaklık ve hızları farklı on iki seyyare Güneş'e câzibe kanunuyla bağlanıp kemâl-i intizam ve mîzanla, bir saniye şaşmadan döner.", rol: dayanak}
   - {olgu: yorungeler, metin_id: sozler/25/sule-01/sua-02/lema-01/c027, ozellik: "Câzibe-i umumiye seyyâreleri Güneş'e bağlar, muhtelif fakat muntazam hareketle döndürür; Sâni'-i Hakîm sebepleri işine perde eder.", rol: dayanak, esma: [{isimler: [sani, hakim], ifade: "Sâni'‑i Hakîm", metin_id: sozler/25/sule-01/sua-02/lema-01/c027}]}
   - {olgu: sapan-tasi, metin_id: sozler/25/sule-01/sua-02/lema-01/c027, ozellik: "Seyyâreler sapan taşları gibi Güneş'e bağlı döner.", rol: ornek, esma: [{isimler: [sani, hakim], ifade: "Sâni'‑i Hakîm", metin_id: sozler/25/sule-01/sua-02/lema-01/c027}]}
+  - {olgu: gunes, metin_id: sozler/25/sule-01/sua-02/lema-01/c027..c029, ozellik: "Kendi merkezindeki hareketi, seyyâreleri bağlayan câzibeye zâhirî bir sebeptir; hareket harâreti, harâret kuvveti, kuvvet câzibeyi doğurur gibi bir âdet-i İlâhiye vardır.", rol: dayanak, esma: [{isimler: [rabb], ifade: "bir kanun-u Rabbânî’dir", metin_id: sozler/25/sule-01/sua-02/lema-01/c029}]}
+  - {olgu: yerkurenin-hareketi, metin_id: sozler/33/pencere-21/c008..c009, ozellik: "Arz, emr-i Rabbânî ile Güneş'in etrafında pek büyük bir hizmet için uzun bir seyahat ettirilir; masnuatla doldurulmuş bir gemi ve şuurlu kullar için gezilecek bir mesken olur.", rol: dayanak, esma: [{isimler: [kadir], ifade: "bir Kadîr-i Mutlak’ın", metin_id: sozler/33/pencere-21/c011}]}
+  - {olgu: ay, metin_id: sozler/33/pencere-21/c010, ozellik: "Kamer, vakitleri ve hesabı bildiren saat akrebi gibi dakik hesaplarla Arz'a takılmış, kendisine başka menzillerde ayrı bir seyahat verilmiştir.", rol: dayanak, esma: [{isimler: [kadir], ifade: "bir Kadîr-i Mutlak’ın", metin_id: sozler/33/pencere-21/c011}]}
+  - {olgu: gunes, metin_id: sozler/33/pencere-21/c014..c015, ozellik: "Güneş kendi mihveri üzerinde döndürülür, seyyareleri câzibe denilen manevi iplerle bağlar ve bütün seyyareleriyle birlikte büyük bir süratle bir yöne sevk edilir.", rol: dayanak, esma: [{isimler: [kadir, celil], ifade: "bir Kadîr‑i Zülcelâl’in", metin_id: sozler/33/pencere-21/c014}]}
 
 yer:
   eser: Sözler
@@ -75,8 +79,12 @@ kaynaklar: [nursi_kulliyat, erisale]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-10'
+son_guncelleme: '2026-12-17'
 dogrulama_notlari:
+  - >-
+    Otuzüçüncü Söz taraması (2026-12-17): Yirmibirinci Pencere'nin Arz, Kamer ve Güneş'in kendi hareketi yerleri
+    (c008–c015) olgu atfı olarak eklendi; Arz'ın seyahati için metin Üçüncü Mektûb'a (`risale.seyyareler`) gönderir.
+    Güneş'in hızı ve yönü için metin "bir tahmine göre" der (c014); sayısal değer olguya taşınmadı.
   - >-
     Yirmibeşinci Söz aynı yerde câzibenin doğmasına Güneş'in kendi merkezindeki hareketini "zâhirî bir sebeb" olarak gösterir (lema-01/c027, c029). Bugünkü fizikte kütle çekimi kütleden doğar. Bilim bağlantıları yalnız metnin câzibeyi kanun-u İlâhî diye anmasına dayanır; mekanizma iddiası bağlantıya taşınmaz.
   - >-

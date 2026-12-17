@@ -1,0 +1,126 @@
+id: risale.imandaki-lezzet
+tur: risale
+
+ad:
+  tr: Gençlik, kabir ve îmânın lezzeti
+  en: Youth, the grave and the pleasure of faith
+
+oz:
+  tr: >-
+    Kabir herkesin önündedir; onu i'dâm ve zindan kapısından saâdet kapısına çeviren ve dünyada bile hakîki lezzeti
+    veren yalnız îmân ve itaattir.
+  en: >-
+    The grave lies before everyone; only faith and obedience turn it from a door of execution and prison into a door
+    of happiness, and give true pleasure even in this world.
+
+kategori: iman_hakikati
+
+maksad:
+  - {maksadlar: [hasir], ifade: "Âhiret’e inanmayan ehl‑i inkâr ve dalâlet için bir i'dâm-ı ebedî kapısı", metin_id: sozler/13/makam-02/cazibedar-bir-fitne-icinde-bulunan/c010}
+  - {maksadlar: [adalet-ibadet], ifade: "îmân, ubûdiyet, yüzde yüz ihtimal ile o darağacını kaldırıp", metin_id: sozler/13/makam-02/cazibedar-bir-fitne-icinde-bulunan/c019}
+
+# Köprü düzeni (K-065, K-070): Onüçüncü Söz'ün İkinci Makamı ve Hâşiyesi tek kart; Hâşiye'nin kendi temsili olan
+# iki noktası veçhe. Bütün 'metin', 'cozum' ve 'ifade'ler Risale-i Nur eklentisinden birebir (e-Risale; cite ile
+# denetlendi). Olgu atıflarında isim yazılmamışsa hakikatten kalıtılır (K-070).
+hakikat:
+  metin: İ'dâm ve zindân‑ı ebedîden kurtulmak ve o yolu saâdet-i ebediyeye çevirmek, yalnız îmân ve itâat iledir.
+  metin_id: sozler/13/makam-02/cazibedar-bir-fitne-icinde-bulunan/c018
+  esma: [{isimler: [rabb], ifade: "hem enbiyâyı, hem Rabbini", metin_id: sozler/13/makam-02/cazibedar-bir-fitne-icinde-bulunan/c030}]
+
+temsiller:
+  - id: daragaci-ve-piyango
+    ad: Darağacı, ikramiye piyangosu ve zehirli helva
+    tur: beseri
+    metin: >-
+      Meselâ: Burada gözünüz önünde bir darağacı dikilmiş. Onun yanında bir piyango – fakat pek büyük bir ikramiye
+      biletleri veren – dâiresi var. Biz buradaki on kişi alâ külli hâl, ister istemez, hiç başka çare yok, oraya dâvet
+      edileceğiz. Bizi çağıracaklar ve çağırma zamanı gizli olmasından, her dakika, ya “Gel i'dâm biletini al,
+      darağacına çık!” veyâhut “Gel, milyonlar altın kazandıran bir ikramiye bileti sana çıkmış, gel, al!” demelerini
+      beklerken; birden kapıya iki adam geldi.
+    metin_id: sozler/13/makam-02/birkac-bicare-genclere-verilen-bir/c025..c028
+    cozum: >-
+      İşte, bu temsîl gibi zehirli bir bal hükmünde olan gayr‑ı meşrû dâiredeki gençliğin sefâhetkârâne zevkleri,
+      hazine-i ebediyenin ve saâdet-i sermediyenin bileti ve vesikası olan îmânı kaybettiği için, darağacı hükmünde
+      olan ölüm ve ebedî zulümât kapısı olan kabrin musîbetine, aynen zâhiren göründüğü gibi düşer.
+    cozum_id: sozler/13/makam-02/birkac-bicare-genclere-verilen-bir/c039
+    esleme:
+      - {temsilde: "zehirli helva (bal)", hakikatte: "gayr‑ı meşrû dâiredeki gençliğin sefâhetkârâne zevkleri", metin_id: sozler/13/makam-02/birkac-bicare-genclere-verilen-bir/c039}
+      - {temsilde: "ikramiye bileti", hakikatte: "hazine-i ebediyenin ve saâdet-i sermediyenin bileti ve vesikası olan îmân", metin_id: sozler/13/makam-02/birkac-bicare-genclere-verilen-bir/c039}
+      - {temsilde: darağacı, hakikatte: "darağacı hükmünde olan ölüm", metin_id: sozler/13/makam-02/birkac-bicare-genclere-verilen-bir/c039}
+      - {temsilde: "çağırma zamanının gizliliği", hakikatte: "ecel gizli olduğu için", metin_id: sozler/13/makam-02/birkac-bicare-genclere-verilen-bir/c040}
+      - {temsilde: tılsım, hakikatte: "tılsım-ı Kur'ânî olan îmân ve ferâiz", metin_id: sozler/13/makam-02/birkac-bicare-genclere-verilen-bir/c041}
+    olgular: [olum]
+
+olgular:
+  - {olgu: olum, metin_id: sozler/13/makam-02/cazibedar-bir-fitne-icinde-bulunan/c014..c016, ozellik: "Ecel gizlidir; ölüm her vakit gelebilir ve genç ile ihtiyar arasında fark gözetmez.", rol: dayanak}
+  - {olgu: yaslanma, metin_id: sozler/13/makam-02/cazibedar-bir-fitne-icinde-bulunan/c021, ozellik: "İhtiyarlık, hastalık, musîbet ve her taraftaki ölümler ölüm endişesini deşer ve hatırlatır.", rol: dayanak}
+  - {olgu: omrun-evreleri, metin_id: sozler/13/makam-02/birkac-bicare-genclere-verilen-bir/c003..c005, ozellik: "Gençlik kat'iyyen gider; meşru dairede kalmazsa belaya döner, şükürle iffet ve taatte sarf edilirse mânen bâkî kalır.", rol: dayanak}
+  - {olgu: hayvan-davranisi, metin_id: sozler/13/makam-02/birkac-bicare-genclere-verilen-bir/c010, ozellik: "Hayvan, fikri olmadığı için hazır lezzetini geçmişin hüzünleri ve geleceğin korkuları bozmaz; insan ise akıl ve fikirle geçmiş ve gelecekle de alâkadardır.", rol: ornek}
+
+vecheler:
+  - id: hapis-ibadeti
+    ad: Hapiste geçen ömrün ibâdete dönmesi
+    hakikat:
+      metin: Hapiste geçen ömür günleri, herbir gün on gün kadar bir ibâdet kazandırabilir.
+      metin_id: sozler/13/makam-02/hasiye/hapis-musibetine-dusenlere-ve-oradaki/nokta-01/c001
+      esma: [{isimler: [allah], ifade: "inâyet-i İlâhiye bu mezkûr hakikati gösterdi", metin_id: sozler/13/makam-02/hasiye/hapis-musibetine-dusenlere-ve-oradaki/nokta-02/c016}]
+    temsiller:
+      - id: dusman-karsisinda-nobet
+        ad: Düşman karşısında bir saatlik nöbet
+        tur: beseri
+        metin: Nasıl bazen ağır şerâit altında, düşman karşısında bir saat nöbet, bir sene ibâdet hükmüne geçebilir.
+        metin_id: sozler/13/makam-02/hasiye/risale-i-nurdaki-hakiki-teselliye-mahpuslar/c041
+        cozum: Öyle de, sizin bu ağır şerâit altında herbir saat ibâdet zahmeti, çok saatler olup; o zahmetleri rahmetlere çevirir.
+        cozum_id: sozler/13/makam-02/hasiye/risale-i-nurdaki-hakiki-teselliye-mahpuslar/c042
+        esleme:
+          - {temsilde: "düşman karşısında bir saat nöbet", hakikatte: "bu ağır şerâit altında herbir saat ibâdet zahmeti", metin_id: sozler/13/makam-02/hasiye/risale-i-nurdaki-hakiki-teselliye-mahpuslar/c042}
+    olgular: []
+
+  - id: zeval-i-lezzet
+    ad: Zevâl-i lezzet elem, zevâl-i elem lezzettir
+    hakikat:
+      metin: Zevâl‑i lezzet elem olduğu gibi, zevâl-i elem dahi lezzettir.
+      metin_id: sozler/13/makam-02/hasiye/hapis-musibetine-dusenlere-ve-oradaki/nokta-02/c001
+      esma: [{isimler: [allah], ifade: "Allah’tan şekvâ etmek gibi", metin_id: sozler/13/makam-02/hasiye/hapis-musibetine-dusenlere-ve-oradaki/nokta-02/c012}]
+    temsiller:
+      - id: yarinin-acligi
+        ad: Birkaç gün sonraki açlık için bugün yiyip içmek
+        tur: beseri
+        metin: >-
+          Meselâ: Birkaç gün sonra aç ve susuz olmak ihtimalinden, bugün o niyetle mütemâdiyen ekmek yese ve su içse,
+          ne derece dîvâneliktir.
+        metin_id: sozler/13/makam-02/hasiye/hapis-musibetine-dusenlere-ve-oradaki/nokta-02/c011
+        cozum: >-
+          Aynen öyle de, geçmiş ve gelecek elemli saatleri – ki hiç ve ma'dûm ve yok olmuşlar – şimdi düşünüp
+          sabırsızlık göstermek ve kusurlu nefsini bırakıp, Allah’tan şekvâ etmek gibi “Of!‥ Of!‥” etmek dîvâneliktir.
+        cozum_id: sozler/13/makam-02/hasiye/hapis-musibetine-dusenlere-ve-oradaki/nokta-02/c012..c013
+        esleme:
+          - {temsilde: "birkaç gün sonraki açlık için bugün durmadan yiyip içmek", hakikatte: "geçmiş ve gelecek elemli saatleri şimdi düşünüp sabırsızlık göstermek", metin_id: sozler/13/makam-02/hasiye/hapis-musibetine-dusenlere-ve-oradaki/nokta-02/c012}
+    olgular: []
+
+yer:
+  eser: Sözler
+  bolum: Onüçüncü Söz › İkinci Makam
+  metin_id: sozler/13/makam-02/cazibedar-bir-fitne-icinde-bulunan/c018
+
+yerler:
+  - {bolum: "Onüçüncü Söz › İkinci Makam › Hâşiye", metin_id: sozler/13/makam-02/hasiye/risale-i-nurdaki-hakiki-teselliye-mahpuslar/c034}
+  - {bolum: "Onüçüncü Söz › İkinci Makam › Meyve Risalesinden Altıncı Mes'ele", metin_id: sozler/13/makam-02/mesele-06/c028..c029}
+
+kuran_atiflari:
+  - {sure: 17, ayet: '44', metin_id: sozler/13/makam-02/hasiye/hakikat-ve-maslahat-sulhtur/c002}
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-10'
+dogrulama_notlari:
+  - >-
+    Bölüm başına bir kart (K-070): İkinci Makam'ın iki dersi (muhâvere ve tenbih) aynı hakikati anlatır; Hâşiye
+    (mahpuslara dört mektup) aynı hakikati tekrar eder ("Hakîki zevk ... yalnız îmândadır", c034) ve `yerler`de. Hâşiye'nin
+    kendi temsili olan iki noktası veçhe oldu. "Hakikat ve maslahat sulhtur" mektubunun ve İkinci Makam'ın Zeylinin
+    (Leyle-i Kadir'de ihtar edilen mes'ele) temsili ve olgusu olmadığı için veçhe açılmadı.
+  - >-
+    Tenbih c021 okuyucuyu İhtiyar Risalesi'nin Yedinci Ricâ'sına gönderir (Yirmialtıncı Lem'a); kart o kısma
+    dayanmıyor, tarama oraya gelince okunacak. Atıflarda isim hakikatten (Rab) kalıtıldı.

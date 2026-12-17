@@ -1,0 +1,92 @@
+id: risale.kuranin-tevhide-sehadeti
+tur: risale
+
+ad:
+  tr: Kur'ân'ın tevhide şehadeti
+  en: The Qur'an's testimony to divine unity
+
+oz:
+  tr: >-
+    Her cihetle mu'cizeli Kur'ân, sûrelerinin icmâı, âyetlerinin ittifakı ve sırlarının tevâfukuyla bir tek
+    Vâcibü'l-Vücûd'un varlığına ve birliğine öyle şehadet eder ki bütün ehl-i îmânın şehadetleri onun şehadetinden
+    sızmıştır.
+  en: >-
+    The Qur'an, miraculous in every respect, testifies through the consensus of its suras, the agreement of its verses
+    and the concord of its mysteries to the existence and unity of the One Necessarily Existent so strongly that the
+    countless testimonies of all believers have seeped out of its testimony.
+
+kategori: iman_hakikati
+
+maksad:
+  - {maksadlar: [tevhid], ifade: "ders‑i tevhid ve îmâna", metin_id: sozler/25/zeyl-01/nokta-06/c011}
+
+# Köprü düzeni (K-065, K-070): Yirmibeşinci Söz'ün Birinci Zeyli (Yedinci Şuâ, Birinci Makam, Onyedinci
+# Mertebe). Noktaların çoğu önceki kartları tekrarladığı için o kartlara yer olarak yazıldı; bu kart Zeyl'in
+# vardığı neticeyi ve Altıncı Nokta'nın altı cihetini taşır. Bütün 'metin' ve 'ifade'ler Risale-i Nur
+# eklentisinden birebir (e-Risale; cite ile denetlendi).
+hakikat:
+  metin: >-
+    İşte böyle her cihetle mu'cizâtlı bu Kur'ân, sûrelerinin icmâıyla ve âyâtının ittifakıyla ve esrâr ve envârının
+    tevâfukuyla ve semerât ve âsârının tetâbukuyla bir tek Vâcibü'l‑Vücûd’un vücûduna ve vahdetine ve sıfâtına ve
+    esmâsına – deliller ile isbât sûretinde – öyle şehâdet etmiş ki; bütün ehl-i îmânın hadsiz şehâdetleri, O’nun
+    şehâdetinden tereşşuh etmişler.
+  metin_id: sozler/25/zeyl-01/nokta-06/c010
+  parcalar:
+    - "sûrelerinin icmâıyla"
+    - "âyâtının ittifakıyla"
+    - "esrâr ve envârının tevâfukuyla"
+    - "semerât ve âsârının tetâbukuyla"
+  esma: [{isimler: [vahid], ifade: "vücûduna ve vahdetine", metin_id: sozler/25/zeyl-01/nokta-06/c010}]
+
+temsiller: []
+
+olgular: []
+
+vecheler:
+  - id: alti-cihet
+    ad: Kur'ân'ın nurânî altı ciheti
+    hakikat:
+      metin: >-
+        Evet, altında, hüccet ve bürhân direkleri; üstünde, sikke‑i i'câz lem'aları; önünde ve hedefinde, saâdet-i
+        dâreyn hediyeleri ve arkasında nokta-i istinâdı, vahy-i semâvî hakikatleri; sağında, hadsiz ukùl-ü
+        müstakîmenin deliller ile tasdikleri; solunda, selîm kalblerin ve temiz vicdânların ciddi itmi'nânları ve
+        samîmî incizabları ve teslîmleri, Kur'ân’ın fevkalâde, hàrika, metîn, hücum edilmez bir kal'a-i
+        semâviye-i arziye olduğunu isbât ettikleri gibi
+      metin_id: sozler/25/zeyl-01/nokta-06/c002
+      parcalar:
+        - "altında, hüccet ve bürhân direkleri"
+        - "üstünde, sikke‑i i'câz lem'aları"
+        - "önünde ve hedefinde, saâdet-i dâreyn hediyeleri"
+        - "arkasında nokta-i istinâdı, vahy-i semâvî hakikatleri"
+        - "sağında, hadsiz ukùl-ü müstakîmenin deliller ile tasdikleri"
+        - "solunda, selîm kalblerin ve temiz vicdânların ciddi itmi'nânları"
+      esma: [{isimler: [halik, rahim], ifade: "kendi Hàlık-ı Rahîm’inin mübârek kelâmı", metin_id: sozler/25/zeyl-01/nokta-06/c002}]
+    temsiller: []
+    olgular: []
+
+yer:
+  eser: Sözler
+  bolum: Yirmibeşinci Söz › Birinci Zeyl
+  metin_id: sozler/25/zeyl-01/nokta-06/c010
+
+yerler: []
+
+kuran_atiflari:
+  - {sure: 15, ayet: '94', metin_id: sozler/25/zeyl-01/nokta-03/c002}
+  - {sure: 57, ayet: '1', metin_id: sozler/25/zeyl-01/nokta-03/c012}
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+dogrulama_notlari:
+  - >-
+    Birinci Zeyl, Yedinci Şuâ'nın (Âyetü'l-Kübrâ) Birinci Makamı'nın Onyedinci Mertebesi'dir; Şuâlar taranınca
+    oradaki yer bu karta eklenir. Noktaların çoğu önceki kartları tekrarlar ve yer olarak oralara yazıldı: Birinci
+    Nokta `her-kelimesi-mucize`, Üçüncü Nokta `belagat-i-kuraniye`, Dördüncü Nokta `kuranin-tazeligi`, Beşinci Nokta
+    `kuranin-camiiyeti`, Altıncı Nokta'nın "kimden, kime, ne için" kısmı `kelamin-dort-menbai`. İkinci Nokta
+    (içtimaî inkılâb) karta alınmadı.
+  - >-
+    Kartta temsil ve olgu yok (K-067: olgu şart değil); "harita, saat, hâne" benzetmesi geçerken anılıyor (c007).
+    Altı cihete bölüş metnin kendi sayışıdır.

@@ -1,0 +1,240 @@
+id: risale.mirac
+tur: risale
+
+ad:
+  tr: Mi'râc, Zât-ı Ahmediye'nin merâtib-i kemâlâtta seyr ü sülûküdür
+  en: The Ascension is the journey of the Prophet through the ranks of perfection
+
+oz:
+  tr: >-
+    Mi'râc, velâyet-i Ahmediyenin bütün kâinatın Rabbi ünvanıyla sohbete mazhar olan küllî tezâhürüdür; bütün
+    Rubûbiyet dairelerini seyredip Kâb-ı Kavseyn'e çıkan, kâinat sarayının âyetlerini insanlara ders veren bir
+    muallim ve dellâl olmak içindir.
+  en: >-
+    The Ascension is the universal manifestation of the Prophet's sainthood, honoured with converse under the title
+    of Lord of the whole universe; it is so that, having travelled through every sphere of Lordship to the station of
+    two bow-lengths, he might be the teacher and herald who explains to mankind the signs of the palace of the cosmos.
+
+kategori: iman_hakikati
+
+maksad:
+  - {maksadlar: [nubuvvet], ifade: "O’nun velâyeti, risaletine mebde' olur", metin_id: sozler/31/esas-01/temsil-02/c014}
+  - {maksadlar: [tevhid], ifade: "nur‑u Vahdet’ini ve tecellî-i Ehadiyet’ini göstermek için", metin_id: sozler/31/esas-03/c007}
+
+# Köprü düzeni (K-065, K-070): Otuzbirinci Söz (Mi'râc; İsrâ 1 ve Necm 4-18 ile açılır), dört esâs. Birinci Esâs'ın
+# iki temsili Onikinci Söz'dendir (risale.kuranin-ulviyeti). Zeyl (Şakk-ı Kamer) `risale.sakk-i-kamer` kartında.
+# Bütün 'metin', 'cozum' ve 'ifade'ler Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi).
+hakikat:
+  metin: Zât‑ı Ahmediye’nin (asm) merâtib-i kemâlâtta seyr ü sülûkünden ibarettir.
+  metin_id: sozler/31/esas-02/c002
+  esma: [{isimler: [celil, cemil], ifade: "Zât-ı Celîl-i Zülcemâl ile görüşecektir", metin_id: sozler/31/esas-02/temsil-02/c016}]
+
+temsiller:
+  - id: sultanin-iki-mukalemesi
+    ad: Sultanın iki çeşit mükâlemesi
+    tur: beseri
+    metin: >-
+      Birinci Temsîl: Bir sultanın iki çeşit mükâlemesi, sohbeti, görüşmesi vardır. İki tarzda hitâbı, iltifatı vardır.
+      Birisi; âmî bir raiyetiyle cüz'î bir iş için, hususî bir hâcete dair, hàs bir telefonla sohbet etmektir.
+    metin_id: sozler/31/esas-01/temsil-01/c001..c003
+    cozum: >-
+      şu temsîl gibi; şu kâinât Hàlık’ının ve Mâlikü'l‑Mülk ve'l-Melekût’un ve Hâkim-i Ezel ve Ebed’in iki tarzda
+      mükâlemesi, sohbeti, iltifatı vardır.
+    cozum_id: sozler/31/esas-01/temsil-01/c005
+    esleme:
+      - {temsilde: "Bir sultanın", hakikatte: "şu kâinât Hàlık’ının", metin_id: sozler/31/esas-01/temsil-01/c005}
+    esma: [{isimler: [halik, malik, haakim], ifade: "şu kâinât Hàlık’ının ve Mâlikü'l‑Mülk ve'l-Melekût’un ve Hâkim-i Ezel ve Ebed’in", metin_id: sozler/31/esas-01/temsil-01/c005}]
+  - id: ayine-ve-gunes
+    ad: Güneşe âyine tutan ve doğrudan güneşe çıkan iki adam
+    tur: fiziksel
+    metin: >-
+      İkinci Temsîl: Bir adam elindeki bir âyineyi güneşe karşı tutar. O âyine kendi mikdarınca bir ışık ve yedi rengi
+      hâvî bir ziyâyı, bir aksi, şemsten alır. Onun nisbetinde güneşle münâsebetdâr olur, sohbet eder.
+    metin_id: sozler/31/esas-01/temsil-02/c001..c003
+    cozum: >-
+      Velâyet ki; zıllden geçer, ikinci temsîlin birinci adamına benzer. Risalette zıll yoktur. Doğrudan doğruya
+      Zât‑ı Zülcelâl’in Ehadiyeti’ne bakar, ikinci temsîlin ikinci adamına benzer.
+    cozum_id: sozler/31/esas-01/temsil-02/c015..c017
+    esleme:
+      - {temsilde: "elindeki bir âyineyi güneşe karşı tutar", hakikatte: "Velâyet ki; zıllden geçer", metin_id: sozler/31/esas-01/temsil-02/c015}
+    esma: [{isimler: [ehad, samed], ifade: "Zât-ı Ehad ve Samed’in tecellîsi", metin_id: sozler/31/esas-01/temsil-02/c011}]
+    olgular: [aynalarda-aks]
+
+olgular:
+  - {olgu: aynalarda-aks, metin_id: sozler/31/esas-01/temsil-02/c001..c004, ozellik: "Güneşe tutulan ayna kendi miktarınca ışık ve yedi rengi içeren bir aksi alır; ondan istifade güneşin kıymetine göre değil, aynanın kabiliyetine göre olur.", rol: ornek}
+
+vecheler:
+  - id: devair-i-rububiyet
+    ad: İkinci Esâs · her semâda bir isim hâkimdir
+    hakikat:
+      metin: >-
+        Öyle de, herbir tabakàt-ı mahlûkatta, herbir semâda bir isim, bir ünvân-ı İlâhî hâkimdir, sâir ünvânlar da onun
+        zımnındadır.
+      metin_id: sozler/31/esas-02/c031
+      esma: [{isimler: [kadir], ifade: "“Kadîr” ünvânıyla bizzat orada mütecellîdir", metin_id: sozler/31/esas-02/c032}]
+    temsiller:
+      - id: padisahin-daireleri
+        ad: Her dairede ayrı ünvanı olan pâdişah
+        tur: beseri
+        metin: >-
+          Meselâ; adliye dâiresinde hâkim‑i âdil ve mülkiyede sultan ve askeriyede kumandan-ı a'zam ve ilmiyede halife
+          ve hâkezâ‥ sâir isim ve ünvânları bulunur. Herbir dâirede birer manevî tahtı hükmünde olan makam ve
+          iskemlesi bulunur. O tek pâdişah, o saltanatın dâirelerinde ve tabakàt-ı hükûmetin mertebelerinde, bin isim
+          ve ünvâna sâhib olabilir. Birbiri içinde bin taht-ı saltanatı olabilir.
+        metin_id: sozler/31/esas-02/c006..c009
+        cozum: >-
+          İşte bu misâl gibi; Ezel ve Ebed Sultan’ı olan Rabbü'l‑Âlemîn için, Rubûbiyet’inin mertebelerinde ayrı
+          ayrı, fakat birbirine bakar şe'n ve nâmları vardır. Ve Ulûhiyet’inin dâirelerinde başka başka, fakat birbiri
+          içinde görünür isim ve alâmetleri vardır.
+        cozum_id: sozler/31/esas-02/c017..c018
+        esleme:
+          - {temsilde: "bin isim ve ünvâna", hakikatte: "şe'n ve nâmları", metin_id: sozler/31/esas-02/c017}
+        esma: [{isimler: [rabb], ifade: "Ezel ve Ebed Sultan’ı olan Rabbü'l‑Âlemîn", metin_id: sozler/31/esas-02/c017}]
+      - id: neferin-gezdirilmesi
+        ad: Bütün dairelerde gezdirilen nefer
+        tur: beseri
+        metin: >-
+          Şimdi bir neferi, o kumandan‑ı a'zam, bütün devâir-i askeriyeye taalluk edecek bir vazife ile tavzif etmek
+          istese; bir müfettiş gibi her devâiri görüp ve görünecek bir makam vermek istese; elbette o kumandan-ı a'zam,
+          o neferi onbaşı dâiresinden tut, tâ dâire-i a'zamına kadar birer birer gezdirecek; tâ görsün, görülsün.
+        metin_id: sozler/31/esas-02/temsil-02/c007
+        cozum: >-
+          Tâ dâire-i a'zamiyesinin ünvânı olan Arş-ı A'zamına girecek, tâ Kàb-ı Kavseyn’e – yani imkân ve vücûb ortasında
+          Kàb-ı Kavseyn ile işâret olunan makama – girecek ve Zât-ı Celîl-i Zülcemâl ile görüşecektir ki; şu seyr ü
+          sülûk ise; Mi'râc’ın hakikatidir.
+        cozum_id: sozler/31/esas-02/temsil-02/c016
+    olgular: []
+
+  - id: cismin-urucu
+    ad: İkinci Esâs · cisim ile urûc akla muhâlif değildir
+    hakikat:
+      metin: >-
+        Elbette, âlem-i mubsırâtın anahtarı hükmünde olan gözünü ve mesmuât âlemindeki âyâtı temâşâ eden kulağını, arşa
+        kadar beraber alması lâzım geldiği gibi; rûhunun hadsiz vezâife medâr olan âlât ve cihâzâtının makinesi
+        hükmünde olan cism-i mübârekini dahi, tâ arşa kadar beraber alması muktezâ-yı akıl ve hikmettir.
+      metin_id: sozler/31/esas-02/temsil-02/c102
+      esma: [{isimler: [sani, celil], ifade: "Mâdem Sâni'‑i Zülcelâl, mülk ve melekûtundaki âyât-ı acîbesini göstermek", metin_id: sozler/31/esas-02/temsil-02/c101}]
+    temsiller:
+      - id: on-ibreli-saat
+        ad: On ibreli saatin iki yolcusu
+        tur: beseri
+        metin: >-
+          Şimdi iki şahıs farzediyoruz: Biri, saati sayan ibreye binmiş gibi o ibrenin harekâtına göre temâşâ ediyor.
+          Diğeri, âşireleri sayan ibreye binmiş. Bu iki şahsın bir zaman‑ı vâhidde müşâhede ettikleri eşya, saatimizle
+          arzın medâr-ı senevîsi nisbeti gibi, meşhûdâtça pek çok farkları vardır.
+        metin_id: sozler/31/esas-02/temsil-02/c118..c120
+        cozum: >-
+          aynı zamanda o muayyen saatte Resûl-i Ekrem Aleyhissalâtü Vesselâm, Burâk-ı Tevfik-i İlâhî’ye biner, berk gibi
+          bütün dâire-i mümkinâtı kat'edip, acâib-i mülk ve melekûtu görüp, dâire-i vücûb noktasına çıkıp, sohbete
+          müşerref olup, rü'yet-i cemâl-i İlâhî’ye mazhar olarak, fermânı alıp vazifesine dönebilir ve dönmüş ve
+          öyledir.
+        cozum_id: sozler/31/esas-02/temsil-02/c122
+        esleme:
+          - {temsilde: "âşireleri sayan ibreye binmiş", hakikatte: "Burâk-ı Tevfik-i İlâhî’ye biner", metin_id: sozler/31/esas-02/temsil-02/c122}
+    olgular:
+      - {olgu: fezadaki-latif-akislar, metin_id: sozler/31/esas-02/temsil-02/c081..c083, ozellik: "Işık, elektrik ve ısı gibi latif akışlar yüce fezayı dolduran bir maddeye delalet eder; meyvenin ağacını, balığın denizini gösterdiği gibi yıldızlar da menşelerini gösterir.", rol: dayanak}
+      - {olgu: yerkurenin-hareketi, metin_id: sozler/31/esas-02/temsil-02/c094..c097, ozellik: "Ağır yer küresi yıllık hareketiyle bir dakikada yüz seksen sekiz saatlik mesafeyi keser; Güneş'in câzibesi denen bir kanunla onu sapan taşı gibi döndüren Kadîr bir insanı arşa çıkarabilir.", rol: dayanak, esma: [{isimler: [kadir, celil], ifade: "bir Kadîr-i Zülcelâl", metin_id: sozler/31/esas-02/temsil-02/c096}]}
+      - {olgu: ses, metin_id: sozler/31/esas-02/temsil-02/c106..c108, ozellik: "Sesin, ışığın, elektriğin, ruhun ve hayalin hızları birbirinden çok farklıdır; gezegenlerin hareketleri de akıl hayrette bırakacak kadar farklıdır.", rol: dayanak}
+      - {olgu: ruya, metin_id: sozler/31/esas-02/temsil-02/c110..c112, ozellik: "On dakikalık bir uykuda bir senelik hâller yaşanabilir; aynı zaman iki kişiye göre birine bir gün, öbürüne bir sene hükmüne geçer.", rol: dayanak}
+      - {olgu: gorme, metin_id: sozler/31/esas-02/temsil-02/c127..c128, ozellik: "Her göz sahibi gözüyle bir saniyede yerden Neptün gezegenine kadar çıkar; böyle hızlı seyrin emsali çoktur.", rol: dayanak}
+
+  - id: kainat-sarayinin-muallimi
+    ad: Üçüncü Esâs · kâinat sarayının âyetlerini ders veren elçi
+    hakikat:
+      metin: >-
+        Şu kâinâtın Hàlık’ı, şu kesret tabakàtında nur‑u Vahdet’ini ve tecellî-i Ehadiyet’ini göstermek için, kesret
+        tabakàtının müntehâsından, tâ mebde'-i Vahdet’e bir hayt-ı ittisal sûretinde bir Mi'râc ile bir ferd-i
+        mümtâzı, bütün mahlûkat hesabına, kendine muhâtab ittihàz ederek, bütün zîşuûr nâmına, makàsıd-ı İlâhiye’sini
+        ona anlatmak ve onunla bildirmek ve onun nazarı ile âyine-i mahlûkatında cemâl-i san'atını, kemâl-i
+        Rubûbiyet’ini müşâhede etmek ve ettirmektir.
+      metin_id: sozler/31/esas-03/c007
+      esma: [{isimler: [halik], ifade: "Şu kâinâtın Hàlık’ı", metin_id: sozler/31/esas-03/c007}]
+    temsiller:
+      - id: saray-ve-yaver
+        ad: Sarayında yâverini gezdiren sultan
+        tur: beseri
+        metin: >-
+          Sonra birisini yâver‑i ekrem yapar, aşağıdaki tabakàt ve menzillerden yukarıya dâvet eder; dâireden dâireye,
+          üst üstteki tabakalarda gezdirir. O acîb san'atının makinelerini ve tezgâhlarını ve aşağıdan gelen mahsulâtın
+          mahzenlerini göstere göstere, tâ dâire-i hususiyesine kadar getirir. Bütün o kemâlâtının mâdeni olan mübârek
+          zâtını ona göstermekle ve huzuruyla onu müşerref eder. Kasrın hakàikını ve kendi kemâlâtını ona bildirir.
+        metin_id: sozler/31/esas-03/temsil-01/c011..c014
+        cozum: >-
+          O saraydaki acâibin menba'larını ve netâicinin mahzenleri olan avâlim-i ulviyede birisini gezdirsin. Ve bütün
+          onların fevkıne çıkarsın ve kurb-u huzuruna müşerref etsin ve âhiret âlemlerinde gezdirsin, umum ibâdına bir
+          muallim ve Saltanat-ı Rubûbiyet’ine bir dellâl ve marziyât-ı İlâhiye’sine bir mübelliğ ve saray-ı âlemindeki
+          âyât-ı tekvîniyesine bir müfessir gibi, çok vazifeler ile tavzif etsin.
+        cozum_id: sozler/31/esas-03/temsil-01/c020..c021
+        esleme:
+          - {temsilde: "yâver‑i ekrem", hakikatte: "umum ibâdına bir muallim", metin_id: sozler/31/esas-03/temsil-01/c021}
+          - {temsilde: "mahsulâtın mahzenlerini", hakikatte: "netâicinin mahzenleri olan avâlim-i ulviyede", metin_id: sozler/31/esas-03/temsil-01/c020}
+    olgular: []
+
+  - id: kainatin-cekirdegi
+    ad: Üçüncü Esâs · şecere-i kâinâtın çekirdeği ve meyvesi
+    hakikat:
+      metin: >-
+        Öyle ise; muktezâ-yı hikmet, şu şecere-i hilkatin de bir çekirdekten yapılmasıdır. Hem öyle bir çekirdek ki;
+        âlem-i cismânîden başka, sâir âlemlerin nümûnesini ve esâsâtını câmi' olsun.
+      metin_id: sozler/31/esas-03/temsil-02/c061..c062
+      esma: [{isimler: [hakim], ifade: "muktezâ-yı ism-i Hakîm’dir", metin_id: sozler/31/esas-03/temsil-02/c060}]
+    temsiller: []
+    olgular:
+      - {olgu: tohumun-agaci-tasimasi, metin_id: sozler/31/esas-03/temsil-02/c070, ozellik: "Bir nevi âlem gibi olan koca çam ağacı buğday tanesi kadar bir çekirdekten yaratılır; kâinatın da bir nurdan yaratılması istib'ad edilmez.", rol: dayanak, esma: [{isimler: [kadir, celil], ifade: "Kadîr-i Zülcelâl", metin_id: sozler/31/esas-03/temsil-02/c070}]}
+
+  - id: amellerin-temessulu
+    ad: Üçüncü Esâs · amellerin semerelerinin âlem-i ulvîde temessülü
+    hakikat:
+      metin: >-
+        Ve mahşer-i masnûât olan küre-i arzın hadsiz mahlûkatının netâic-i a'mâlleri ve cin ve insin semerât-ı
+        ef'âlleri, yine avâlim-i ulviyede temessül eder.
+      metin_id: sozler/31/esas-03/temsil-02/c082
+      esma: [{isimler: [hakim], ifade: "ism-i Hakîm’in iktizasıyla", metin_id: sozler/31/esas-03/temsil-02/c083}]
+    temsiller: []
+    olgular:
+      - {olgu: ruya, metin_id: sozler/31/esas-03/temsil-02/c089..c092, ozellik: "Uyanıkken söylenen güzel söz rüyada güzel bir elma, çirkin söz acı bir şey, gıybet murdar bir et suretinde yenir.", rol: dayanak}
+
+  - id: mirac-meyveleri
+    ad: Dördüncü Esâs · Mi'râc'ın meyveleri
+    hakikat:
+      metin: >-
+        Sâni'‑i mevcûdât ve Sâhib-i kâinât ve Rabbü'l-Âlemîn olan Hâkim-i Ezel ve Ebed’in marziyât-ı Rabbâniye’si olan
+        İslâmiyet’in, başta namaz olarak, esâsâtını, cin ve inse hediye getirmiştir
+      metin_id: sozler/31/esas-04/meyve-02/c001
+      esma: [{isimler: [sani, rabb], ifade: "Sâni'‑i mevcûdât ve Sâhib-i kâinât ve Rabbü'l-Âlemîn", metin_id: sozler/31/esas-04/meyve-02/c001}]
+    temsiller: []
+    olgular:
+      - {olgu: ay, metin_id: sozler/31/esas-04/meyve-02/c011, ozellik: "Ay, Mâlikü'l-Mülk'ün memleketinde bir sinek gibi yer küresinin etrafında uçar.", rol: ornek}
+      - {olgu: yerkurenin-hareketi, metin_id: sozler/31/esas-04/meyve-02/c012, ozellik: "Yer küresi bir pervane gibi Güneş'in etrafında uçar.", rol: ornek}
+      - {olgu: yildizlar, metin_id: sozler/31/esas-04/meyve-02/c013, ozellik: "Güneş binlerce lamba içinde bir lambadır; Mâlikü'l-Mülk'ün bir misafirhanesinde mumdarlık eder.", rol: ornek}
+
+yer:
+  eser: Sözler
+  bolum: Otuzbirinci Söz
+  metin_id: sozler/31/esas-02/c002
+
+yerler: []
+
+kuran_atiflari:
+  - {sure: 17, ayet: '1', metin_id: sozler/31/c010}
+  - {sure: 53, ayet: '4-18', metin_id: sozler/31/c011}
+  - {sure: 50, ayet: '16', metin_id: sozler/31/esas-01/c002}
+  - {sure: 16, ayet: '60', metin_id: sozler/31/esas-01/temsil-01/c005}
+  - {sure: 2, ayet: '29', metin_id: sozler/31/esas-02/temsil-02/c089}
+  - {sure: 54, ayet: '1', metin_id: sozler/31/esas-03/temsil-02/c033}
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+dogrulama_notlari:
+  - >-
+    "Zaman harekâtın bir rengi, bir levni yâhut bir şeridi hükmünde olduğundan, harekâtta cârî olan bir hüküm, zamanda
+    dahi cârîdir" (İkinci Esâs, c121) ve on ibreli saat temsili (c113–c122) zamanın harekete göre farklılaşması
+    bakımından Faz 2 için not edildi; bağ kurmak ekip yorumu olur. "Fezâ esîr ile doludur" (c081) metnin kendi
+    ifadesidir; olgu ışık, elektrik ve ısının uzayda yayılmasıdır.
+  - >-
+    Semâyı dalgaları karar kılmış bir deniz diye anan hadis (c090) yedi semâ tabakasına delil olarak geçerken
+    anılıyor; hadis kartı açılmadı (K-069). Üçüncü Esâs'ın kitap temsili (İkinci Temsîl, c001–c015) kartta ayrıca
+    yazılmadı.

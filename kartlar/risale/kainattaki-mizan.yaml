@@ -59,12 +59,12 @@ vecheler:
         - "mevt ve hayatın, ziyâ ve zulmetin ve harâret ve bürûdetin değişmelerine ve döğüşmelerine ve çarpışmalarına"
       esma: [{isimler: [adl, kadir, celil], ifade: "Adl ve Kadîr olan Zât‑ı Zülcelâl", metin_id: lemalar/30/nukte-02/c016}]
     olgular:
-    - {olgu: deniz, metin_id: lemalar/30/nukte-02/c013, ozellik: "Denizlerin gelir ve giderleri hassas bir mîzanla tartılır.", rol: dayanak, esma: [{isimler: [adl, kadir, celil], ifade: "Adl ve Kadîr olan Zât‑ı Zülcelâl", metin_id: lemalar/30/nukte-02/c016}]}
-    - {olgu: pinar, metin_id: lemalar/30/nukte-02/c013, ozellik: "Yer altındaki çeşmelerin geliri ve sarfiyatı ince bir ölçüyle tanzim edilir.", rol: dayanak, esma: [{isimler: [adl, kadir, celil], ifade: "Adl ve Kadîr olan Zât‑ı Zülcelâl", metin_id: lemalar/30/nukte-02/c016}]}
-    - {olgu: dogum-ve-nesil, metin_id: lemalar/30/nukte-02/c013, ozellik: "Hayvan ve bitkilerin doğumları ve ölümleri hassas bir mîzanla tartılır.", rol: dayanak, esma: [{isimler: [adl, kadir, celil], ifade: "Adl ve Kadîr olan Zât‑ı Zülcelâl", metin_id: lemalar/30/nukte-02/c016}]}
-    - {olgu: mevsimler, metin_id: lemalar/30/nukte-02/c013, ozellik: "Güz ve baharın yıkımları ve onarımları ince bir ölçüyle tanzim edilir.", rol: dayanak, esma: [{isimler: [adl, kadir, celil], ifade: "Adl ve Kadîr olan Zât‑ı Zülcelâl", metin_id: lemalar/30/nukte-02/c016}]}
-    - {olgu: yildizlar, metin_id: lemalar/30/nukte-02/c013, ozellik: "Unsurların ve yıldızların hizmetleri ve hareketleri hassas bir mîzanla tartılır.", rol: dayanak, esma: [{isimler: [adl, kadir, celil], ifade: "Adl ve Kadîr olan Zât‑ı Zülcelâl", metin_id: lemalar/30/nukte-02/c016}]}
-    - {olgu: sicaklik-dereceleri, metin_id: lemalar/30/nukte-02/c013, ozellik: "Sıcaklık ve soğukluğun değişmeleri ve çarpışmaları ince bir ölçüyle tanzim edilir.", rol: dayanak, esma: [{isimler: [adl, kadir, celil], ifade: "Adl ve Kadîr olan Zât‑ı Zülcelâl", metin_id: lemalar/30/nukte-02/c016}]}
+    - {olgu: deniz, metin_id: lemalar/30/nukte-02/c013, ozellik: "Denizlerin gelir ve giderleri hassas bir mîzanla tartılır.", rol: dayanak}
+    - {olgu: pinar, metin_id: lemalar/30/nukte-02/c013, ozellik: "Yer altındaki çeşmelerin geliri ve sarfiyatı ince bir ölçüyle tanzim edilir.", rol: dayanak}
+    - {olgu: dogum-ve-nesil, metin_id: lemalar/30/nukte-02/c013, ozellik: "Hayvan ve bitkilerin doğumları ve ölümleri hassas bir mîzanla tartılır.", rol: dayanak}
+    - {olgu: mevsimler, metin_id: lemalar/30/nukte-02/c013, ozellik: "Güz ve baharın yıkımları ve onarımları ince bir ölçüyle tanzim edilir.", rol: dayanak}
+    - {olgu: yildizlar, metin_id: lemalar/30/nukte-02/c013, ozellik: "Unsurların ve yıldızların hizmetleri ve hareketleri hassas bir mîzanla tartılır.", rol: dayanak}
+    - {olgu: sicaklik-dereceleri, metin_id: lemalar/30/nukte-02/c013, ozellik: "Sıcaklık ve soğukluğun değişmeleri ve çarpışmaları ince bir ölçüyle tanzim edilir.", rol: dayanak}
 
 yer:
   eser: Lem'alar

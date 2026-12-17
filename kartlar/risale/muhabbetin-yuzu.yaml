@@ -1,0 +1,162 @@
+id: risale.muhabbetin-yuzu
+tur: risale
+
+ad:
+  tr: Muhabbetin yüzü mecazî mahbubdan hakiki mahbuba çevrilir
+  en: The face of love can be turned from the metaphorical beloved to the true Beloved
+
+oz:
+  tr: >-
+    Muhabbet ihtiyarî olmasa da yüzü çevrilebilir: dünyayı ve içindekileri mânâ-yı harfiyle, Cenâb-ı Hakk'ın hesabına
+    sevmek elemsiz bir lezzet ve şükür olur, âhirette de her meşru muhabbetin bâki bir neticesi vardır.
+  en: >-
+    Though love is not a matter of choice, its face can be turned: loving the world and what is in it for what it
+    points to, on God's account, becomes a painless delight and thanks, and every legitimate love has an everlasting
+    fruit in the Hereafter.
+
+kategori: iman_hakikati
+
+maksad:
+  - {maksadlar: [adalet-ibadet], ifade: "hem bir ibâdet", metin_id: sozler/32/mevkif-03/mebhas-02/muhim-bir-sual/nukte-04/c026}
+  - {maksadlar: [hasir], ifade: "dâr-ı âhiretteki neticelerini", metin_id: sozler/32/mevkif-03/mebhas-02/mesru-muhabbetlerin-dar-i-ahiretteki-neticeleri/c001}
+
+# Köprü düzeni (K-065, K-070): Otuzikinci Söz, Üçüncü Mevkıf, İkinci Mebhas, "Mühim Bir Suâl" (muhabbet ihtiyarî
+# değil, sevdiklerimi nasıl Allah'a vereyim?) ve Dört Nükte ile "Meşrû Muhabbetlerin Dâr-ı Âhiretteki Neticeleri".
+# Bütün 'metin', 'cozum' ve 'ifade'ler Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi).
+hakikat:
+  metin: >-
+    Elhâsıl: Dünyayı ve ondaki mahlûkatı mânâ‑yı harfiyle sev; mânâ-yı ismiyle sevme.
+  metin_id: sozler/32/mevkif-03/mebhas-02/muhim-bir-sual/nukte-02/c038
+  esma: [{isimler: [samed], ifade: "âyine-i Samed’dir", metin_id: sozler/32/mevkif-03/mebhas-02/muhim-bir-sual/nukte-02/c042}]
+
+temsiller:
+  - id: padisahin-elmasi
+    ad: Pâdişahın ihsan ettiği elma
+    tur: beseri
+    metin: >-
+      Meselâ: Nasıl ki, bir pâdişah‑ı àlî, sana bir elmayı ihsân etse, o elmaya iki muhabbet ve onda iki lezzet var:
+      Biri; elma, elma olduğu için sevilir. Ve elmaya mahsûs ve elma kadar bir lezzet var. Şu muhabbet pâdişaha ait
+      değil. Belki, huzurunda o elmayı ağzına atıp yiyen adam, pâdişahı değil, elmayı sever ve nefsine muhabbet eder.
+      Bazen olur ki, pâdişah o nefis‑perverâne olan muhabbeti beğenmez, ondan nefret eder. Hem elma lezzeti dahi
+      cüz'îdir, hem zevâl bulur. Elmayı yedikten sonra o lezzet dahi gider, bir teessüf kalır.
+    metin_id: sozler/32/mevkif-03/mebhas-02/muhim-bir-sual/nukte-02/c049..c056
+    cozum: >-
+      Aynen onun gibi; bütün ni'metlere ve meyvelere, zâtları için muhabbet edilse, yalnız maddî lezzetleriyle
+      gâfilâne telezzüz etse, o muhabbet nefsânîdir. O lezzetler de geçici ve elemlidir. Eğer Cenâb‑ı Hakk’ın
+      iltifatât-ı rahmeti ve ihsânatının meyveleri cihetiyle sevse, ve o ihsân ve iltifatâtın derece-i lütûflarını
+      takdir etmek sûretinde kemâl-i iştihâ ile lezzet alsa; hem manevî bir şükür, hem elemsiz bir lezzettir.
+    cozum_id: sozler/32/mevkif-03/mebhas-02/muhim-bir-sual/nukte-02/c062..c064
+    esleme:
+      - {temsilde: "elma, elma olduğu için sevilir", hakikatte: "bütün ni'metlere ve meyvelere, zâtları için muhabbet edilse", metin_id: sozler/32/mevkif-03/mebhas-02/muhim-bir-sual/nukte-02/c062}
+      - {temsilde: "bir pâdişah‑ı àlî", hakikatte: "Cenâb‑ı Hakk’ın iltifatât-ı rahmeti", metin_id: sozler/32/mevkif-03/mebhas-02/muhim-bir-sual/nukte-02/c064}
+
+olgular: []
+
+vecheler:
+  - id: muhabbetin-yuzu-doner
+    ad: Muhabbetin yüzü çevrilebilir
+    hakikat:
+      metin: >-
+        Fakat ihtiyar ile muhabbetin yüzü, bir mahbûbdan diğer bir mahbûba dönebilir. Meselâ; bir mahbûbun
+        çirkinliğini göstermekle veyâhut asıl lâyık‑ı muhabbet olan diğer bir mahbûba perde veya âyine olduğunu
+        göstermekle, muhabbetin yüzü, mecâzî mahbûbdan hakîki mahbûba çevrilebilir.
+      metin_id: sozler/32/mevkif-03/mebhas-02/muhim-bir-sual/nukte-01/c002..c003
+      esma_notu: isim bağlamda anılmıyor
+    temsiller: []
+    olgular: []
+
+  - id: allah-icin-sevmek
+    ad: Sevdiklerini Cenâb-ı Hakk'ın hesabına sev
+    hakikat:
+      metin: Belki “Onları Cenâb‑ı Hakk’ın hesabına ve O’nun muhabbeti nâmına sev.” deriz.
+      metin_id: sozler/32/mevkif-03/mebhas-02/muhim-bir-sual/nukte-02/c002
+      esma: [{isimler: [hak], ifade: "Cenâb‑ı Hakk’ın hesabına", metin_id: sozler/32/mevkif-03/mebhas-02/muhim-bir-sual/nukte-02/c002}]
+    temsiller: []
+    olgular:
+      - {olgu: annelerin-sefkati, metin_id: sozler/32/mevkif-03/mebhas-02/muhim-bir-sual/nukte-02/c006..c007, ozellik: "Ana babayı şefkatle donatıp insanı onların merhametli elleriyle terbiye ettiren hikmet ve rahmet hesabına onlara hürmet ve muhabbet Allah'a aittir; alameti, onlar yaşlanıp faydaları kalmadığında daha çok şefkat etmektir.", rol: dayanak}
+      - {olgu: baharda-canlanma, metin_id: sozler/32/mevkif-03/mebhas-02/muhim-bir-sual/nukte-02/c036, ozellik: "Bahar nurani esmânın en latif nakışlarının sahifesi ve Sâni'-i Hakîm'in en süslü sanat sergisidir; onu tefekkürle sevmek esmâyı sevmektir.", rol: ornek, esma: [{isimler: [sani, hakim], ifade: "Sâni'-i Hakîm’in", metin_id: sozler/32/mevkif-03/mebhas-02/muhim-bir-sual/nukte-02/c036}]}
+
+  - id: esmaya-ihtiyac
+    ad: Muzâaf ihtiyaç aşktır
+    hakikat:
+      metin: >-
+        İşte insanın mâhiyeti ulviye, fıtratı câmia olduğundan; binler envâ'‑ı hâcât ile binbir Esmâ-i İlâhiye’ye,
+        herbir ismin çok mertebelerine fıtraten muhtaçtır. Muzâaf ihtiyaç, iştiyaktır. Muzâaf iştiyak, muhabbettir.
+        Muzâaf muhabbet dahi, aşktır.
+      metin_id: sozler/32/mevkif-03/mebhas-02/muhim-bir-sual/nukte-03/c011..c014
+      parcalar:
+        - Muzâaf ihtiyaç, iştiyaktır
+        - Muzâaf iştiyak, muhabbettir
+        - Muzâaf muhabbet dahi, aşktır
+      esma: [{isimler: [allah], ifade: "binbir Esmâ-i İlâhiye’ye", metin_id: sozler/32/mevkif-03/mebhas-02/muhim-bir-sual/nukte-03/c011}]
+    temsiller:
+      - id: istimdad
+        ad: Muhtaç akrabana iyilik edenin "Kerîm" ismi
+        tur: beseri
+        metin: >-
+          Sen bütün şefkat ettiğin akraba ve fukara ve zaîf ve muhtaç mahlûkata karşı, âcizâne istimdâd ihtiyacını
+          hissettiğin hâlde, biri çıksa istediğin gibi onlara iyilik etse; o zâtın “İn'âm edici” ünvânı ve “Kerîm”
+          ismi ne kadar senin hoşuna gider, ne kadar o zâtı o ünvân ile seversin…
+        metin_id: sozler/32/mevkif-03/mebhas-02/muhim-bir-sual/nukte-03/c006
+        cozum: >-
+          Öyle de: Yalnız Cenâb‑ı Hakk’ın Rahmân ve Rahîm isimlerini düşün ki; sen sevdiğin ve şefkat ettiğin bütün
+          mü'min âbâ ve ecdâdını ve akraba ve ahbabını dünyada ni'metlerin envâ'ıyla ve Cennet’te envâ'-ı lezâiz ile ve
+          saâdet-i ebediyede onları sana gösterip ve kendini onlara göstermesiyle mes'ûd ettiği cihette
+        cozum_id: sozler/32/mevkif-03/mebhas-02/muhim-bir-sual/nukte-03/c007
+        esleme:
+          - {temsilde: "“Kerîm” ismi", hakikatte: "o “Rahmân” ismi ve “Rahîm” ünvânı", metin_id: sozler/32/mevkif-03/mebhas-02/muhim-bir-sual/nukte-03/c007}
+        esma: [{isimler: [rahman, rahim], ifade: "Rahmân ve Rahîm isimlerini", metin_id: sozler/32/mevkif-03/mebhas-02/muhim-bir-sual/nukte-03/c007}]
+    olgular: []
+
+  - id: dunyevi-neticeler
+    ad: Meşrû muhabbetin dünyadaki neticeleri
+    hakikat:
+      metin: >-
+        Eğer o muhabbetler, Kur'ân’ın irşad ettiği tarzda ve Cenâb‑ı Hakk’ın hesabına ve muhabbet-i Rahmân nâmına
+        olsalar; o zaman hem dünyada, hem Âhiret’te güzel neticeleri var.
+      metin_id: sozler/32/mevkif-03/mebhas-02/muhim-bir-sual/nukte-04/c016
+      esma: [{isimler: [rahman], ifade: "muhabbet-i Rahmân nâmına", metin_id: sozler/32/mevkif-03/mebhas-02/muhim-bir-sual/nukte-04/c016}]
+    temsiller: []
+    olgular:
+      - {olgu: hafiza, metin_id: sozler/32/mevkif-03/mebhas-02/muhim-bir-sual/nukte-04/c055..c057, ozellik: "San'at-ı İlâhiye'yi seyir için sevilen bahar gidince temaşa lezzeti zail olmaz; hayal ve zaman sinema şeritleri gibi baharın mânâlarını ve güzelliklerini tazelendirir.", rol: ornek}
+
+  - id: uhrevi-neticeler
+    ad: Meşrû muhabbetlerin âhiretteki neticeleri
+    hakikat:
+      metin: >-
+        İşte Cenâb-ı Hak ve Hakîm-i Mutlak, bu insanda istihdam ettiği bu cihâzâtın elbette herbirerlerine lâyık
+        ücretlerini verecektir.
+      metin_id: sozler/32/mevkif-03/mebhas-02/mesru-muhabbetlerin-dar-i-ahiretteki-neticeleri/mukaddime/c015
+      esma: [{isimler: [hak, hakim], ifade: "Cenâb-ı Hak ve Hakîm-i Mutlak", metin_id: sozler/32/mevkif-03/mebhas-02/mesru-muhabbetlerin-dar-i-ahiretteki-neticeleri/mukaddime/c015}]
+    temsiller: []
+    olgular:
+      - {olgu: gorme, metin_id: sozler/32/mevkif-03/mebhas-02/mesru-muhabbetlerin-dar-i-ahiretteki-neticeleri/mukaddime/c004..c006, ozellik: "Göz suretlerdeki güzellikleri ve görülenler âleminde kudretin mu'cizelerini temaşa eder; vazifesi ibretle bakıp Sâni'ine şükürdür, görmeye mahsus lezzeti ve elemi vardır.", rol: dayanak, esma: [{isimler: [sani], ifade: "Sâni'ine şükrândır", metin_id: sozler/32/mevkif-03/mebhas-02/mesru-muhabbetlerin-dar-i-ahiretteki-neticeleri/mukaddime/c005}]}
+      - {olgu: tat-alma, metin_id: sozler/32/mevkif-03/mebhas-02/mesru-muhabbetlerin-dar-i-ahiretteki-neticeleri/mukaddime/c012, ozellik: "Dildeki tatma kuvveti bütün yiyeceklerin tatlarını anlamakla çeşit çeşit manevî bir şükürle vazife görür.", rol: dayanak}
+      - {olgu: tohumun-agaci-tasimasi, metin_id: sozler/32/mevkif-03/mebhas-02/mesru-muhabbetlerin-dar-i-ahiretteki-neticeleri/isaret-08/c003, ozellik: "Dünya bir fidanlıktır; insanın duyguları küçük fidanlar, istidatları tohumcuklar hükmündedir ve Cennet'te çeşit çeşit lezzet ve kemalâtla sünbüllenir.", rol: ornek}
+
+yer:
+  eser: Sözler
+  bolum: Otuzikinci Söz › Üçüncü Mevkıf › İkinci Mebhas › Mühim Bir Suâl
+  metin_id: sozler/32/mevkif-03/mebhas-02/muhim-bir-sual/nukte-02/c038
+
+yerler: []
+
+kuran_atiflari:
+  - {sure: 17, ayet: '23', metin_id: sozler/32/mevkif-03/mebhas-02/muhim-bir-sual/nukte-02/c008}
+  - {sure: 56, ayet: '17', metin_id: sozler/32/mevkif-03/mebhas-02/mesru-muhabbetlerin-dar-i-ahiretteki-neticeleri/isaret-04/c002}
+  - {sure: 76, ayet: '19', metin_id: sozler/32/mevkif-03/mebhas-02/mesru-muhabbetlerin-dar-i-ahiretteki-neticeleri/isaret-04/c002}
+  - {sure: 15, ayet: '47', metin_id: sozler/32/mevkif-03/mebhas-02/mesru-muhabbetlerin-dar-i-ahiretteki-neticeleri/isaret-05/c001}
+  - {sure: 2, ayet: '32', metin_id: sozler/32/mevkif-03/mebhas-02/mesru-muhabbetlerin-dar-i-ahiretteki-neticeleri/isaret-09/c005}
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-17'
+dogrulama_notlari:
+  - >-
+    "El-mer'ü maa men ehabbe" (Altıncı İşâret) ve "beş yüz senelik Cennet" (Sekizinci İşâret) hadisleri
+    `hadis.cennete-dair` kartının ilgili veçhelerine yer olarak eklendi; rü'yet hadisi (Dokuzuncu İşâret hâşiyesi) ve
+    "el-hubbu fillâh" geçerken anılıyor. Üçüncü Nükte'deki dört yüz tâifeli ordu temsili ve bahardaki dört yüz bin
+    millet (c019–c022) `risale.dort-yuz-bin-taife` kartının `yerler`ine yazıldı. Mün'im, Vâris, Bâis ve Muhsin
+    isimleri Esmâ sözlüğünde yok. Veçhelere bölüş ekip okumasıdır.

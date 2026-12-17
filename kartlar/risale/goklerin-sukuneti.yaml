@@ -74,7 +74,7 @@ vecheler:
         - {temsilde: "sultan", hakikatte: "Sâni'-i Zülcelâl", metin_id: sozler/32/mevkif-01/zeyl/c016}
       olgular: [yildizlar]
     olgular:
-    - {olgu: yildizlar, metin_id: sozler/32/mevkif-01/zeyl/c015..c016, ozellik: "Gökte yıldızlar haşmet içinde parlar, zînet içinde tebessüm eder; donanma lambaları gibi saltanatı gösterir.", rol: dayanak, esma: [{isimler: [sani, celil], ifade: "Sâni'‑i Zülcelâl’in", metin_id: sozler/32/mevkif-01/zeyl/c015}]}
+    - {olgu: yildizlar, metin_id: sozler/32/mevkif-01/zeyl/c015..c016, ozellik: "Gökte yıldızlar haşmet içinde parlar, zînet içinde tebessüm eder; donanma lambaları gibi saltanatı gösterir.", rol: dayanak}
   - id: intizam
     ad: "Dakik mîzan içinde intizam"
     hakikat:
@@ -112,8 +112,8 @@ vecheler:
         - {temsilde: "tavandaki ışık verici, ısındırıcı lamba", hakikatte: "güneş", metin_id: sozler/32/mevkif-01/zeyl/c020}
       olgular: [ay, gunes]
     olgular:
-    - {olgu: ay, metin_id: sozler/32/mevkif-01/zeyl/c020, ozellik: "Kamer her gece ayrı bir hilâl sûretinde menzillerinde kemâl-i mîzan ve dakik hesapla hareket ettirilir; zamanın büyük saatinde bir akreptir.", rol: dayanak, esma: [{isimler: [rabb], ifade: "Saltanat-ı Rubûbiyet’in", metin_id: sozler/32/mevkif-01/zeyl/c020}]}
-    - {olgu: gunes, metin_id: sozler/32/mevkif-01/zeyl/c020, ozellik: "Güneş göğün süslü tavanına takılmış ışık verici, ısındırıcı bir lambadır.", rol: dayanak, esma: [{isimler: [rabb], ifade: "Saltanat-ı Rubûbiyet’in", metin_id: sozler/32/mevkif-01/zeyl/c020}]}
+    - {olgu: ay, metin_id: sozler/32/mevkif-01/zeyl/c020, ozellik: "Kamer her gece ayrı bir hilâl sûretinde menzillerinde kemâl-i mîzan ve dakik hesapla hareket ettirilir; zamanın büyük saatinde bir akreptir.", rol: dayanak}
+    - {olgu: gunes, metin_id: sozler/32/mevkif-01/zeyl/c020, ozellik: "Güneş göğün süslü tavanına takılmış ışık verici, ısındırıcı bir lambadır.", rol: dayanak}
 
 yer:
   eser: Sözler
@@ -123,6 +123,12 @@ yer:
   metin_id: sozler/32/mevkif-01/zeyl/c005
 
 kavramlar: []
+
+# Aynı hakikati anlatan öteki yerler (K-070).
+yerler:
+  - {bolum: "Onbeşinci Söz › Üçüncü Basamak", metin_id: sozler/15/basamak-03/c001..c004}
+  - {bolum: "Onyedinci Söz › Zeyl › Yıldıznâme", metin_id: sozler/17/zeyl/yildizlari-konusturan-bir-yildizname/c008..c009}
+  - {bolum: "Onyedinci Söz › Zeyl › Yıldıznâme", metin_id: sozler/17/zeyl/yildizlari-konusturan-bir-yildizname/c017}
 
 kaynaklar: [nursi_kulliyat, erisale]
 

@@ -1,0 +1,103 @@
+id: risale.ruhun-bekasi
+tur: risale
+
+ad:
+  tr: Rûh kat'iyyen bâkîdir
+  en: The spirit is certainly everlasting
+
+oz:
+  tr: >-
+    Rûh, Rabbin emrinden gelip dış varlık giydirilmiş şuurlu bir kanundur; bir ağacın programını çekirdeğinde koruyan
+    Hafîz-i Hakîm, şuursuz kanunları bile bâkî kıldığı gibi beden değişse de, dağılsa da rûhu bâkî kılar.
+  en: >-
+    The spirit is a conscious law from the command of the Lord, clothed in outer existence; just as the All-Wise
+    Preserver, who keeps a tree's program in its seed, makes even unconscious laws endure, He keeps the spirit
+    everlasting though the body changes and disperses.
+
+kategori: iman_hakikati
+
+maksad:
+  - {maksadlar: [hasir], ifade: "âhirete gitmek için bekleyen hadsiz ervâh-ı bâkiye kafileleri", metin_id: sozler/29/maksad-02/esas-01/c004}
+
+# Köprü düzeni (K-065, K-070): Yirmidokuzuncu Söz İkinci Maksad, Birinci Esâs (bekâ-i rûh; mukaddime ve dört menba').
+# Mukaddime Onuncu Söz'ün Dördüncü ve Altıncı Hakikatlerine gönderir (risale.esma-ahireti-ister, risale.hafiziyet).
+# Bütün 'metin', 'cozum' ve 'ifade'ler Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi).
+hakikat:
+  metin: Rûh, kat'iyyen bâkîdir.
+  metin_id: sozler/29/maksad-02/esas-01/c001
+  esma: [{isimler: [hafiz, hakim], ifade: "bir Hafîz-i Hakîm tarafından ibkà ediliyor", metin_id: sozler/29/maksad-02/esas-01/mukaddime/c010}]
+
+temsiller: []
+
+olgular:
+  - {olgu: tohumun-agaci-tasimasi, metin_id: sozler/29/maksad-02/esas-01/mukaddime/c009..c013, ozellik: "Koca bir ağacın programı ve teşekkül kanunu nokta gibi en küçük çekirdekte, dağdağalı inkılaplar içinde muhafaza edilip bâkî kalır.", rol: dayanak, esma: [{isimler: [hakim, celil, hafiz], ifade: "bir Zât-ı Hakîm-i Zülcelâl, bir Zât-ı Hafîz-i Bîzevâl", metin_id: sozler/29/maksad-02/esas-01/mukaddime/c013}]}
+
+vecheler:
+  - id: cesed-degisir-ruh-kalir
+    ad: Enfüsî menba'; beden değişir, rûh bâkî kalır
+    hakikat:
+      metin: >-
+        Evet, herbir rûh, kaç sene yaşamış ise; o kadar beden değiştirdiği hâlde, bilbedâhe aynen bâkî kalmıştır.
+      metin_id: sozler/29/maksad-02/esas-01/menba-01/c003
+      esma_notu: isim bağlamda anılmıyor
+    temsiller: []
+    olgular:
+      - {olgu: bedenin-yenilenmesi, metin_id: sozler/29/maksad-02/esas-01/menba-01/c003..c005, ozellik: "Ömür boyunca beden tedricen değişir; beden gelip geçicidir, rûh aynen kalır; ölümde rûh bedeni birden soyunur.", rol: dayanak}
+
+  - id: ervah-alemi
+    ad: Âfâkî menba'; ervâh âlemi Yeni Dünya gibi kat'îdir
+    hakikat:
+      metin: >-
+        Hem hads‑i kat'î ile vicdânen hissedilebilir ki; insan öldükten sonra esâslı bir ciheti bâkîdir. O esâs ise,
+        rûhtur. Rûh ise, tahrib ve inhilâle ma'rûz değil. Çünkü; basittir, vahdeti var.
+      metin_id: sozler/29/maksad-02/esas-01/menba-02/c008..c011
+      esma: [{isimler: [cevvad], ifade: "Cevvâd‑ı Mutlak’ın hadsiz merhameti müsâade etmez", metin_id: sozler/29/maksad-02/esas-01/menba-02/c018}]
+    temsiller:
+      - id: yeni-dunya
+        ad: Görmediğimiz Amerika'daki insanlar
+        tur: beseri
+        metin: >-
+          bize nasıl Yeni Dünya, yani Amerika var ve orada insanlar bulunur, o insanların vücûdlarına hiç vehim
+          hâtıra gelmez
+        metin_id: sozler/29/maksad-02/esas-01/menba-02/c006
+        cozum: >-
+          öyle de, şübhe kabûl etmez ki; şimdi âlem-i melekût ve ervâhta, ölmüş, vefât etmiş insanların ervâhı, pek çok
+          kesretle vardır ve bizimle münâsebetdârdırlar.
+        cozum_id: sozler/29/maksad-02/esas-01/menba-02/c006
+        esleme:
+          - {temsilde: "Yeni Dünya", hakikatte: "âlem-i melekût ve ervâhta", metin_id: sozler/29/maksad-02/esas-01/menba-02/c006}
+          - {temsilde: "orada insanlar bulunur", hakikatte: "vefât etmiş insanların ervâhı", metin_id: sozler/29/maksad-02/esas-01/menba-02/c006}
+    olgular: []
+
+  - id: ruh-kanun-i-emridir
+    ad: Rûh, vücûd giydirilmiş bir kanun-u emrîdir
+    hakikat:
+      metin: >-
+        Rûh; zîhayat, zîşuûr, nurânî, vücûd‑u haricî giydirilmiş, câmi', hakikatdâr, külliyet kesbetmeğe müstaid bir
+        kanun-u emrîdir.
+      metin_id: sozler/29/maksad-02/esas-01/menba-03/c001
+      esma: [{isimler: [fatir, celil], ifade: "Fâtır‑ı Zülcelâl", metin_id: sozler/29/maksad-02/esas-01/menba-03/c006}]
+    temsiller: []
+    olgular:
+      - {olgu: tohumun-agaci-tasimasi, metin_id: sozler/29/maksad-02/esas-01/menba-04/c004..c005, ozellik: "Bir incir ağacı ölüp dağılsa da rûhu hükmündeki teşekkül kanunu zerre gibi çekirdeğinde ölmeyerek bâkî kalır; en zayıf emrî kanunlar böyle bâkî ise şuurlu rûh daha çok bâkîdir.", rol: dayanak}
+
+yer:
+  eser: Sözler
+  bolum: Yirmidokuzuncu Söz › İkinci Maksad › Birinci Esâs
+  metin_id: sozler/29/maksad-02/esas-01/c001
+
+yerler: []
+
+kuran_atiflari:
+  - {sure: 17, ayet: '85', metin_id: sozler/29/maksad-02/esas-01/menba-04/c006}
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+dogrulama_notlari:
+  - >-
+    Rûhun "vücûd giydirilmiş kanun-u emrî" oluşu ve şuursuz kanunların bekâsı (Üçüncü ve Dördüncü Menba') hem
+    Birinci Maksad'daki "kanunların melâike ile vücûd bulması"yla hem projenin şeriat-ı fıtriye çerçevesiyle ilgili;
+    Faz 2 için not edildi.

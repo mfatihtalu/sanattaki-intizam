@@ -1,0 +1,134 @@
+id: risale.sahabenin-fazileti
+tur: risale
+
+ad:
+  tr: Enbiyâdan sonra en faziletli insanlar sahâbedir
+  en: After the prophets, the Companions are the most virtuous of mankind
+
+oz:
+  tr: >-
+    Sohbet-i Nebeviye'nin iksiri, sıdk ile kizbin arasının açıldığı inkılâb asrı ve nübüvvet dairesine yakınlıkları
+    sebebiyle sahâbeler enbiyâdan sonra insanların en faziletlisidir; sonrakilerin üstünlüğü ancak cüz'î bir
+    fazilettedir.
+  en: >-
+    Through the elixir of the Prophet's company, the age of revolution when truth and falsehood stood far apart, and
+    their nearness to the circle of prophethood, the Companions are the most virtuous of mankind after the prophets;
+    later people can excel them only in some particular virtue.
+
+kategori: iman_hakikati
+
+maksad:
+  - {maksadlar: [nubuvvet], ifade: "Nur-u A'zam-ı Nübüvvet’le", metin_id: sozler/27/zeyl/hikmet-01/c003}
+
+# Köprü düzeni (K-065, K-070): Yirmiyedinci Söz'ün Zeyli (Sahâbeler hakkında); Zeyl Fetih 29 ile açılır
+# (ayet.fetih.29). Bütün 'metin', 'cozum' ve 'ifade'ler Risale-i Nur eklentisinden birebir (e-Risale; cite ile
+# denetlendi).
+hakikat:
+  metin: >-
+    Elcevab: Enbiyâdan sonra nev'‑i beşerin en efdali sahâbe olduğu, Ehl-i Sünnet ve Cemâat’in icmâı bir hüccet-i
+    kàtıadır ki, o rivâyetlerin sahîh kısmı, fazilet-i cüz'iye hakkındadır.
+  metin_id: sozler/27/zeyl/c013
+  esma: [{isimler: [rabb], ifade: "sitâyişkârâne tavsifât-ı Rabbâniye’ye mazhar", metin_id: sozler/27/zeyl/c015}]
+
+temsiller:
+  - id: gunes-ve-misali
+    ad: Güneşin kendisi ve aynalardaki misâli
+    tur: fiziksel
+    metin: >-
+      Onikinci ve Yirmidördüncü ve Yirmibeşinci Söz’lerde isbât edildiği gibi, nübüvvetin velâyete nisbeti, güneşin
+      ayn‑ı zâtıyla, âyinelerde görülen güneşin misâli gibidir.
+    metin_id: sozler/27/zeyl/sebeb-03/c001
+    cozum: >-
+      İşte dâire-i nübüvvet, dâire-i velâyetten ne kadar yüksek ise, dâire-i nübüvvetin hademeleri ve o güneşin
+      yıldızları olan sahâbeler dahi dâire-i velâyetteki sulehâya o derece tefevvuku olmak lâzım geliyor.
+    cozum_id: sozler/27/zeyl/sebeb-03/c002
+    esleme:
+      - {temsilde: "güneşin ayn‑ı zâtıyla", hakikatte: "dâire-i nübüvvet", metin_id: sozler/27/zeyl/sebeb-03/c002}
+      - {temsilde: "âyinelerde görülen güneşin misâli", hakikatte: "dâire-i velâyetteki sulehâya", metin_id: sozler/27/zeyl/sebeb-03/c002}
+    olgular: [gunesin-aksi]
+  - id: sultanin-hizmetkari
+    ad: Sultanın hizmetkârı ve şah
+    tur: beseri
+    metin: Nasıl ki bir sultanın hizmetkârı ve onun tebaiyeti ile, öyle bir mevkiye çıkar ki, bir şah çıkamaz.
+    metin_id: sozler/27/zeyl/hikmet-01/c004
+    cozum: İşte şu sırdandır ki, en büyük velîler sahâbe derecesine çıkamıyorlar.
+    cozum_id: sozler/27/zeyl/hikmet-01/c005
+    esleme:
+      - {temsilde: "bir şah", hakikatte: "en büyük velîler", metin_id: sozler/27/zeyl/hikmet-01/c005}
+
+olgular:
+  - {olgu: gunesin-aksi, metin_id: sozler/27/zeyl/sebeb-03/c001, ozellik: "Güneşin kendisi ile aynalarda görülen misali arasındaki fark, nübüvvet ile velâyet arasındaki farka benzer.", rol: ornek}
+
+vecheler:
+  - id: taze-kelimeler
+    ad: Mübarek kelimeler sahâbeye taze, sonrakilere kurumuş meyve gibi
+    hakikat:
+      metin: >-
+        İşte, şu hikmete binâen bütün hissiyatları uyanık ve letâifleri hüşyâr olan sahâbeler, envâr-ı îmâniye ve
+        tesbihiyeyi câmi' olan kelimât-ı mübârekeyi dedikleri vakit, kelimenin bütün mânâsıyla söyler ve bütün
+        letâifiyle hisse alırlardı.
+      metin_id: sozler/27/zeyl/sebeb-02/c023
+      esma_notu: isim bağlamda anılmıyor
+    temsiller:
+      - id: kuruyan-meyve
+        ad: Ülfetle tazeliğini kaybeden meyve
+        tur: fiziksel
+        metin: >-
+          o kelimât‑ı mübâreke, meyveler gibi gitgide, ülfet perdesiyle letâfetini ve tarâvetini kaybeder. Âdeta,
+          sathîlik havasıyla kuruyor gibi, az bir yaşlık kalıyor ki, kuvvetli, tefekkürî bir ameliyâtla, ancak evvelki
+          hâli iâde edilebilir.
+        metin_id: sozler/27/zeyl/sebeb-02/c024..c025
+        olgular: [meyvenin-kurumasi]
+    olgular:
+      - {olgu: meyvenin-kurumasi, metin_id: sozler/27/zeyl/sebeb-02/c024..c025, ozellik: "Meyve zamanla tazeliğini kaybeder, kurur, az bir yaşlık kalır; mübarek kelimeler de ülfetle öyle tazeliğini kaybeder.", rol: ornek}
+
+  - id: fazilet-i-amal
+    ad: Amellerin faziletinde sahâbeye yetişilmez
+    hakikat:
+      metin: >-
+        Üçüncü Vecih: Fazilet‑i a'mâl ve sevâb-ı ef'âl ve fazilet-i uhreviye cihetinde sahâbelere yetişilmez.
+      metin_id: sozler/27/zeyl/sebeb-03/vecih-03/c001
+      esma_notu: isim bağlamda anılmıyor
+    temsiller:
+      - id: nobetci-asker
+        ad: Tehlikeli mevkide bir saat nöbet tutan asker
+        tur: beseri
+        metin: >-
+          Çünkü; nasıl bir asker bazı şerâit dâhilinde, mühim ve mahùf bir mevkide, bir saat nöbette, bir sene ibâdet
+          kadar bir fazilet kazanabilir ve bir dakikada bir kurşunu yemekle, en ekall kırk günde ancak kazanılacak
+          velâyet derecesi gibi bir makama çıkıyor.
+        metin_id: sozler/27/zeyl/sebeb-03/vecih-03/c002
+        cozum: >-
+          Öyle de, sahâbelerin te'sis‑i İslâmiyet’te ve neşr-i ahkâm-ı Kur'âniye’de hizmetleri ve İslâmiyet için
+          bütün dünyaya ilân-ı harb etmeleri o kadar yüksektir ki, bir dakikasına başkaları bir senede yetişemez.
+        cozum_id: sozler/27/zeyl/sebeb-03/vecih-03/c003
+        esleme:
+          - {temsilde: "bir saat nöbette", hakikatte: "bir dakikasına başkaları bir senede yetişemez", metin_id: sozler/27/zeyl/sebeb-03/vecih-03/c003}
+    olgular: []
+
+yer:
+  eser: Sözler
+  bolum: Yirmiyedinci Söz › Zeyl
+  metin_id: sozler/27/zeyl/c013
+
+yerler: []
+
+kuran_atiflari:
+  - {sure: 17, ayet: '44', metin_id: sozler/27/zeyl/c007}
+  - {sure: 48, ayet: '29', metin_id: sozler/27/zeyl/c009}
+  - {sure: 2, ayet: '32', metin_id: sozler/27/zeyl/sebeb-03/vecih-03/c014}
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+dogrulama_notlari:
+  - >-
+    Zeyl'in İkinci Sebebi, Yirmiyedinci Söz'ün Altıncı Mâni'sindeki sıdk ile kizb mesafesini tekrar ediyor
+    (`risale.ictihad-kapisi`, sidk-ve-kizb veçhesi); burada çarşıda zehir ile tiryak temsiliyle anlatılıyor
+    (sebeb-02/c006–c010). Üçüncü Vecih'teki ağacın kökü, mebde'deki irtifa ve merkezdeki iğne ucu misâlleri
+    (c008–c010) kartta ayrıca yazılmadı. Sonundaki iki hadis ("Ashabım yıldızlar gibidir", "Ashabıma sövmeyin")
+    salavat içinde geçerken anılıyor; hadis kaydı açılmadı.
+  - >-
+    Kartın olguları temsillerin örneğidir (rol: ornek); kurumuş meyve için yeni olgu açıldı (`meyvenin-kurumasi`).

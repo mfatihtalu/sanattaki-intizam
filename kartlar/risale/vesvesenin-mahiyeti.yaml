@@ -1,0 +1,132 @@
+id: risale.vesvesenin-mahiyeti
+tur: risale
+
+ad:
+  tr: Vesvesenin mâhiyeti ve merhemleri
+  en: The nature of satanic whisperings and their remedies
+
+oz:
+  tr: >-
+    Vesveseyi cehil çağırır, ilim kovar: tahayyül hüküm değildir, mücâveret zarar vermez, zâtî imkân yakîni bozmaz;
+    tanınınca gider.
+  en: >-
+    Ignorance invites whispering and knowledge drives it away: imagining is not judging, nearness does no harm and
+    mere possibility does not shake certainty; once recognised, it departs.
+
+kategori: iman_hakikati
+
+maksad:
+  - {maksadlar: [adalet-ibadet], ifade: "ibâdeti lâyıkı vechile edâ edemediğimden", metin_id: sozler/21/makam-02/vecih-04/merhem-02/c011}
+
+# Köprü düzeni (K-065, K-070): Yirmibirinci Söz'ün İkinci Makamı (vesvesenin beş vechi) tek kart. Kendi temsili olan
+# İkinci–Üçüncü Vecih (mücâveret) ve Beşinci Vecih (imkân-ı zâtî) veçhe. Bütün 'metin', 'cozum' ve 'ifade'ler
+# Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi).
+hakikat:
+  metin: >-
+    Zîra, şu vesvese öyle bir şeydir ki; cehil onu dâvet eder, ilim onu tardeder. Tanımazsan gelir, tanısan gider.
+  metin_id: sozler/21/makam-02/c012..c013
+  esma: [{isimler: [hakim], ifade: "Hakîm-i Mutlak", metin_id: sozler/21/makam-02/vecih-05/c040}]
+
+temsiller: []
+
+olgular: []
+
+vecheler:
+  - id: mucaveret-zarar-vermez
+    ad: Mücâveret zarar vermez
+    hakikat:
+      metin: >-
+        Hem, tedâîde mücâveret var; temâs ve ihtilât yoktur. Onun için efkârın keyfiyetleri, birbirine sirâyet etmez,
+        birbirine zarar vermez.
+      metin_id: sozler/21/makam-02/vecih-03/c021..c022
+      esma: [{isimler: [allah], ifade: "huzur-u İlâhî’de", metin_id: sozler/21/makam-02/vecih-03/c008}]
+    temsiller:
+      - id: taharet-ve-necaset
+        ad: Bâtındaki necâsetin zâhirî tahareti bozmaması
+        tur: beseri
+        metin: >-
+          Nasıl ki senin, namazın edeb‑i nezîhânesinin vesilesi olan zâhirî taharete, batnının bâtınındaki necâset ona
+          te'sir etmez ve bozmaz;
+        metin_id: sozler/21/makam-02/vecih-02/c012
+        cozum: "öyle de, maânî-i mukaddesenin, sûret-i mülevveseye mücâvereti zarar etmez."
+        cozum_id: sozler/21/makam-02/vecih-02/c012
+        esleme:
+          - {temsilde: "zâhirî taharete", hakikatte: "maânî-i mukaddesenin", metin_id: sozler/21/makam-02/vecih-02/c012}
+          - {temsilde: "batnının bâtınındaki necâset", hakikatte: "sûret-i mülevveseye", metin_id: sozler/21/makam-02/vecih-02/c012}
+        olgular: []
+      - id: fuccar-ve-ebrar
+        ad: Bir meskende duran füccâr ve ebrâr
+        tur: beseri
+        metin: >-
+          Nasıl ki şeytan ile melek-i ilhâm, kalb taraflarında mücâveretleri var ve füccâr ve ebrârın karâbetleri ve bir
+          meskende durmaları zarar vermez;
+        metin_id: sozler/21/makam-02/vecih-03/c023
+        cozum: >-
+          öyle de, tedâi-yi efkâr sâikasıyla istemediğin pis hayâlât gelip nezîh efkârın içine girse, zarar vermez; meğer
+          kasden olsa veya zarar zannıyla onunla ziyâde meşgul olsa.
+        cozum_id: sozler/21/makam-02/vecih-03/c023
+        esleme:
+          - {temsilde: "füccâr ve ebrârın karâbetleri", hakikatte: "istemediğin pis hayâlât gelip nezîh efkârın içine girse", metin_id: sozler/21/makam-02/vecih-03/c023}
+        olgular: []
+    olgular: []
+
+  - id: imkan-i-zati
+    ad: Zâtî imkân yakîni bozmaz
+    hakikat:
+      metin: >-
+        Hâlbuki, ilm-i kelâmın kaidelerindendir ki: İmkân-ı zâtî ise, yakìn-i ilmîye münâfî değil ve zarûret-i zihniyeye
+        zıddiyeti yoktur.
+      metin_id: sozler/21/makam-02/vecih-05/c029
+      esma: [{isimler: [hakim], ifade: "Hakîm-i Mutlak", metin_id: sozler/21/makam-02/vecih-05/c040}]
+    temsiller:
+      - id: gunesin-batip-dogmasi
+        ad: Güneşin batıp doğması
+        tur: fiziksel
+        metin: >-
+          Meselâ: Şu güneş, zâtında mümkündür ki; bugün gurûb etmesin veya yarın tulû' etmesin. Hâlbuki, bu imkân
+          yakìnimize zarar vermez, şübhe getirmez.
+        metin_id: sozler/21/makam-02/vecih-05/c033..c034
+        cozum: >-
+          İşte bunun gibi, meselâ: Hakàik‑ı îmâniyeden olan hayat-ı dünyeviyenin gurûbuna ve hayat-ı uhreviyenin
+          tulû'una, imkân-ı zâtî cihetinde gelen vehimler, yakìn-i îmânîye zarar vermez.
+        cozum_id: sozler/21/makam-02/vecih-05/c035
+        esleme:
+          - {temsilde: "bugün gurûb etmesin", hakikatte: "hayat-ı dünyeviyenin gurûbuna", metin_id: sozler/21/makam-02/vecih-05/c035}
+          - {temsilde: "yarın tulû' etmesin", hakikatte: "hayat-ı uhreviyenin tulû'una", metin_id: sozler/21/makam-02/vecih-05/c035}
+        olgular: [gunes]
+    olgular:
+      - olgu: deniz
+        metin_id: sozler/21/makam-02/vecih-05/c030..c032
+        ozellik: "Karadeniz'in şu dakikada yere batması zâtında mümkündür; yine de onun yerinde olduğunu yakînen biliriz."
+        rol: dayanak
+      - olgu: gunes
+        metin_id: sozler/21/makam-02/vecih-05/c033..c034
+        ozellik: "Güneşin bugün batmaması ya da yarın doğmaması zâtında mümkündür; bu imkân yakînimize şüphe getirmez."
+        rol: ornek
+
+yer:
+  eser: Sözler
+  bolum: Yirmibirinci Söz › İkinci Makam
+  metin_id: sozler/21/makam-02/c012..c013
+
+yerler: []
+
+kuran_atiflari:
+  - {sure: 23, ayet: '97', metin_id: sozler/21/makam-02/c002}
+  - {sure: 23, ayet: '98', metin_id: sozler/21/makam-02/c002}
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+dogrulama_notlari:
+  - >-
+    Birinci, Dördüncü Vecih ve Beşinci Vecih'in ilk kısmı temsilsiz; veçhe yapılmadı. Bâtındaki necâset temsili
+    bedene dair, ama olgu sözlüğünde karşılığı yok; beşerî yazıldı. Danışman gözden geçirsin.
+  - >-
+    Güneş misali "Meselâ" ile zâtî imkân kaidesinin bir örneği, "İşte bunun gibi" ile hayatın gurûbu ve tulû'una
+    temsil oluyor; fiziksel temsil olduğundan örnek okundu. Karadeniz misali kaidenin kendi örneği, dayanak okundu.
+  - >-
+    "Ed-dînu yüsrün" (merhem-02/c008) ve istiâze (vecih-05/c041) geçerken anılıyor; hadis kartı açılmadı (K-069).
+    Maksat ibâdet: Dördüncü Vecih'in merhemi ibâdetteki vesveseye; danışman gözden geçirsin.

@@ -1,0 +1,134 @@
+id: risale.iki-nevi-tecelli
+tur: risale
+
+ad:
+  tr: Vâhidiyet ve Ehadiyet, iki nevi tecelli
+  en: Unity and oneness, two kinds of manifestation
+
+oz:
+  tr: >-
+    Cenâb-ı Hak hem Vâhidiyet sırrıyla esbâb perdesi altında kanun-u umumî suretinde, hem Ehadiyet sırrıyla perdesiz
+    ve doğrudan tasarruf eder; "ahsenü'l-hàlıkîn" gibi tabirler başka yaratıcılara değil, bu iki tecelliye ve ehl-i
+    gafletin nazarına bakar.
+  en: >-
+    God disposes both through the mystery of unity, behind the veil of causes in the form of a universal law, and
+    through the mystery of oneness, without veil and directly; phrases like "the best of creators" refer not to other
+    creators but to these two manifestations and to the view of the heedless.
+
+kategori: iman_hakikati
+
+maksad:
+  - {maksadlar: [tevhid], ifade: "Vâhidiyet sırrıyla", metin_id: sozler/32/mevkif-02/maksad-03/birinci-sik-sual-ve-cevabi/isaret-05/c002}
+  - {maksadlar: [adalet-ibadet], ifade: "ubûdiyet-i hàssa ile mükellef edip", metin_id: sozler/32/mevkif-02/maksad-03/birinci-sik-sual-ve-cevabi/isaret-05/c008}
+
+# Köprü düzeni (K-065, K-070): Otuzikinci Söz, İkinci Mevkıf, Üçüncü Maksad, Birinci Şık Suâl ve Cevabı (vekilin
+# "ahsenü'l-hàlıkîn, erhamü'r-râhimîn başka hàlıklara işaret eder" suâline Beş İşâret). Kart hakikati Beşinci
+# İşâret; Birinci–Dördüncü İşâret veçhe. Bütün 'metin', 'cozum' ve 'ifade'ler Risale-i Nur eklentisinden birebir
+# (e-Risale; cite ile denetlendi).
+hakikat:
+  metin: >-
+    Beşinci İşâret: Şu muvâzene ve müfâdale, Cenâb‑ı Hakk’ın, mâsivâya mukâbil değil, belki iki nev'i tecelliyât-ı
+    sıfâtı var: Biri: Vâhidiyet sırrıyla ve vesâit ve esbâb perdesi altında ve bir kanun‑u umumî sûretinde
+    tasarrufâtıdır. İkincisi: Ehadiyet sırrıyla, perdesiz, doğrudan doğruya, hususî bir teveccüh ile tasarruftur.
+  metin_id: sozler/32/mevkif-02/maksad-03/birinci-sik-sual-ve-cevabi/isaret-05/c001..c003
+  parcalar:
+    - Vâhidiyet sırrıyla ve vesâit ve esbâb perdesi altında ve bir kanun‑u umumî sûretinde tasarrufâtıdır
+    - Ehadiyet sırrıyla, perdesiz, doğrudan doğruya, hususî bir teveccüh ile tasarruftur
+  esma:
+    - {isimler: [vahid], ifade: "Vâhidiyet sırrıyla", metin_id: sozler/32/mevkif-02/maksad-03/birinci-sik-sual-ve-cevabi/isaret-05/c002}
+    - {isimler: [ehad], ifade: "Ehadiyet sırrıyla", metin_id: sozler/32/mevkif-02/maksad-03/birinci-sik-sual-ve-cevabi/isaret-05/c003}
+
+temsiller:
+  - id: veli-padisah
+    ad: Hem umumî kanunla hem doğrudan icraat eden velî pâdişah
+    tur: beseri
+    metin: >-
+      Meselâ; nasıl bir pâdişahın – fakat velî bir pâdişahın ki – umum memurları ve kumandanları, sırf bir perde
+      olup bütün hüküm ve icraat, onun elinde farzediyoruz. O pâdişahın tasarrufât ve icraatı iki çeşittir: Birisi:
+      Umumî bir kanunla, zâhirî memurların ve kumandanların sûretinde ve makamların kàbiliyetine göre verdiği emirler
+      ve gösterdiği icraatlardır. İkincisi: Umumî kanunla değil ve zâhirî memurları da perde yapmayarak, doğrudan
+      doğruya ihsânat‑ı şâhânesi ve icraatı daha güzel, daha yüksek denilebilir.
+    metin_id: sozler/32/mevkif-02/maksad-03/birinci-sik-sual-ve-cevabi/isaret-05/c005..c007
+    cozum: >-
+      Öyle de: Sultan‑ı Ezel ve Ebed olan Hàlık-ı Kâinât, çendan vesâit ve esbâbı, icraatına perde yapmış, haşmet-i
+      Rubûbiyet’ini göstermiş; fakat ibâdının kalbinde hususî bir telefon bırakmış ki; esbâbı arkada bırakıp doğrudan
+      doğruya O’na teveccüh etmek için, ubûdiyet-i hàssa ile mükellef edip
+    cozum_id: sozler/32/mevkif-02/maksad-03/birinci-sik-sual-ve-cevabi/isaret-05/c008
+    esleme:
+      - {temsilde: "bir pâdişahın", hakikatte: "Sultan‑ı Ezel ve Ebed olan Hàlık-ı Kâinât", metin_id: sozler/32/mevkif-02/maksad-03/birinci-sik-sual-ve-cevabi/isaret-05/c008}
+      - {temsilde: "umum memurları ve kumandanları", hakikatte: "vesâit ve esbâbı", metin_id: sozler/32/mevkif-02/maksad-03/birinci-sik-sual-ve-cevabi/isaret-05/c008}
+      - {temsilde: "Umumî bir kanunla", hakikatte: "bir kanun‑u umumî sûretinde", metin_id: sozler/32/mevkif-02/maksad-03/birinci-sik-sual-ve-cevabi/isaret-05/c002}
+    esma: [{isimler: [halik], ifade: "Hàlık-ı Kâinât", metin_id: sozler/32/mevkif-02/maksad-03/birinci-sik-sual-ve-cevabi/isaret-05/c008}]
+
+olgular:
+  - {olgu: uzaktan-haberlesme, metin_id: sozler/32/mevkif-02/maksad-03/birinci-sik-sual-ve-cevabi/isaret-05/c008, ozellik: "Esbâbı arkada bırakıp doğrudan O'na teveccüh için ibâdın kalbinde hususî bir telefon bırakılmıştır.", rol: ornek, esma: [{isimler: [halik], ifade: "Hàlık-ı Kâinât", metin_id: sozler/32/mevkif-02/maksad-03/birinci-sik-sual-ve-cevabi/isaret-05/c008}]}
+
+vecheler:
+  - id: ahsenul-halikin
+    ad: Hàlıkıyet mertebelerinin en güzeli
+    hakikat:
+      metin: Merâtib‑i hàlıkıyetin en güzel, en müntehâ mertebesinde bir Hàlık-ı Zülcelâl’dir.
+      metin_id: sozler/32/mevkif-02/maksad-03/birinci-sik-sual-ve-cevabi/isaret-01/c004
+      esma: [{isimler: [halik, celil], ifade: "bir Hàlık-ı Zülcelâl’dir", metin_id: sozler/32/mevkif-02/maksad-03/birinci-sik-sual-ve-cevabi/isaret-01/c004}]
+    temsiller: []
+    olgular: []
+
+  - id: gafletin-nazari
+    ad: Muvâzene ehl-i gafletin nazarına göredir
+    hakikat:
+      metin: Belki muvâzene, insanların ve bâhusus ehl-i gafletin nazarına göredir.
+      metin_id: sozler/32/mevkif-02/maksad-03/birinci-sik-sual-ve-cevabi/isaret-03/c003
+      esma: [{isimler: [halik], ifade: "daha güzel bir Hàlık’tır", metin_id: sozler/32/mevkif-02/maksad-03/birinci-sik-sual-ve-cevabi/isaret-03/c013}]
+    temsiller:
+      - id: nefer-ve-onbasi
+        ad: Teşekkürünü pâdişaha değil onbaşısına veren nefer
+        tur: beseri
+        metin: >-
+          Meselâ: Nasıl ki; bir nefer, onbaşısına karşı kemâl‑i itâat ve hürmeti gösteriyor, bütün iyilikleri ondan
+          görüyor; pâdişahı az düşünür. Onu düşünse de yine teşekkürâtını onbaşıya veriyor.
+        metin_id: sozler/32/mevkif-02/maksad-03/birinci-sik-sual-ve-cevabi/isaret-03/c004..c005
+        cozum: >-
+          İşte bunun gibi, hàlık ve mün'im tevehhüm olunan zâhirî esbâb, ehl‑i gafletin nazarında Mün'im-i Hakîki’ye
+          perde olur.
+        cozum_id: sozler/32/mevkif-02/maksad-03/birinci-sik-sual-ve-cevabi/isaret-03/c010
+        esleme:
+          - {temsilde: "onbaşısına", hakikatte: "zâhirî esbâb", metin_id: sozler/32/mevkif-02/maksad-03/birinci-sik-sual-ve-cevabi/isaret-03/c010}
+          - {temsilde: "pâdişahı", hakikatte: "Mün'im-i Hakîki’ye", metin_id: sozler/32/mevkif-02/maksad-03/birinci-sik-sual-ve-cevabi/isaret-03/c010}
+    olgular: []
+
+  - id: esmanin-mertebeleri
+    ad: Esmâ ve sıfâtın bütün mertebelerinin en ekmeli
+    hakikat:
+      metin: >-
+        Hâlbuki; Cenâb-ı Hak, o sıfât ve esmânın mümkin ve mutasavver bütün merâtibinin en ekmelinde, en
+        ahsenindedir.
+      metin_id: sozler/32/mevkif-02/maksad-03/birinci-sik-sual-ve-cevabi/isaret-04/c003
+      esma: [{isimler: [hak], ifade: "Cenâb-ı Hak", metin_id: sozler/32/mevkif-02/maksad-03/birinci-sik-sual-ve-cevabi/isaret-04/c003}]
+    temsiller: []
+    olgular: []
+
+yer:
+  eser: Sözler
+  bolum: Otuzikinci Söz › İkinci Mevkıf › Üçüncü Maksad › Birinci Şık › Beşinci İşâret
+  metin_id: sozler/32/mevkif-02/maksad-03/birinci-sik-sual-ve-cevabi/isaret-05/c001..c003
+
+yerler: []
+
+kuran_atiflari:
+  - {sure: 23, ayet: '14', metin_id: sozler/32/mevkif-02/maksad-03/birinci-sik-sual-ve-cevabi/c001}
+  - {sure: 7, ayet: '151', metin_id: sozler/32/mevkif-02/maksad-03/birinci-sik-sual-ve-cevabi/c001}
+  - {sure: 32, ayet: '7', metin_id: sozler/32/mevkif-02/maksad-03/birinci-sik-sual-ve-cevabi/isaret-02/c004}
+  - {sure: 6, ayet: '57', metin_id: sozler/32/mevkif-02/maksad-03/birinci-sik-sual-ve-cevabi/isaret-03/c001}
+  - {sure: 1, ayet: '5', metin_id: sozler/32/mevkif-02/maksad-03/birinci-sik-sual-ve-cevabi/isaret-05/c008}
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+dogrulama_notlari:
+  - >-
+    Vâhidiyet tecellisinin "vesâit ve esbâb perdesi altında ve bir kanun-u umumî sûretinde" olması, projenin
+    çerçevesindeki (K-008) şeriat-ı fıtriyenin ve bilimsel yasaların yerini gösterir; Faz 2'de bağ için not edildi.
+    Mün'im ve Muhsin isimleri Esmâ sözlüğünde yok (danışman kararı bekleyen isimler arasında). Veçhelere bölüş ekip
+    okumasıdır.

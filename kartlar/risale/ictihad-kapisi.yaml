@@ -1,0 +1,122 @@
+id: risale.ictihad-kapisi
+tur: risale
+
+ad:
+  tr: İctihâd kapısı açık, girmeye altı mâni var
+  en: The door of ijtihad is open, but six obstacles bar entry
+
+oz:
+  tr: >-
+    İctihâd kapısı açıktır, fakat bu zamanda zarûriyât sarsılırken, nazarlar dünyaya bakarken ve sıdk ile kizb yan
+    yana gelmişken ictihâd nâmıyla yeni kapılar açmak İslâmiyet'e cinayettir.
+  en: >-
+    The door of ijtihad is open, but in this age, when the essentials are shaken, views are turned to this world and
+    truth and falsehood stand shoulder to shoulder, opening new doors in the name of ijtihad is a crime against Islam.
+
+kategori: iman_hakikati
+
+maksad:
+  - {maksadlar: [adalet-ibadet], ifade: "seferde namaz kasredilir", metin_id: sozler/27/besincisi/c006}
+
+# Köprü düzeni (K-065, K-070): Yirmiyedinci Söz (İctihâd Risalesi); Söz Nisâ 83 ile açılır (ayet.nisa.83). Kendi
+# temsili olan mâniler veçhe. Hâtime (mezheplerin hakkaniyeti) ayrı kartta. Bütün 'metin', 'cozum' ve 'ifade'ler
+# Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi).
+hakikat:
+  metin: İctihâd kapısı açıktır. Fakat şu zamanda oraya girmeye “Altı Mâni” vardır.
+  metin_id: sozler/27/c004..c005
+  esma: [{isimler: [halik, allah], ifade: "semâvât ve arzın Hàlık’ının ahkâm-ı İlâhiye’sinde", metin_id: sozler/27/besincisi/c029}]
+
+temsiller: []
+
+olgular: []
+
+vecheler:
+  - id: firtinada-delik
+    ad: Fırtına ve sel vaktinde duvarda delik açılmaz
+    hakikat:
+      metin: >-
+        ictihâd nâmıyla, kasr-ı İslâmiyet’ten yeni kapılar açıp duvarlarından muharriblerin girmesine vesile olacak
+        delikler açmak, İslâmiyet’e cinayettir.
+      metin_id: sozler/27/birincisi/c003
+      esma_notu: isim bağlamda anılmıyor
+    temsiller:
+      - id: kis-firtinasi-ve-sel
+        ad: Kış fırtınasında ve sel hücumunda duvar
+        tur: beseri
+        metin: >-
+          Nasıl ki kışta, fırtınaların şiddetli olduğu bir vakitte, dar delikler dahi seddedilir; yeni kapıları açmak,
+          hiçbir cihetle kâr‑ı akıl değil‥ Hem nasıl ki büyük bir selin hücumunda, tamir için duvarlarda delikler
+          açmak gark olmağa vesiledir‥
+        metin_id: sozler/27/birincisi/c001..c002
+        esleme:
+          - {temsilde: "yeni kapıları açmak", hakikatte: "kasr-ı İslâmiyet’ten yeni kapılar açıp", metin_id: sozler/27/birincisi/c003}
+    olgular: []
+
+  - id: cismin-tevessuu
+    ad: İçten büyüme tekemmül, dıştan zorlama tahriptir
+    hakikat:
+      metin: >-
+        Öyle de; İslâmiyet’in dâiresine selef-i sâlihîn gibi takvâ-yı kâmile kapısıyla ve zarûriyât-ı diniyenin
+        imtisali tarîkiyle dâhil olanlarda meylü't-tevessü' ve irâde-i ictihâd bulunsa, o, kemâldir ve tekemmüldür.
+      metin_id: sozler/27/dorduncusu/c004
+      esma_notu: isim bağlamda anılmıyor
+    temsiller:
+      - id: cismin-genislemesi
+        ad: Büyüyen cismin genişleme meyli
+        tur: fiziksel
+        metin: >-
+          Nasıl ki bir cisimde, neşv ü nemâ için tevessü' meyli bulunur. O meyl‑i tevessü' ise – çünkü dâhildendir –
+          vücûd ve cisim için bir tekemmüldür. Fakat, eğer hariçte tevsî' için bir meyil ise; o, vücûdun cildini
+          yırtmaktır, tahrib etmektir; tevsî' değildir.
+        metin_id: sozler/27/dorduncusu/c001..c003
+        esleme:
+          - {temsilde: "hariçte tevsî' için bir meyil", hakikatte: "o meylü't-tevsî' ve irâde-i ictihâd, vücûd-u İslâmiye’yi tahrib", metin_id: sozler/27/dorduncusu/c005}
+        olgular: [buyumede-bicimlenme]
+    olgular:
+      - {olgu: buyumede-bicimlenme, metin_id: sozler/27/dorduncusu/c001..c003, ozellik: "Bir cisimde büyüme için genişleme meyli içeriden gelirse tekemmüldür; dışarıdan zorlanan genişleme cildi yırtar, tahrip eder.", rol: ornek}
+
+  - id: semavi-ictihad
+    ad: Şeriat semâvîdir, ictihâdı da semâvî olmalıdır
+    hakikat:
+      metin: >-
+        Hâlbuki, şerîat semâviyedir ve ictihâdat-ı şer'iye dahi, onun ahkâm-ı mestûresini izhâr ettiğinden
+        semâviyedirler.
+      metin_id: sozler/27/besincisi/c002
+      esma: [{isimler: [halik, allah], ifade: "semâvât ve arzın Hàlık’ının ahkâm-ı İlâhiye’sinde", metin_id: sozler/27/besincisi/c029}]
+    temsiller: []
+    olgular: []
+
+  - id: sidk-ve-kizb
+    ad: Sahâbe asrında sıdk ile kizb arasındaki mesafe
+    hakikat:
+      metin: >-
+        Çünkü; yalanın ve kizbin çirkinliği, bütün çirkinliğiyle ve sıdkın ve doğruluğun güzelliği, bütün
+        güzelliğiyle o asırda öyle bir tarzda gösterilmiş ki, ortalarındaki mesâfe, Arş’tan ferşe kadar açılmış.
+      metin_id: sozler/27/altincisi/c006
+      esma_notu: isim bağlamda anılmıyor
+    temsiller: []
+    olgular: []
+
+yer:
+  eser: Sözler
+  bolum: Yirmiyedinci Söz
+  metin_id: sozler/27/c004..c005
+
+yerler: []
+
+kuran_atiflari:
+  - {sure: 4, ayet: '83', metin_id: sozler/27/c003}
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+dogrulama_notlari:
+  - >-
+    Altı mâniden kendi temsili ya da hakikat cümlesi olanlar veçhe oldu (Birinci, Dördüncü, Beşinci, Altıncı);
+    İkinci (zarûriyât) ve Üçüncü (çarşıda mevsimin metâı, kibrit gibi istidat) kartta ayrıca yazılmadı. Beşinci
+    Mâni'deki "zaruret haramı helal kılar" kaidesi (hadis notlu, Keşfü'l-Hafâ) kaide olarak anılıyor; hadis kaydı
+    açılmadı.
+  - >-
+    Cismin genişlemesi olgusu temsilin örneğidir (rol: ornek); kart özlü hakikat ve temsili için açıldı (K-067).

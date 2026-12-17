@@ -45,6 +45,11 @@ tefsir_notlari:
     not: >-
       Yirmidokuzuncu Mektûb: 've'n-necmi izâ hevâ' kasemi, yıldızların düşmesiyle cin ve şeytanların gaybî haberlerden kesilmesine alamet olduğuna işaretle beraber yıldızları azametle ve kemâl-i intizamla yerlerine yerleştirmekteki azamet-i kudret ve kemâl-i hikmeti hatırlatır.
     metin_id: mektubat/29/kisim-01/nukte-02/c006
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      İkinci Şuâ, Kur'an'da kâinâtın Sâni'inin ciddi ve hak olarak konuştuğunu, taklidi gösterecek hiçbir emâre
+      bulunmadığını söyler ve bu hakikati yeminle ilan eden ayet olarak Necm 1-4'e bakmayı ister.
+    metin_id: sozler/25/sule-01/sua-02/lema-05/isik-05/c010..c015
 
 # Maddi olgular (K-049): olgu sözlüğündeki kimlikler (olgular/olgular.yaml); olgu, hakikat ile yasa arasında köprüdür.
 olgular:
@@ -54,7 +59,7 @@ kaynaklar: [quran_ai, diyanet_meali, erisale]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-10'
+son_guncelleme: '2026-12-11'
 
 dogrulama_notlari:
   - Yemin edilenlerin anlamları (anahtar kelimeler) Risale'de anılıyorsa onunla karşılaştırılacak (K-044).

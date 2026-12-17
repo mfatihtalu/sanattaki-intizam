@@ -1,0 +1,83 @@
+id: risale.model-ve-iade
+tur: risale
+
+ad:
+  tr: İlk icâdda san'at, iâdede sühûlet
+  en: Art in first creation, ease in re-creation
+
+oz:
+  tr: >-
+    Usta bir san'atçı ilk eseri külfetle yapıp modeline göre emsalini çabuk yaptığı gibi, Sâni'-i Hakîm de her şeye
+    nizâm-ı kaderîden bir model vermiştir; ilk icâdda san'at ve hikmet, iâdede sühûlet ve sürat görünür.
+  en: >-
+    As a master craftsman makes his first work with toil and then quickly makes its likes after its model, the Wise
+    Maker has given everything a model of measured order; art and wisdom appear in first creation, ease and speed in
+    re-creation.
+
+kategori: kainat_kanunu
+
+maksad:
+  - {maksadlar: [hasir], ifade: "kudretine nisbeten haşir ve kıyâmet gayet sehl ve külfetsiz olduğunu", metin_id: sozler/16/sua-02/c032}
+
+# Köprü düzeni (K-065, K-070): Onaltıncı Söz'ün İkinci Şuâ'ı; kendi temsiliyle yeni bir hakikat olduğu için ayrı kart.
+# Bütün 'metin', 'cozum' ve 'ifade'ler Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi).
+hakikat:
+  metin: >-
+    Bir kısım âyetler; eşyada, hususan bidâyet‑i icâdında gayet derecede hüsn-ü san'atı ve nihâyet derecede kemâl-i
+    hikmeti ilân ediyor. Diğer kısmı; eşyada, hususan tekrar icâdında ve iâdesinde gayet derecede sühûlet ve sür'atini,
+    nihâyet derecede inkıyad ve külfetsizliğini beyân eder.
+  metin_id: sozler/16/sua-02/c034..c035
+  esma:
+    - {isimler: [kadir, hakim], ifade: "gayet Kadîr ve Hakîm’dir", metin_id: sozler/16/sua-02/c029}
+    - {isimler: [basir, alim], ifade: "Basîr ve Alîm’dir", metin_id: sozler/16/sua-02/c030}
+
+temsiller:
+  - id: terzinin-modeli
+    ad: İlk eseri külfetle yapıp emsalini modelle çabuk yapan terzi
+    tur: beseri
+    metin: >-
+      Nasıl ki, terzi gibi bir san'atçı, birçok külfetler, mehâretlerle musanna' bir şeyi icâd eder ve ona bir model
+      yapar. Sonra onun emsâlini külfetsiz, çabuk yapabilir.
+    metin_id: sozler/16/sua-02/c012..c013
+    cozum: >-
+      Öyle de; Sâni'‑i Hakîm ve Nakkàş-ı Alîm, şu âlem sarayını müştemilâtıyla beraber bedî' bir sûrette yaptıktan
+      sonra cüz'î ve küllî, cüz' ve küll herşeye bir model hükmünde bir nizâm-ı kaderî ile bir mikdar-ı muayyen
+      vermiştir.
+    cozum_id: sozler/16/sua-02/c015
+    esleme:
+      - {temsilde: "terzi gibi bir san'atçı", hakikatte: "Sâni'‑i Hakîm ve Nakkàş-ı Alîm", metin_id: sozler/16/sua-02/c015}
+      - {temsilde: "model", hakikatte: "bir nizâm-ı kaderî ile bir mikdar-ı muayyen", metin_id: sozler/16/sua-02/c015}
+      - {temsilde: "emsâlini külfetsiz, çabuk yapabilir", hakikatte: "tekrar icâdında ve iâdesinde gayet derecede sühûlet ve sür'atini", metin_id: sozler/16/sua-02/c035}
+    esma: [{isimler: [sani, hakim, alim], ifade: "Sâni'‑i Hakîm ve Nakkàş-ı Alîm", metin_id: sozler/16/sua-02/c015}]
+    olgular: [mevsimler, baharda-canlanma]
+
+olgular:
+  - {olgu: mevsimler, metin_id: sozler/16/sua-02/c019..c022, ozellik: "Mevsim mevsim her bağ ve bostanda bir öncekinin modeline göre taze bir âlem kurulur; bir âlem alınıp yerine diğer muntazam bir âlem getirilir.", rol: dayanak}
+  - {olgu: baharda-canlanma, metin_id: sozler/16/sua-02/c026..c028, ozellik: "Her baharda her ağaç modeline göre taze yapraklarla giydirilir, çiçeklerle süslenir, meyvelerle doldurulur.", rol: dayanak}
+
+yer:
+  eser: Sözler
+  bolum: Onaltıncı Söz › İkinci Şuâ
+  metin_id: sozler/16/sua-02/c034..c035
+
+yerler: []
+
+kuran_atiflari:
+  - {sure: 36, ayet: '82', metin_id: sozler/16/sua-02/c002}
+  - {sure: 36, ayet: '53', metin_id: sozler/16/sua-02/c002}
+  - {sure: 27, ayet: '88', metin_id: sozler/16/sua-02/c002}
+  - {sure: 32, ayet: '7', metin_id: sozler/16/sua-02/c002}
+  - {sure: 36, ayet: '82', metin_id: sozler/16/sua-02/c032}
+  - {sure: 16, ayet: '77', metin_id: sozler/16/sua-02/c032}
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+dogrulama_notlari:
+  - >-
+    Olgular dayanak (K-066): çözüm temsildeki "model"i her asra, seneye, güne, bağ ve bostana, ağaca eşliyor
+    (c016–c028) ve "şu işleri ... yapan Zât; elbette gayet Kadîr ve Hakîm’dir" diye hükmü olguların işleyişinden
+    çıkarıyor (c029). Şuâ, Yâsîn 82 ve 53 ile Neml 88 ve Secde 7'nin iki gurubunu uzlaştırır; ayetler atıfta, tefsir
+    notu Yâsîn 77-83 kartında.

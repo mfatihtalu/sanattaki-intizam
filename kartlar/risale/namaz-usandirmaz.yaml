@@ -1,0 +1,215 @@
+id: risale.namaz-usandirmaz
+tur: risale
+
+ad:
+  tr: Namaz usandırmaz
+  en: The prayer does not weary
+
+oz:
+  tr: >-
+    Her gün tekrarlanan ekmek, su ve hava usanç değil lezzet verdiği gibi, kalbin gıdâsı, rûhun âb-ı hayatı ve
+    latîfe-i Rabbâniye'nin havası olan namaz da usandırmaz.
+  en: >-
+    Just as bread, water and air repeated every day give pleasure rather than weariness, the prayer, which is the food
+    of the heart, the water of life of the spirit and the air of the subtle faculty, does not weary.
+
+kategori: iman_hakikati
+
+maksad:
+  - {maksadlar: [namaz], ifade: "namaz dahi, seni usandırmamak gerektir", metin_id: sozler/21/makam-01/ikaz-02/c004}
+  - {maksadlar: [hasir], ifade: "zâd-ı âhiretine", metin_id: sozler/21/makam-01/ikaz-05/c018}
+
+# Köprü düzeni (K-065, K-070): Yirmibirinci Söz'ün Birinci Makamı (beş îkaz) tek kart; hakikat İkinci Îkaz'da.
+# Üçüncü, Dördüncü ve Beşinci Îkaz'ın kendi temsilli hakikatleri veçhe. Beşinci Îkaz'ın iki mâdeni
+# `risale.namazin-kiymeti`, serçe kuşu misali `risale.iki-vazife` yerlerinde. Bütün 'metin', 'cozum' ve 'ifade'ler
+# Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi).
+hakikat:
+  metin: >-
+    Öyle ise: Hâne-i cismimde senin arkadaşların olan kalbimin gıdâsı, rûhumun âb-ı hayatı ve latîfe-i Rabbâniye’min
+    hava-i nesîmini cezb ve celbeden namaz dahi, seni usandırmamak gerektir.
+  metin_id: sozler/21/makam-01/ikaz-02/c004
+  esma: [{isimler: [rabb], ifade: "latîfe-i Rabbâniye’min", metin_id: sozler/21/makam-01/ikaz-02/c004}]
+
+temsiller:
+  - id: ekmek-su-hava
+    ad: Her gün yenen ekmek, içilen su, alınan nefes
+    tur: fiziksel
+    metin: >-
+      Acaba her gün her gün ekmek yersin, su içersin, havayı teneffüs edersin; sana onlar usanç veriyor mu?‥ Mâdem
+      vermiyor; çünkü; ihtiyaç tekerrür ettiğinden usanç değil, belki telezzüz ediyorsun.
+    metin_id: sozler/21/makam-01/ikaz-02/c002..c003
+    cozum: >-
+      Öyle ise: Hâne-i cismimde senin arkadaşların olan kalbimin gıdâsı, rûhumun âb-ı hayatı ve latîfe-i Rabbâniye’min
+      hava-i nesîmini cezb ve celbeden namaz dahi, seni usandırmamak gerektir.
+    cozum_id: sozler/21/makam-01/ikaz-02/c004
+    esleme:
+      - {temsilde: "ekmek yersin", hakikatte: "kalbimin gıdâsı", metin_id: sozler/21/makam-01/ikaz-02/c004}
+      - {temsilde: "su içersin", hakikatte: "rûhumun âb-ı hayatı", metin_id: sozler/21/makam-01/ikaz-02/c004}
+      - {temsilde: "havayı teneffüs edersin", hakikatte: "latîfe-i Rabbâniye’min hava-i nesîmini", metin_id: sozler/21/makam-01/ikaz-02/c004}
+    olgular: [gunluk-ihtiyaclar]
+
+olgular:
+  - olgu: gunluk-ihtiyaclar
+    metin_id: sozler/21/makam-01/ikaz-02/c002..c003
+    ozellik: "Her gün yemek, su içmek ve hava teneffüs etmek usanç vermez; ihtiyaç tekrar ettiğinden lezzet verir."
+    rol: ornek
+
+vecheler:
+  - id: yalniz-bugunu-dusun
+    ad: İbâdette yalnız bugünü düşünmek
+    hakikat:
+      metin: Mâdem hakikat böyledir, âkıl isen, ibâdet cihetinde yalnız bugünü düşün.
+      metin_id: sozler/21/makam-01/ikaz-03/c012
+      esma: [{isimler: [hak], ifade: "Cenâb‑ı Hakk’ın sana verdiği sabır kuvvetini", metin_id: sozler/21/makam-01/ikaz-03/c022}]
+    temsiller:
+      - id: sersem-kumandan
+        ad: Kuvvetini boş cenahlara dağıtan sersem kumandan
+        tur: beseri
+        metin: >-
+          Şu sabırsızlıkta misâlin şöyle bir sersem kumandana benzer ki: Düşmanın sağ cenâh kuvveti onun sağındaki
+          kuvvetine iltihak etmiş ve ona taze bir kuvvet olduğu hâlde; o tutar, mühim bir kuvvetini sağ cenâha gönderir,
+          merkezi zayıflaştırır. Hem, sol cenâhta düşmanın askeri yok iken ve daha gelmeden büyük bir kuvvet gönderir,
+          “Ateş et!‥” emrini verir, merkezi bütün bütün kuvvetten düşürtür. Düşman işi anlar; merkeze hücum eder, târ ü
+          mâr eder.
+        metin_id: sozler/21/makam-01/ikaz-03/c003..c005
+        cozum: >-
+          Evet, buna benzersin. Çünkü; geçmiş günlerin zahmeti, bugün rahmete kalbolmuş. Elemi gitmiş, lezzeti kalmış.
+          Külfeti, kerâmete iltihak ve meşakkati, sevâba inkılâb etmiş. Öyle ise; ondan usanç almak değil, belki yeni bir
+          şevk, taze bir zevk ve devama ciddi bir gayret almak lâzım gelir. Gelecek günler ise, mâdem gelmemişler,
+          şimdiden düşünüp usanmak ve fütûr getirmek; aynen o günlerde açlığı ve susuzluğu ile bugün düşünüp bağırıp
+          çağırmak gibi bir dîvâneliktir.
+        cozum_id: sozler/21/makam-01/ikaz-03/c006..c011
+        esleme:
+          - {temsilde: "Düşmanın sağ cenâh kuvveti onun sağındaki kuvvetine iltihak etmiş", hakikatte: "geçmiş günlerin zahmeti, bugün rahmete kalbolmuş", metin_id: sozler/21/makam-01/ikaz-03/c007}
+          - {temsilde: "sol cenâhta düşmanın askeri yok iken", hakikatte: "Gelecek günler ise, mâdem gelmemişler", metin_id: sozler/21/makam-01/ikaz-03/c011}
+        olgular: []
+    olgular: []
+
+  - id: namazin-ucreti
+    ad: Namazın neticesi ve ücreti
+    hakikat:
+      metin: >-
+        Acaba, bu misâfirhâne‑i dünyada âciz ve fakir kalbine kût ve gınâ; ve elbette bir menzilin olan kabrinde gıdâ
+        ve ziyâ; ve herhalde mahkemen olan Mahşer’de sened ve berât; ve ister istemez üstünden geçilecek Sırat
+        Köprüsü’nde nur ve burâk olacak bir namaz, neticesiz midir?
+      metin_id: sozler/21/makam-01/ikaz-04/c005
+      parcalar:
+        - "kalbine kût ve gınâ"
+        - "kabrinde gıdâ ve ziyâ"
+        - "Mahşer’de sened ve berât"
+        - "Sırat Köprüsü’nde nur ve burâk"
+      esma_notu: isim bağlamda anılmıyor
+    temsiller:
+      - id: yuz-liralik-hediye
+        ad: Yüz liralık hediye vaat eden adam
+        tur: beseri
+        metin: >-
+          Bir adam sana yüz liralık bir hediye va'detse yüz gün seni çalıştırır. Hulfü'l-va'd edebilir; o adama i'timâd
+          edersin, fütûrsuz işlersin.
+        metin_id: sozler/21/makam-01/ikaz-04/c007..c008
+        cozum: >-
+          Acaba, hulfü'l‑va'd; hakkında muhâl olan bir Zât, Cennet gibi bir ücreti ve saâdet-i ebediye gibi bir hediyeyi
+          sana va'detse‥ pek az bir zamanda, pek güzel bir vazifede seni istihdam etse; sen hizmet etmezsen veya
+          isteksiz, suhre gibi veya usançla, yarım yamalak hizmetinle O’nu va'dinde ittiham ve hediyesini istihfaf etsen,
+          pek şiddetli bir te'dibe ve dehşetli bir tâzibe müstehak olacağını düşünmüyor musun?
+        cozum_id: sozler/21/makam-01/ikaz-04/c009
+        esleme:
+          - {temsilde: "yüz liralık bir hediye", hakikatte: "Cennet gibi bir ücreti ve saâdet-i ebediye gibi bir hediyeyi", metin_id: sozler/21/makam-01/ikaz-04/c009}
+          - {temsilde: "Hulfü'l-va'd edebilir", hakikatte: "hulfü'l‑va'd; hakkında muhâl olan bir Zât", metin_id: sozler/21/makam-01/ikaz-04/c009}
+          - {temsilde: "yüz gün", hakikatte: "pek az bir zamanda", metin_id: sozler/21/makam-01/ikaz-04/c009}
+        olgular: []
+    olgular: []
+
+  - id: her-gunun-alemi
+    ad: Her günün âlemi namazla aydınlanır
+    hakikat:
+      metin: >-
+        Zîra herkesin, her günde, şu âlemden bir mahsûs âlemi var. Hem o âlemin keyfiyeti o adamın kalbine ve ameline
+        tâbidir.
+      metin_id: sozler/21/makam-01/ikaz-05/maden-02/c021..c022
+      esma: [{isimler: [sani, celil], ifade: "o âlemin Sâni'‑i Zülcelâl’ine", metin_id: sozler/21/makam-01/ikaz-05/maden-02/c029}]
+    temsiller:
+      - id: ayine-ve-saray
+        ad: Âyinenin rengine göre görünen saray
+        tur: fiziksel
+        metin: >-
+          Nasıl ki âyinende görünen muhteşem bir saray, âyinenin rengine bakar. Siyah ise, siyah görünür; kırmızı ise,
+          kırmızı görünür. Hem onun keyfiyetine bakar. O âyine şişesi düzgün ise, sarayı güzel gösterir; düzgün değil ise,
+          çirkin gösterir.
+        metin_id: sozler/21/makam-01/ikaz-05/maden-02/c023..c026
+        cozum: >-
+          En nâzik şeyleri kaba gösterdiği misillû; sen, kalbinle, aklınla, amelinle, gönlünle, kendi âleminin şeklini
+          değiştirirsin.
+        cozum_id: sozler/21/makam-01/ikaz-05/maden-02/c027
+        esleme:
+          - {temsilde: "âyinende görünen muhteşem bir saray", hakikatte: "kendi âleminin şeklini", metin_id: sozler/21/makam-01/ikaz-05/maden-02/c027}
+          - {temsilde: "âyinenin rengine", hakikatte: "kalbinle, aklınla, amelinle, gönlünle", metin_id: sozler/21/makam-01/ikaz-05/maden-02/c027}
+        olgular: [aynanin-rengi]
+      - id: elektrik-lambasi
+        ad: Düğmeye dokununca yanan lamba
+        tur: fiziksel
+        metin: >-
+          Âdeta namazın bir elektrik lambası ve namaza niyetin onun düğmesine dokunması gibi, o âlemin zulümâtını dağıtır.
+        metin_id: sozler/21/makam-01/ikaz-05/maden-02/c030
+        cozum: >-
+          Eğer namazı kılsan, o namazın ile o âlemin Sâni'‑i Zülcelâl’ine müteveccih olsan, birden sana bakan âlemin
+          tenevvür eder.
+        cozum_id: sozler/21/makam-01/ikaz-05/maden-02/c029
+        esleme:
+          - {temsilde: "bir elektrik lambası", hakikatte: "namazın", metin_id: sozler/21/makam-01/ikaz-05/maden-02/c030}
+          - {temsilde: "onun düğmesine dokunması", hakikatte: "namaza niyetin", metin_id: sozler/21/makam-01/ikaz-05/maden-02/c030}
+        olgular: [elektrik-lambalari]
+      - id: hurma-cekirdegi
+        ad: Hurma çekirdeğinden hurma ağacına mertebeler
+        tur: fiziksel
+        metin: >-
+          Nasıl bir hurma çekirdeğinden, tâ mükemmel bir hurma ağacına kadar ne kadar merâtib bulunur…
+        metin_id: sozler/21/makam-01/ikaz-05/maden-02/c038
+        cozum: >-
+          Öyle de; namazın derecâtında da, daha fazla merâtib bulunabilir. Fakat bütün o merâtibde, o hakikat-i
+          nurâniyenin esâsı bulunur…
+        cozum_id: sozler/21/makam-01/ikaz-05/maden-02/c039..c040
+        esleme:
+          - {temsilde: "bir hurma çekirdeği", hakikatte: "senin ve benim gibi bir âmînin", metin_id: sozler/21/makam-01/ikaz-05/maden-02/c037}
+          - {temsilde: "bir hurma ağacı", hakikatte: "büyük bir velînin namazı", metin_id: sozler/21/makam-01/ikaz-05/maden-02/c037}
+          - {temsilde: "ne kadar merâtib bulunur", hakikatte: "namazın derecâtında da, daha fazla merâtib bulunabilir", metin_id: sozler/21/makam-01/ikaz-05/maden-02/c039}
+        olgular: [tohumun-agaci-tasimasi]
+    olgular:
+      - olgu: aynanin-rengi
+        metin_id: sozler/21/makam-01/ikaz-05/maden-02/c023..c026
+        ozellik: "Aynada görünen saray aynanın rengine göre siyah ya da kırmızı görünür; şişe düzgün değilse güzeli çirkin gösterir."
+        rol: ornek
+      - olgu: elektrik-lambalari
+        metin_id: sozler/21/makam-01/ikaz-05/maden-02/c030
+        ozellik: "Düğmeye dokunmakla lamba yanar ve karanlığı birden dağıtır."
+        rol: ornek
+      - olgu: tohumun-agaci-tasimasi
+        metin_id: sozler/21/makam-01/ikaz-05/maden-02/c036..c038
+        ozellik: "Bir hurma çekirdeği kendi ağacını tavsif eder; çekirdekten mükemmel ağaca kadar birçok mertebe vardır."
+        rol: ornek
+
+yer:
+  eser: Sözler
+  bolum: Yirmibirinci Söz › Birinci Makam › İkinci Îkaz
+  metin_id: sozler/21/makam-01/ikaz-02/c004
+
+yerler: []
+
+kuran_atiflari:
+  - {sure: 4, ayet: '103', metin_id: sozler/21/makam-01/c002}
+  - {sure: 24, ayet: '35', metin_id: sozler/21/makam-01/ikaz-05/maden-02/c032}
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+dogrulama_notlari:
+  - >-
+    Ekmek, su ve hava temsilinde metin "Mâdem ... Öyle ise" diye kıyas kuruyor (c003–c004); olgu benzetilen olduğu
+    için örnek okundu, dayanak da okunabilir. Danışman gözden geçirsin.
+  - >-
+    Birinci Îkaz (ömrün kısalığı) temsilsiz ve olgusuz; ayrı veçhe yapılmadı. Üçüncü Îkaz'daki üç sabır (c016–c019)
+    hakikat metninde olmadığından parça yazılmadı. Dördüncü Îkaz'da isim anılmıyor.
+  - >-
+    "Namaz dinin direğidir" hadisi (maden-02/c041) salavat içinde geçerken anılıyor; hadis kartı açılmadı (K-069).
