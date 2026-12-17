@@ -47,6 +47,14 @@ tefsir_notlari:
     not: >-
       Bütün kâinat Hâlık'ını tesbih ederken onun meyvesi olan insanın küfür ve şirkinin ne kadar çirkin olduğunu gösterip onu ümitsizliğe düşürmemek ve kâinatın başlarına yıkılmamasının hikmetini göstermek için ayet 'O Halîm ve Gafûr'dur' fezlekesiyle bir ümit kapısı açık bırakır.
     metin_id: sozler/25/sule-02/nur-02/nukte-10/c008..c009
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Otuzikinci Söz, Üçüncü Mevkıf, Birinci Mebhas bu ayet sırrınca açılır: her şeyden Cenâb-ı Hakk'a karşı
+      pencereler hükmünde çok vecihler vardır; bütün mevcudatın ve kâinatın hakikati Esmâ-i İlâhiye'ye dayanır, her
+      şeyin hakikati bir ya da çok isme, eşyadaki sıfatlar ve san'atlar da birer isme dayanır. Mebhasın sonunda
+      (c103) hakâik-ı eşyanın esmânın cilveleri olduğunu ve her şeyin çok cihetlerle, çok dillerle Sâni'ini zikr ve
+      tesbih ettiğini anlamak, bu ayetin bir mânâsını bilmek diye anılır.
+    metin_id: sozler/32/mevkif-03/mebhas-01/c001..c004
 
 # Maddi olgular (K-049, K-070): bu ayeti anlatan yer Risale kartında (risale.ayet-fezlekeleri); olgular orada.
 olgular: []
@@ -55,7 +63,7 @@ kaynaklar: [quran_ai, diyanet_meali, erisale]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-11'
+son_guncelleme: '2026-12-17'
 
 dogrulama_notlari:
   - >-
