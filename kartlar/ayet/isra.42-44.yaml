@@ -55,8 +55,16 @@ tefsir_notlari:
       (c103) hakâik-ı eşyanın esmânın cilveleri olduğunu ve her şeyin çok cihetlerle, çok dillerle Sâni'ini zikr ve
       tesbih ettiğini anlamak, bu ayetin bir mânâsını bilmek diye anılır.
     metin_id: sozler/32/mevkif-03/mebhas-01/c001..c004
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Otuzüçüncü Söz, Onüçüncü Pencere bu âyetin sırrınca açılır: her şey kendine mahsus lisanla Hâlık'ını anar ve
+      takdis eder; bütün mevcudatın lisan-ı hâl ve kàl ile tesbihatı bir tek mukaddes Zât'ın vücudunu gösterir.
+      Mevcudatın muntazam suretleri birer dil, ölçülü heyetleri birer şehadet lisanı, mükemmel hayatları birer
+      tesbih lisanıdır; ziya güneşi gösterdiği gibi bu diller Vâcibü'l-Vücûd'u gösterir ve kemâl-i Ulûhiyetine
+      delalet eder.
+    metin_id: sozler/33/pencere-13/c001..c008
 
-# Maddi olgular (K-049, K-070): bu ayeti anlatan yer Risale kartında (risale.ayet-fezlekeleri); olgular orada.
+# Maddi olgular (K-049, K-070): bu ayeti anlatan yer Risale kartında (risale.ayet-fezlekeleri; Onüçüncü Pencere: risale.otuz-uc-pencere); olgular orada.
 olgular: []
 
 kaynaklar: [quran_ai, diyanet_meali, erisale]

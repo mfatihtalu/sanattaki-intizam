@@ -640,6 +640,12 @@ olgular:
     alan: [biyoloji, mekanik]
     durum: taslak
 
+  - id: kus-tuyleri
+    ad: {tr: "Kuşların tüyleri", en: "The feathers of birds"}
+    tanim: Kuşların bedeninin tüylerle örtülü olması ve kuşun tüylerini her an kolayca oynatıp kullanması.
+    alan: [biyoloji, mekanik]
+    durum: taslak
+
   - id: cekirge-surusu
     ad: {tr: "Çekirge sürüleri", en: "Locust swarms"}
     tanim: Çekirgelerin bazı mevsimlerde çok büyük sürüler hâlinde ortaya çıkması, öteki zamanlarda az sayıda bireyde kalması.

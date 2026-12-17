@@ -51,15 +51,22 @@ tefsir_notlari:
       lâyık bir tarzda, en güzel bir mertebede halkeder bir Hàlık' demektir; Risale bu mânâyı bu ayetin ifade
       ettiğini söyler.
     metin_id: sozler/32/mevkif-02/maksad-03/birinci-sik-sual-ve-cevabi/isaret-02/c001..c004
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Otuzüçüncü Söz, Onbeşinci Pencere bu âyetin sırrınca açılır: her şeye mahiyetinin kabiliyetine göre ölçü ve
+      intizamla biçilmiş, en kısa yolda, en güzel surette, en hafif tarzda ve kullanılışça en kolay şekilde vücud
+      verilir; kuşların elbiseleri ve tüylerini kolayca oynatmaları buna misaldir. İsrafsız ve hikmetli bu yaratma,
+      eşya adedince dillerle bir Sâni'-i Hakîm'in vücuduna şehadet eder.
+    metin_id: sozler/33/pencere-15/c001..c002
 
-# Maddi olgular (K-049, K-070): bu ayeti anlatan yer Risale kartında (risale.her-seyde-husun); olgular orada.
+# Maddi olgular (K-049, K-070): bu ayeti anlatan yer Risale kartında (risale.her-seyde-husun; Onbeşinci Pencere: risale.otuz-uc-pencere); olgular orada.
 olgular: []
 
 kaynaklar: [quran_ai, diyanet_meali, erisale]
 
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-11'
+son_guncelleme: '2026-12-17'
 
 dogrulama_notlari:
   - >-
