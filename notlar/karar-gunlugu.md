@@ -363,4 +363,10 @@ Doğruluğun çekirdeği (eklentiden birebir alıntı ve `cite`, cümle kimliği
 Gerekçe: Danışmanın gözlemi: tarama çok ayrıntılı gidiyor, azıcık hızlanmalı. Zaman en çok her olgu atfı için ismin ayrı ayrı okunmasına, birbirini tekrar eden kart ve veçhelere, ayet kartında Risale kartındaki olguların tekrarına ve kayıt işine gidiyordu.
 Kim: danışman (dört maddenin onayı), uygulama Claude
 
+## K-071 · 2026-12-19 · Kart özü taşır, metin bağlantıda kalır (pilot: Birinci Söz)
+Karar (pilot): Risale kartına metin kopyalanmaz. Hakikatin özü ekibin sözüyle tek cümledir (kartta `oz`, veçhede `hakikat.oz`); metnin kendi sözü yalnız kısa `anahtar` sözde kalır (2–8 kelime, `metin_id` aralığında birebir). Temsil ve çözüm metni yazılmaz: temsilin adı, eşlemesi ve yeri (`metin_id`, `cozum_id`) kalır. Olgu atfının özelliği birkaç kelimedir (Faz 2'de yasaya bağı taşıyan özellik, K-051); olgunun tanımı sözlükte. İsim ifadeleri (K-053) kısa oldukları ve ismin delili oldukları için kalır. Sitede her yer e-Risale'deki bölüm sayfasına bağlanır (`kaynaklar/erisale-adresleri.yaml`, `ortak.erisale_adresi`); anahtar söz sayfada işaretlenir (`#:~:text=`). Cümle düzeyinde adres yok: e-Risale'nin sayfa içi numaraları eklentinin cümle kimlikleriyle örtüşmüyor. Veçhenin özü sitede kapalı başlıkta görünür; kapalı liste kartın özlü dökümü olur. Şema iki biçimi de tanır (eski `metin` ya da yeni `anahtar`); doğrulayıcı yeni biçimde veçhe özünü ve anahtar sözü ister.
+Gerekçe: Danışmanın gözlemi: hakikatin içine metnin kendisi, olgunun altına aynı örneklerin yeniden anlatımı giriyordu; metin zaten elimizde. Kopya doğrulamaya bir şey katmıyor (doğruluğu cümle kimliği sağlar), hacim katıyor ve özdeki mana ile güzellik kayboluyordu. Kamuya açık depoda uzun alıntı da azalır (K-020). Özün metne sadakatini hakem bağlantıdan okuyarak denetler; anahtar söz metnin kendi adlandırmasını korur.
+Durum: yalnız `risale.besmele-sirlari` bu biçimde; danışman onaylarsa öteki Risale kartları ve şablon çevrilir, Mektubat taraması doğrudan bu biçimle yapılır.
+Kim: danışman (karar ve anahtar söz isteği), uygulama Claude
+
 <!-- Yeni kayıtları buraya ekleyin -->

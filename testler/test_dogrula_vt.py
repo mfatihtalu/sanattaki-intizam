@@ -279,9 +279,14 @@ class DogrulaTesti(unittest.TestCase):
         bilinmeyen = lambda k: kart(k, "isimler: [malik, haakim]", "isimler: [malik, yokisim]")  # noqa: E731
         eski_alan = lambda k: kart(k, "kategori: iman_hakikati", "kategori: iman_hakikati\norijinal_ifade: eski")  # noqa: E731  # K-065: eski alan şemada yok
         ikiz = lambda k: kart(k, "  - id: devlet-namina-asker", "  - id: yolcu-ve-reis")  # noqa: E731
+        # K-071: metin kopyalanmayan biçimde veçhenin özü zorunlu; çözüm metni temsil metni olmadan yazılmaz
+        ozsuz = lambda k: kart(k, "      oz: Bismillah her hayrın başı", "      # oz: Bismillah her hayrın başı")  # noqa: E731
+        cozumlu = lambda k: kart(k, "        cozum_id: sozler/1/c049\n", "        cozum_id: sozler/1/c049\n        cozum: Öyle de\n")  # noqa: E731
+        anahtarsiz = lambda k: kart(k, "  anahtar: \"herşey ma'nen", "  # anahtar: \"herşey ma'nen")  # noqa: E731
         for bozuk, beklenen in ((olgusuz, "fiziksel temsil 'gunese-yetisemeyiz'"), (yanlis_olgu, "'deniz' bu düzeyin"),
                                 (bilinmeyen, "yokisim"), (eski_alan, "orijinal_ifade"),
-                                (ikiz, "temsil kimliği 'yolcu-ve-reis' tekrarlanmış")):
+                                (ikiz, "temsil kimliği 'yolcu-ve-reis' tekrarlanmış"),
+                                (ozsuz, "hakikatin özü ('oz')"), (cozumlu, "çözüm metni"), (anahtarsiz, "not valid under any")):
             with gecici_depo(bozuk):
                 hatalar = dogrula.dogrula().hatalar
             self.assertTrue(any(beklenen in h for h in hatalar), (bozuk.__name__, hatalar))

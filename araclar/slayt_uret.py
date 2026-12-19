@@ -230,9 +230,11 @@ def slayt_risale_kopru(kart: Kart, ctx) -> list[str]:
     kunye = ", ".join(x for x in (yer.get("eser"), yer.get("bolum")) if x)
     isimler = lambda esma: ", ".join(dict.fromkeys(i for x in esma or [] for i in x.get("isimler") or []))  # noqa: E731
     h = v["hakikat"]
-    s += ["::: {.alinti}", f"“{md(' '.join(h['metin'].split()))}”" + (f" — {md(kunye)}" if kunye else ""), ":::", ""]
+    alinti = h.get("metin") or h.get("anahtar") or ""   # K-071: metin kopyalanmıyorsa anahtar söz
+    s += ["::: {.alinti}", f"“{md(' '.join(alinti.split()))}”" + (f" — {md(kunye)}" if kunye else ""), ":::", ""]
     for t in v.get("temsiller") or []:
-        s += ["::: {.bant .temsil}", f"**Temsil · {md(t['ad'])}** ({e(TEMSIL_TURU.get(t['tur'], t['tur']))}): “{md(' '.join(t['metin'].split()))}”"
+        s += ["::: {.bant .temsil}", f"**Temsil · {md(t['ad'])}** ({e(TEMSIL_TURU.get(t['tur'], t['tur']))})"
+              + (f": “{md(' '.join(t['metin'].split()))}”" if t.get("metin") else "")
               + (f" → “{md(' '.join(t['cozum'].split()))}”" if t.get("cozum") else ""), ":::", ""]
     s += _mana(kart, ctx["mana"])
     s += _baglanti_satirlari(kart, ctx["baglantilar"], ctx["kimlikler"], ctx["onay"])
@@ -241,7 +243,7 @@ def slayt_risale_kopru(kart: Kart, ctx) -> list[str]:
          or v.get("maksad_notu")),
         ("İsimler (hakikat)", isimler(h.get("esma")) or None),
         ("Eşlemeler", [f"{x['temsilde']} → {x['hakikatte']}" for t in v.get("temsiller") or [] for x in t.get("esleme") or []] or None),
-        ("Veçheler", [f"{vc['ad']}: {' '.join(vc['hakikat']['metin'].split())}"
+        ("Veçheler", [f"{vc['ad']}: {' '.join((vc['hakikat'].get('metin') or vc['hakikat'].get('oz') or '').split())}"
                       + "".join(f" · temsil: {t['ad']}" for t in vc.get("temsiller") or [])
                       for vc in v.get("vecheler") or [] if "hakikat" in vc] or None),
         ("Olgular", _olgu_adlari(v, ctx)),

@@ -5,12 +5,23 @@
   "$defs": {
     "hakikat_yeni": {
       "type": "object",
-      "description": "Yeni yapı (K-065), köprünün sol ucu: hakikat metnin kendi sözüyle (birebir) ve onun dayandığı isimler. İsim bağlamdan okunur: önce cümle, sonra paragraf, sonra bölüm (K-053).",
+      "description": "Köprünün sol ucu (K-065): hakikat ve onun dayandığı isimler. İsim bağlamdan okunur: önce cümle, sonra paragraf, sonra bölüm (K-053). İki biçim: eski biçimde 'metin' (birebir parça); K-071 biçiminde metin kopyalanmaz: 'oz' (ekibin sözüyle tek cümle; kartın kendi hakikatinde kartın 'oz' alanı kullanılır) ve 'anahtar' (metnin kendi kelimesinden kısa söz), yer 'metin_id' ile bağlanır.",
       "properties": {
         "metin": {
           "type": "string",
           "minLength": 1,
-          "description": "Hakikati söyleyen metin parçası, birebir (cite ile denetlenir)."
+          "description": "Eski biçim: hakikati söyleyen metin parçası, birebir (cite ile denetlenir). K-071 biçiminde yazılmaz."
+        },
+        "oz": {
+          "type": "string",
+          "minLength": 1,
+          "description": "K-071: hakikatin özü, ekibin sözüyle tek cümle. Veçhede zorunlu; kartın kendi hakikatinde yazılmaz (kartın 'oz' alanı). Metne sadakatini hakem metin_id'den okuyarak denetler."
+        },
+        "anahtar": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80,
+          "description": "K-071: metnin kendi kelimesinden kısa anahtar söz (2–8 kelime), metin_id aralığında birebir (cite ile denetlenir). Sitede metne giden bağlantı bu sözü işaretler."
         },
         "metin_id": {
           "$ref": "ortak.schema.json#/$defs/metin_id"
@@ -36,7 +47,6 @@
         }
       },
       "required": [
-        "metin",
         "metin_id"
       ],
       "oneOf": [
@@ -51,7 +61,19 @@
           ]
         }
       ],
-      "additionalProperties": false
+      "additionalProperties": false,
+      "anyOf": [
+        {
+          "required": [
+            "metin"
+          ]
+        },
+        {
+          "required": [
+            "anahtar"
+          ]
+        }
+      ]
     },
     "esleme": {
       "type": "object",
@@ -98,7 +120,7 @@
         "metin": {
           "type": "string",
           "minLength": 1,
-          "description": "Temsilin kendisi, birebir parça."
+          "description": "Eski biçim: temsilin kendisi, birebir parça. K-071 biçiminde yazılmaz; yer metin_id (ve çözümün yeri cozum_id) ile bağlanır."
         },
         "metin_id": {
           "$ref": "ortak.schema.json#/$defs/metin_id"
@@ -106,7 +128,7 @@
         "cozum": {
           "type": "string",
           "minLength": 1,
-          "description": "Metnin temsili hakikate uyguladığı yer (\"İşte\", \"Öyle de\"), birebir parça."
+          "description": "Metnin temsili hakikate uyguladığı yer (\"İşte\", \"Öyle de\"), birebir parça. K-071 biçiminde yazılmaz."
         },
         "cozum_id": {
           "$ref": "ortak.schema.json#/$defs/metin_id"
@@ -138,7 +160,6 @@
         "id",
         "ad",
         "tur",
-        "metin",
         "metin_id"
       ],
       "dependentRequired": {

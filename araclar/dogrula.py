@@ -551,7 +551,16 @@ def _risale_denetle(rapor: Rapor, konum: str, v: dict) -> None:
                 rapor.hata(f"{konum}: veçhe kimliği '{vc['id']}' tekrarlanmış")
             vech_id.add(vc["id"])
         olgu_idleri = {x.get("olgu") for x in olgular}
-        metin, onceki = " ".join(hakikat["metin"].split()), -1   # sayılan parçalar metinde birebir ve sırayla (K-032)
+        if "metin" not in hakikat:   # K-071: metin kopyalanmaz; veçhede öz, her düzeyde anahtar söz
+            if not hakikat.get("anahtar"):
+                rapor.hata(f"{yer}: metin kopyalanmıyorsa metnin kendi sözünden 'anahtar' yazılmalı (K-071)")
+            if vc and not hakikat.get("oz"):
+                rapor.hata(f"{yer}: hakikatin özü ('oz') yazılmalı; metin kopyalanmıyor (K-071)")
+            if not vc and hakikat.get("oz"):
+                rapor.hata(f"{yer}: kartın kendi hakikatine 'oz' yazılmaz; kartın 'oz' alanı kullanılır (K-071)")
+            if hakikat.get("parcalar"):
+                rapor.hata(f"{yer}: 'parcalar' yalnız metinle yazılır; K-071 biçiminde sayılan öğeler öze yazılır")
+        metin, onceki = " ".join((hakikat.get("metin") or "").split()), -1   # sayılan parçalar metinde birebir ve sırayla (K-032)
         for n, parca in enumerate(hakikat.get("parcalar") or [], 1):
             parca = " ".join(parca.split())
             yer_ = metin.find(parca, onceki + 1)
@@ -567,6 +576,8 @@ def _risale_denetle(rapor: Rapor, konum: str, v: dict) -> None:
             if t["id"] in temsil_id:
                 rapor.hata(f"{konum}: temsil kimliği '{t['id']}' tekrarlanmış")
             temsil_id.add(t["id"])
+            if t.get("cozum") and not t.get("metin"):
+                rapor.hata(f"{yer}: temsil '{t['id']}': çözüm metni temsil metni olmadan yazılmaz; K-071'de yalnız 'cozum_id'")
             for e in t.get("esma") or []:
                 for isim in e.get("isimler") or []:
                     if isim not in rapor.esmalar:

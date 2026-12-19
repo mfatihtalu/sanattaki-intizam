@@ -215,6 +215,8 @@ a.maksad { display:inline-block; color:var(--maksad); border:1px solid #b8c6d8; 
 .kopru3 > div { background:#fff; border:1px solid var(--cizgi); border-radius:8px; padding:.55rem .75rem; font-size:.94rem; }
 .kopru3 .k-hakikat { border-top:4px solid var(--esma); } .kopru3 .k-temsil { border-top:4px solid var(--risale); }
 .kopru3 .k-olgu { border-top:4px solid var(--olgu); }
+.kopru3 p.anahtar { margin:0 0 .4rem; font-style:italic; } a.metne { text-decoration:none; font-style:normal; font-weight:600; }
+.vech-oz { font-weight:400; color:#4a4438; }
 .k-baslik { font-size:.72rem; text-transform:uppercase; letter-spacing:.06em; color:var(--soluk); font-weight:600; margin-bottom:.35rem; }
 .kopru3 blockquote { margin:0 0 .4rem; padding:0; border:0; background:none; font-style:normal; }
 .kopru3 ul, .kopru3 ol { margin:0; padding-left:1.1rem; } .kopru3 ol.parcalar { margin:.1rem 0 .4rem; font-size:.88rem; color:#4a4438; } .kopru3 li { margin:.25rem 0; }
@@ -481,18 +483,29 @@ def maksad_html(veri: "Veri", v: dict) -> str:
 def risale_kopru_html(veri: "Veri", kid: str, v: dict) -> str:
     """Yeni yapıdaki Risale kartı (K-065) köprü düzeninde: Hakikat ve Esmâ (sol) ← Temsil (orta) → Olgu (sağ).
     Kartın kendi üçlüsü açık; veçheler (ör. Besmele'nin altı sırrı) kapalı gelir, tıklayınca aynı üçlüyle açılır."""
+    def metne(metin_id, anahtar=None) -> str:
+        """Metindeki yere bağlantı (K-071): e-Risale bölüm sayfası; anahtar söz varsa sayfada işaretli."""
+        adres = ortak.erisale_adresi(metin_id, anahtar)
+        return (f' <a class="metne" href="{e(adres)}" target="_blank" rel="noopener" title="Metinde oku (e-Risale): '
+                f'{e(metin_id or "")}">↗</a>') if adres else ""
+
     def uclu(hakikat, temsiller, olgular, onek):
         parcalar = "".join(f"<li>{e(' '.join(p.split()))}</li>" for p in hakikat.get("parcalar") or [])
-        sol = (f'<blockquote>“{e(" ".join(hakikat["metin"].split()))}”</blockquote>'
-               + (f'<ol class="parcalar">{parcalar}</ol>' if parcalar else "")
+        if hakikat.get("metin"):
+            ust = f'<blockquote>“{e(" ".join(hakikat["metin"].split()))}”</blockquote>'
+        else:   # K-071: öz veçhe başlığında ya da kartın özünde; burada metnin kendi sözü ve metne bağlantı
+            ust = (f'<p class="anahtar">“{e(" ".join(hakikat["anahtar"].split()))}”'
+                   f'{metne(hakikat["metin_id"], hakikat["anahtar"])}</p>')
+        sol = (ust + (f'<ol class="parcalar">{parcalar}</ol>' if parcalar else "")
                + (f'<p class="isimler">{_isimler_html(veri, hakikat.get("esma"))}</p>' if hakikat.get("esma") else ""))
         orta = []
         for t in temsiller:
             esleme = "".join(f'<li>{e(x["temsilde"])} <span class="ok">→</span> {e(x["hakikatte"])}</li>' for x in t.get("esleme") or [])
             orta.append(
                 f'<div class="temsil t-{e(t["tur"])}" id="{e(onek)}--{e(t["id"])}"><div class="t-ad">{e(t["ad"])} '
-                f'<span class="rozet">{e(TEMSIL_TURU.get(t["tur"], t["tur"]))}</span></div>'
-                f'<p class="t-metin">“{e(" ".join(t["metin"].split()))}”</p>'
+                f'<span class="rozet">{e(TEMSIL_TURU.get(t["tur"], t["tur"]))}</span>'
+                + ("" if t.get("metin") else metne(t["metin_id"])) + '</div>'
+                + (f'<p class="t-metin">“{e(" ".join(t["metin"].split()))}”</p>' if t.get("metin") else "")
                 + (f'<p class="t-cozum">“{e(" ".join(t["cozum"].split()))}”</p>' if t.get("cozum") else "")
                 + (f'<ul class="esleme">{esleme}</ul>' if esleme else "")
                 + (f'<p class="isimler">{_isimler_html(veri, t.get("esma"))}</p>' if t.get("esma") else "")
@@ -515,7 +528,9 @@ def risale_kopru_html(veri: "Veri", kid: str, v: dict) -> str:
     if vecheler:
         parca.append(f'<p class="vech-liste"><b>Veçheler</b> <span class="soluk">({len(vecheler)}; tıklayınca açılır)</span></p>')
         for vc in vecheler:
-            parca.append(f'<details class="vech-kopru" id="{e(kid)}--{e(vc["id"])}"><summary>{e(vc["ad"])}</summary>'
+            oz = vc["hakikat"].get("oz")   # K-071: veçhenin özü başlıkta; kapalı liste kartın özlü dökümü olur
+            parca.append(f'<details class="vech-kopru" id="{e(kid)}--{e(vc["id"])}"><summary>{e(vc["ad"])}'
+                         + (f' <span class="vech-oz">— {e(" ".join(oz.split()))}</span>' if oz else "") + "</summary>"
                          + uclu(vc["hakikat"], vc.get("temsiller") or [], vc.get("olgular") or [], f'{kid}--{vc["id"]}')
                          + "</details>")
     return "".join(parca)

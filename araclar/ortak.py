@@ -469,6 +469,36 @@ def metin_araligi(metin_id: str) -> tuple[str, int, int] | None:
     return m.group("yol"), ilk, max(ilk, son)
 
 
+_ERISALE_ONBELLEK: dict[str, dict] = {}
+
+
+def erisale_adresleri() -> dict[str, str]:
+    """Eklentideki bölüm yolu → e-Risale sayfası (kaynaklar/erisale-adresleri.yaml, K-071)."""
+    yol = KOK / "kaynaklar" / "erisale-adresleri.yaml"
+    if str(yol) not in _ERISALE_ONBELLEK:
+        veri = yaml.safe_load(yol.read_text(encoding="utf-8")) if yol.exists() else None
+        _ERISALE_ONBELLEK[str(yol)] = {str(k): str(v) for k, v in (veri or {}).items()}
+    return _ERISALE_ONBELLEK[str(yol)]
+
+
+def erisale_adresi(metin_id: str | None, anahtar: str | None = None) -> str | None:
+    """Cümle kimliğinin e-Risale'deki sayfası (en uzun eşleşen bölüm yolu); anahtar söz varsa sayfada onu
+    işaretleyen metin parçası bağlantısı (#:~:text=, K-071). Bölümün adresi kayıtlı değilse None."""
+    ar = metin_araligi(metin_id or "")
+    if not ar:
+        return None
+    adresler, yol = erisale_adresleri(), ar[0]
+    while yol and yol not in adresler:
+        yol = yol.rpartition("/")[0]
+    if not yol:
+        return None
+    adres = adresler[yol]
+    if anahtar:
+        from urllib.parse import quote
+        adres += "#:~:text=" + quote(" ".join(anahtar.split()), safe="").replace("-", "%2D")
+    return adres
+
+
 def araliklar_ortusur(a: str, b: str) -> bool:
     """İki cümle kimliği ya da aralığı aynı bölümde örtüşüyor mu."""
     x, y = metin_araligi(a), metin_araligi(b)
@@ -487,9 +517,11 @@ def risale_metin_idleri(veri: dict) -> list[str]:
     return [i for i in ids if isinstance(i, str)]
 
 def risale_yeni_mi(veri: dict) -> bool:
-    """Köprü düzenindeki Risale kartı mı (K-065): hakikat metnin kendi sözüyle ('metin'), temsiller ayrı.
-    Bütün Risale kartları bu yapıdadır; işlev biçimi bozuk kartlara karşı korur."""
-    return isinstance(veri.get("hakikat"), dict) and "metin" in veri["hakikat"]
+    """Köprü düzenindeki Risale kartı mı (K-065): hakikat metnin kendi sözüyle ('metin') ya da K-071 biçiminde
+    öz ve anahtar sözle ('anahtar'), temsiller ayrı. Bütün Risale kartları bu yapıdadır; işlev biçimi bozuk
+    kartlara karşı korur."""
+    h = veri.get("hakikat")
+    return isinstance(h, dict) and ("metin" in h or "anahtar" in h)
 
 
 def risale_katmanlari(veri: dict) -> list[tuple[dict | None, dict, list, list]]:

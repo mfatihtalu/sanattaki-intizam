@@ -227,7 +227,7 @@ CREATE TABLE temsil (
     id       TEXT NOT NULL,
     ad       TEXT NOT NULL,
     tur      TEXT NOT NULL,
-    metin    TEXT NOT NULL,
+    metin    TEXT,                       -- K-071 biçiminde boş: metin kopyalanmaz, yer metin_id ile bağlanır
     metin_id TEXT NOT NULL,
     cozum    TEXT,
     cozum_id TEXT,

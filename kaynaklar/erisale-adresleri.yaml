@@ -1,0 +1,7 @@
+# e-Risale (erisale.com) bölüm adresleri (K-071): Risale-i Nur eklentisindeki bölüm yolu → e-Risale sayfası.
+# Sitede kartın metindeki yerine giden bağlantı bu tablodan kurulur: cümle kimliğinin en uzun eşleşen bölüm yolu
+# aranır; anahtar söz varsa bağlantı sayfada onu işaretler (#:~:text=). Cümle düzeyinde adres yok: e-Risale'nin
+# sayfa içi numaraları eklentinin cümle kimlikleriyle örtüşmüyor. Adresler e-Risale'nin içindekiler
+# bağlantılarından alındı (2026-12-19); yeni bölüm tarandıkça eklenir.
+sozler/1: https://www.erisale.com/tr/sozler/birinci-soz
+sozler/1/makam-02: https://www.erisale.com/tr/sozler/birinci-soz-ondorduncu-lemanin-ikinci-makami

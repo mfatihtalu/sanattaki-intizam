@@ -280,7 +280,7 @@ def cizgeyi_yukle(db: sqlite3.Connection, rapor, c: cizge_mod.Cizge) -> None:
         for vc, _, temsiller, _ in ortak.risale_katmanlari(v):
             for t in temsiller:
                 db.execute("INSERT INTO temsil VALUES (?,?,?,?,?,?,?,?,?)",
-                           (kid, vc["id"] if vc else None, t["id"], t["ad"], t["tur"], " ".join(t["metin"].split()),
+                           (kid, vc["id"] if vc else None, t["id"], t["ad"], t["tur"], " ".join(t["metin"].split()) if t.get("metin") else None,
                             t["metin_id"], " ".join(t["cozum"].split()) if t.get("cozum") else None, t.get("cozum_id")))
                 db.executemany("INSERT INTO temsil_esleme VALUES (?,?,?,?,?)",
                                [(kid, t["id"], x["temsilde"], x["hakikatte"], x["metin_id"]) for x in t.get("esleme") or []])

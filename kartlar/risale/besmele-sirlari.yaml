@@ -18,43 +18,31 @@ kategori: iman_hakikati
 maksad:
   - {maksadlar: [tevhid], ifade: "vâhidiyetteki Sikke-i Ehadiyet’i nazara veriyor", metin_id: sozler/1/makam-02/sir-02/c007}
 
-# Yeni yapı (K-065): kart köprünün kendisidir. Hakikat ve Esmâ (sol) ← temsiller (orta) → olgular (sağ);
-# Ondördüncü Lem'a'nın İkinci Makamı'ndaki altı sır veçhe olarak aynı üçlüyle. Bütün 'metin', 'cozum'
-# ve 'ifade'ler Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi). Eşlemeyi metnin
-# kendisi kuruyor ("Sen o seyyahsın", "Nasıl ki ... Öyle de ...").
+# K-071 pilotu (2026-12-19): kart özü taşır, metin bağlantıda kalır. Hakikatin özü ekibin sözüyle (kartta 'oz',
+# veçhede hakikat.oz); metnin kendi sözü yalnız kısa 'anahtar'da; temsil ve çözüm metni yazılmaz, yerleri cümle
+# kimliğiyle. Anahtar söz ve isim ifadeleri Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi).
+# Sitede her yer e-Risale'deki bölüme bağlanır (kaynaklar/erisale-adresleri.yaml); anahtar söz sayfada işaretlenir.
 
 hakikat:
-  metin: >-
-    Mâdem herşey ma'nen “Bismillâh” der. Allah nâmına, Allah’ın ni'metlerini getirip bizlere veriyorlar.
-    Biz dahi “Bismillâh” demeliyiz. Allah nâmına vermeliyiz, Allah nâmına almalıyız.
+  anahtar: "herşey ma'nen “Bismillâh” der"
   metin_id: sozler/1/c060..c063
   esma: [{isimler: [allah], ifade: "Allah nâmına", metin_id: sozler/1/c063}]
 
-# Birinci Söz'ün metnin kendisinin adını koyduğu manaları (danışman isteğiyle pilot, 2026-12-19): mevcûdâtın
-# virdi, tükenmez kuvvet, bitmez bereket, ni'metlerin fiatı. Kartın üç temsili ve dört olgusu bu veçhelere
-# dağıtıldı; askere kaydolan adam temsili (c039..c041) ve ağaç ile bostan olguları eklendi.
-# Ondördüncü Lem'a'nın İkinci Makamı (Birinci Söz'e alınmıştır): Besmele'nin altı sırrı, her biri bir veçhe.
-# Fiziksel temsillerin olguları rol: ornek (benzetme, K-051); hakikatin dayandığı olgular rol: dayanak.
+# Birinci Söz'ün metnin adını koyduğu dört manası ve Ondördüncü Lem'a'nın İkinci Makamı'ndaki altı sır.
+# Olgu atfında özellik birkaç kelime: Faz 2'de yasaya bağı bu özellik taşır (K-051); olgunun tanımı sözlükte.
 vecheler:
   - id: vird
     ad: "Mevcûdâtın lisân‑ı hâl ile virdi"
     hakikat:
-      metin: >-
-        “Bismillâh” her hayrın başıdır. Biz dahi başta ona başlarız. Bil ey nefsim! Şu mübârek
-        kelime, İslâm nişanı olduğu gibi, bütün mevcûdâtın lisân‑ı hâl ile vird-i zebânıdır.
+      oz: Bismillah her hayrın başı, İslâm'ın nişanı ve bütün varlıkların lisân-ı hâl ile virdidir.
+      anahtar: "lisân‑ı hâl ile vird-i zebânıdır"
       metin_id: sozler/1/c012..c015
-      parcalar: ["her hayrın başıdır", "İslâm nişanı", "bütün mevcûdâtın lisân‑ı hâl ile vird-i zebânıdır"]
       esma: [{isimler: [hak], ifade: "Cenâb‑ı Hakk’ın nâmına", metin_id: sozler/1/c049}]
     temsiller:
       - id: devlet-namina-asker
         ad: Devlet nâmına hareket eden asker
         tur: beseri
-        metin: >-
-          bir tek adam geldi. Bütün şehir ahâlisini cebren bir yere sevketti ve cebren işlerde çalıştırdı.
         metin_id: sozler/1/c044..c048
-        cozum: >-
-          Öyle de: Herşey Cenâb‑ı Hakk’ın nâmına hareket eder ki; zerrecikler gibi tohumlar, çekirdekler,
-          başlarında koca ağaçları taşıyor, dağ gibi yükleri kaldırıyorlar.
         cozum_id: sozler/1/c049
         esleme:
           - {temsilde: "devlet nâmına", hakikatte: "Cenâb‑ı Hakk’ın nâmına", metin_id: sozler/1/c048..c049}
@@ -62,30 +50,22 @@ vecheler:
         esma: [{isimler: [hak], ifade: "Cenâb‑ı Hakk’ın nâmına", metin_id: sozler/1/c049}]
         olgular: [tohumun-agaci-tasimasi, koklerin-tasi-delmesi, yapraklarin-yas-kalmasi]
     olgular:
-      - {olgu: tohumun-agaci-tasimasi, metin_id: sozler/1/c049, ozellik: "Zerre gibi tohum ve çekirdekler başlarında koca ağaçları, dağ gibi yükleri taşır; her şey Hakk'ın nâmına hareket eder.", rol: dayanak, esma: [{isimler: [hak], ifade: "Cenâb‑ı Hakk’ın nâmına", metin_id: sozler/1/c049}]}
-      - {olgu: koklerin-tasi-delmesi, metin_id: sozler/1/c054..c056, ozellik: "İpek gibi yumuşak kök ve damarlar sert taş ve toprağı kolayca delip geçer; Allah ve Rahmân nâmına her şey ona musahhar olur.", rol: dayanak, esma: [{isimler: [allah, rahman], ifade: "Allah nâmına, Rahmân nâmına", metin_id: sozler/1/c055}]}
-      - {olgu: yapraklarin-yas-kalmasi, metin_id: sozler/1/c056..c059, ozellik: "Sigara kâğıdı gibi ince yeşil yapraklar aylarca şiddetli sıcağa karşı yaş kalır; sıcaklık da emir altındadır.", rol: dayanak, esma: [{isimler: [allah, rahman], ifade: "Allah nâmına, Rahmân nâmına", metin_id: sozler/1/c055}]}
+      - {olgu: tohumun-agaci-tasimasi, metin_id: sozler/1/c049, ozellik: "zerre gibi tohum koca ağacı taşır", rol: dayanak}
+      - {olgu: koklerin-tasi-delmesi, metin_id: sozler/1/c054..c056, ozellik: "ipek gibi kök sert taşı deler", rol: dayanak, esma: [{isimler: [allah, rahman], ifade: "Allah nâmına, Rahmân nâmına", metin_id: sozler/1/c055}]}
+      - {olgu: yapraklarin-yas-kalmasi, metin_id: sozler/1/c056..c059, ozellik: "ince yaprak şiddetli sıcakta yaş kalır", rol: dayanak, esma: [{isimler: [allah, rahman], ifade: "Allah nâmına, Rahmân nâmına", metin_id: sozler/1/c055}]}
 
   - id: kuvvet
     ad: "Tükenmez kuvvet"
     hakikat:
-      metin: >-
-        bu kelime öyle mübârek bir definedir ki; senin nihâyetsiz aczin ve fakrın, seni nihâyetsiz
-        kudrete, rahmete rabtedip Kadîr‑i Rahîm’in dergâhında aczi, fakrı en makbûl bir şefâatçi
-        yapar.
+      oz: Bismillah, insanın sonsuz acz ve fakrını sonsuz kudrete ve rahmete bağlar; acz ve fakr en makbul şefaatçi olur.
+      anahtar: "aczi, fakrı en makbûl bir şefâatçi yapar"
       metin_id: sozler/1/c038
       esma: [{isimler: [kadir, rahim], ifade: "Kadîr‑i Rahîm", metin_id: sozler/1/c038}]
     temsiller:
       - id: yolcu-ve-reis
         ad: Çöldeki yolcu ve kabile reisinin ismi
         tur: beseri
-        metin: >-
-          Bedevî Arab çöllerinde seyahat eden adama gerektir ki; bir kabile reisinin ismini alsın ve
-          himâyesine girsin.
         metin_id: sozler/1/c018..c020
-        cozum: >-
-          Mâdem öyledir; şu sahrânın Mâlik‑i Ebedî ve Hâkim-i Ezelî’sinin ismini al‥ tâ, bütün kâinâtın
-          dilenciliğinden ve her hâdisâtın karşısında titremeden kurtulasın.
         cozum_id: sozler/1/c032..c038
         esleme:
           - {temsilde: seyyah, hakikatte: nefis, metin_id: sozler/1/c032..c033}
@@ -98,10 +78,6 @@ vecheler:
       - id: askere-kaydolan
         ad: Askere kaydolup devlet nâmına hareket eden
         tur: beseri
-        metin: >-
-          bu kelime ile hareket eden, o adama benzer ki; askere kaydolur, devlet nâmına hareket
-          eder. Hiçbir kimseden pervâsı kalmaz. “Kanun nâmına, devlet nâmına” der, her işi yapar,
-          herşeye karşı dayanır.
         metin_id: sozler/1/c039..c041
         esleme:
           - {temsilde: "askere kaydolur, devlet nâmına hareket eder", hakikatte: "bu kelime ile hareket eden", metin_id: sozler/1/c039}
@@ -109,42 +85,27 @@ vecheler:
   - id: bereket
     ad: "Bitmez bereket"
     hakikat:
-      metin: >-
-        Demek herbir ağaç “Bismillâh” der; hazine‑i Rahmet meyvelerinden ellerini dolduruyor,
-        bizlere tablacılık ediyor. Herbir bostan “Bismillâh” der; matbaha‑i kudretten bir kazan olur
-        ki, çeşit çeşit pek çok muhtelif lezîz taamlar, içinde beraber pişiriliyor. Herbir inek,
-        deve, koyun, keçi gibi mübârek hayvanlar, “Bismillâh” der; Rahmet feyzinden birer süt
-        çeşmesi olur. Bizlere, Rezzâk nâmına en latîf, en nazîf, âb‑ı hayat gibi bir gıdâyı takdim
-        ediyorlar.
+      oz: Ağaç, bostan ve hayvanlar Bismillah der; Rahmet hazinesinden rızkımızı getirirler.
+      anahtar: "hazine‑i Rahmet meyvelerinden ellerini dolduruyor"
       metin_id: sozler/1/c050..c053
       esma: [{isimler: [rezzak], ifade: "Rezzâk nâmına", metin_id: sozler/1/c053}]
     olgular:
-      - {olgu: agacin-meyveye-yonelmesi, metin_id: sozler/1/c050, ozellik: "Her ağaç ellerini Rahmet hazinesinin meyveleriyle doldurup bize sunar; tablacılık eder.", rol: dayanak}
-      - {olgu: topraktan-bitkiler, metin_id: sozler/1/c051, ozellik: "Bir bostan, kudret mutfağından bir kazan gibi, çeşit çeşit lezzetli yiyeceği bir arada pişirir.", rol: dayanak}
-      - {olgu: sut, metin_id: sozler/1/c052..c053, ozellik: "İnek, deve, koyun, keçi gibi hayvanlar Rahmet feyzinden birer süt çeşmesi olur; Rezzâk nâmına en latîf gıdâyı sunar.", rol: dayanak, esma: [{isimler: [rezzak], ifade: "Rezzâk nâmına", metin_id: sozler/1/c053}]}
+      - {olgu: agacin-meyveye-yonelmesi, metin_id: sozler/1/c050, ozellik: "ağaç meyvesini bize sunar", rol: dayanak}
+      - {olgu: topraktan-bitkiler, metin_id: sozler/1/c051, ozellik: "bir bostanda çeşit çeşit yiyecek pişer", rol: dayanak}
+      - {olgu: sut, metin_id: sozler/1/c052..c053, ozellik: "hayvan latîf bir gıda olan sütü sunar", rol: dayanak}
 
   - id: fiat
     ad: "Ni'metlerin fiatı: zikir, şükür, fikir"
     hakikat:
-      metin: >-
-        O Mün'im‑i Hakîki, bizden o kıymetdâr ni'metlere, mallara bedel istediği fiat ise; üç
-        şeydir. Biri zikir, biri şükür, biri fikirdir. Başta “Bismillâh” zikirdir. Âhirde
-        “Elhamdülillâh” şükürdür. Ortada, “Bu kıymetdâr hàrika‑i san'at olan ni'metler; Ehad,
-        Samed’in mu'cize‑i kudreti ve hediye-i rahmeti olduğunu düşünmek ve derketmek” fikirdir.
+      oz: Ni'metlerin fiatı üç şeydir; başta Bismillah ile zikir, sonda Elhamdülillah ile şükür, ortada ni'metin Ehad, Samed'in hediyesi olduğunu düşünmek.
+      anahtar: "Biri zikir, biri şükür, biri fikirdir."
       metin_id: sozler/1/c067..c071
-      parcalar: ["Biri zikir", "biri şükür", "biri fikirdir"]
       esma: [{isimler: [ehad, samed], ifade: "Ehad, Samed’in", metin_id: sozler/1/c071}]
     temsiller:
       - id: padisahin-hediyesi
         ad: Pâdişahın hediyesini getiren miskin adam
         tur: beseri
-        metin: >-
-          Bir pâdişahın kıymetdâr bir hediyesini sana getiren bir miskin adamın ayağını öpüp, hediye
-          sâhibini tanımamak ne derece belâhet ise
         metin_id: sozler/1/c072
-        cozum: >-
-          öyle de; zâhirî mün'imleri medih ve muhabbet edip, Mün'im-i Hakîki’yi unutmak ondan bin derece
-          daha belâhettir.
         cozum_id: sozler/1/c072
         esleme:
           - {temsilde: "hediyeyi getiren miskin adam", hakikatte: "zâhirî mün'imler", metin_id: sozler/1/c072}
@@ -154,31 +115,26 @@ vecheler:
   - id: sir-01
     ad: "Birinci Sır · üç sikke"
     hakikat:
-      metin: >-
-        Kâinât sîmâsında, arz sîmâsında ve insan sîmâsında birbiri içinde birbirinin nümûnesini
-        gösteren üç sikke‑i Rubûbiyet var.
+      oz: Kâinatın, yeryüzünün ve insanın simasında birbirinin örneği üç sikke var; Besmele bu üç sikkenin unvanıdır.
+      anahtar: "üç sikke‑i Rubûbiyet var"
       metin_id: sozler/1/makam-02/sir-01/c001
       esma: [{isimler: [rabb], ifade: "sikke‑i Rubûbiyet", metin_id: sozler/1/makam-02/sir-01/c001}]
     olgular:
-      - {olgu: kainatin-yardimlasmasi, metin_id: sozler/1/makam-02/sir-01/c002, ozellik: "Kâinatın bütünündeki yardımlaşma, dayanışma, kucaklaşma ve cevaplaşma Ulûhiyet'in büyük sikkesini gösterir.", rol: dayanak, esma: [{isimler: [allah], ifade: "sikke-i kübrâ-yı Ulûhiyet", metin_id: sozler/1/makam-02/sir-01/c002}]}
-      - {olgu: canli-turleri, metin_id: sozler/1/makam-02/sir-01/c003, ozellik: "Yeryüzünde bitki ve hayvanların idaresindeki benzeşme, orantı, intizam ve şefkat Rahmâniyet'in büyük sikkesini gösterir.", rol: dayanak, esma: [{isimler: [rahman], ifade: "sikke-i kübrâ-yı Rahmâniyet", metin_id: sozler/1/makam-02/sir-01/c003}]}
+      - {olgu: kainatin-yardimlasmasi, metin_id: sozler/1/makam-02/sir-01/c002, ozellik: "kâinatta yardımlaşma ve cevaplaşma", rol: dayanak, esma: [{isimler: [allah], ifade: "sikke-i kübrâ-yı Ulûhiyet", metin_id: sozler/1/makam-02/sir-01/c002}]}
+      - {olgu: canli-turleri, metin_id: sozler/1/makam-02/sir-01/c003, ozellik: "bitki ve hayvanların idaresinde intizam ve şefkat", rol: dayanak, esma: [{isimler: [rahman], ifade: "sikke-i kübrâ-yı Rahmâniyet", metin_id: sozler/1/makam-02/sir-01/c003}]}
 
   - id: sir-02
     ad: "İkinci Sır · Vâhidiyet içinde Ehadiyet"
     hakikat:
-      metin: dâima o Vâhidiyet içinde Ehadiyet cilvesini gösteriyor
+      oz: Kur'an, sayısız mahlukattaki Vâhidiyet içinde aklı boğmamak için her şeyde Ehadiyet'in cilvesini gösterir.
+      anahtar: "Vâhidiyet içinde Ehadiyet cilvesini gösteriyor"
       metin_id: sozler/1/makam-02/sir-02/c001
       esma: [{isimler: [vahid, ehad], ifade: "Vâhidiyet içinde Ehadiyet", metin_id: sozler/1/makam-02/sir-02/c001}]
     temsiller:
       - id: gunes-ve-parlak-seyler
         ad: Güneş ve parlak şeyler
         tur: fiziksel
-        metin: Nasıl ki güneş ziyâsıyla hadsiz eşyayı ihâta ediyor.
         metin_id: sozler/1/makam-02/sir-02/c002..c005
-        cozum: >-
-          Ehadiyet ve Samediyet‑i İlâhiye, herbir şeyde hususan zîhayatta, hususan insanın mâhiyet
-          âyinesinde bütün esmâsıyla bir cilvesi olduğu gibi; vahdet ve vâhidiyet cihetiyle dahi
-          mevcûdât ile alâkadar herbir ismi bütün mevcûdâtı ihâta ediyor.
         cozum_id: sozler/1/makam-02/sir-02/c006
         esleme:
           - {temsilde: "her parlak şeyde güneşin aksi", hakikatte: "her şeyde Ehadiyet ve Samediyet‑i İlâhiye'nin cilvesi", metin_id: sozler/1/makam-02/sir-02/c003..c006}
@@ -186,26 +142,21 @@ vecheler:
         esma: [{isimler: [ehad, samed], ifade: "Ehadiyet ve Samediyet‑i İlâhiye", metin_id: sozler/1/makam-02/sir-02/c006}]
         olgular: [gunesin-aksi, isigin-renkleri]
     olgular:
-      - {olgu: gunesin-aksi, metin_id: sozler/1/makam-02/sir-02/c002..c005, ozellik: "Güneş ışığıyla her şeyi kuşatır, her parlak şey kabiliyetince onun aksini gösterir; Ehadiyet ve Samediyet her şeyde cilvelenir.", rol: ornek, esma: [{isimler: [ehad, samed], ifade: "Ehadiyet ve Samediyet‑i İlâhiye", metin_id: sozler/1/makam-02/sir-02/c006}]}
-      - {olgu: isigin-renkleri, metin_id: sozler/1/makam-02/sir-02/c005, ozellik: "Güneş ışığındaki yedi renk karşısındaki her şeyi kuşatır; vâhidiyet cihetiyle her isim bütün mevcudatı kuşatır.", rol: ornek, esma: [{isimler: [vahid], ifade: "vahdet ve vâhidiyet cihetiyle", metin_id: sozler/1/makam-02/sir-02/c006}]}
+      - {olgu: gunesin-aksi, metin_id: sozler/1/makam-02/sir-02/c002..c005, ozellik: "her parlak şey güneşin aksini gösterir", rol: ornek, esma: [{isimler: [ehad, samed], ifade: "Ehadiyet ve Samediyet‑i İlâhiye", metin_id: sozler/1/makam-02/sir-02/c006}]}
+      - {olgu: isigin-renkleri, metin_id: sozler/1/makam-02/sir-02/c005, ozellik: "ışığın yedi rengi her şeyi kuşatır", rol: ornek, esma: [{isimler: [vahid], ifade: "vahdet ve vâhidiyet cihetiyle", metin_id: sozler/1/makam-02/sir-02/c006}]}
 
   - id: sir-03
     ad: "Üçüncü Sır · Rahmet"
     hakikat:
-      metin: >-
-        bütün kâinâtı insana müteveccih eden ve her tarafta ona baktıran ve muâvenetine koşturan,
-        bilbedâhe Rahmet’tir
+      oz: Kâinatı şenlendiren ve insanın yardımına koşturan Rahmet'tir; Besmele o Rahmet'e yapışmanın ve şükrün unvanıdır.
+      anahtar: "bütün kâinâtı insana müteveccih eden"
       metin_id: sozler/1/makam-02/sir-03/c004
       esma: [{isimler: [rahman], ifade: "O Rahmân’ın dergâhında", metin_id: sozler/1/makam-02/sir-03/c022}]
     temsiller:
       - id: agac-ve-meyve
         ad: Ağaç ve meyvesi
         tur: fiziksel
-        metin: bir ağacın bütün hey'etiyle meyvesine müteveccih olduğu gibi
         metin_id: sozler/1/makam-02/sir-03/c004
-        cozum: >-
-          bütün kâinâtı insana müteveccih eden ve her tarafta ona baktıran ve muâvenetine koşturan,
-          bilbedâhe Rahmet’tir
         cozum_id: sozler/1/makam-02/sir-03/c004
         esleme:
           - {temsilde: ağaç, hakikatte: kâinât, metin_id: sozler/1/makam-02/sir-03/c004}
@@ -214,50 +165,39 @@ vecheler:
       - id: nakis-ve-atki
         ad: Nakış ve atkı ipleri
         tur: beseri
-        metin: >-
-          nasıl merkezî bir nakış, her taraftan gelen atkı ve iplerin intizamından ve vaziyetlerinden
-          hâsıl oluyor
         metin_id: sozler/1/makam-02/sir-03/c024
-        cozum: >-
-          Bu kâinâtın dâire‑i kübrâsında binbir ism-i İlâhî’nin cilvesinden uzanan nurânî atkılar,
-          kâinât sîmâsında öyle bir sikke-i Rahmet içinde bir hâtem-i Rahîmiyet’i ve bir nakş-ı şefkati
-          dokuyor
         cozum_id: sozler/1/makam-02/sir-03/c025
         esleme:
           - {temsilde: "atkı ve ipler", hakikatte: "binbir ism-i İlâhî’nin cilvesinden uzanan nurânî atkılar", metin_id: sozler/1/makam-02/sir-03/c025}
           - {temsilde: "merkezî nakış", hakikatte: "sikke-i Rahmet içinde hâtem-i Rahîmiyet ve nakş-ı şefkat", metin_id: sozler/1/makam-02/sir-03/c025}
         esma: [{isimler: [rahim], ifade: "hâtem-i Rahîmiyet", metin_id: sozler/1/makam-02/sir-03/c025}]
     olgular:
-      - {olgu: agacin-meyveye-yonelmesi, metin_id: sozler/1/makam-02/sir-03/c004, ozellik: "Ağaç bütün yapısıyla meyvesine yönelir; kâinat da Rahmet'le insana yönelir.", rol: ornek, esma: [{isimler: [rahman], ifade: "O Rahmân’ın dergâhında", metin_id: sozler/1/makam-02/sir-03/c022}]}
-      - {olgu: annelerin-sefkati, metin_id: sozler/1/makam-02/sir-03/c026, ozellik: "Bitki ve hayvan annelerinin tatlı ve fedakâr şefkati Rahmân-ı Zülcemâl'in şefkatini gösterir.", rol: dayanak, esma: [{isimler: [rahman, cemil], ifade: "Rahmân-ı Zülcemâl", metin_id: sozler/1/makam-02/sir-03/c026}]}
-      - {olgu: canli-turleri, metin_id: sozler/1/makam-02/sir-03/c030, ozellik: "Yeryüzündeki dört yüz bin bitki ve hayvan taifesi hiçbiri unutulmadan, vakti vaktine, kemâl-i intizamla terbiye ve idare edilir.", rol: dayanak, esma: [{isimler: [ehad], ifade: "Hâtem-i Ehadiyet", metin_id: sozler/1/makam-02/sir-03/c030}]}
+      - {olgu: agacin-meyveye-yonelmesi, metin_id: sozler/1/makam-02/sir-03/c004, ozellik: "ağaç bütün yapısıyla meyvesine yönelir", rol: ornek}
+      - {olgu: annelerin-sefkati, metin_id: sozler/1/makam-02/sir-03/c026, ozellik: "bitki ve hayvan annelerinin fedakâr şefkati", rol: dayanak, esma: [{isimler: [rahman, cemil], ifade: "Rahmân-ı Zülcemâl", metin_id: sozler/1/makam-02/sir-03/c026}]}
+      - {olgu: canli-turleri, metin_id: sozler/1/makam-02/sir-03/c030, ozellik: "dört yüz bin tür vaktinde, şaşırmadan beslenir", rol: dayanak, esma: [{isimler: [ehad], ifade: "Hâtem-i Ehadiyet", metin_id: sozler/1/makam-02/sir-03/c030}]}
 
   - id: sir-04
     ad: "Dördüncü Sır · Vahdet arkasında Ehadiyet"
     hakikat:
-      metin: Vahdet arkasında Ehadiyet sikkesi bulunmak lâzımdır.
+      oz: Kesret içindeki vahdet doğrudan hitaba yetmez; Kur'an en küçük cüz'îde de Ehadiyet sikkesini gösterir, Rahmet nazarı o sikkeye çeker.
+      anahtar: "Vahdet arkasında Ehadiyet sikkesi bulunmak lâzımdır."
       metin_id: sozler/1/makam-02/sir-04/c012
       esma: [{isimler: [vahid, ehad], ifade: "Vahdet arkasında Ehadiyet sikkesi", metin_id: sozler/1/makam-02/sir-04/c012}]
     olgular:
-      - {olgu: dil-ve-renk, metin_id: sozler/1/makam-02/sir-04/c005..c008, ozellik: "Kur'an göklerin ve yerin yaratılışından insanın sesine ve simasındaki ince nimet ve hikmetlere geçer; en küçük cüz'îde Ehadiyet mührü görünür.", rol: dayanak, esma: [{isimler: [ehad], ifade: "Hâtem-i Ehadiyet", metin_id: sozler/1/makam-02/sir-04/c005}]}
+      - {olgu: dil-ve-renk, metin_id: sozler/1/makam-02/sir-04/c005..c008, ozellik: "her insanın sesi ve siması ayrı", rol: dayanak, esma: [{isimler: [ehad], ifade: "Hâtem-i Ehadiyet", metin_id: sozler/1/makam-02/sir-04/c005}]}
 
   - id: sir-05
     ad: "Beşinci Sır · sûret-i Rahmân"
     hakikat:
-      metin: İnsan, ism-i Rahmân’ı tamamıyla gösterir bir sûrettedir.
+      oz: İnsan, Rahmân isminin cilvesini tam gösteren bir surettedir; "sûret-i Rahmân" sözü benzerliği değil delâletin açıklığını anlatır.
+      anahtar: "ism-i Rahmân’ı tamamıyla gösterir bir sûrettedir"
       metin_id: sozler/1/makam-02/sir-05/c010
       esma: [{isimler: [rahman], ifade: "ism-i Rahmân", metin_id: sozler/1/makam-02/sir-05/c010}]
     temsiller:
       - id: gunesi-gosteren-ayna
         ad: Güneşi gösteren ayna
         tur: fiziksel
-        metin: >-
-          güneşin timsâlini ve aksini tutan parlak bir âyine parlaklığına ve delâletinin vuzûhuna
-          işâreten “O âyine güneştir.” denildiği gibi
         metin_id: sozler/1/makam-02/sir-05/c012
-        cozum: >-
-          “İnsanda sûret-i Rahmân var.” vuzûh-u delâletine ve kemâl-i münâsebetine işâreten denilmiş ve
-          denilir.
         cozum_id: sozler/1/makam-02/sir-05/c012
         esleme:
           - {temsilde: "parlak âyine", hakikatte: "zîhayat ve insan gibi mazharlar", metin_id: sozler/1/makam-02/sir-05/c012}
@@ -265,32 +205,27 @@ vecheler:
         esma: [{isimler: [rahman, rahim], ifade: "Zât‑ı Rahmânürrahîm", metin_id: sozler/1/makam-02/sir-05/c012}]
         olgular: [aynalarda-aks]
     olgular:
-      - {olgu: aynalarda-aks, metin_id: sozler/1/makam-02/sir-05/c012, ozellik: "Güneşin timsâlini ve aksini tutan parlak ayna, delâletinin vuzûhuyla “O âyine güneştir” denecek kadar güneşi gösterir.", rol: ornek, esma: [{isimler: [rahman, rahim], ifade: "Zât‑ı Rahmânürrahîm", metin_id: sozler/1/makam-02/sir-05/c012}]}
+      - {olgu: aynalarda-aks, metin_id: sozler/1/makam-02/sir-05/c012, ozellik: "parlak ayna güneşi açıkça gösterir", rol: ornek, esma: [{isimler: [rahman, rahim], ifade: "Zât‑ı Rahmânürrahîm", metin_id: sozler/1/makam-02/sir-05/c012}]}
 
   - id: sir-06
     ad: "Altıncı Sır · Rahmet O'nu bize yakın eder"
     hakikat:
-      metin: O’nun ziyâ-yı Rahmet’i, O’nu bize yakın ediyor
+      oz: Ezel ve ebed güneşine yaklaşamayız; ama Rahmet'in ışığı O'nu bize yakın eder.
+      anahtar: "O’nun ziyâ-yı Rahmet’i, O’nu bize yakın ediyor"
       metin_id: sozler/1/makam-02/sir-06/c012
       esma: [{isimler: [gani], ifade: "Müstağnî‑i Ale'l-Itlâk", metin_id: sozler/1/makam-02/sir-06/c007}]
     temsiller:
       - id: gunese-yetisemeyiz
         ad: Güneşe yetişemeyiz, aksi elimizde
         tur: fiziksel
-        metin: >-
-          nasıl sen güneşe yetişemiyorsun, çok uzaksın, hiçbir cihetle yanaşamıyorsun. Fakat güneşin
-          ziyâsı, güneşin aksini, cilvesini senin âyinen vâsıtasıyla senin eline verir.
         metin_id: sozler/1/makam-02/sir-06/c010..c011
-        cozum: >-
-          O Zât-ı Akdes’e ve O Şems-i Ezel ve Ebed’e biz çendan nihâyetsiz uzağız, yanaşamayız; fakat
-          O’nun ziyâ-yı Rahmet’i, O’nu bize yakın ediyor.
         cozum_id: sozler/1/makam-02/sir-06/c012
         esleme:
           - {temsilde: güneş, hakikatte: "Zât-ı Akdes, Şems-i Ezel ve Ebed", metin_id: sozler/1/makam-02/sir-06/c012}
           - {temsilde: "güneşin ziyâsı", hakikatte: "ziyâ-yı Rahmet", metin_id: sozler/1/makam-02/sir-06/c012}
         olgular: [gunesin-aksi]
     olgular:
-      - {olgu: gunesin-aksi, metin_id: sozler/1/makam-02/sir-06/c010..c011, ozellik: "Güneşe yetişemeyiz; ama ziyâsı, aksini ve cilvesini aynamız vasıtasıyla elimize verir.", rol: ornek, esma: [{isimler: [gani], ifade: "Müstağnî‑i Ale'l-Itlâk", metin_id: sozler/1/makam-02/sir-06/c007}]}
+      - {olgu: gunesin-aksi, metin_id: sozler/1/makam-02/sir-06/c010..c011, ozellik: "güneşe yetişemeyiz, aksi aynamızda", rol: ornek, esma: [{isimler: [gani], ifade: "Müstağnî‑i Ale'l-Itlâk", metin_id: sozler/1/makam-02/sir-06/c007}]}
 
 yer:
   eser: Sözler
@@ -328,12 +263,12 @@ tefekkur_notu:
 
 dogrulama_notlari:
   - >-
-    Birinci Söz pilotu (2026-12-19): metnin adını koyduğu dört mana veçhe oldu (vird, kuvvet, bereket,
-    fiat); kart bu yüzden yeniden danışman incelemesinde. Beğenilirse kural karar günlüğüne yazılacak.
+    K-071 pilotu (2026-12-19): metin kopyalanmadı; hakikat ve veçhelerin özü ekibin sözüyle, metnin kendi sözü
+    anahtar sözde. Özlerin metne sadakati danışman incelemesinde, e-Risale bağlantısından okunarak denetlenecek.
   - >-
     Veçhelere bölüş ekip okumasıdır (K-032): metin kuvvet ile bereketi tek temsile bağlıyor (c016);
     yolcu ve reis temsili kuvvet veçhesine, ağaç, bostan ve süt olguları bereket veçhesine, tohum, kök ve
-    yaprak olguları vird veçhesine konuldu. Vird veçhesinin üç parçası metinde numaralı değil.
-durum: incelemede   # 2026-12-10'da onaylıydı; Birinci Söz pilotuyla yeniden incelemede
+    yaprak olguları vird veçhesine konuldu.
+durum: incelemede   # 2026-12-10'da onaylıydı; Birinci Söz pilotlarıyla (dört mana, K-071) yeniden incelemede
 sorumlu: danisman
 son_guncelleme: '2026-12-19'
