@@ -2,16 +2,16 @@ id: risale.namazin-kiymeti
 tur: risale
 
 ad:
-  tr: Namazın kıymeti
-  en: The worth of the prayer
+  tr: "Namazın kıymeti"
+  en: "The value of the prayer"
 
 oz:
   tr: >-
-    Günün yirmi dört saatinden birini namaza vermek, dünyevî amelleri de ibâdete çevirir ve fânî ömrü âhirete
-    mal eder.
+    Namaz çok kıymetli ve mühimdir, günün yirmi dört saatinden yalnız biriyle kazanılır; namazsız adam divâne
+    ve zararlıdır.
   en: >-
-    Giving one of the day's twenty-four hours to the prayer turns worldly deeds into worship as well and makes the
-    passing life a possession for the Hereafter.
+    The prayer is most precious and important and is earned with only one of the day's twenty-four hours; the
+    man who does not pray is foolish and harms himself.
 
 kategori: iman_hakikati
 
@@ -19,62 +19,81 @@ maksad:
   - {maksadlar: [namaz], ifade: "namaz kılanın diğer mübâh dünyevî amelleri, güzel bir niyet ile ibâdet hükmünü alır", metin_id: sozler/4/c042}
   - {maksadlar: [hasir], ifade: "âhirete mal edebilir", metin_id: sozler/4/c043}
 
-# Köprü düzeni (K-065): Hakikat ve Esmâ ← temsiller → olgular. Bütün 'metin', 'cozum' ve 'ifade'ler
-# Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi); eşlemeleri metnin kendisi kuruyor.
-# Kart K-067 ölçütüyle açıldı: Söz'ün özlü hakikati ve temsili kart olur; olgu şart değil, köprüdür.
+# K-071: kart özü taşır, metin bağlantıda kalır; anahtar söz, parçalar ve isim ifadeleri
+# Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi).
 hakikat:
-  metin: >-
-    Hem, namaz kılanın diğer mübâh dünyevî amelleri, güzel bir niyet ile ibâdet hükmünü alır. Bu sûrette bütün
-    sermâye‑i ömrünü, âhirete mal edebilir. Fânî ömrünü bir cihette ibkà eder.
-  metin_id: sozler/4/c042..c044
+  anahtar: "Namaz, ne kadar kıymetdâr ve mühim"
+  metin_id: sozler/4/c003
+  parcalar: ["kıymetdâr ve mühim", "ucuz ve az bir masraf ile kazanılır", "dîvâne ve zararlı"]
   esma: [{isimler: [rabb, halik], ifade: "Rabbimiz, Hàlık’ımızdır", metin_id: sozler/4/c025}]
 
 temsiller:
   - id: yirmi-dort-altin
-    ad: İki hizmetkâr ve yirmi dört altın
+    ad: "İki hizmetkâr ve yirmi dört altın"
     tur: beseri
-    metin: >-
-      Bir zaman bir büyük hâkim, iki hizmetkârını – herbirisine yirmi dört altın verip – iki ay uzaklıkta hàs ve
-      güzel bir çiftliğine ikamet etmek için gönderiyor. Ve onlara emreder ki: “Şu para ile yol ve bilet masrafı
-      yapınız. Hem oradaki meskeninize lâzım bazı şeyleri mübâyaa ediniz. Bir günlük mesâfede bir istasyon
-      vardır. Hem araba, hem gemi, hem şimendifer, hem tayyare bulunur. Sermâyeye göre binilir.”
-    metin_id: sozler/4/c004..c009
-    cozum: >-
-      O hâkim ise; Rabbimiz, Hàlık’ımızdır.
-    cozum_id: sozler/4/c025..c031
+    metin_id: sozler/4/c004..c022
+    cozum_id: sozler/4/c025..c037
     esleme:
-      - {temsilde: hâkim, hakikatte: "Rabbimiz, Hàlık’ımız", metin_id: sozler/4/c025}
+      - {temsilde: "hâkim", hakikatte: "Rabbimiz, Hàlık’ımız", metin_id: sozler/4/c025}
       - {temsilde: "iki hizmetkâr yolcu", hakikatte: "namazını şevk ile kılan mütedeyyin ve gâfil, namazsız insanlar", metin_id: sozler/4/c026..c027}
       - {temsilde: "yirmi dört altın", hakikatte: "yirmi dört saat, her gündeki ömür", metin_id: sozler/4/c028}
-      - {temsilde: "hàs çiftlik", hakikatte: Cennet, metin_id: sozler/4/c029}
-      - {temsilde: istasyon, hakikatte: kabir, metin_id: sozler/4/c030}
-      - {temsilde: seyahat, hakikatte: "kabre, haşre, ebede gidecek beşer yolculuğu", metin_id: sozler/4/c031}
-      - {temsilde: bilet, hakikatte: namaz, metin_id: sozler/4/c036}
+      - {temsilde: "hàs çiftlik", hakikatte: "Cennet", metin_id: sozler/4/c029}
+      - {temsilde: "istasyon", hakikatte: "kabir", metin_id: sozler/4/c030}
+      - {temsilde: "seyahat", hakikatte: "kabre, haşre, ebede gidecek beşer yolculuğu", metin_id: sozler/4/c031}
+      - {temsilde: "bilet", hakikatte: "namaz", metin_id: sozler/4/c036}
     esma: [{isimler: [rabb, halik], ifade: "Rabbimiz, Hàlık’ımızdır", metin_id: sozler/4/c025}]
     olgular: [gece-gunduz]
 
 olgular:
-  - {olgu: gece-gunduz, metin_id: sozler/4/c028, ozellik: "Günün yirmi dört saati, insana her gün verilen ömür sermâyesidir.", rol: dayanak}
+  - {olgu: gece-gunduz, metin_id: sozler/4/c028, ozellik: "günün yirmi dört saati, her gün verilen ömür", rol: dayanak}
+
+vecheler:
+  - id: takva-kuvveti
+    ad: "Yol takvâ kuvvetine göre kesilir"
+    hakikat:
+      oz: "Kabre, haşre ve ebede giden yol amele ve takvâ kuvvetine göre farklı hızla kat edilir: kimi şimşek gibi bin senelik, kimi hayal gibi elli bin senelik yolu bir günde keser."
+      anahtar: "takvâ kuvvetine göre"
+      metin_id: sozler/4/c031..c035
+      parcalar: ["berk gibi, bin senelik yolu bir günde keser", "hayâl gibi, elli bin senelik bir mesâfeyi bir günde kat'eder"]
+      esma: [{isimler: [rabb, halik], ifade: "Rabbimiz, Hàlık’ımızdır", metin_id: sozler/4/c025}]
+
+  - id: binde-bir
+    ad: "Binde bire yarı mal, yüzde doksan dokuza bir saat"
+    hakikat:
+      oz: "Akıl, kazanma ihtimali binde bir olan bir piyangoya malın yarısını vermeyi kabul ederken, yüzde doksan dokuz ihtimalle kazancı kesin ebedî hazineye günün yirmi dörtte birini vermemek akıldan ve hikmetten uzaktır."
+      anahtar: "yüzde doksan dokuz ihtimal ile kazancı musaddak"
+      metin_id: sozler/4/c038..c040
+      parcalar: ["kazanç ihtimali binde birdir", "yüzde doksan dokuz ihtimal ile kazancı musaddak"]
+      esma: [{isimler: [rabb, halik], ifade: "Rabbimiz, Hàlık’ımızdır", metin_id: sozler/4/c025}]
+
+  - id: omrun-bekasi
+    ad: "Namazın rahatı ve ömrün bekâsı"
+    hakikat:
+      oz: "Namazda ruhun, kalbin ve aklın büyük bir rahatı vardır; namaz kılanın mübah dünyevî işleri de iyi niyetle ibâdet olur, böylece bütün ömür sermayesi âhirete kalır, fâni ömür bâki olur."
+      anahtar: "Fânî ömrünü bir cihette ibkà eder."
+      metin_id: sozler/4/c041..c044
+      parcalar: ["rûhun, kalbin, aklın büyük bir rahatı", "ibâdet hükmünü alır", "Fânî ömrünü bir cihette ibkà eder"]
+      esma: [{isimler: [rabb, halik], ifade: "Rabbimiz, Hàlık’ımızdır", metin_id: sozler/4/c025}]
 
 yer:
   eser: Sözler
-  bolum: Dördüncü Söz
+  bolum: "Dördüncü Söz"
   metin_id: sozler/4/c042..c044
 
 yerler:
   - {bolum: "Yirmibirinci Söz › Birinci Makam › Beşinci Îkaz", metin_id: sozler/21/makam-01/ikaz-05/c013..c018}
   - {bolum: "Yirmibirinci Söz › Birinci Makam › Beşinci Îkaz › İkinci Mâden", metin_id: sozler/21/makam-01/ikaz-05/maden-02/c001..c005}
 
-kuran_atiflari: []
-
 kaynaklar: [nursi_kulliyat, erisale]
 
-durum: taslak
-sorumlu: danisman
-son_guncelleme: '2026-12-11'
 dogrulama_notlari:
   - >-
-    Kart K-067 ölçütüyle açıldı (önceki taramada K-048 ile kartsızdı). Yirmi dört altının yirmi dört saate
-    eşlenmesi (c028) temsil unsurunu günün dönüşüne bağlıyor (K-066); gece ile gündüz yeri karta taşındı. Metin
-    hakikate "iki âyetiyle" işaret edildiğini söylüyor (c035) ama ayetleri anmıyor; atıf yazılmadı. Piyango
-    karşılaştırması (c039–c040) Faz 2'de akli bir köprü adayı olarak notlara yazıldı.
+    K-071 ile yeniden okundu (2026-12-19): bölüm baştan okundu; metnin adını koyduğu ya da saydığı manalar
+    parça, ayrı anlatılan hakikatler veçhe oldu. Özler ekibin sözüdür; danışman e-Risale bağlantısından
+    okuyarak denetleyecek.
+  - >-
+    Metin hakikate "iki âyetiyle" işaret edildiğini söylüyor (c035) ama ayetleri anmıyor; atıf yazılmadı.
+    Piyango karşılaştırması (c039–c040) Faz 2'de olasılık hesabıyla köprü adayı.
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-19'

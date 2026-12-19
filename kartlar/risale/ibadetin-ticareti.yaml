@@ -2,73 +2,102 @@ id: risale.ibadetin-ticareti
 tur: risale
 
 ad:
-  tr: İbâdetin ticâreti
-  en: The trade of worship
+  tr: "İbâdetin ticâreti"
+  en: "The trade of worship"
 
 oz:
   tr: >-
-    İbâdetin görünüşte bir yükü vardır ama kalbi korkulardan ve minnetlerden kurtarır; âhiret gibi dünya saâdeti
-    de ibâdettedir.
+    İbâdet büyük bir ticâret ve saâdet, fısk ve sefâhet büyük bir hasâret ve helâkettir; âhiret gibi dünya
+    saâdeti de ibâdettedir.
   en: >-
-    Worship carries an outward burden but frees the heart from fears and obligations; happiness in this world, as
-    in the Hereafter, lies in worship.
+    Worship is a great trade and happiness, while dissipation is a great loss and ruin; the happiness of this
+    world, like that of the Hereafter, lies in worship.
 
 kategori: iman_hakikati
 
 maksad:
   - {maksadlar: [adalet-ibadet, hasir], ifade: "Âhiret gibi dünya saâdeti dahi, ibâdette", metin_id: sozler/3/c057}
 
-# Köprü düzeni (K-065): Hakikat ve Esmâ ← temsiller → olgular. Bütün 'metin', 'cozum' ve 'ifade'ler
-# Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi); eşlemeleri metnin kendisi kuruyor.
-# Kart K-067 ölçütüyle açıldı: Söz'ün özlü hakikati ve temsili kart olur; olgu şart değil, köprüdür.
+# K-071: kart özü taşır, metin bağlantıda kalır; anahtar söz, parçalar ve isim ifadeleri
+# Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi).
 hakikat:
-  metin: "Elhâsıl: Âhiret gibi dünya saâdeti dahi, ibâdette ve Allah’a asker olmaktadır."
-  metin_id: sozler/3/c057
+  anahtar: "İbâdet, ne büyük bir ticâret ve saâdet"
+  metin_id: sozler/3/c003
+  parcalar: ["ticâret", "saâdet", "hasâret", "helâket"]
   esma: [{isimler: [allah], ifade: "Allah’a asker olmaktadır", metin_id: sozler/3/c057}]
 
 temsiller:
   - id: iki-asker-iki-yol
-    ad: İki asker ve iki yol
+    ad: "İki asker ve iki yol"
     tur: beseri
-    metin: >-
-      Onlara der: “Şu sağdaki yol, hiç zararı olmamakla beraber, onda giden yolculardan ondan dokuzu büyük kâr ve
-      rahat görür. Soldaki yol ise, menfaati olmamakla beraber, on yolcusundan dokuzu zarar görür. Hem ikisi, kısa
-      ve uzunlukta birdirler. Yalnız bir fark var ki; intizamsız, hükûmetsiz olan sol yolun yolcusu çantasız,
-      silâhsız gider. Zâhirî bir hìffet, yalancı bir rahatlık görür. İntizam‑ı askerî altındaki sağ yolun yolcusu
-      ise, mugaddî hülâsalardan dolu dört okkalık bir çanta ve her adüvvü alt ve mağlûb edecek iki kıyyelik bir
-      mükemmel mîrî silâhı taşımağa mecburdur.”
-    metin_id: sozler/3/c007..c012
-    cozum: >-
-      Bil ki: O iki yolcu, biri; mutî'-i kanun-u İlâhî, birisi de; âsî ve hevâya tâbi insanlardır. O yol ise,
-      hayat yoludur ki; âlem-i ervâhtan gelip kabirden geçer, âhirete gider. O çanta ve silâh ise, ibâdet ve
-      takvâdır.
+    metin_id: sozler/3/c004..c026
     cozum_id: sozler/3/c027..c030
     esleme:
       - {temsilde: "iki yolcu", hakikatte: "mutî'-i kanun-u İlâhî ve âsî, hevâya tâbi insanlar", metin_id: sozler/3/c028}
-      - {temsilde: yol, hakikatte: "âlem-i ervâhtan gelip kabirden geçen, âhirete giden hayat yolu", metin_id: sozler/3/c029}
+      - {temsilde: "yol", hakikatte: "âlem-i ervâhtan gelip kabirden geçen, âhirete giden hayat yolu", metin_id: sozler/3/c029}
       - {temsilde: "çanta ve silâh", hakikatte: "ibâdet ve takvâ", metin_id: sozler/3/c030}
     esma: [{isimler: [allah], ifade: "kanun-u İlâhî", metin_id: sozler/3/c028}]
 
-olgular:
-  - {olgu: kuyruklu-yildiz, metin_id: sozler/3/c045..c048, ozellik: "Gökte görünen kuyruklu yıldız îmânsız feylesofu arza çarpar korkusuyla titretir; tam îmânlı âbid, yerküre patlasa da Kudret-i Samedâniye'yi hayretle seyreder.", rol: ornek, esma: [{isimler: [samed], ifade: "Kudret-i Samedâniye’yi", metin_id: sozler/3/c044}]}
+vecheler:
+  - id: yuku-hafif
+    ad: "İbâdetin zâhirî ağırlığı, mânâdaki rahatı"
+    hakikat:
+      oz: "İbâdetin görünüşte bir ağırlığı vardır, mânâsında ise tarifsiz bir rahatlık ve hafiflik: âbid Hàlık ve Rezzâk'ın yalnız O olduğuna inanır, her şeyde Rahmet hazinesinin kapısını bulur, tevekkülle her musibete karşı korunur."
+      anahtar: "mânâsında öyle bir rahatlık ve hafiflik var"
+      metin_id: sozler/3/c031..c040
+      parcalar: ["hazine‑i Rahmet kapısını bulur", "Tevekkül ile istinâd edip", "emniyet‑i tâmme verir"]
+      esma:
+        - {isimler: [halik, rezzak], ifade: "Hàlık ve Rezzâk", metin_id: sozler/3/c033}
+        - {isimler: [hakim], ifade: "Hakîm’dir", metin_id: sozler/3/c035}
+        - {isimler: [rahim], ifade: "Rahîm’dir", metin_id: sozler/3/c036}
+
+  - id: cesaretin-menbai
+    ad: "Cesâretin menba'ı îmân, korkunun menba'ı dalâlet"
+    hakikat:
+      oz: "Her iyilik gibi cesâretin kaynağı îmân ve kulluk, her kötülük gibi korkaklığın kaynağı dalâlettir: kalbi nurlu âbid yer patlasa korkmaz, Kudret-i Samedâniye'yi hayretle seyreder; kalpsiz feylesof kuyruklu yıldızdan titrer."
+      anahtar: "cesâretin dahi menba'ı; îmândır, ubûdiyettir"
+      metin_id: sozler/3/c041..c048
+      parcalar: ["cesâretin dahi menba'ı; îmândır, ubûdiyettir", "cebânetin dahi menba'ı; dalâlettir"]
+      esma: [{isimler: [samed], ifade: "Kudret-i Samedâniye’yi", metin_id: sozler/3/c044}]
+    olgular:
+      - {olgu: kuyruklu-yildiz, metin_id: sozler/3/c045..c048, ozellik: "gökteki kuyruklu yıldız gâfili titretir", rol: ornek}
+
+  - id: acz-ve-fakr
+    ad: "Âciz ve fakir rûha ibâdet, tevekkül, tevhid, teslîm"
+    hakikat:
+      oz: "İnsanın ihtiyacı ve maruz kaldığı musibetler sonsuz, sermayesi ve gücü eli kadardır; bu kadar âciz ve fakir ruh için ibâdet, tevekkül, tevhid ve teslîm büyük bir kâr, saâdet ve ni'mettir."
+      anahtar: "ne kadar azîm bir kâr, bir saâdet, bir ni'met"
+      metin_id: sozler/3/c049..c053
+      parcalar: ["ibâdet", "tevekkül", "tevhid", "teslîm"]
+      esma: [{isimler: [allah], ifade: "Allah’a asker olmaktadır", metin_id: sozler/3/c057}]
+
+  - id: zararsiz-yol
+    ad: "Zararsız yol tercih edilir"
+    hakikat:
+      oz: "Zararsız yol, on ihtimalden biriyle bile olsa zararlı yola tercih edilir; ubûdiyet yolu zararsızdır ve dokuz ihtimalle ebedî saâdet getirir, fısk yolu menfaatsizdir ve dokuz ihtimalle ebedî helâket getirir."
+      anahtar: "zararsız yol, zararlı yola"
+      metin_id: sozler/3/c054..c056
+      parcalar: ["ondan dokuz ihtimal ile bir saâdet‑i ebediye hazinesi", "ondan dokuz ihtimal ile şekàvet-i ebediye helâketi"]
+      esma: [{isimler: [allah], ifade: "Allah’a asker olmaktadır", metin_id: sozler/3/c057}]
 
 yer:
   eser: Sözler
-  bolum: Üçüncü Söz
+  bolum: "Üçüncü Söz"
   metin_id: sozler/3/c057
-
-yerler: []
 
 kuran_atiflari:
   - {sure: 2, ayet: '21', metin_id: sozler/3/c002}
 
 kaynaklar: [nursi_kulliyat, erisale]
 
-durum: taslak
-sorumlu: danisman
-son_guncelleme: '2026-12-10'
 dogrulama_notlari:
   - >-
-    Kart K-067 ölçütüyle açıldı (önceki taramada K-048 ile kartsızdı). Temsilin çözümü manevi unsurlara varıyor
-    (hayat yolu, ibâdet ve takvâ); bilime köprü yalnız kuyruklu yıldız örneğinde. Zararsız yolun on ihtimalde bir
-    ihtimalle bile tercih edilmesi (c054–c056) Faz 2'de akli bir köprü adayı olarak notlara yazıldı.
+    K-071 ile yeniden okundu (2026-12-19): bölüm baştan okundu; metnin adını koyduğu ya da saydığı manalar
+    parça, ayrı anlatılan hakikatler veçhe oldu. Özler ekibin sözüdür; danışman e-Risale bağlantısından
+    okuyarak denetleyecek.
+  - >-
+    Zararsız yolun tercihi (c054–c056) metnin koyduğu akli bir kaidedir; Faz 2'de karar ve olasılık hesabıyla
+    köprü adayı. Temsilin çözümü manevi unsurlara varıyor (hayat yolu, ibâdet ve takvâ).
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-19'

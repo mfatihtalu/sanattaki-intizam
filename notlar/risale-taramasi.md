@@ -155,3 +155,17 @@ taslak): Mürettib, Müdebbir, Mürebbî, Latîf. Elektrik, bahar ve sinekler me
 (danışman gözden geçirecek).
 
 Sıradaki: Sözler tamamlandı (Fihrist yol haritası olarak okunur, taranmaz). Külliyat sırasıyla Mektubat, Birinci Mektûb.
+
+## K-071 yeniden okuma (2026-12-19)
+
+Kartlar özetlenerek değil, bölüm baştan okunarak çevrilir (K-071 okuma ölçütü); eski kart harita olarak kullanılır.
+
+| Bölüm | Kart | Veçheler | Parçalar (metnin adını koyduğu manalar) |
+|---|---|---|---|
+| Birinci Söz | `risale.besmele-sirlari` | vird, kuvvet, bereket, fiat; altı sır | her hayrın başı, İslâm nişanı, mevcûdâtın virdi; zikir, şükür, fikir |
+| İkinci Söz | `risale.iman-nazarinda-dunya` | gaflet nazarı, îmân nazarı, Tûbâ çekirdeği | saâdet, ni'met, lezzet, rahat; mâtemhâne, yetimler, başıbozuklar, cenazeler; zikirhâne, talimgâh, imtihan meydanı, hizmetkâr |
+| Üçüncü Söz | `risale.ibadetin-ticareti` | ağırlık ve hafiflik, cesâretin menbaı, âciz ruha ibâdet, zararsız yol | ticâret, saâdet, hasâret, helâket; ibâdet, tevekkül, tevhid, teslîm; dokuz ihtimal |
+| Dördüncü Söz | `risale.namazin-kiymeti` | takvâ kuvveti, binde bir, ömrün bekâsı | kıymetdâr, ucuz, dîvâne; berk ve hayal; binde bir, yüzde doksan dokuz |
+| Beşinci Söz | `risale.iki-vazife` | iki vazife, rızık acz ile, namazdan sonra rızık, fıtrat | hakîki vazife, fıtrî netice; beslemek ve perestiş; serçe ve kumandan |
+
+Sıradaki (danışman deneme partisini onaylarsa): Altıncı Söz'den devam.

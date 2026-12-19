@@ -2,72 +2,91 @@ id: risale.iki-vazife
 tur: risale
 
 ad:
-  tr: İki vazife
-  en: The two duties
+  tr: "İki vazife"
+  en: "Two duties"
 
 oz:
   tr: >-
-    Hayatı verip beslemek Allah'ın, O'na ibâdet ve tevekkül insanın vazifesidir; insanın fıtratı ibâdet için
-    yaratıldığını gösterir.
+    Namaz kılmak ve büyük günahlardan kaçmak insanın hakiki vazifesi ve yaratılışının fıtrî neticesidir:
+    hayatı verip beslemek Allah'ın, O'na ibâdet ve tevekkül insanın vazifesidir.
   en: >-
-    Giving and sustaining life is God's duty, worshipping and trusting Him is man's; man's nature shows he
-    was created for worship.
+    Praying and avoiding grave sins are man's true duty and the natural outcome of his creation: giving and
+    sustaining life is God's duty, worshipping and trusting Him is man's.
 
 kategori: iman_hakikati
 
 maksad:
   - {maksadlar: [namaz], ifade: "Ve o ta'lim ve ta'limât ise – başta namaz – ibâdettir.", metin_id: sozler/5/c038}
 
-# Köprü düzeni (K-065): Hakikat ve Esmâ ← temsiller → olgular. Bütün 'metin', 'cozum' ve 'ifade'ler
-# Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi); eşlemeleri metnin kendisi kuruyor.
+# K-071: kart özü taşır, metin bağlantıda kalır; anahtar söz, parçalar ve isim ifadeleri
+# Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi).
 hakikat:
-  metin: >-
-    Ve o iki vazife ise; birisi: Hayatı verip beslemektir. Diğeri: Hayatı verene ve besleyene perestiş edip
-    yalvarmaktır. O’na tevekkül edip emniyet etmektir.
-  metin_id: sozler/5/c040..c042
+  anahtar: "ne derece hakîki bir vazife‑i insaniye"
+  metin_id: sozler/5/c003
+  parcalar: ["hakîki bir vazife‑i insaniye", "fıtrî, münâsib bir netice-i hilkat-i beşeriye"]
   esma: [{isimler: [rezzak], ifade: "Rezzâk-ı Hakîki", metin_id: sozler/5/c037}]
 
-temsiller:
-  - id: iki-asker
-    ad: Seferberlikte iki asker ve iki vazife
-    tur: beseri
-    metin: >-
-      Evet, iki vazife peşimizde görünüyor. Biri; pâdişahın vazifesidir. Bazen biz onun angaryasını çekeriz
-      ki, bizi beslemektir. Diğeri; bizim vazifemizdir. Pâdişah bize teshîlât ile yardım eder ki, ta'lim ve
-      harptir.
-    metin_id: sozler/5/c026..c030
-    cozum: >-
-      O dalgalı meydân‑ı harb, bu dağdağalı dünya hayatıdır. O taburlara taksim edilen ordu ise,
-      cem'iyet-i beşeriyedir.
-    cozum_id: sozler/5/c032..c039
-    esleme:
-      - {temsilde: "meydân‑ı harb", hakikatte: "dünya hayatı", metin_id: sozler/5/c033}
-      - {temsilde: ordu, hakikatte: "cem'iyet-i beşeriye", metin_id: sozler/5/c034}
-      - {temsilde: "vazife-perver nefer", hakikatte: "müttakì Müslüman", metin_id: sozler/5/c036}
-      - {temsilde: "nefis-perver nefer", hakikatte: "fâsık-ı hâsir", metin_id: sozler/5/c037}
-      - {temsilde: "ta'lim", hakikatte: "başta namaz, ibâdet", metin_id: sozler/5/c038}
-      - {temsilde: harb, hakikatte: "nefis, hevâ ve şeytanlara karşı mücâhede", metin_id: sozler/5/c039}
-      - {temsilde: "pâdişahın vazifesi: beslemek", hakikatte: "hayatı verip beslemek", metin_id: sozler/5/c040}
-    esma: [{isimler: [rezzak], ifade: "Rezzâk-ı Hakîki", metin_id: sozler/5/c037}]
-    olgular: [zayif-canlilarin-beslenmesi]
-
-olgular:
-  - {olgu: zayif-canlilarin-beslenmesi, metin_id: sozler/5/c046..c048, ozellik: "En zayıf ve âciz canlılar (meyve kurtları, balıklar, yavrular) en iyi beslenir; rızık Rezzâk-ı Kerîm'in rahmet matbahından gelir.", rol: dayanak, esma: [{isimler: [rezzak, kerim], ifade: "Cenâb-ı Rezzâk-ı Kerîm", metin_id: sozler/5/c051}]}
-  - {olgu: zayif-canlilarin-beslenmesi, metin_id: sozler/5/c049, ozellik: "Balıklar ile tilkiler, yavrular ile canavarlar karşılaştırılınca rızkın güçle değil acizlikle geldiği görülür.", rol: dayanak, esma: [{isimler: [rezzak, kerim], ifade: "Cenâb-ı Rezzâk-ı Kerîm", metin_id: sozler/5/c051}]}
-
 vecheler:
+  - id: iki-vazife
+    ad: "İki vazife: beslemek ve perestiş"
+    hakikat:
+      oz: "Önümüzde iki vazife var: hayatı verip beslemek O'nun vazifesidir; hayatı verene ve besleyene ibâdet edip yalvarmak, O'na tevekkül edip güvenmek bizim vazifemizdir."
+      anahtar: "Hayatı verip beslemektir."
+      metin_id: sozler/5/c040..c042
+      parcalar: ["Hayatı verip beslemektir", "Hayatı verene ve besleyene perestiş edip yalvarmaktır"]
+      esma: [{isimler: [rezzak], ifade: "Rezzâk-ı Hakîki", metin_id: sozler/5/c037}]
+    temsiller:
+      - id: iki-asker
+        ad: "Seferberlikte iki asker ve iki vazife"
+        tur: beseri
+        metin_id: sozler/5/c004..c031
+        cozum_id: sozler/5/c032..c042
+        esleme:
+          - {temsilde: "meydân‑ı harb", hakikatte: "dünya hayatı", metin_id: sozler/5/c033}
+          - {temsilde: "ordu", hakikatte: "cem'iyet-i beşeriye", metin_id: sozler/5/c034}
+          - {temsilde: "vazife-perver nefer", hakikatte: "müttakì Müslüman", metin_id: sozler/5/c036}
+          - {temsilde: "nefis-perver nefer", hakikatte: "fâsık-ı hâsir", metin_id: sozler/5/c037}
+          - {temsilde: "ta'lim", hakikatte: "başta namaz, ibâdet", metin_id: sozler/5/c038}
+          - {temsilde: "harb", hakikatte: "nefis, hevâ ve şeytanlara karşı mücâhede", metin_id: sozler/5/c039}
+          - {temsilde: "pâdişahın vazifesi: beslemek", hakikatte: "hayatı verip beslemek", metin_id: sozler/5/c040}
+        esma: [{isimler: [rezzak], ifade: "Rezzâk-ı Hakîki", metin_id: sozler/5/c037}]
+
+  - id: rizik-acz-ile
+    ad: "Rızık güçle değil, acz ile gelir"
+    hakikat:
+      oz: "Hayatı veren, rızıkla onu besleyen de O'dur: en zayıf ve en âciz canlılar en iyi beslenir; helâl rızık güç ve iradeyle değil, acz ve zaafla gelir."
+      anahtar: "acz ve za'f ile olduğunu"
+      metin_id: sozler/5/c043..c049
+      parcalar: ["En zaîf, en aptal hayvan, en iyi beslenir", "en âciz, en nâzik mahlûk, en iyi rızkı o yer"]
+      esma:
+        - {isimler: [samed], ifade: "san'at-ı Samedâniye", metin_id: sozler/5/c043}
+        - {isimler: [rabb], ifade: "Hikmet-i Rabbâniye", metin_id: sozler/5/c043}
+    olgular:
+      - {olgu: zayif-canlilarin-beslenmesi, metin_id: sozler/5/c046..c048, ozellik: "en zayıf canlı en iyi beslenir", rol: dayanak}
+      - {olgu: zayif-canlilarin-beslenmesi, metin_id: sozler/5/c049, ozellik: "rızık güçle değil acizlikle gelir", rol: dayanak}
+
+  - id: namazdan-sonra-rizik
+    ad: "Namazdan sonra rızık aramak ibâdettir"
+    hakikat:
+      oz: "Geçim derdiyle namazı terk eden, eğitimi bırakıp çarşıda dilenen askere benzer; namazdan sonra Rezzâk-ı Kerîm'in rahmet mutfağından rızkını kendisi aramak güzeldir, mertliktir ve o da ibâdettir."
+      anahtar: "o dahi bir ibâdettir"
+      metin_id: sozler/5/c050..c051
+      esma: [{isimler: [rezzak, kerim], ifade: "Cenâb-ı Rezzâk-ı Kerîm", metin_id: sozler/5/c051}]
+
   - id: fitrat
     ad: "Fıtrat ibâdet için"
     hakikat:
-      metin: insan ibâdet için halk olunduğunu, fıtratı ve cihâzât-ı maneviyesi gösteriyor
-      metin_id: sozler/5/c052
-      esma: [{isimler: [rezzak, kerim], ifade: "Cenâb-ı Rezzâk-ı Kerîm", metin_id: sozler/5/c051}]
+      oz: "İnsanın fıtratı ibâdet için yaratıldığını gösterir: dünya hayatına lâzım iş ve güçte en aşağı bir serçe kuşuna yetişmez, ilim, iftikar ve ibâdette hayvanların sultanıdır."
+      anahtar: "insan ibâdet için halk olunduğunu"
+      metin_id: sozler/5/c052..c057
+      parcalar: ["en ednâ bir serçe kuşunun bir neferi", "hayvanatın büyük bir kumandanı"]
+      esma: [{isimler: [hak], ifade: "Cenâb-ı Hakk’ın", metin_id: sozler/5/c057}]
     olgular:
-      - {olgu: hayvan-davranisi, metin_id: sozler/5/c053..c054, ozellik: "Dünya hayatına lâzım amel ve iktidarda insan en aşağı bir serçe kuşuna yetişmez; ilim, iftikar ve ibâdette hayvanların sultanı hükmündedir.", rol: dayanak}
+      - {olgu: hayvan-davranisi, metin_id: sozler/5/c053..c054, ozellik: "dünya işinde insan serçeye yetişmez", rol: dayanak}
 
 yer:
   eser: Sözler
-  bolum: Beşinci Söz
+  bolum: "Beşinci Söz"
   metin_id: sozler/5/c040..c042
 
 yerler:
@@ -78,8 +97,13 @@ kuran_atiflari:
 
 kaynaklar: [nursi_kulliyat, erisale]
 
+dogrulama_notlari:
+  - >-
+    K-071 ile yeniden okundu (2026-12-19): bölüm baştan okundu; metnin adını koyduğu ya da saydığı manalar
+    parça, ayrı anlatılan hakikatler veçhe oldu. Özler ekibin sözüdür; danışman e-Risale bağlantısından
+    okuyarak denetleyecek.
+  - >-
+    Temsil-hakikat eşlemesini metin kuruyor (c033–c040).
 durum: taslak
 sorumlu: danisman
-son_guncelleme: '2026-12-11'
-dogrulama_notlari:
-  - Temsil-hakikat eşlemesini metin kuruyor (c033–c040); veçhe ve olgu adları ekip okumasıdır (K-045, K-065); gözden geçirilecek.
+son_guncelleme: '2026-12-19'

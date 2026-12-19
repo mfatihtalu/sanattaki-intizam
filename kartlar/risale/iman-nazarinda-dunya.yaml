@@ -2,93 +2,105 @@ id: risale.iman-nazarinda-dunya
 tur: risale
 
 ad:
-  tr: Îmân nazarında dünya
-  en: The world in the eye of faith
+  tr: "Îmân nazarında dünya"
+  en: "The world in the eye of faith"
 
 oz:
   tr: >-
-    Îmân nazarında dünya Rahmân'ın zikirhânesidir: ölümler terhis, doğumlar vazife başına gelmek, bütün sesler
-    zikir ve tesbihtir.
+    Îmânda büyük bir saâdet, ni'met, lezzet ve rahat vardır: îmân nazarında dünya Rahmân'ın zikirhânesidir;
+    selâmet ve emniyet yalnız îmândadır.
   en: >-
-    In the eye of faith the world is the All-Merciful's place of remembrance: deaths are discharges, births are
-    reporting for duty, and all voices are remembrance and glorification.
+    Faith holds great happiness, bounty, pleasure and ease: in its eye the world is the All-Merciful's place
+    of remembrance; safety and security are found only in faith.
 
 kategori: iman_hakikati
 
-maksad_notu: maksat bağlamda anılmıyor   # K-067: İkinci Söz dört maksadın anış sözlerinden hiçbirini anmıyor
+maksad_notu: maksat bağlamda anılmıyor
 
-# Köprü düzeni (K-065): Hakikat ve Esmâ ← temsiller → olgular. Bütün 'metin', 'cozum' ve 'ifade'ler
-# Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi); eşlemeleri metnin kendisi kuruyor.
-# Kart K-066 okumasıyla açıldı: temsilin çözümünde metin maddi olguları (ölüm, doğum, ses) temsil
-# unsurlarının hakikati olarak okuyor ("vefiyât ... terhisâttır").
+# K-071: kart özü taşır, metin bağlantıda kalır; anahtar söz, parçalar ve isim ifadeleri
+# Risale-i Nur eklentisinden birebir (e-Risale; cite ile denetlendi).
 hakikat:
-  metin: >-
-    Cenâb‑ı Hàlık’ı tanır, tasdik eder. Onun nazarında şu dünya bir zikirhâne-i Rahmân, bir ta'limgâh-ı beşer
-    ve hayvan ve bir meydân-ı imtihan-ı ins ü cândır.
-  metin_id: sozler/2/c042..c043
+  anahtar: "Îmânda ne kadar büyük bir saâdet ve ni'met"
+  metin_id: sozler/2/c003
+  parcalar: ["saâdet", "ni'met", "lezzet", "rahat"]
   esma:
     - {isimler: [halik], ifade: "Cenâb‑ı Hàlık’ı", metin_id: sozler/2/c042}
     - {isimler: [rahman], ifade: "zikirhâne-i Rahmân", metin_id: sozler/2/c043}
 
-temsiller:
-  - id: hodbin-yolcu
-    ad: Hodbîn yolcunun mâtemhâne memleketi
-    tur: beseri
-    metin: >-
-      Bütün memleket bir mâtemhâne‑i umumî şeklini almış. Kendisi, şu elîm ve muzlim hâleti hissetmemek için
-      sarhoşluktan başka çare bulamaz. Çünkü; herkes ona düşman ve ecnebî görünüyor. Ve ortalıkta dahi, müdhiş
-      cenazeleri ve me'yûsâne ağlayan yetîmleri görür.
-    metin_id: sozler/2/c009..c012
-    cozum: >-
-      Bil ki; evvelki adam kâfirdir. Veya fâsık, gâfildir. Şu dünya onun nazarında bir mâtemhâne‑i umumiyedir.
-    cozum_id: sozler/2/c034..c039
-    esleme:
-      - {temsilde: "hodbîn adam", hakikatte: "kâfir veya fâsık, gâfil", metin_id: sozler/2/c034..c035}
-      - {temsilde: "mâtemhâne‑i umumî memleket", hakikatte: "şu dünya", metin_id: sozler/2/c036}
-      - {temsilde: "ağlayan yetîmler", hakikatte: "firâk ve zevâl sillesiyle ağlayan bütün zîhayat", metin_id: sozler/2/c037}
-      - {temsilde: "müdhiş cenazeler", hakikatte: "dağlar ve denizler gibi büyük mevcûdât", metin_id: sozler/2/c039}
-    olgular: [daglar, deniz]
-  - id: hudabin-yolcu
-    ad: Hudâbîn yolcunun şenlik memleketi
-    tur: beseri
-    metin: >-
-      İşte bu iyi adam, girdiği memlekette bir umumî şenlik görüyor. Her tarafta bir sürûr, bir şehr-âyin, bir
-      cezbe ve neş'e içinde zikirhâneler… Herkes ona dost ve akraba görünür. Bütün memlekette yaşasınlar ve
-      teşekkürler ile bir terhisât-ı umumiye şenliği görüyor. Hem tekbir ve tehlil ile mesrûrâne ahz-ı asker için
-      bir davul, bir muzîka sesi işitiyor.
-    metin_id: sozler/2/c015..c019
-    cozum: >-
-      Diğer adam ise mü'mindir.
-    cozum_id: sozler/2/c041..c048
-    esleme:
-      - {temsilde: "hudâbîn adam", hakikatte: "mü'min", metin_id: sozler/2/c041}
-      - {temsilde: "terhisât-ı umumiye şenliği", hakikatte: "bütün vefiyât-ı hayvaniye ve insaniye", metin_id: sozler/2/c044}
-      - {temsilde: "ahz-ı asker", hakikatte: "bütün tevellüdât-ı hayvaniye ve insaniye", metin_id: sozler/2/c047}
-    esma: [{isimler: [halik], ifade: "Cenâb‑ı Hàlık’ı", metin_id: sozler/2/c042}]
-    olgular: [olum, dogum-ve-nesil]
-  - id: tuba-cekirdegi
-    ad: Tûbâ çekirdeği ve Zakkum tohumu
-    tur: fiziksel
-    metin: >-
-      Demek îmân, bir manevî Tûbâ‑i Cennet çekirdeğini taşıyor. Küfür ise, manevî bir Zakkum-u Cehennem tohumunu
-      saklıyor.
-    metin_id: sozler/2/c052..c053
-    esleme:
-      - {temsilde: "Tûbâ‑i Cennet çekirdeği", hakikatte: "îmân", metin_id: sozler/2/c052}
-      - {temsilde: "Zakkum-u Cehennem tohumu", hakikatte: "küfür", metin_id: sozler/2/c053}
-    olgular: [tohumun-agaci-tasimasi]
+vecheler:
+  - id: gaflet-nazari
+    ad: "Gaflet nazarında dünya: mâtemhâne"
+    hakikat:
+      oz: "Kâfir ve gâfilin nazarında dünya umumî bir mâtemhânedir: canlılar ayrılıkla ağlayan yetimler, insan ve hayvan kimsesiz başıbozuklar, dağlar ve denizler ruhsuz cenazelerdir."
+      anahtar: "onun nazarında bir mâtemhâne‑i umumiyedir"
+      metin_id: sozler/2/c034..c040
+      parcalar: ["mâtemhâne‑i umumiyedir", "ağlayan yetîmlerdir", "kimsesiz başıbozuklardır", "rûhsuz, müdhiş cenazeler"]
+      esma: [{isimler: [halik], ifade: "Cenâb‑ı Hàlık’ı", metin_id: sozler/2/c042}]
+    temsiller:
+      - id: hodbin-yolcu
+        ad: "Hodbîn yolcunun mâtemhâne memleketi"
+        tur: beseri
+        metin_id: sozler/2/c006..c013
+        cozum_id: sozler/2/c034..c039
+        esleme:
+          - {temsilde: "hodbîn adam", hakikatte: "kâfir veya fâsık, gâfil", metin_id: sozler/2/c034..c035}
+          - {temsilde: "mâtemhâne‑i umumî memleket", hakikatte: "şu dünya", metin_id: sozler/2/c036}
+          - {temsilde: "ağlayan yetîmler", hakikatte: "firâk ve zevâl sillesiyle ağlayan bütün zîhayat", metin_id: sozler/2/c037}
+          - {temsilde: "müdhiş cenazeler", hakikatte: "dağlar ve denizler gibi büyük mevcûdât", metin_id: sozler/2/c039}
+        olgular: [daglar, deniz]
+    olgular:
+      - {olgu: daglar, metin_id: sozler/2/c039, ozellik: "gaflet nazarında ruhsuz cenaze", rol: ornek}
+      - {olgu: deniz, metin_id: sozler/2/c039, ozellik: "gaflet nazarında ruhsuz cenaze", rol: ornek}
 
-olgular:
-  - {olgu: olum, metin_id: sozler/2/c044..c046, ozellik: "Hayvan ve insan ölümleri, îmân nazarında vazifesini bitirenlerin terhisidir; yeni vazifedârlara yer açılır.", rol: dayanak, esma: [{isimler: [halik], ifade: "Cenâb‑ı Hàlık’ı", metin_id: sozler/2/c042}]}
-  - {olgu: dogum-ve-nesil, metin_id: sozler/2/c047, ozellik: "Hayvan ve insan doğumları, îmân nazarında askere alınıp vazife başına gelmektir.", rol: dayanak, esma: [{isimler: [halik], ifade: "Cenâb‑ı Hàlık’ı", metin_id: sozler/2/c042}]}
-  - {olgu: ses, metin_id: sozler/2/c049, ozellik: "Bütün sesler, vazife başındaki zikir ve tesbih, paydostaki şükür ya da çalışma neş'esinin nağmeleridir.", rol: dayanak, esma: [{isimler: [rahman], ifade: "zikirhâne-i Rahmân", metin_id: sozler/2/c043}]}
-  - {olgu: daglar, metin_id: sozler/2/c039, ozellik: "Gaflet nazarında dağlar gibi büyük varlıklar rûhsuz cenazelerdir; îmân nazarında bütün mevcûdât Mâlik-i Rahîm'in mûnis hizmetkârıdır.", rol: dayanak, esma: [{isimler: [kerim, malik, rahim], ifade: "Seyyid-i Kerîm’inin ve Mâlik-i Rahîm’inin", metin_id: sozler/2/c050}]}
-  - {olgu: deniz, metin_id: sozler/2/c039, ozellik: "Gaflet nazarında denizler gibi büyük varlıklar rûhsuz cenazelerdir; îmân nazarında bütün mevcûdât Mâlik-i Rahîm'in mûnis hizmetkârıdır.", rol: dayanak, esma: [{isimler: [kerim, malik, rahim], ifade: "Seyyid-i Kerîm’inin ve Mâlik-i Rahîm’inin", metin_id: sozler/2/c050}]}
-  - {olgu: tohumun-agaci-tasimasi, metin_id: sozler/2/c052..c053, ozellik: "Küçük bir çekirdek koca ağacı taşır; îmân manevî bir Tûbâ-i Cennet, küfür bir Zakkum-u Cehennem çekirdeğidir.", rol: ornek, esma: [{isimler: [halik], ifade: "Cenâb‑ı Hàlık’ı", metin_id: sozler/2/c042}]}
+  - id: iman-nazari
+    ad: "Îmân nazarında dünya: zikirhâne-i Rahmân"
+    hakikat:
+      oz: "Mü'minin nazarında dünya Rahmân'ın zikirhânesi, insan ve hayvanın talimgâhı ve imtihan meydanıdır; ölüm terhis, doğum vazife başına gelmek, bütün sesler zikir ve şükürdür; bütün varlıklar dost hizmetkârdır."
+      anahtar: "şu dünya bir zikirhâne-i Rahmân"
+      metin_id: sozler/2/c042..c050
+      parcalar: ["bir zikirhâne-i Rahmân", "bir ta'limgâh-ı beşer ve hayvan", "bir meydân-ı imtihan-ı ins ü cândır", "birer mûnis hizmetkârı, birer dost memuru, birer şirin kitabıdır"]
+      esma:
+        - {isimler: [halik], ifade: "Cenâb‑ı Hàlık’ı", metin_id: sozler/2/c042}
+        - {isimler: [rahman], ifade: "zikirhâne-i Rahmân", metin_id: sozler/2/c043}
+        - {isimler: [kerim, malik, rahim], ifade: "Seyyid-i Kerîm’inin ve Mâlik-i Rahîm’inin", metin_id: sozler/2/c050}
+    temsiller:
+      - id: hudabin-yolcu
+        ad: "Hudâbîn yolcunun şenlik memleketi"
+        tur: beseri
+        metin_id: sozler/2/c014..c021
+        cozum_id: sozler/2/c041..c048
+        esleme:
+          - {temsilde: "hudâbîn adam", hakikatte: "mü'min", metin_id: sozler/2/c041}
+          - {temsilde: "terhisât-ı umumiye şenliği", hakikatte: "bütün vefiyât-ı hayvaniye ve insaniye", metin_id: sozler/2/c044}
+          - {temsilde: "ahz-ı asker", hakikatte: "bütün tevellüdât-ı hayvaniye ve insaniye", metin_id: sozler/2/c047}
+        olgular: [olum, dogum-ve-nesil]
+    olgular:
+      - {olgu: olum, metin_id: sozler/2/c044..c046, ozellik: "ölüm terhistir, yeni vazifedârlara yer açar", rol: dayanak}
+      - {olgu: dogum-ve-nesil, metin_id: sozler/2/c047, ozellik: "doğum vazife başına gelmektir", rol: dayanak}
+      - {olgu: ses, metin_id: sozler/2/c049, ozellik: "bütün sesler zikir, tesbih ve şükürdür", rol: dayanak}
+
+  - id: tuba-cekirdegi
+    ad: "Îmân Tûbâ çekirdeği, küfür Zakkum tohumu"
+    hakikat:
+      oz: "Îmân manevî bir Tûbâ-i Cennet çekirdeği, küfür manevî bir Zakkum-u Cehennem tohumu taşır; selâmet ve emniyet yalnız İslâmiyet'te ve îmândadır."
+      anahtar: "îmân, bir manevî Tûbâ‑i Cennet çekirdeğini taşıyor"
+      metin_id: sozler/2/c052..c054
+      esma: [{isimler: [halik], ifade: "Cenâb‑ı Hàlık’ı", metin_id: sozler/2/c042}]
+    temsiller:
+      - id: tuba-cekirdegi
+        ad: "Tûbâ çekirdeği ve Zakkum tohumu"
+        tur: fiziksel
+        metin_id: sozler/2/c052..c053
+        esleme:
+          - {temsilde: "Tûbâ‑i Cennet çekirdeği", hakikatte: "îmân", metin_id: sozler/2/c052}
+          - {temsilde: "Zakkum-u Cehennem tohumu", hakikatte: "küfür", metin_id: sozler/2/c053}
+        olgular: [tohumun-agaci-tasimasi]
+    olgular:
+      - {olgu: tohumun-agaci-tasimasi, metin_id: sozler/2/c052..c053, ozellik: "küçük çekirdek koca ağacı taşır", rol: ornek}
 
 yer:
   eser: Sözler
-  bolum: İkinci Söz
+  bolum: "İkinci Söz"
   metin_id: sozler/2/c042..c043
 
 yerler:
@@ -100,14 +112,14 @@ kuran_atiflari:
 
 kaynaklar: [nursi_kulliyat, erisale]
 
-durum: taslak
-sorumlu: danisman
-son_guncelleme: '2026-12-11'
 dogrulama_notlari:
   - >-
-    Kart K-066 okumasıyla açıldı (önceki taramada K-048 ile kartsızdı): çözümde metin ölümü, doğumu ve sesleri
-    temsil unsurlarının hakikati olarak okuyor; danışman gözden geçirecek. Eşlemeleri metin kuruyor (c034–c053);
-    "dost" ve "davul sesi" gibi yalnız koşut duran unsurlar eşlenmedi.
+    K-071 ile yeniden okundu (2026-12-19): bölüm baştan okundu; metnin adını koyduğu ya da saydığı manalar
+    parça, ayrı anlatılan hakikatler veçhe oldu. Özler ekibin sözüdür; danışman e-Risale bağlantısından
+    okuyarak denetleyecek.
   - >-
-    Dağ ve deniz atıflarında isim, aynı varlıkları îmân nazarında anan cümleden (c050) okundu; "Seyyid" isim
-    sözlüğüne alınmadı.
+    Dağlar ve denizler gaflet nazarının örneği olduğu için rol: ornek yazıldı (önceki kartta dayanaktı).
+    İsimler bölümden (Hàlık, Rahmân) okundu; "Seyyid" isim sözlüğünde yok.
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-19'
