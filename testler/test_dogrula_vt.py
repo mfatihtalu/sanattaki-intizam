@@ -288,7 +288,7 @@ class DogrulaTesti(unittest.TestCase):
         v = yaml.safe_load((KOK / "kartlar/risale/besmele-sirlari.yaml").read_text(encoding="utf-8"))
         self.assertTrue(ortak.risale_yeni_mi(v))
         kaynak = ortak.kart_esma_kaynaklari(v)
-        self.assertIn(("temsil", None, "yolcu-ve-reis"), {t[:3] for t in kaynak})
+        self.assertIn(("temsil", "kuvvet", "yolcu-ve-reis"), {t[:3] for t in kaynak})  # Birinci Söz pilotu: temsil kuvvet veçhesinde
 
     def test_cevsen(self):
         # K-054: Cevşen yerinde bab cümle kimliğiyle uyuşmalı; olgunun Cevşen ifadesindeki isim sözlükte olmalı

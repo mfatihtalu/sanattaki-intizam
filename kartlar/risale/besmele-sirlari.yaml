@@ -30,69 +30,127 @@ hakikat:
   metin_id: sozler/1/c060..c063
   esma: [{isimler: [allah], ifade: "Allah nâmına", metin_id: sozler/1/c063}]
 
-temsiller:
-  - id: yolcu-ve-reis
-    ad: Çöldeki yolcu ve kabile reisinin ismi
-    tur: beseri
-    metin: >-
-      Bedevî Arab çöllerinde seyahat eden adama gerektir ki; bir kabile reisinin ismini alsın ve
-      himâyesine girsin.
-    metin_id: sozler/1/c018..c020
-    cozum: >-
-      Mâdem öyledir; şu sahrânın Mâlik‑i Ebedî ve Hâkim-i Ezelî’sinin ismini al‥ tâ, bütün kâinâtın
-      dilenciliğinden ve her hâdisâtın karşısında titremeden kurtulasın.
-    cozum_id: sozler/1/c032..c038
-    esleme:
-      - {temsilde: seyyah, hakikatte: nefis, metin_id: sozler/1/c032..c033}
-      - {temsilde: çöl, hakikatte: dünya, metin_id: sozler/1/c034}
-      - {temsilde: "şakìler ve hâcât", hakikatte: "nihâyetsiz düşman ve hâcât", metin_id: sozler/1/c036}
-      - {temsilde: "kabile reisinin ismi", hakikatte: "sahrânın Mâlik‑i Ebedî ve Hâkim-i Ezelî’sinin ismi", metin_id: sozler/1/c037}
-    esma:
-      - {isimler: [malik, haakim], ifade: "Mâlik‑i Ebedî ve Hâkim-i Ezelî", metin_id: sozler/1/c037}
-      - {isimler: [kadir, rahim], ifade: "Kadîr‑i Rahîm", metin_id: sozler/1/c038}
-
-  - id: devlet-namina-asker
-    ad: Devlet nâmına hareket eden asker
-    tur: beseri
-    metin: >-
-      bir tek adam geldi. Bütün şehir ahâlisini cebren bir yere sevketti ve cebren işlerde çalıştırdı.
-    metin_id: sozler/1/c044..c048
-    cozum: >-
-      Öyle de: Herşey Cenâb‑ı Hakk’ın nâmına hareket eder ki; zerrecikler gibi tohumlar, çekirdekler,
-      başlarında koca ağaçları taşıyor, dağ gibi yükleri kaldırıyorlar.
-    cozum_id: sozler/1/c049
-    esleme:
-      - {temsilde: "devlet nâmına", hakikatte: "Cenâb‑ı Hakk’ın nâmına", metin_id: sozler/1/c048..c049}
-      - {temsilde: "bütün şehir ahâlisini çalıştıran bir tek adam", hakikatte: "koca ağaçları taşıyan zerrecikler gibi tohumlar", metin_id: sozler/1/c044..c049}
-    esma: [{isimler: [hak], ifade: "Cenâb‑ı Hakk’ın nâmına", metin_id: sozler/1/c049}]
-    olgular: [tohumun-agaci-tasimasi, koklerin-tasi-delmesi, yapraklarin-yas-kalmasi, sut]
-
-  - id: padisahin-hediyesi
-    ad: Pâdişahın hediyesini getiren miskin adam
-    tur: beseri
-    metin: >-
-      Bir pâdişahın kıymetdâr bir hediyesini sana getiren bir miskin adamın ayağını öpüp, hediye
-      sâhibini tanımamak ne derece belâhet ise
-    metin_id: sozler/1/c072
-    cozum: >-
-      öyle de; zâhirî mün'imleri medih ve muhabbet edip, Mün'im-i Hakîki’yi unutmak ondan bin derece
-      daha belâhettir.
-    cozum_id: sozler/1/c072
-    esleme:
-      - {temsilde: "hediyeyi getiren miskin adam", hakikatte: "zâhirî mün'imler", metin_id: sozler/1/c072}
-      - {temsilde: "hediye sâhibi pâdişah", hakikatte: "Mün'im-i Hakîki", metin_id: sozler/1/c072}
-    esma: [{isimler: [ehad, samed], ifade: "Ehad, Samed’in", metin_id: sozler/1/c071}]
-
-# Maddi olgular (K-049, K-051): hakikatin dayandığı olgular; ikinci temsilin çözümü bunlara varır.
-olgular:
-  - {olgu: tohumun-agaci-tasimasi, metin_id: sozler/1/c049, ozellik: "Zerre gibi tohum ve çekirdekler başlarında koca ağaçları, dağ gibi yükleri taşır; her şey Hakk'ın nâmına hareket eder.", rol: dayanak, esma: [{isimler: [hak], ifade: "Cenâb‑ı Hakk’ın nâmına", metin_id: sozler/1/c049}]}
-  - {olgu: sut, metin_id: sozler/1/c052..c053, ozellik: "İnek, deve, koyun, keçi gibi hayvanlar Rahmet feyzinden birer süt çeşmesi olur; Rezzâk nâmına en latîf gıdâyı sunar.", rol: dayanak, esma: [{isimler: [rezzak], ifade: "Rezzâk nâmına", metin_id: sozler/1/c053}]}
-  - {olgu: koklerin-tasi-delmesi, metin_id: sozler/1/c054..c056, ozellik: "İpek gibi yumuşak kök ve damarlar sert taş ve toprağı kolayca delip geçer; Allah ve Rahmân nâmına her şey ona musahhar olur.", rol: dayanak, esma: [{isimler: [allah, rahman], ifade: "Allah nâmına, Rahmân nâmına", metin_id: sozler/1/c055}]}
-  - {olgu: yapraklarin-yas-kalmasi, metin_id: sozler/1/c056..c059, ozellik: "Sigara kâğıdı gibi ince yeşil yapraklar aylarca şiddetli sıcağa karşı yaş kalır; sıcaklık da emir altındadır.", rol: dayanak, esma: [{isimler: [allah, rahman], ifade: "Allah nâmına, Rahmân nâmına", metin_id: sozler/1/c055}]}
-
+# Birinci Söz'ün metnin kendisinin adını koyduğu manaları (danışman isteğiyle pilot, 2026-12-19): mevcûdâtın
+# virdi, tükenmez kuvvet, bitmez bereket, ni'metlerin fiatı. Kartın üç temsili ve dört olgusu bu veçhelere
+# dağıtıldı; askere kaydolan adam temsili (c039..c041) ve ağaç ile bostan olguları eklendi.
 # Ondördüncü Lem'a'nın İkinci Makamı (Birinci Söz'e alınmıştır): Besmele'nin altı sırrı, her biri bir veçhe.
 # Fiziksel temsillerin olguları rol: ornek (benzetme, K-051); hakikatin dayandığı olgular rol: dayanak.
 vecheler:
+  - id: vird
+    ad: "Mevcûdâtın lisân‑ı hâl ile virdi"
+    hakikat:
+      metin: >-
+        “Bismillâh” her hayrın başıdır. Biz dahi başta ona başlarız. Bil ey nefsim! Şu mübârek
+        kelime, İslâm nişanı olduğu gibi, bütün mevcûdâtın lisân‑ı hâl ile vird-i zebânıdır.
+      metin_id: sozler/1/c012..c015
+      parcalar: ["her hayrın başıdır", "İslâm nişanı", "bütün mevcûdâtın lisân‑ı hâl ile vird-i zebânıdır"]
+      esma: [{isimler: [hak], ifade: "Cenâb‑ı Hakk’ın nâmına", metin_id: sozler/1/c049}]
+    temsiller:
+      - id: devlet-namina-asker
+        ad: Devlet nâmına hareket eden asker
+        tur: beseri
+        metin: >-
+          bir tek adam geldi. Bütün şehir ahâlisini cebren bir yere sevketti ve cebren işlerde çalıştırdı.
+        metin_id: sozler/1/c044..c048
+        cozum: >-
+          Öyle de: Herşey Cenâb‑ı Hakk’ın nâmına hareket eder ki; zerrecikler gibi tohumlar, çekirdekler,
+          başlarında koca ağaçları taşıyor, dağ gibi yükleri kaldırıyorlar.
+        cozum_id: sozler/1/c049
+        esleme:
+          - {temsilde: "devlet nâmına", hakikatte: "Cenâb‑ı Hakk’ın nâmına", metin_id: sozler/1/c048..c049}
+          - {temsilde: "bütün şehir ahâlisini çalıştıran bir tek adam", hakikatte: "koca ağaçları taşıyan zerrecikler gibi tohumlar", metin_id: sozler/1/c044..c049}
+        esma: [{isimler: [hak], ifade: "Cenâb‑ı Hakk’ın nâmına", metin_id: sozler/1/c049}]
+        olgular: [tohumun-agaci-tasimasi, koklerin-tasi-delmesi, yapraklarin-yas-kalmasi]
+    olgular:
+      - {olgu: tohumun-agaci-tasimasi, metin_id: sozler/1/c049, ozellik: "Zerre gibi tohum ve çekirdekler başlarında koca ağaçları, dağ gibi yükleri taşır; her şey Hakk'ın nâmına hareket eder.", rol: dayanak, esma: [{isimler: [hak], ifade: "Cenâb‑ı Hakk’ın nâmına", metin_id: sozler/1/c049}]}
+      - {olgu: koklerin-tasi-delmesi, metin_id: sozler/1/c054..c056, ozellik: "İpek gibi yumuşak kök ve damarlar sert taş ve toprağı kolayca delip geçer; Allah ve Rahmân nâmına her şey ona musahhar olur.", rol: dayanak, esma: [{isimler: [allah, rahman], ifade: "Allah nâmına, Rahmân nâmına", metin_id: sozler/1/c055}]}
+      - {olgu: yapraklarin-yas-kalmasi, metin_id: sozler/1/c056..c059, ozellik: "Sigara kâğıdı gibi ince yeşil yapraklar aylarca şiddetli sıcağa karşı yaş kalır; sıcaklık da emir altındadır.", rol: dayanak, esma: [{isimler: [allah, rahman], ifade: "Allah nâmına, Rahmân nâmına", metin_id: sozler/1/c055}]}
+
+  - id: kuvvet
+    ad: "Tükenmez kuvvet"
+    hakikat:
+      metin: >-
+        bu kelime öyle mübârek bir definedir ki; senin nihâyetsiz aczin ve fakrın, seni nihâyetsiz
+        kudrete, rahmete rabtedip Kadîr‑i Rahîm’in dergâhında aczi, fakrı en makbûl bir şefâatçi
+        yapar.
+      metin_id: sozler/1/c038
+      esma: [{isimler: [kadir, rahim], ifade: "Kadîr‑i Rahîm", metin_id: sozler/1/c038}]
+    temsiller:
+      - id: yolcu-ve-reis
+        ad: Çöldeki yolcu ve kabile reisinin ismi
+        tur: beseri
+        metin: >-
+          Bedevî Arab çöllerinde seyahat eden adama gerektir ki; bir kabile reisinin ismini alsın ve
+          himâyesine girsin.
+        metin_id: sozler/1/c018..c020
+        cozum: >-
+          Mâdem öyledir; şu sahrânın Mâlik‑i Ebedî ve Hâkim-i Ezelî’sinin ismini al‥ tâ, bütün kâinâtın
+          dilenciliğinden ve her hâdisâtın karşısında titremeden kurtulasın.
+        cozum_id: sozler/1/c032..c038
+        esleme:
+          - {temsilde: seyyah, hakikatte: nefis, metin_id: sozler/1/c032..c033}
+          - {temsilde: çöl, hakikatte: dünya, metin_id: sozler/1/c034}
+          - {temsilde: "şakìler ve hâcât", hakikatte: "nihâyetsiz düşman ve hâcât", metin_id: sozler/1/c036}
+          - {temsilde: "kabile reisinin ismi", hakikatte: "sahrânın Mâlik‑i Ebedî ve Hâkim-i Ezelî’sinin ismi", metin_id: sozler/1/c037}
+        esma:
+          - {isimler: [malik, haakim], ifade: "Mâlik‑i Ebedî ve Hâkim-i Ezelî", metin_id: sozler/1/c037}
+          - {isimler: [kadir, rahim], ifade: "Kadîr‑i Rahîm", metin_id: sozler/1/c038}
+      - id: askere-kaydolan
+        ad: Askere kaydolup devlet nâmına hareket eden
+        tur: beseri
+        metin: >-
+          bu kelime ile hareket eden, o adama benzer ki; askere kaydolur, devlet nâmına hareket
+          eder. Hiçbir kimseden pervâsı kalmaz. “Kanun nâmına, devlet nâmına” der, her işi yapar,
+          herşeye karşı dayanır.
+        metin_id: sozler/1/c039..c041
+        esleme:
+          - {temsilde: "askere kaydolur, devlet nâmına hareket eder", hakikatte: "bu kelime ile hareket eden", metin_id: sozler/1/c039}
+
+  - id: bereket
+    ad: "Bitmez bereket"
+    hakikat:
+      metin: >-
+        Demek herbir ağaç “Bismillâh” der; hazine‑i Rahmet meyvelerinden ellerini dolduruyor,
+        bizlere tablacılık ediyor. Herbir bostan “Bismillâh” der; matbaha‑i kudretten bir kazan olur
+        ki, çeşit çeşit pek çok muhtelif lezîz taamlar, içinde beraber pişiriliyor. Herbir inek,
+        deve, koyun, keçi gibi mübârek hayvanlar, “Bismillâh” der; Rahmet feyzinden birer süt
+        çeşmesi olur. Bizlere, Rezzâk nâmına en latîf, en nazîf, âb‑ı hayat gibi bir gıdâyı takdim
+        ediyorlar.
+      metin_id: sozler/1/c050..c053
+      esma: [{isimler: [rezzak], ifade: "Rezzâk nâmına", metin_id: sozler/1/c053}]
+    olgular:
+      - {olgu: agacin-meyveye-yonelmesi, metin_id: sozler/1/c050, ozellik: "Her ağaç ellerini Rahmet hazinesinin meyveleriyle doldurup bize sunar; tablacılık eder.", rol: dayanak}
+      - {olgu: topraktan-bitkiler, metin_id: sozler/1/c051, ozellik: "Bir bostan, kudret mutfağından bir kazan gibi, çeşit çeşit lezzetli yiyeceği bir arada pişirir.", rol: dayanak}
+      - {olgu: sut, metin_id: sozler/1/c052..c053, ozellik: "İnek, deve, koyun, keçi gibi hayvanlar Rahmet feyzinden birer süt çeşmesi olur; Rezzâk nâmına en latîf gıdâyı sunar.", rol: dayanak, esma: [{isimler: [rezzak], ifade: "Rezzâk nâmına", metin_id: sozler/1/c053}]}
+
+  - id: fiat
+    ad: "Ni'metlerin fiatı: zikir, şükür, fikir"
+    hakikat:
+      metin: >-
+        O Mün'im‑i Hakîki, bizden o kıymetdâr ni'metlere, mallara bedel istediği fiat ise; üç
+        şeydir. Biri zikir, biri şükür, biri fikirdir. Başta “Bismillâh” zikirdir. Âhirde
+        “Elhamdülillâh” şükürdür. Ortada, “Bu kıymetdâr hàrika‑i san'at olan ni'metler; Ehad,
+        Samed’in mu'cize‑i kudreti ve hediye-i rahmeti olduğunu düşünmek ve derketmek” fikirdir.
+      metin_id: sozler/1/c067..c071
+      parcalar: ["Biri zikir", "biri şükür", "biri fikirdir"]
+      esma: [{isimler: [ehad, samed], ifade: "Ehad, Samed’in", metin_id: sozler/1/c071}]
+    temsiller:
+      - id: padisahin-hediyesi
+        ad: Pâdişahın hediyesini getiren miskin adam
+        tur: beseri
+        metin: >-
+          Bir pâdişahın kıymetdâr bir hediyesini sana getiren bir miskin adamın ayağını öpüp, hediye
+          sâhibini tanımamak ne derece belâhet ise
+        metin_id: sozler/1/c072
+        cozum: >-
+          öyle de; zâhirî mün'imleri medih ve muhabbet edip, Mün'im-i Hakîki’yi unutmak ondan bin derece
+          daha belâhettir.
+        cozum_id: sozler/1/c072
+        esleme:
+          - {temsilde: "hediyeyi getiren miskin adam", hakikatte: "zâhirî mün'imler", metin_id: sozler/1/c072}
+          - {temsilde: "hediye sâhibi pâdişah", hakikatte: "Mün'im-i Hakîki", metin_id: sozler/1/c072}
+        esma: [{isimler: [ehad, samed], ifade: "Ehad, Samed’in", metin_id: sozler/1/c071}]
+
   - id: sir-01
     ad: "Birinci Sır · üç sikke"
     hakikat:
@@ -260,6 +318,22 @@ kaynaklar: [nursi_kulliyat, erisale]
 
 # Not: "Mün'im-i Hakîki" (c067, c072) Cevşenü'l-Kebîr'de "yâ Mün'im" olarak geçmediği için isim sözlüğüne alınmadı
 # (K-054); pâdişahın hediyesi temsilinin ismi aynı paragraftaki "Ehad, Samed’in" ifadesinden okundu.
-durum: onayli   # danışman (hakem: Risale) yeni yapıyı (K-065) onayladı, 2026-12-10
+tefekkur_notu:
+  metin: >-
+    Danışmanın okuması: Bismillah bir tesbihtir; çünkü her varlık gücünün üstünde işler yapıyor ve bu
+    açıkça görülüyor (zerre gibi tohumların koca ağaçları taşıması, ipek gibi köklerin taşı delmesi). Metin
+    bu manayı "lisân‑ı hâl ile vird" ve "zikir" sözleriyle anlatır; "tesbih" kelimesi bu bölümde geçmez.
+  yazan: ekip
+  durum: taslak
+
+dogrulama_notlari:
+  - >-
+    Birinci Söz pilotu (2026-12-19): metnin adını koyduğu dört mana veçhe oldu (vird, kuvvet, bereket,
+    fiat); kart bu yüzden yeniden danışman incelemesinde. Beğenilirse kural karar günlüğüne yazılacak.
+  - >-
+    Veçhelere bölüş ekip okumasıdır (K-032): metin kuvvet ile bereketi tek temsile bağlıyor (c016);
+    yolcu ve reis temsili kuvvet veçhesine, ağaç, bostan ve süt olguları bereket veçhesine, tohum, kök ve
+    yaprak olguları vird veçhesine konuldu. Vird veçhesinin üç parçası metinde numaralı değil.
+durum: incelemede   # 2026-12-10'da onaylıydı; Birinci Söz pilotuyla yeniden incelemede
 sorumlu: danisman
-son_guncelleme: '2026-12-10'
+son_guncelleme: '2026-12-19'
