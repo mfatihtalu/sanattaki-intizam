@@ -558,10 +558,9 @@ def _risale_denetle(rapor: Rapor, konum: str, v: dict) -> None:
                 rapor.hata(f"{yer}: hakikatin özü ('oz') yazılmalı; metin kopyalanmıyor (K-071)")
             if not vc and hakikat.get("oz"):
                 rapor.hata(f"{yer}: kartın kendi hakikatine 'oz' yazılmaz; kartın 'oz' alanı kullanılır (K-071)")
-            if hakikat.get("parcalar"):
-                rapor.hata(f"{yer}: 'parcalar' yalnız metinle yazılır; K-071 biçiminde sayılan öğeler öze yazılır")
         metin, onceki = " ".join((hakikat.get("metin") or "").split()), -1   # sayılan parçalar metinde birebir ve sırayla (K-032)
-        for n, parca in enumerate(hakikat.get("parcalar") or [], 1):
+        # K-071 biçiminde metin kopyalanmıyor: parçalar metin_id aralığında birebir, cite ile denetlenir
+        for n, parca in enumerate((hakikat.get("parcalar") or []) if metin else [], 1):
             parca = " ".join(parca.split())
             yer_ = metin.find(parca, onceki + 1)
             if yer_ < 0:

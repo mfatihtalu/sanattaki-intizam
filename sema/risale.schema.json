@@ -33,7 +33,7 @@
             "type": "string",
             "minLength": 1
           },
-          "description": "Metnin hakikati anlatırken saydığı unsurlar (ör. Onbeşinci Şuâ'daki 'on beş dil'), metindeki sırayla; her biri 'metin'den birebir parça (K-032, K-065). Sayılış metnin kendisinde numaralı değilse ekip okumasıdır."
+          "description": "Metnin hakikati anlatırken saydığı unsurlar (ör. Onbeşinci Şuâ'daki 'on beş dil'), metindeki sırayla; her biri 'metin'den (K-071 biçiminde metin_id aralığından) birebir, kısa parça (K-032, K-065, K-071). Metnin adını koyduğu kanunlar, fen ile isim eşleşmeleri gibi Faz 2'nin dayanakları burada kalır. Sayılış metnin kendisinde numaralı değilse ekip okumasıdır."
         },
         "esma": {
           "type": "array",

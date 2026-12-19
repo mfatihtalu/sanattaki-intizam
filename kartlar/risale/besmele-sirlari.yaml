@@ -36,6 +36,7 @@ vecheler:
     hakikat:
       oz: Bismillah her hayrın başı, İslâm'ın nişanı ve bütün varlıkların lisân-ı hâl ile virdidir.
       anahtar: "lisân‑ı hâl ile vird-i zebânıdır"
+      parcalar: ["her hayrın başıdır", "İslâm nişanı", "bütün mevcûdâtın lisân‑ı hâl ile vird-i zebânıdır"]
       metin_id: sozler/1/c012..c015
       esma: [{isimler: [hak], ifade: "Cenâb‑ı Hakk’ın nâmına", metin_id: sozler/1/c049}]
     temsiller:
@@ -99,6 +100,7 @@ vecheler:
     hakikat:
       oz: Ni'metlerin fiatı üç şeydir; başta Bismillah ile zikir, sonda Elhamdülillah ile şükür, ortada ni'metin Ehad, Samed'in hediyesi olduğunu düşünmek.
       anahtar: "Biri zikir, biri şükür, biri fikirdir."
+      parcalar: ["Biri zikir", "biri şükür", "biri fikirdir"]
       metin_id: sozler/1/c067..c071
       esma: [{isimler: [ehad, samed], ifade: "Ehad, Samed’in", metin_id: sozler/1/c071}]
     temsiller:
