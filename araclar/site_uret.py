@@ -210,7 +210,8 @@ a.maksad { display:inline-block; color:var(--maksad); border:1px solid #b8c6d8; 
 .kart.t-ayet { border-left-color:var(--ayet); } .kart.t-hadis { border-left-color:var(--hadis); }
 .kart.t-risale { border-left-color:var(--risale); } .kart.t-yasa { border-left-color:var(--yasa); }
 .kopru3 { display:grid; grid-template-columns:1fr 1.35fr 1fr; gap:.6rem; margin:.6rem 0; }
-@media (max-width:820px) { .kopru3 { grid-template-columns:1fr; } }
+.kopru3.h-t { grid-template-columns:1fr 1.35fr; } .kopru3.h-o { grid-template-columns:1fr 1fr; } .kopru3.h { grid-template-columns:1fr; }
+@media (max-width:820px) { .kopru3, .kopru3.h-t, .kopru3.h-o { grid-template-columns:1fr; } }
 .kopru3 > div { background:#fff; border:1px solid var(--cizgi); border-radius:8px; padding:.55rem .75rem; font-size:.94rem; }
 .kopru3 .k-hakikat { border-top:4px solid var(--esma); } .kopru3 .k-temsil { border-top:4px solid var(--risale); }
 .kopru3 .k-olgu { border-top:4px solid var(--olgu); }
@@ -502,12 +503,13 @@ def risale_kopru_html(veri: "Veri", kid: str, v: dict) -> str:
             + (f'<br><span class="soluk">{e(x["ozellik"])}</span>' if x.get("ozellik") else "")
             + (f' <span class="isimler">{_isimler_html(veri, x.get("esma"))}</span>' if x.get("esma") else "") + "</li>"
             for x in (ortak.esma_kalit(y, hakikat) for y in olgular))   # isim yazılmamışsa hakikatten (K-070)
-        return ('<div class="kopru3">'
+        # Boş temsil ya da olgu sütunu çizilmez; kalan sütunlar genişler. Olgusu olmayan hakikatler Durum sayfasında.
+        sinif = {(True, True): "", (True, False): " h-t", (False, True): " h-o", (False, False): " h"}[(bool(orta), bool(sag))]
+        return (f'<div class="kopru3{sinif}">'
                 f'<div class="k-hakikat"><div class="k-baslik">Hakikat · Esmâ</div>{sol}</div>'
-                f'<div class="k-temsil"><div class="k-baslik">Temsil</div>'
-                + ("".join(orta) or '<p class="soluk">Bu yerde temsil yok.</p>') + "</div>"
-                f'<div class="k-olgu"><div class="k-baslik">Olgu</div>'
-                + (f'<ul>{sag}</ul>' if sag else '<p class="soluk">Bu yerde olgu yok.</p>') + "</div></div>")
+                + (f'<div class="k-temsil"><div class="k-baslik">Temsil</div>{"".join(orta)}</div>' if orta else "")
+                + (f'<div class="k-olgu"><div class="k-baslik">Olgu</div><ul>{sag}</ul></div>' if sag else "")
+                + "</div>")
     parca = [uclu(v["hakikat"], v.get("temsiller") or [], v.get("olgular") or [], kid)]
     vecheler = [vc for vc in v.get("vecheler") or [] if "hakikat" in vc]
     if vecheler:
@@ -1142,6 +1144,18 @@ def durum(veri: Veri) -> str:
         f'<td>{e(KURAN_ADI.get(k["kuran"], k["kuran"]))}</td><td>{e(k["guven"] or "-")}</td>'
         f'<td>{e(_gereken_hakem(veri, k))}</td><td class="n">{k["onay_sayisi"]}</td></tr>' for k in bekleyen_bag)
     olgusuz = [d for d in kartlar if d["tur"] != "yasa" and d["id"] not in {b["dugum"] for b in veri.olgu_bag}]
+    # Bilime köprüsü olmayan Risale hakikatleri (Faz 2): olgusu hiç olmayan kart ya da olgusu olmayan veçhe.
+    # Kartlarda boş olgu kutusu gösterilmediği için bu bilgi burada tutulur.
+    olgusuz_hakikat = []
+    for d in kartlar:
+        if d["tur"] != "risale":
+            continue
+        katman = ortak.risale_katmanlari(d["v"])
+        if katman and not any(o for _, _, _, o in katman):
+            olgusuz_hakikat.append(bag(d["id"]))
+        else:
+            olgusuz_hakikat += [f'<a href="manevi.html#{e(d["id"])}--{e(vc["id"])}">{e(veri.ad(d["id"]))} › {e(vc["ad"])}</a>'
+                                for vc, _, _, o in katman[1:] if not o]
     if veri.kenar:
         bag_bolumu = ('<p class="soluk">Yasa ile yasa dışı bir kart arasındaki bağlantı, biri bilimden biri ilahiyat ya da '
                       'Risale alanından iki hakem onayı olmadan onaylı sayılmaz (K-006).</p>'
@@ -1179,6 +1193,10 @@ hiçbir katmanda ismi yazılmamış olgu {sum(1 for d in veri.olgular() if d["id
 (Cevşen'de ismi yazılı olgu {len({c["olgu"] for c in veri.esma_cevsen if c["olgu"]})}, K-054).</p>
 <details class="liste"><summary>Olgu atfı olmayan ayet, hadis ve Risale kartı: {len(olgusuz)}</summary><ul>
 {"".join(f'<li>{bag(d["id"])} <span class="soluk">({e(TUR_ADI[d["tur"]])})</span></li>' for d in olgusuz)}</ul></details>
+<details class="liste"><summary>Olgusu olmayan Risale hakikati (bütün kart ya da veçhe): {len(olgusuz_hakikat)}</summary>
+<p class="soluk">Bu hakikatlerin henüz bilime köprüsü yok (K-067: olgu kartın şartı değildir). Kartlarda boş temsil ve olgu
+kutusu gösterilmez; Faz 2'de olgudan yasaya bağ kurulurken bu liste kullanılır.</p><ul>
+{"".join(f"<li>{x}</li>" for x in olgusuz_hakikat)}</ul></details>
 <p><a href="adaylar.html">Keşif adayları</a>: {bekleyen_aday} aday karar bekliyor.</p>"""
     return sayfa(veri, "durum.html", "Durum", govde)
 
