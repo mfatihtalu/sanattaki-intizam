@@ -230,8 +230,8 @@ def slayt_risale_kopru(kart: Kart, ctx) -> list[str]:
     kunye = ", ".join(x for x in (yer.get("eser"), yer.get("bolum")) if x)
     isimler = lambda esma: ", ".join(dict.fromkeys(i for x in esma or [] for i in x.get("isimler") or []))  # noqa: E731
     h = v["hakikat"]
-    alinti = h.get("metin") or h.get("anahtar") or ""   # K-071: metin kopyalanmıyorsa anahtar söz
-    s += ["::: {.alinti}", f"“{md(' '.join(alinti.split()))}”" + (f" — {md(kunye)}" if kunye else ""), ":::", ""]
+    if h.get("metin"):   # K-071 biçiminde metin kopyalanmaz; özü yukarıda
+        s += ["::: {.alinti}", f"“{md(' '.join(h['metin'].split()))}”" + (f" — {md(kunye)}" if kunye else ""), ":::", ""]
     for t in v.get("temsiller") or []:
         s += ["::: {.bant .temsil}", f"**Temsil · {md(t['ad'])}** ({e(TEMSIL_TURU.get(t['tur'], t['tur']))})"
               + (f": “{md(' '.join(t['metin'].split()))}”" if t.get("metin") else "")

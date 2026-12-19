@@ -21,7 +21,7 @@
           "type": "string",
           "minLength": 1,
           "maxLength": 80,
-          "description": "K-071: metnin kendi kelimesinden kısa anahtar söz (2–8 kelime), metin_id aralığında birebir (cite ile denetlenir). Sitede metne giden bağlantı bu sözü işaretler."
+          "description": "K-071: metnin kendi kelimesinden kısa anahtar söz (2–8 kelime), metin_id aralığında birebir (cite ile denetlenir). Sitede gösterilmez; metne giden bağlantı sayfada bu sözü işaretler."
         },
         "metin_id": {
           "$ref": "ortak.schema.json#/$defs/metin_id"
